@@ -47,7 +47,7 @@ def main():
             layers[layer][0] += 1
             if not os.path.exists(sol_path):
                 first = p["solvers"][0]
-                pid = first.get("id")
+                pid = first.get("proof_id") or first.get("id")
                 if pid:
                     with urllib.request.urlopen(f"https://autoprize.org/api/impossible/proof?id={pid}", timeout=15) as r:
                         code = (json.loads(r.read()).get("code") or "")

@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-consistent-hash-ring-lookup",
+  "title": "Consistent Hash Ring Clockwise Lookup and Wrap-Around Soundness",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that consistent hash ring lookup always returns a member of a non-empty ring and selects the first clockwise node >= key when one exists.",
+  "status": "open",
+  "solvers": []
+}

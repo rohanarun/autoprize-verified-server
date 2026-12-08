@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-supported-versions-tls13-only",
+  "title": "RFC 8446 supported_versions TLS 1.3 Selection Equivalence",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 (0x0304) is negotiated iff 0x0304 is present in both ClientHello.supported_versions and server supported versions.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "caa-tree-climbing-precedence",
+  "title": "RFC 8659 CAA DNS Tree-Climbing Precedence",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "CAA tree climbing returns the first non-empty RRset encountered from child to apex, so parent records never override a child's non-empty CAA RRset.",
+  "status": "open",
+  "solvers": []
+}

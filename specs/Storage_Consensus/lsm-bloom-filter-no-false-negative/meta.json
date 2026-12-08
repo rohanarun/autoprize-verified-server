@@ -1,0 +1,9 @@
+{
+  "slug": "lsm-bloom-filter-no-false-negative",
+  "title": "SSTable Bloom Filter Zero False-Negative Guarantee",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "A Bloom filter built by setting all hash bit positions for each inserted key never reports a false negative.",
+  "status": "open",
+  "solvers": []
+}

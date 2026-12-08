@@ -1,0 +1,9 @@
+{
+  "slug": "btree-node-merge-occupancy",
+  "title": "B+Tree Underfull Sibling Merge Occupancy Preservation",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Merging an underfull node (t - 2 keys) with a minimum-occupancy sibling (t - 1 keys) and their parent separator yields a valid node.",
+  "status": "open",
+  "solvers": []
+}

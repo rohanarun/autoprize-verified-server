@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-prometheus-http-status-accounting",
+  "title": "End-to-end HTTP server Prometheus 2xx/4xx/5xx status-class conservation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that across all request outcomes (success 2xx, WAF/auth/rate-limit 4xx, upstream/internal 5xx), Prometheus HTTP metrics preserve `c2xx + c4xx + c5xx = totalRequests`.",
+  "status": "open",
+  "solvers": []
+}

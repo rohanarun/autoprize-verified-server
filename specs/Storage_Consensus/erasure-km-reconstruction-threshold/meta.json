@@ -1,0 +1,9 @@
+{
+  "slug": "erasure-km-reconstruction-threshold",
+  "title": "Reed-Solomon (k, m) Erasure Reconstruction Threshold",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "In a (k, m) erasure-coded stripe of k + m shards, losing at most m shards always leaves at least k surviving shards.",
+  "status": "open",
+  "solvers": []
+}

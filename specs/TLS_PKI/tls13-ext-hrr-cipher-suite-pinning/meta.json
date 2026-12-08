@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-hrr-cipher-suite-pinning",
+  "title": "TLS 1.3 HelloRetryRequest Cipher-Suite Pinning Invariant",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove that once HelloRetryRequest selects a cipher suite, any accepted ServerHello must use that exact cipher suite.",
+  "status": "open",
+  "solvers": []
+}

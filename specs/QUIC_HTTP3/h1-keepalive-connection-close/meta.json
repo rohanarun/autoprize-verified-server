@@ -1,0 +1,9 @@
+{
+  "slug": "h1-keepalive-connection-close",
+  "title": "RFC 9112 HTTP/1.1 Persistent Connection Close Semantics",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "HTTP/1.1 defaults to keep-alive, HTTP/1.0 defaults to close unless keep-alive is requested, and Connection: close from either side forces close.",
+  "status": "open",
+  "solvers": []
+}

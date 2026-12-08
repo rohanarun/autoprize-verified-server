@@ -1,0 +1,9 @@
+{
+  "slug": "wg-handshake-ikpsk2-state-order",
+  "title": "WireGuard Noise IKpsk2 Handshake Authentication Ordering",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that WireGuard transport encryption is only reachable after both initiation MAC verification and ephemeral DH response validation.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-hrr-stateless-cookie-echo",
+  "title": "TLS 1.3 HelloRetryRequest Stateless Cookie Echo Integrity",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove a stateless TLS 1.3 server accepts a post-HRR ClientHello2 only when its echoed cookie matches the HRR cookie.",
+  "status": "open",
+  "solvers": []
+}

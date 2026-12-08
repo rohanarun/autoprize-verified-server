@@ -1,0 +1,9 @@
+{
+  "slug": "lock-ticket-spinlock-fifo",
+  "title": "Ticket Spinlock Bounded Queue and Serving Monotonicity",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "In a FIFO ticket spinlock, nowServing <= nextTicket always holds and both counters are monotonically non-decreasing.",
+  "status": "open",
+  "solvers": []
+}

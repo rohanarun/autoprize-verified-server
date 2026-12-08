@@ -1,0 +1,9 @@
+{
+  "slug": "idem-ttl-expiry-gc-safety",
+  "title": "Idempotency store TTL garbage-collection liveness and safety",
+  "area": "Idempotency & Audit",
+  "difficulty": "hard",
+  "summary": "Prove that TTL garbage collection removing entries with `expiresAt <= now` retains every active entry (`now < expiresAt`) and removes every expired entry (`expiresAt <= now`).",
+  "status": "open",
+  "solvers": []
+}

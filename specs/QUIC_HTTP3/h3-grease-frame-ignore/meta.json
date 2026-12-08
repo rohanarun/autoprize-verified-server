@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grease-frame-ignore",
+  "title": "RFC 9114 HTTP/3 GREASE Reserved Frame Type Disjointness",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Every HTTP/3 GREASE frame type (31 * n + 33) is >= 33, congruent to 2 mod 31, and strictly disjoint from all defined HTTP/3 frame types 0x00..0x0d.",
+  "status": "open",
+  "solvers": []
+}

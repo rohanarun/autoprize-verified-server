@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-sws-receiver-window-update",
+  "title": "TCP Clark Receiver SWS Avoidance and No Window Retraction",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that Clark's receiver SWS avoidance keeps the advertised window bounded by free buffer space and never retracts the right window edge.",
+  "status": "open",
+  "solvers": []
+}

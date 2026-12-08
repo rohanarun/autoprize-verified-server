@@ -1,0 +1,9 @@
+{
+  "slug": "crl-revocation-date-backdate",
+  "title": "CRL InvalidityDate Backdating for Retrospective Signatures",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Effective revocation cutoff is min(revocationDate, invalidityDate); lowering invalidityDate monotonically invalidates more retrospective timestamps.",
+  "status": "open",
+  "solvers": []
+}

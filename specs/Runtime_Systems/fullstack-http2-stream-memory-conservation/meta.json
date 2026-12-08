@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-http2-stream-memory-conservation",
+  "title": "HTTP/2 per-connection stream cap and global connection limit total-stream bound",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that if an HTTP/2 server has at most `maxConns` active connections and each connection holds at most `maxStreams` active streams, the sum of active streams across all connections is bounded by `maxConns * maxStreams`.",
+  "status": "open",
+  "solvers": []
+}

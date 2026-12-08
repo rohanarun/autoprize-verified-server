@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-psk-binder-last-extension",
+  "title": "RFC 8446 pre_shared_key Extension Final-Position Requirement",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove RFC 8446 validation of pre_shared_key placement guarantees no extension follows extension type 41 in ClientHello.",
+  "status": "open",
+  "solvers": []
+}

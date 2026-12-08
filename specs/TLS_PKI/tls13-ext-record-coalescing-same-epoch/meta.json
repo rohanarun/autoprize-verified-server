@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-record-coalescing-same-epoch",
+  "title": "RFC 8446 Handshake Record Coalescing Epoch Isolation",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "very hard",
+  "summary": "Prove coalescing adjacent handshake messages into records only merges messages of identical encryption epoch and preserves message order.",
+  "status": "open",
+  "solvers": []
+}

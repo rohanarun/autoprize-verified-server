@@ -1,0 +1,9 @@
+{
+  "slug": "acme-ari-renewal-window",
+  "title": "ACME Renewal Information Suggested Window Clamping",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Clamping a randomized renewal time into an ARI suggested window [start, end] always lands inside [start, end] and triggers immediately when now >= end.",
+  "status": "open",
+  "solvers": []
+}

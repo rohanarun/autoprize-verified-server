@@ -1,0 +1,9 @@
+{
+  "slug": "rt-thread-pool-graceful-drain",
+  "title": "Thread Pool Graceful Shutdown Queue Drain Termination",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Once a thread pool enters shuttingDown mode, no new tasks enter and total pending work (queued + inFlight) never increases.",
+  "status": "open",
+  "solvers": []
+}

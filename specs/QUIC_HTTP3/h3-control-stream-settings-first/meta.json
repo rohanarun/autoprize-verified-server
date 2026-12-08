@@ -1,0 +1,9 @@
+{
+  "slug": "h3-control-stream-settings-first",
+  "title": "RFC 9114 HTTP/3 Control Stream SETTINGS-First Framing",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "On an HTTP/3 control stream, the first frame must be SETTINGS, a second SETTINGS is an error, and DATA/HEADERS frames are forbidden.",
+  "status": "open",
+  "solvers": []
+}

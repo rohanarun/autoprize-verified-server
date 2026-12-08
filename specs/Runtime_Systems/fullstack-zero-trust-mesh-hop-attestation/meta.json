@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-zero-trust-mesh-hop-attestation",
+  "title": "Zero-trust service mesh multi-hop mTLS + scope attenuation invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that across a multi-hop service mesh where each hop verifies mTLS and intersects scopes with the hop's allowed policy, any scope held at the final service was authorized at ingress and permitted by every intermediate hop.",
+  "status": "open",
+  "solvers": []
+}

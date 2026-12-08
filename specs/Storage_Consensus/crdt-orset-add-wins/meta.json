@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-orset-add-wins",
+  "title": "CRDT OR-Set Concurrent Add-Wins Semantics",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "In an Observed-Remove Set, a concurrent add with a fresh unique tag survives merging with a concurrent remove of previously observed tags.",
+  "status": "open",
+  "solvers": []
+}

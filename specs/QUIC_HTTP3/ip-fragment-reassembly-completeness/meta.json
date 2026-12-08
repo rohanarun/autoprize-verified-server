@@ -1,0 +1,9 @@
+{
+  "slug": "ip-fragment-reassembly-completeness",
+  "title": "IPv4 Contiguous Fragment Reassembly Byte Completeness",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that a contiguous sequence of IPv4 fragments starting at offset 0 covers every byte index below its total length with no gaps or overlaps.",
+  "status": "open",
+  "solvers": []
+}

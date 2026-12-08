@@ -1,0 +1,9 @@
+{
+  "slug": "prom-summary-quantile-bounds",
+  "title": "Streaming metric summary min/max/sum sandwich inequality",
+  "area": "Observability / Prometheus",
+  "difficulty": "very hard",
+  "summary": "Prove that a streaming metric summary tracking `(count, sum, minVal, maxVal)` over any non-empty observation sequence satisfies `count * minVal <= sum <= count * maxVal`.",
+  "status": "open",
+  "solvers": []
+}

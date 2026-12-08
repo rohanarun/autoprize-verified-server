@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-record-max-ciphertext-expansion",
+  "title": "RFC 8446 TLSCiphertext 16640-Byte Record Overflow Bound",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 AEAD ciphertext framing (plaintext + 1 + pad + 16) stays within the 16640-byte record_overflow limit when pad \u2264 239.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-connection-pool-max-cap",
+  "title": "Envoy Upstream Connection Pool Active and Pending Bounds",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that Envoy upstream connection pool acquire, queue, and release transitions always keep activeConns <= maxConns and pendingReqs <= maxPending.",
+  "status": "open",
+  "solvers": []
+}

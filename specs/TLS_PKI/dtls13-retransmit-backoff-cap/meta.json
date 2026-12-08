@@ -1,0 +1,9 @@
+{
+  "slug": "dtls13-retransmit-backoff-cap",
+  "title": "RFC 9147 DTLS 1.3 Exponential Retransmission Backoff Cap & Monotonicity",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove DTLS 1.3 exponential retransmit timer stays in [1000ms, 60000ms] and is monotonically non-decreasing.",
+  "status": "open",
+  "solvers": []
+}

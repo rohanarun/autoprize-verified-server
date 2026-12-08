@@ -1,0 +1,9 @@
+{
+  "slug": "nat-conntrack-five-tuple-uniqueness",
+  "title": "NAT Conntrack External Port Allocation Injectivity",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that allocating fresh external ports from an advancing monotonic cursor preserves injectivity between internal endpoints and external ports.",
+  "status": "open",
+  "solvers": []
+}

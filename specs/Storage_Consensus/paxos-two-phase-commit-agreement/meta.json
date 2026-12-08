@@ -1,0 +1,9 @@
+{
+  "slug": "paxos-two-phase-commit-agreement",
+  "title": "Two-Phase Commit Coordinator-Participant Decision Agreement",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "In 2PC, once the coordinator reaches Committed (requiring all participants Prepared), no participant can ever reach Aborted.",
+  "status": "open",
+  "solvers": []
+}

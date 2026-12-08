@@ -1,0 +1,9 @@
+{
+  "slug": "wh-exponential-backoff-retry-cap",
+  "title": "Webhook exponential backoff delay cap and retry bound",
+  "area": "Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that an exponential backoff delay function `min maxDelay (base * 2^attempt)` is monotonically non-decreasing in `attempt` and bounded above by `maxDelay`.",
+  "status": "open",
+  "solvers": []
+}

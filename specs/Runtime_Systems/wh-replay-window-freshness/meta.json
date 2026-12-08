@@ -1,0 +1,9 @@
+{
+  "slug": "wh-replay-window-freshness",
+  "title": "Webhook replay-window tolerance and nonce deduplication soundness",
+  "area": "Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that a webhook guard checking `ts + tol >= now`, `ts <= now + tol`, and `nonce \u2209 seen` rejects both out-of-window timestamps and any duplicate nonce.",
+  "status": "open",
+  "solvers": []
+}

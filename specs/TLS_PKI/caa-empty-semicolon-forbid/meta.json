@@ -1,0 +1,9 @@
+{
+  "slug": "caa-empty-semicolon-forbid",
+  "title": "RFC 8659 CAA Empty Semicolon Issuance Prohibition",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A CAA RRset containing only empty ';' issue records forbids all CAs; adding a named CA permits only that CA.",
+  "status": "open",
+  "solvers": []
+}

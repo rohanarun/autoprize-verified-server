@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-retry-budget-ratio-cap",
+  "title": "Service Mesh Retry Budget Ratio Amplification Cap",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Verify that a Linkerd/Envoy retry budget keeps total retries bounded by (requests * budgetPct) / 100 + minConcurrency across all traffic.",
+  "status": "open",
+  "solvers": []
+}

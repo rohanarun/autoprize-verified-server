@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-exporter-domain-separation",
+  "title": "RFC 8446 TLS 1.3 Keying Material Exporter Domain Separation",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 exporter derivation with collision-resistant hash separates distinct (label, context) inputs.",
+  "status": "open",
+  "solvers": []
+}

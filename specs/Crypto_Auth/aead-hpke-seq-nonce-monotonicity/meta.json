@@ -1,0 +1,9 @@
+{
+  "slug": "aead-hpke-seq-nonce-monotonicity",
+  "title": "HPKE RFC 9180 Context Sequence Counter Overflow Guard",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove HPKE encryption context enforces seq < maxSeq on every emission and maintains strictly increasing emitted sequence numbers.",
+  "status": "open",
+  "solvers": []
+}

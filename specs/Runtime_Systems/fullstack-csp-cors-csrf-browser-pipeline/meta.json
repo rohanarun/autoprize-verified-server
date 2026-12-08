@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-csp-cors-csrf-browser-pipeline",
+  "title": "Composed HTTP CORS + CSRF + SameSite state-mutation defense pipeline",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that a browser-facing HTTP mutation pipeline enforcing CORS origin allowlist, matching CSRF double-submit token, and SameSite cookie policy blocks every cross-origin forged mutation.",
+  "status": "open",
+  "solvers": []
+}

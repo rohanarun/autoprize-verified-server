@@ -1,0 +1,9 @@
+{
+  "slug": "caa-accounturi-validationmethod",
+  "title": "RFC 8657 CAA AccountURI and ValidationMethods Constraint",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "RFC 8657 CAA parameters restrict issuance to matching CA, account URI, and validation method; omitting optional parameters acts as wildcard.",
+  "status": "open",
+  "solvers": []
+}

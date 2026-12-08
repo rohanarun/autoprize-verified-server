@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-three-way-handshake-established",
+  "title": "TCP Three-Way Handshake Sequence Synchronization",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that reaching TCP Established state guarantees both client and server ISNs were exchanged and acknowledged with exact +1 sequence synchronization.",
+  "status": "open",
+  "solvers": []
+}

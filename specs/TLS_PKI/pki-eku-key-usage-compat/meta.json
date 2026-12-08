@@ -1,0 +1,9 @@
+{
+  "slug": "pki-eku-key-usage-compat",
+  "title": "X.509 KeyUsage and ExtendedKeyUsage Chain Compatibility",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Effective EKU intersection along a chain is monotone decreasing and respects KeyUsage compatibility for serverAuth and codeSigning.",
+  "status": "open",
+  "solvers": []
+}

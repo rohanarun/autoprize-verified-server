@@ -1,0 +1,9 @@
+{
+  "slug": "ech-retry-configs-only-on-rejection",
+  "title": "ECH retry_configs Emission Restricted to Fallback/Rejection States",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove a compliant ECH server sends retry_configs in EncryptedExtensions only when ECH decryption failed and fell back to ClientHelloOuter.",
+  "status": "open",
+  "solvers": []
+}

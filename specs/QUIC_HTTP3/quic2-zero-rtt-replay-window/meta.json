@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-zero-rtt-replay-window",
+  "title": "QUIC 0-RTT Early-Data Single-Use Token Anti-Replay",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that a QUIC 0-RTT strike register never accepts the same (epoch, nonce) pair twice and keeps its accepted log duplicate-free.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "pki-aki-ski-chaining",
+  "title": "X.509 AKI-to-SKI Chain Linkage Composition",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Concatenating two AKI/SKI-linked subchains whose boundary certificate matches preserves full chain linkage.",
+  "status": "open",
+  "solvers": []
+}

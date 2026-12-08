@@ -1,0 +1,9 @@
+{
+  "slug": "pki-validity-interval-intersection",
+  "title": "X.509 Chain Validity Interval Intersection",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A timestamp is valid for every certificate in a non-empty chain iff it lies in [max notBefore, min notAfter].",
+  "status": "open",
+  "solvers": []
+}

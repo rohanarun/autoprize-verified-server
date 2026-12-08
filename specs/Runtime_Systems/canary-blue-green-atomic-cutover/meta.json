@@ -1,0 +1,9 @@
+{
+  "slug": "canary-blue-green-atomic-cutover",
+  "title": "Blue-Green Deployment Atomic Cutover Mutual Exclusion",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that Blue-Green atomic cutover never routes production traffic to both slots simultaneously and only cuts over to a ready standby.",
+  "status": "open",
+  "solvers": []
+}

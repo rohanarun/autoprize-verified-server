@@ -1,0 +1,9 @@
+{
+  "slug": "h1-te-cl-smuggling-guard",
+  "title": "RFC 9112 Transfer-Encoding vs Content-Length Request Smuggling Guard",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Rejecting requests with both Transfer-Encoding and Content-Length or conflicting Content-Length values guarantees unambiguous framing.",
+  "status": "open",
+  "solvers": []
+}

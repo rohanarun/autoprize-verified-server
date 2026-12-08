@@ -1,0 +1,9 @@
+{
+  "slug": "timer-leaky-bucket-drain",
+  "title": "Leaky Bucket Traffic Shaper Queue Bounds and Conservation",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "A leaky bucket that admits arrivals up to capacity and drains at constant rate preserves level <= cap and admitted = level + drained.",
+  "status": "open",
+  "solvers": []
+}

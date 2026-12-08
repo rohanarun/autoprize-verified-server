@@ -1,0 +1,9 @@
+{
+  "slug": "hmac-sha3-pad101-domain-separation",
+  "title": "FIPS 202 SHA-3 vs SHAKE Domain-Separation Suffix Distinctness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove SHA-3 (0x06) and SHAKE (0x1f) domain-separation pad bytes remain distinct in both multi-byte and single-byte pad10*1 cases.",
+  "status": "open",
+  "solvers": []
+}

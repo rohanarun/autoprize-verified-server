@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-modulus-centered-reduction",
+  "title": "ML-KEM Modulus q = 3329 Centered Representative Bounds",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove centered modular reduction modulo q = 3329 maps every residue into [-1664, 1664] while preserving congruence mod q.",
+  "status": "open",
+  "solvers": []
+}

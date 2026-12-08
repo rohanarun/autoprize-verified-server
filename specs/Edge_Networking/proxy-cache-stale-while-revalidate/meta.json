@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-cache-stale-while-revalidate",
+  "title": "HTTP Cache Freshness and Stale-While-Revalidate Expiry Guard",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP cache classification partitions object age into Fresh, StaleRevalidating, and Expired, and never serves Expired entries.",
+  "status": "open",
+  "solvers": []
+}

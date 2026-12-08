@@ -1,0 +1,9 @@
+{
+  "slug": "idem-audit-merkle-append-consistency",
+  "title": "Hash-chained append-only audit log injective root uniqueness",
+  "area": "Idempotency & Audit",
+  "difficulty": "very hard",
+  "summary": "Prove that under an injective hash function `H`, two equal-length append-only audit logs starting from the same genesis root that produce the same head hash must contain identical entries.",
+  "status": "open",
+  "solvers": []
+}

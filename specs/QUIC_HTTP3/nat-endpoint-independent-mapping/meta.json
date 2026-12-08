@@ -1,0 +1,9 @@
+{
+  "slug": "nat-endpoint-independent-mapping",
+  "title": "RFC 4787 Endpoint-Independent Mapping Cone NAT Consistency",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that an Endpoint-Independent Mapping (EIM) NAT assigns the same external port to an internal endpoint regardless of destination.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "mvcc-snapshot-visibility-bounds",
+  "title": "MVCC Snapshot Visibility Boundary Conditions",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Under MVCC snapshot isolation, versions created after the snapshot or deleted at/before the snapshot are never visible.",
+  "status": "open",
+  "solvers": []
+}

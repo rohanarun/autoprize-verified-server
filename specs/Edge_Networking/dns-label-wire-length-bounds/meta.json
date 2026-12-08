@@ -4,6 +4,8 @@
   "area": "DNS & Edge Networking",
   "difficulty": "hard",
   "summary": "Prove that a DNS name validator enforcing `0 < label.length <= 63` and wire length `<= 255` guarantees every valid name has at most 127 labels and wire length strictly bounded by 255.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

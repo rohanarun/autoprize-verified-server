@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-cache-stampede-singleflight-bound",
+  "title": "Singleflight request coalescing cache-stampede DB query bound",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a singleflight coalescer in front of a cache/DB issues at most 1 backend DB query for any burst of `N` concurrent misses on the same key while in-flight.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-two-phase-commit-coordinator-atomicity",
+  "title": "Two-phase commit (2PC) coordinator decision atomicity across shards",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a 2PC coordinator issuing `Commit` iff both shards vote `Prepared` guarantees both shards reach identical final states (`Committed` together or `Aborted` together).",
+  "status": "open",
+  "solvers": []
+}

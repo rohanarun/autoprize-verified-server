@@ -1,0 +1,9 @@
+{
+  "slug": "canary-minimum-sample-promotion-gate",
+  "title": "Canary Minimum-Sample Promotion Gate Soundness",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that a canary rollout cannot be promoted with fewer than minSample observed requests or more than maxErrors errors.",
+  "status": "open",
+  "solvers": []
+}

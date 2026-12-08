@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-record-padding-strip-inverse",
+  "title": "RFC 8446 TLSInnerPlaintext Trailing-Zero Unpadding Exact Inverse",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove stripping trailing zero padding from TLSInnerPlaintext (content ++ [ct] ++ 0^padLen) exactly recovers (content, ct) whenever ct \u2260 0.",
+  "status": "open",
+  "solvers": []
+}

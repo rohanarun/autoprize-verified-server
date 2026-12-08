@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-backpressure-queue-memory-bound",
+  "title": "Bounded ingress queue + worker pool HTTP 503 backpressure memory cap",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a server shedding excess requests with HTTP 503 whenever `queuedMem + activeMem + reqBytes > maxMem` never exceeds `maxMem` and conserves memory across enqueue, start-work, and finish-work.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "rt-work-stealing-deque-conservation",
+  "title": "Chase-Lev Work-Stealing Deque Task Conservation",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Across push, pop, and steal transitions on a Chase-Lev work-stealing deque, top <= bottom and bottom - top + popped + stolen = pushed.",
+  "status": "open",
+  "solvers": []
+}

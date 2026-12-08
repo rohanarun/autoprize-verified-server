@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-connection-pool-fd-conservation",
+  "title": "Server-wide DB connection pool and file descriptor conservation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that a server managing a fixed-size DB connection pool (`poolSize`) and bounded client sockets (`maxClients`) preserves `activeDb + idleDb = poolSize` and `activeClients + activeDb <= maxClients + poolSize`.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "prom-histogram-count-sum-consistency",
+  "title": "Prometheus histogram +Inf count and observation sum consistency",
+  "area": "Observability / Prometheus",
+  "difficulty": "hard",
+  "summary": "Prove that a Prometheus histogram's `+Inf` bucket count equals `obs.length`, its `_sum` equals the sum of all observed values, and every finite bucket count is `<= infCount`.",
+  "status": "open",
+  "solvers": []
+}

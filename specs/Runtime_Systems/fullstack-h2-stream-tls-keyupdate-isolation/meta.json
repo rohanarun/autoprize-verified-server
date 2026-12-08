@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-h2-stream-tls-keyupdate-isolation",
+  "title": "HTTP/2 stream flow-control and TLS 1.3 KeyUpdate epoch monotonicity",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that composing TLS 1.3 KeyUpdate epochs with HTTP/2 stream flow-control windows preserves monotonic epoch numbers, non-negative remaining window, and exact sent-byte accounting.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "prom-label-cardinality-cap",
+  "title": "Prometheus metric registry label-cardinality cap invariant",
+  "area": "Observability / Prometheus",
+  "difficulty": "hard",
+  "summary": "Prove that a metric registry admitting new label-set IDs only while `series.length < maxSeries` never exceeds `maxSeries` and never duplicates existing series IDs.",
+  "status": "open",
+  "solvers": []
+}

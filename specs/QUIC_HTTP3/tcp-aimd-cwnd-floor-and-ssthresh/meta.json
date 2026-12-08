@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-aimd-cwnd-floor-and-ssthresh",
+  "title": "TCP Reno AIMD Congestion Window and ssthresh Floor Invariant",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that TCP Reno slow start, congestion avoidance, and multiplicative decrease on loss always keep cwnd and ssthresh at or above minCwnd.",
+  "status": "open",
+  "solvers": []
+}

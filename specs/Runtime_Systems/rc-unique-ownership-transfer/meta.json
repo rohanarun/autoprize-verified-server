@@ -1,0 +1,9 @@
+{
+  "slug": "rc-unique-ownership-transfer",
+  "title": "Linear Unique-Pointer Ownership Exclusivity Under Move and Drop",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Moving a unique pointer between slots or dropping it guarantees at most one slot owns the resource at any time.",
+  "status": "open",
+  "solvers": []
+}

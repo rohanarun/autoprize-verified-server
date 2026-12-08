@@ -1,0 +1,9 @@
+{
+  "slug": "ring-mpsc-ticket-uniqueness",
+  "title": "MPSC Ring Buffer Fetch-Add Ticket Slot Disjointness",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Two MPSC producers with distinct tickets t1 < t2 within the same capacity window (t2 - t1 < cap) write to distinct physical ring slots.",
+  "status": "open",
+  "solvers": []
+}

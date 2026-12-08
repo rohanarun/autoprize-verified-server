@@ -1,0 +1,9 @@
+{
+  "slug": "rl-weighted-cost-bucket-accounting",
+  "title": "Weighted-cost rate limiter exact accepted-cost accounting",
+  "area": "Rate Limiting & Quotas",
+  "difficulty": "hard",
+  "summary": "Prove that a weighted-cost rate limiter admitting requests with cost `c` only when `remaining >= c` preserves `remaining + acceptedCost = budget` and `acceptedCount <= totalRequests`.",
+  "status": "open",
+  "solvers": []
+}

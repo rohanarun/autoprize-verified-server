@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-http-idem-wal-exactly-once-commit",
+  "title": "HTTP POST -> Idempotency Store -> WAL append exactly-once commit invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that composing an HTTP idempotency table with an append-only WAL ensures every committed idempotency key appears at most once in the WAL across arbitrary client retries.",
+  "status": "open",
+  "solvers": []
+}

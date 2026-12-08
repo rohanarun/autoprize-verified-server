@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-sigalg-intersection-soundness",
+  "title": "TLS 1.3 Signature-Algorithm Triple-Intersection Soundness",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 signature scheme selection returns some alg iff alg is in client, server, and certificate lists, and none iff the intersection is empty.",
+  "status": "open",
+  "solvers": []
+}

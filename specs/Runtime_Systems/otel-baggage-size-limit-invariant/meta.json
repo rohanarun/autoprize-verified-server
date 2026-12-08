@@ -1,0 +1,9 @@
+{
+  "slug": "otel-baggage-size-limit-invariant",
+  "title": "W3C Baggage propagation entry-count and byte-budget invariant",
+  "area": "Observability / OpenTelemetry",
+  "difficulty": "hard",
+  "summary": "Prove that a W3C Baggage builder inserting `(key, byteLen)` pairs only when `count < maxEntries` and `usedBytes + byteLen <= maxBytes` always preserves both limits and exact byte accounting.",
+  "status": "open",
+  "solvers": []
+}

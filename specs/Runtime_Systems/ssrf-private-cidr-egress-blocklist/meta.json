@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-private-cidr-egress-blocklist",
+  "title": "SSRF IPv4 Private and Link-Local CIDR Egress Blocklist",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that the SSRF IPv4 egress filter blocks RFC 1918, loopback 127/8, link-local 169.254/16 (including cloud IMDS 169.254.169.254), and 0/8.",
+  "status": "open",
+  "solvers": []
+}

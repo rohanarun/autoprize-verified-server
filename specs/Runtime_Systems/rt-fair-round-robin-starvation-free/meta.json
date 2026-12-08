@@ -1,0 +1,9 @@
+{
+  "slug": "rt-fair-round-robin-starvation-free",
+  "title": "Round-Robin Scheduler Starvation-Freedom Bound",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "A round-robin scheduler over n > 0 tasks visits every task t < n within at most n - 1 steps from any starting cursor.",
+  "status": "open",
+  "solvers": []
+}

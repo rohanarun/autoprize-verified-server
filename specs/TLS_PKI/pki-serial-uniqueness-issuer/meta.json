@@ -1,0 +1,9 @@
+{
+  "slug": "pki-serial-uniqueness-issuer",
+  "title": "CA Monotonic Serial Issuance Uniqueness",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A CA issuing certificates with strictly increasing serial numbers produces a log with no duplicate serial numbers.",
+  "status": "open",
+  "solvers": []
+}

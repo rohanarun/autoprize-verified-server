@@ -1,0 +1,9 @@
+{
+  "slug": "h2-continuation-header-block",
+  "title": "RFC 9113 HTTP/2 HEADERS/CONTINUATION Non-Interleaving Guard",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "While an incomplete header block is open on stream s, only CONTINUATION frames for stream s are accepted; any other frame or stream triggers a protocol error.",
+  "status": "open",
+  "solvers": []
+}

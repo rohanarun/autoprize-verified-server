@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-waf-ratelimit-auth-shortcircuit",
+  "title": "Edge pipeline WAF -> RateLimit -> Auth -> Handler short-circuit conservation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that in a 4-stage HTTP pipeline (`WAF -> RateLimit -> Auth -> Handler`), every request terminates in exactly one outcome (`wafBlocked + rlBlocked + authBlocked + handled = total`) and rejected requests never invoke the handler.",
+  "status": "open",
+  "solvers": []
+}

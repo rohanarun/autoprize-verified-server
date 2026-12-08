@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-trailers-only-response",
+  "title": "gRPC Trailers-Only vs Standard Response Framing Grammar",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "A valid gRPC response is either a single Trailers-Only HEADERS(END_STREAM) frame or initial HEADERS followed by DATA frames and trailing HEADERS(END_STREAM).",
+  "status": "open",
+  "solvers": []
+}

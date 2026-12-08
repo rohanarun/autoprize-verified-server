@@ -1,0 +1,9 @@
+{
+  "slug": "nat-hairpin-translation-roundtrip",
+  "title": "Hairpin NAT Double Translation Roundtrip Identity",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that outbound hairpin SNAT+DNAT followed by reverse-path untranslation recovers the exact original client-to-VIP endpoint tuple.",
+  "status": "open",
+  "solvers": []
+}

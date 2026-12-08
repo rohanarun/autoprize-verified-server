@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-scheme-and-port-allowlist",
+  "title": "SSRF URL Scheme and Port Allowlist Enforcement",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Verify that restricting outbound fetches to HTTP/80 and HTTPS/443 blocks file, gopher, dict schemes and internal service ports like Redis 6379 and SSH 22.",
+  "status": "open",
+  "solvers": []
+}

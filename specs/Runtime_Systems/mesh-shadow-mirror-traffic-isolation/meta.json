@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-shadow-mirror-traffic-isolation",
+  "title": "Service Mesh Shadow/Mirror Traffic Response Isolation",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that mirrored shadow traffic responses and errors never alter the primary client response or primary error counter.",
+  "status": "open",
+  "solvers": []
+}

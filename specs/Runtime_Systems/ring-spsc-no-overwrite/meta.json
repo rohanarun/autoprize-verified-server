@@ -1,0 +1,9 @@
+{
+  "slug": "ring-spsc-no-overwrite",
+  "title": "SPSC Ring Buffer Wraparound No-Overwrite Safety",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "When tail - head < cap, writing to slot tail % cap never collides with any unread element's slot i % cap for head <= i < tail.",
+  "status": "open",
+  "solvers": []
+}

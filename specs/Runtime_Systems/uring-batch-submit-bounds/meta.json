@@ -1,0 +1,9 @@
+{
+  "slug": "uring-batch-submit-bounds",
+  "title": "io_uring Batch Submission Ring Conservation",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Batch-submitting SQEs into the kernel preserves total queued + inFlight + completed and respects maxInFlight.",
+  "status": "open",
+  "solvers": []
+}

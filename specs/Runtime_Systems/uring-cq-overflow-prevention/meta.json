@@ -1,0 +1,9 @@
+{
+  "slug": "uring-cq-overflow-prevention",
+  "title": "io_uring Completion Queue Overflow Prevention",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Gating SQE submissions on inFlight + cqPending < cqCap guarantees the completion queue never overflows cqCap.",
+  "status": "open",
+  "solvers": []
+}

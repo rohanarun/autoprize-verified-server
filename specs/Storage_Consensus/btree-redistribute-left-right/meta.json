@@ -1,0 +1,9 @@
+{
+  "slug": "btree-redistribute-left-right",
+  "title": "B+Tree Sibling Key Redistribution Conservation",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Borrowing a key from a donor sibling with at least t keys restores an underfull node of t - 2 keys while preserving both nodes' bounds.",
+  "status": "open",
+  "solvers": []
+}

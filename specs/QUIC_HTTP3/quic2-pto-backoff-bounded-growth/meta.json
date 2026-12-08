@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-pto-backoff-bounded-growth",
+  "title": "QUIC PTO Exponential Backoff and ACK Reset Invariant",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that QUIC Probe Timeout backoff grows monotonically on consecutive timeouts, stays above base PTO, and resets cleanly to base PTO on any ACK.",
+  "status": "open",
+  "solvers": []
+}

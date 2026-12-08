@@ -1,0 +1,9 @@
+{
+  "slug": "ring-pow2-mask-equivalence",
+  "title": "Power-of-Two Ring Buffer Wraparound Modulo Periodicity",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "For a power-of-two capacity 2^k, ring indexing n % 2^k is strictly below 2^k and invariant under adding multiples of 2^k.",
+  "status": "open",
+  "solvers": []
+}

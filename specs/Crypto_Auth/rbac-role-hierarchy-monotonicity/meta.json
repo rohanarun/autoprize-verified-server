@@ -1,0 +1,9 @@
+{
+  "slug": "rbac-role-hierarchy-monotonicity",
+  "title": "RBAC role hierarchy lattice permission monotonicity",
+  "area": "RBAC & Auth",
+  "difficulty": "hard",
+  "summary": "Prove that in a linearly ordered RBAC role hierarchy (`Viewer <= Editor <= Admin <= Owner`), effective permissions are monotonically non-decreasing with role rank.",
+  "status": "open",
+  "solvers": []
+}

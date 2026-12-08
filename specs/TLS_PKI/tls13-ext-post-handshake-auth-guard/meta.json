@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-post-handshake-auth-guard",
+  "title": "RFC 8446 Post-Handshake Authentication Capability Guard",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove a TLS 1.3 server never sends a post-handshake CertificateRequest unless the client offered post_handshake_auth in ClientHello.",
+  "status": "open",
+  "solvers": []
+}

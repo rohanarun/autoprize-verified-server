@@ -1,0 +1,9 @@
+{
+  "slug": "ip-ttl-decrement-drop-loop-free",
+  "title": "IPv4/IPv6 TTL Decrement-to-Drop Loop Termination",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that decrementing IP TTL at each hop conserves hops + ttl = initTtl and strictly bounds the maximum number of forwarding hops.",
+  "status": "open",
+  "solvers": []
+}

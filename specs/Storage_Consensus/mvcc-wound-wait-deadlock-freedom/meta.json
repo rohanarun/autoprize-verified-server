@@ -1,0 +1,9 @@
+{
+  "slug": "mvcc-wound-wait-deadlock-freedom",
+  "title": "2PL Wound-Wait Protocol Acyclic Wait-For Graph",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Under Wound-Wait concurrency control, every wait-for edge strictly decreases transaction timestamp, ruling out deadlocks.",
+  "status": "open",
+  "solvers": []
+}

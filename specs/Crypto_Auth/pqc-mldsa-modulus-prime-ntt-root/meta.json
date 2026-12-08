@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mldsa-modulus-prime-ntt-root",
+  "title": "ML-DSA Modulus q = 8380417 and 512th Root of Unity Verification",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove q = 8380417 = 2^23 - 2^13 + 1 satisfies 512 | (q - 1) and zeta = 1753 is a primitive 512th root of unity mod q.",
+  "status": "open",
+  "solvers": []
+}

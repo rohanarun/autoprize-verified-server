@@ -1,0 +1,9 @@
+{
+  "slug": "prom-counter-reset-rate-soundness",
+  "title": "Prometheus increase() counter-reset delta aggregation soundness",
+  "area": "Observability / Prometheus",
+  "difficulty": "very hard",
+  "summary": "Prove that Prometheus's counter-reset-aware `increase` aggregator equals `last - first` whenever samples are monotonically non-decreasing, and is always `>= last - first` across arbitrary resets.",
+  "status": "open",
+  "solvers": []
+}

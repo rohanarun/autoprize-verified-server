@@ -1,0 +1,9 @@
+{
+  "slug": "raft2-term-monotonicity",
+  "title": "Raft Node Current-Term Monotonicity",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Across all Raft role and RPC transitions, a node's currentTerm is monotonically non-decreasing.",
+  "status": "open",
+  "solvers": []
+}

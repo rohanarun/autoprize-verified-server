@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-alpn-downgrade-protection",
+  "title": "TLS ALPN negotiation and HTTP framing parser lock-in invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that once TLS ALPN negotiates a protocol (`h2` or `http11`), locking the connection's HTTP parser to that protocol prevents cross-protocol framing downgrade across all subsequent frames.",
+  "status": "open",
+  "solvers": []
+}

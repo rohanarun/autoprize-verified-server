@@ -1,0 +1,9 @@
+{
+  "slug": "oidc-state-csrf-binding",
+  "title": "OAuth2/OIDC Authorization Callback State CSRF Binding",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that single-use OAuth2 state validation rejects mismatched CSRF callbacks and prevents replay of already-consumed state tokens.",
+  "status": "open",
+  "solvers": []
+}

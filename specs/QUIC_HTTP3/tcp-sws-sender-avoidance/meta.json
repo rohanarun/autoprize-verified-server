@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-sws-sender-avoidance",
+  "title": "TCP Silly Window Syndrome Sender Avoidance Rule",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that under Nagle/Clark sender SWS avoidance, no undersized segment is emitted while unacknowledged data is in flight unless the override timer fires.",
+  "status": "open",
+  "solvers": []
+}

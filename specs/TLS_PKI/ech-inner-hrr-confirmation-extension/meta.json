@@ -1,0 +1,9 @@
+{
+  "slug": "ech-inner-hrr-confirmation-extension",
+  "title": "ECH HelloRetryRequest Confirmation Extension Preserves HRR Magic Random",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove placing ECH accept confirmation in HRR's encrypted_client_hello extension preserves the 32-byte HRR magic random byte-for-byte.",
+  "status": "open",
+  "solvers": []
+}

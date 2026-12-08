@@ -1,0 +1,9 @@
+{
+  "slug": "ebpf-map-lookup-null-check-dominance",
+  "title": "eBPF Map Lookup Null-Check Dominance Safety",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that an eBPF register returned by bpf_map_lookup_elem can only be dereferenced after a non-null branch check transitions it from PtrOrNull to PtrNonNull.",
+  "status": "open",
+  "solvers": []
+}

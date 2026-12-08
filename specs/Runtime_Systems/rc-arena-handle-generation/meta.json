@@ -1,0 +1,9 @@
+{
+  "slug": "rc-arena-handle-generation",
+  "title": "Generational Arena Stale Handle Rejection",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Freeing a generational arena slot increments its generation counter, invalidating every previously issued handle to that slot.",
+  "status": "open",
+  "solvers": []
+}

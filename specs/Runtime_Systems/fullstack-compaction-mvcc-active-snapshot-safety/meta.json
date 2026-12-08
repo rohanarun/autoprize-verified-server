@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-compaction-mvcc-active-snapshot-safety",
+  "title": "MVCC background compaction active-snapshot horizon preservation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC garbage collection reclaiming only row versions with `commitTs < minActiveSnap` preserves every version visible at or above `minActiveSnap`.",
+  "status": "open",
+  "solvers": []
+}

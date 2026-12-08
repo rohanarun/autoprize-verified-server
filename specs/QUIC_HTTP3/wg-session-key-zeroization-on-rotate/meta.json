@@ -1,0 +1,9 @@
+{
+  "slug": "wg-session-key-zeroization-on-rotate",
+  "title": "WireGuard Keypair Ring Rotation and Zeroization",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that rotating WireGuard's 3-slot keypair ring (prev, curr, next) preserves key ordering and zeroizes retired keys.",
+  "status": "open",
+  "solvers": []
+}

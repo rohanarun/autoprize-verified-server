@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-weighted-round-robin-conservation",
+  "title": "Nginx Smooth Weighted Round-Robin Current-Weight Conservation",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "very hard",
+  "summary": "Prove that each round of Nginx Smooth Weighted Round-Robin (SWRR) conserves the sum of currentWeight across all backends at zero.",
+  "status": "open",
+  "solvers": []
+}

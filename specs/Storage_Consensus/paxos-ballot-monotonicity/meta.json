@@ -1,0 +1,9 @@
+{
+  "slug": "paxos-ballot-monotonicity",
+  "title": "Paxos Acceptor Ballot Monotonicity Invariant",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "An acceptor's maxPromised ballot never decreases and always dominates its highest accepted ballot.",
+  "status": "open",
+  "solvers": []
+}

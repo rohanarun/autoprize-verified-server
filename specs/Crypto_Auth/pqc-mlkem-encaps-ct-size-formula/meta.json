@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-encaps-ct-size-formula",
+  "title": "ML-KEM Parameter Set Ciphertext Size Formula & Monotonicity",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove the FIPS 203 ML-KEM ciphertext byte-size formula yields 768, 1088, and 1568 bytes and strictly increases with security level.",
+  "status": "open",
+  "solvers": []
+}

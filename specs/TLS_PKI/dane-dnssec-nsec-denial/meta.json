@@ -1,0 +1,9 @@
+{
+  "slug": "dane-dnssec-nsec-denial",
+  "title": "DNSSEC NSEC Canonical Interval Denial of Existence",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "An NSEC record (owner, next) covers strictly interior names (including wrap-around at zone end) and never falsely denies owner or next.",
+  "status": "open",
+  "solvers": []
+}

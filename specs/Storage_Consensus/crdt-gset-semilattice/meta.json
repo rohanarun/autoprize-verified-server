@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-gset-semilattice",
+  "title": "CRDT G-Set Union Semilattice and Inflationary Laws",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Grow-Only Set merge (pointwise boolean OR) is commutative, associative, idempotent, and preserves all previously inserted elements.",
+  "status": "open",
+  "solvers": []
+}

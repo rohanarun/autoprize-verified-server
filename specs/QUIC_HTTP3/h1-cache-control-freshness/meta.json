@@ -1,0 +1,9 @@
+{
+  "slug": "h1-cache-control-freshness",
+  "title": "RFC 9111 Cache-Control s-maxage vs max-age Freshness Precedence",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "In HTTP caching, s-maxage overrides max-age for shared caches only, no-store forbids caching, and freshness is downward-closed in age.",
+  "status": "open",
+  "solvers": []
+}

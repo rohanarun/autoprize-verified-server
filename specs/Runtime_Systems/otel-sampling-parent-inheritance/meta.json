@@ -1,0 +1,9 @@
+{
+  "slug": "otel-sampling-parent-inheritance",
+  "title": "OpenTelemetry ParentBased sampler decision inheritance",
+  "area": "Observability / OpenTelemetry",
+  "difficulty": "hard",
+  "summary": "Prove that under OpenTelemetry's ParentBased sampler, any descendant span in a chain with a valid root inherits the exact `sampled` decision of the root regardless of per-hop local samplers.",
+  "status": "open",
+  "solvers": []
+}

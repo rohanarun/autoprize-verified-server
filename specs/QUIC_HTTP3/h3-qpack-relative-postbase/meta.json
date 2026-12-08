@@ -1,0 +1,9 @@
+{
+  "slug": "h3-qpack-relative-postbase",
+  "title": "RFC 9204 QPACK Relative and Post-Base Indexing Partition Bijection",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "QPACK relative indices (base - 1 - r) and post-base indices (base + p) partition [0, insertCount - 1] into strictly disjoint ranges.",
+  "status": "open",
+  "solvers": []
+}

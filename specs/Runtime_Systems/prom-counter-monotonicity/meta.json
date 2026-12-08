@@ -1,0 +1,9 @@
+{
+  "slug": "prom-counter-monotonicity",
+  "title": "Prometheus counter monotonicity and additive conservation",
+  "area": "Observability / Prometheus",
+  "difficulty": "hard",
+  "summary": "Prove that a Prometheus counter updated by non-negative increments is monotonically non-decreasing and equals `init + sum deltas`.",
+  "status": "open",
+  "solvers": []
+}

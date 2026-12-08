@@ -1,0 +1,9 @@
+{
+  "slug": "crl-fetch-depth-cycle-guard",
+  "title": "CRL Signer Verification Cycle Guard",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "very hard",
+  "summary": "Recursive CRL-signer verification with a visited-signer set rejects circular CRL-signer dependencies and terminates cleanly.",
+  "status": "open",
+  "solvers": []
+}

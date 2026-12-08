@@ -1,0 +1,9 @@
+{
+  "slug": "ech-outer-extensions-decompression",
+  "title": "ECH ech_outer_extensions Decompression & Anti-Recursion Guard",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "very hard",
+  "summary": "Prove ECH outer-extension decompression rejects self-references to encrypted_client_hello and only substitutes extensions present in ClientHelloOuter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "spiffe-svid-single-uri-san",
+  "title": "X.509-SVID Single URI SAN and Non-CA Invariant",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A valid leaf X.509-SVID has exactly one URI SAN, CA=false, and neither keyCertSign nor cRLSign key usages.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "rbac-explicit-deny-overrides-allow",
+  "title": "IAM/RBAC explicit-deny precedence over arbitrary allow policies",
+  "area": "RBAC & Auth",
+  "difficulty": "hard",
+  "summary": "Prove that in an IAM-style policy engine (`Allow` iff at least one `Allow` matches and zero `Deny` rules match), adding any matching `Deny` rule forces the decision to `false`.",
+  "status": "open",
+  "solvers": []
+}

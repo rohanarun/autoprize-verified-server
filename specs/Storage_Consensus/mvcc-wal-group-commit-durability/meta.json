@@ -1,0 +1,9 @@
+{
+  "slug": "mvcc-wal-group-commit-durability",
+  "title": "Group-Commit WAL Flush Monotonicity and Durability",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "In group-commit WAL processing, every acknowledged transaction has commitLsn <= flushedLsn and flushedLsn never decreases.",
+  "status": "open",
+  "solvers": []
+}

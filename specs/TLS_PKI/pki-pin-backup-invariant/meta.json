@@ -1,0 +1,9 @@
+{
+  "slug": "pki-pin-backup-invariant",
+  "title": "Certificate Pinning Backup-Pin Rotation Invariant",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A valid pinset requires an active chain pin and a disjoint backup pin; rotating to the backup with a fresh staged pin preserves validity.",
+  "status": "open",
+  "solvers": []
+}

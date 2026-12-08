@@ -1,0 +1,9 @@
+{
+  "slug": "otel-trace-dag-acyclicity",
+  "title": "Monotonic-ID OpenTelemetry span forest acyclicity invariant",
+  "area": "Observability / OpenTelemetry",
+  "difficulty": "very hard",
+  "summary": "Prove that in a span forest where every span's parent ID is strictly smaller than its own span ID, no span can reach itself via a non-empty chain of parent links.",
+  "status": "open",
+  "solvers": []
+}

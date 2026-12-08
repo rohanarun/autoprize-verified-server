@@ -1,0 +1,9 @@
+{
+  "slug": "pki-signature-alg-downgrade",
+  "title": "Certificate Chain Signature Strength Floor with Root Exemption",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Enforcing a minimum signature strength on all non-root certificates prevents weak-hash downgrade on intermediates while exempting self-signed trust anchors.",
+  "status": "open",
+  "solvers": []
+}

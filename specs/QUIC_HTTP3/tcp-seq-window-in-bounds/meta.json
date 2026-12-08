@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-seq-window-in-bounds",
+  "title": "TCP Send Window Unacknowledged and Next Sequence Ordering",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that TCP send, cumulative ACK, and non-shrinking window updates preserve sndUna <= sndNxt <= sndUna + sndWnd.",
+  "status": "open",
+  "solvers": []
+}

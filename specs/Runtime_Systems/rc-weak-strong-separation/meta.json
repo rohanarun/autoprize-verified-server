@@ -1,0 +1,9 @@
+{
+  "slug": "rc-weak-strong-separation",
+  "title": "Arc Strong and Weak Reference Count Control-Block Safety",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "very hard",
+  "summary": "In an Arc/Rc with strong and weak counts, payloadAlive iff strong > 0, and controlBlockAlive iff strong > 0 or weak > 0.",
+  "status": "open",
+  "solvers": []
+}

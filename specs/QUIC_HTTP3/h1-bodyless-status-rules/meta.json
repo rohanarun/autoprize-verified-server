@@ -1,0 +1,9 @@
+{
+  "slug": "h1-bodyless-status-rules",
+  "title": "RFC 9112 HTTP/1.1 Bodyless Response Framing Rules",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Responses to HEAD requests, 1xx informational statuses, 204 No Content, and 304 Not Modified always have zero wire body length.",
+  "status": "open",
+  "solvers": []
+}

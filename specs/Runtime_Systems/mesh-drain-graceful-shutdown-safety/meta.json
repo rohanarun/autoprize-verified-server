@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-drain-graceful-shutdown-safety",
+  "title": "Sidecar Graceful Drain Zero-InFlight Shutdown Safety",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Verify that a draining sidecar accepts no new requests, drains in-flight requests monotonically, and only enters Stopped when inFlight = 0.",
+  "status": "open",
+  "solvers": []
+}

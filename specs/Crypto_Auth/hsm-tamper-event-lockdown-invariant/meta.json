@@ -1,0 +1,9 @@
+{
+  "slug": "hsm-tamper-event-lockdown-invariant",
+  "title": "HSM Physical Tamper Lockdown & Volatile Slot Erasure",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that after a physical tamper event, all volatile HSM key slots remain empty and cryptographic operations remain blocked.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "aead-gcm-siv-subkey-domain-separation",
+  "title": "AES-GCM-SIV Subkey Derivation Counter Disjointness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove RFC 8452 AES-GCM-SIV uses completely disjoint counter values for message-authentication and message-encryption subkey derivation.",
+  "status": "open",
+  "solvers": []
+}

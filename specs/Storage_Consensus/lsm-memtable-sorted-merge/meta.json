@@ -1,0 +1,9 @@
+{
+  "slug": "lsm-memtable-sorted-merge",
+  "title": "LSM-Tree Sorted Run Merge Preserves Strict Key Order",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Merging two strictly sorted SSTable runs while deduplicating equal keys preserves strict ascending key order.",
+  "status": "open",
+  "solvers": []
+}

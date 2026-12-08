@@ -1,0 +1,9 @@
+{
+  "slug": "ip-teardrop-overlap-rejection",
+  "title": "IPv4 Teardrop Overlapping-Fragment Rejection Invariant",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that rejecting overlapping or empty IPv4 fragments maintains pairwise disjointness of the reassembly buffer.",
+  "status": "open",
+  "solvers": []
+}

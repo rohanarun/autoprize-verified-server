@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-record-max-plaintext-fragmentation",
+  "title": "RFC 8446 TLSPlaintext 16384-Byte Record Fragmentation Round-Trip",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove splitting a payload into 16384-byte TLSPlaintext fragments bounds every fragment by 16384 bytes and reassembles identically.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-audit-merkle-rbac-nonrepudiation",
+  "title": "RBAC-gated mutation hash-chained audit log non-repudiation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that when every RBAC-authorized HTTP mutation appends its `(principal, action)` hash to a tamper-evident audit chain, unauthorized requests leave the audit head unchanged and any two distinct authorized mutation histories of equal length produce distinct audit heads.",
+  "status": "open",
+  "solvers": []
+}

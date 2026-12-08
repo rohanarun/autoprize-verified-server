@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-sack-scoreboard-nonoverlap",
+  "title": "TCP SACK Scoreboard Disjoint Block Coalescing",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "very hard",
+  "summary": "Prove that inserting a half-open byte block [lo, hi) into a TCP SACK scoreboard preserves strict non-overlap and exact byte membership.",
+  "status": "open",
+  "solvers": []
+}

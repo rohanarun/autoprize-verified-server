@@ -1,0 +1,9 @@
+{
+  "slug": "h1-host-header-port-default",
+  "title": "RFC 9110 Origin Normalization with Default HTTP/HTTPS Ports",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Normalizing omitted ports to 80 (http) or 443 (https) is idempotent and makes explicit default ports equivalent to omitted ports.",
+  "status": "open",
+  "solvers": []
+}

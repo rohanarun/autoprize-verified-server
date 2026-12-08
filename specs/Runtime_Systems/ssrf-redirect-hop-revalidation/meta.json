@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-redirect-hop-revalidation",
+  "title": "SSRF HTTP Redirect Chain Per-Hop Revalidation and Hop Cap",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that revalidating scheme and IP at every HTTP 3xx redirect hop keeps total hops <= maxHops and never visits a private IP or disallowed scheme.",
+  "status": "open",
+  "solvers": []
+}

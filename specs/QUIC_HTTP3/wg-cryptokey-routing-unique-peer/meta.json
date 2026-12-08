@@ -1,0 +1,9 @@
+{
+  "slug": "wg-cryptokey-routing-unique-peer",
+  "title": "WireGuard Cryptokey Routing AllowedIPs Peer Uniqueness",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that when WireGuard peers own disjoint AllowedIPs sets, outbound routing maps each IP to at most one peer and inbound spoofing from another peer is rejected.",
+  "status": "open",
+  "solvers": []
+}

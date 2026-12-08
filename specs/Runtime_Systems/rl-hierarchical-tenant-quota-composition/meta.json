@@ -1,0 +1,9 @@
+{
+  "slug": "rl-hierarchical-tenant-quota-composition",
+  "title": "Two-level global and per-tenant quota conservation",
+  "area": "Rate Limiting & Quotas",
+  "difficulty": "very hard",
+  "summary": "Prove that a two-tier quota enforcer checking both a global budget and a per-tenant budget preserves both caps and guarantees the sum of tenant usages equals global usage.",
+  "status": "open",
+  "solvers": []
+}

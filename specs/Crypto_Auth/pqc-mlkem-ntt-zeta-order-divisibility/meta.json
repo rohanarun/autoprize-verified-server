@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-ntt-zeta-order-divisibility",
+  "title": "ML-KEM NTT Primitive 256th Root of Unity Verification",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that zeta = 17 has multiplicative order 256 modulo q = 3329 (zeta^128 \u2261 -1 and zeta^256 \u2261 1 mod 3329).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "ring-high-watermark-backpressure",
+  "title": "Ring Buffer High/Low Watermark Hysteresis Bounds",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "A watermarked ring buffer that pauses producers at len >= hi and only pushes when not paused never exceeds hi <= cap.",
+  "status": "open",
+  "solvers": []
+}

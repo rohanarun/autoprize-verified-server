@@ -1,0 +1,9 @@
+{
+  "slug": "rl-token-bucket-burst-conservation",
+  "title": "Token bucket burst cap and token conservation invariant",
+  "area": "Rate Limiting & Quotas",
+  "difficulty": "hard",
+  "summary": "Prove that a token bucket processing refill and consume actions always maintains `tokens <= cap` and conserves tokens: `tokens + consumed <= initial + totalRefilled`.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "timer-wheel-expiration-soundness",
+  "title": "Timer Wheel Partition Expiration Soundness",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Partitioning scheduled timers at currentTick fires every timer with deadline <= currentTick and retains every timer with deadline > currentTick.",
+  "status": "open",
+  "solvers": []
+}

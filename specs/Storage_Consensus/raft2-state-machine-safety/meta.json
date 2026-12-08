@@ -1,0 +1,9 @@
+{
+  "slug": "raft2-state-machine-safety",
+  "title": "Raft State Machine Safety Across Applied Logs",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "If two servers' applied command logs are both prefixes of a common committed log, they apply identical commands at every shared index.",
+  "status": "open",
+  "solvers": []
+}

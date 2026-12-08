@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-graphql-depth-cost-ratelimit",
+  "title": "GraphQL query depth guard composed with weighted cost-budget rate limiter",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a GraphQL gateway rejecting queries with `depth > maxDepth` before charging a weighted cost bucket guarantees over-depth queries consume zero budget and total admitted cost stays `<= budget`.",
+  "status": "open",
+  "solvers": []
+}

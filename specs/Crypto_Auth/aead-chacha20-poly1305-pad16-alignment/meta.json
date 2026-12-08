@@ -1,0 +1,9 @@
+{
+  "slug": "aead-chacha20-poly1305-pad16-alignment",
+  "title": "ChaCha20-Poly1305 RFC 8439 Pad16 Framing Alignment",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove RFC 8439 pad16 aligns AAD and ciphertext to 16-byte blocks and yields a 16-byte-aligned Poly1305 MAC input.",
+  "status": "open",
+  "solvers": []
+}

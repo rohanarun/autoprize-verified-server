@@ -1,0 +1,9 @@
+{
+  "slug": "dane-dnssec-ad-requirement",
+  "title": "DANE DNSSEC Authentication Fail-Closed Policy",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Bogus DNSSEC fails closed unconditionally, Secure enforces TLSA, and Insecure falls back to PKIX without trusting unauthenticated TLSA records.",
+  "status": "open",
+  "solvers": []
+}

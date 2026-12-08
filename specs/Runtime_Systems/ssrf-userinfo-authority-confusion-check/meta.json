@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-userinfo-authority-confusion-check",
+  "title": "SSRF URL Userinfo Authority-Confusion Canonical Host Check",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that validating the canonical extracted host (ignoring any userinfo@ prefix) makes SSRF host authorization invariant under arbitrary userinfo spoofing.",
+  "status": "open",
+  "solvers": []
+}

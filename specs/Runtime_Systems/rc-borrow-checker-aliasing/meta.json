@@ -1,0 +1,9 @@
+{
+  "slug": "rc-borrow-checker-aliasing",
+  "title": "Aliasing XOR Mutability Borrow State Invariant",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "A borrow-checked resource maintains (excl = true -> shared = 0) across shared and mutable borrow/release transitions.",
+  "status": "open",
+  "solvers": []
+}

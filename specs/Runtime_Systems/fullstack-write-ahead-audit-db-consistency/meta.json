@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-write-ahead-audit-db-consistency",
+  "title": "Transactional DB mutation and audit-log atomic lockstep consistency",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that executing DB mutations and audit-log appends inside a single atomic commit step preserves `auditLog.length = committedMutations` and ensures aborted transactions append zero audit records.",
+  "status": "open",
+  "solvers": []
+}

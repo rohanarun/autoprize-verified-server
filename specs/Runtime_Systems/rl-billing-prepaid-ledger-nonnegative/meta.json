@@ -1,0 +1,9 @@
+{
+  "slug": "rl-billing-prepaid-ledger-nonnegative",
+  "title": "Prepaid API billing ledger conservation and overdraft prevention",
+  "area": "Rate Limiting & Quotas",
+  "difficulty": "hard",
+  "summary": "Prove that a prepaid usage billing ledger supporting top-ups, debits, and refunds preserves exact balance conservation `balance + totalDebited = init + totalTopups + totalRefunded` without overdraft.",
+  "status": "open",
+  "solvers": []
+}

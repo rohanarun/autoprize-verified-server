@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-quic-0rtt-replay-idempotency-guard",
+  "title": "QUIC 0-RTT early-data replay barrier with HTTP method and idempotency guard",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP/3 server over QUIC 0-RTT never executes a non-idempotent state mutation from 0-RTT early data unless the request is either a safe method (`GET`/`HEAD`) or guarded by a fresh idempotency key.",
+  "status": "open",
+  "solvers": []
+}

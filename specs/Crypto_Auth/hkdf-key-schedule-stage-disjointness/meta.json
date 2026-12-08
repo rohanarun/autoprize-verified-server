@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-key-schedule-stage-disjointness",
+  "title": "TLS 1.3 Key Schedule Stage Term Disjointness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 Early, Handshake, and Application traffic keys occupy disjoint derivation domains in the key-schedule term algebra.",
+  "status": "open",
+  "solvers": []
+}

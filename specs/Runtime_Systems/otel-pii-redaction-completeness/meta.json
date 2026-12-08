@@ -1,0 +1,9 @@
+{
+  "slug": "otel-pii-redaction-completeness",
+  "title": "Structured-log PII redaction completeness and non-sensitive preservation",
+  "area": "Observability / Logging",
+  "difficulty": "hard",
+  "summary": "Prove that a structured-log redactor replacing values of keys in `sensitiveKeys` with `redactedVal` leaves zero unredacted sensitive fields and preserves all non-sensitive fields unchanged.",
+  "status": "open",
+  "solvers": []
+}

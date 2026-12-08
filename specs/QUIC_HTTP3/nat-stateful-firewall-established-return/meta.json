@@ -1,0 +1,9 @@
+{
+  "slug": "nat-stateful-firewall-established-return",
+  "title": "Stateful NAT Firewall Unsolicited Inbound Drop and Reply Allow",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that a stateful firewall drops unsolicited inbound packets and admits inbound replies only when a matching outbound flow installed a reverse entry.",
+  "status": "open",
+  "solvers": []
+}

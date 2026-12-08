@@ -1,0 +1,9 @@
+{
+  "slug": "oidc-pkce-s256-verifier-binding",
+  "title": "OAuth2 PKCE S256 Code-Verifier Collision-Resistant Binding",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that under a collision-resistant hash H, a PKCE authorization code bound to H(origVerifier) can only be redeemed by origVerifier and at most once.",
+  "status": "open",
+  "solvers": []
+}

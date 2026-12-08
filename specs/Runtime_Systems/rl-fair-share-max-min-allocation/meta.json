@@ -1,0 +1,9 @@
+{
+  "slug": "rl-fair-share-max-min-allocation",
+  "title": "Greedy water-filling fair-share quota allocation conservation",
+  "area": "Rate Limiting & Quotas",
+  "difficulty": "hard",
+  "summary": "Prove that allocating capacity `cap` across tenant demands with per-tenant fair-share cap `share` never exceeds `cap`, never exceeds any tenant's demand, and never exceeds `share`.",
+  "status": "open",
+  "solvers": []
+}

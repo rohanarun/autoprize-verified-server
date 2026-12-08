@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-header-hop-by-hop-stripping",
+  "title": "RFC 9110 Hop-by-Hop Header Stripping and End-to-End Preservation",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Verify that reverse proxy header sanitization removes all hop-by-hop and Connection-listed headers while preserving all end-to-end headers.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "pki-san-wildcard-matching",
+  "title": "RFC 6125 SAN DNS Wildcard Single-Label Matching",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A wildcard SAN pattern `*.a.b` matches only single-label subdomains with equal tail labels, never bare domains, multi-label subdomains, or TLD wildcards.",
+  "status": "open",
+  "solvers": []
+}

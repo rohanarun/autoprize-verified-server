@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-bbr-min-rtt-window-filter",
+  "title": "TCP BBR Windowed Min-RTT Filter Optimality",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that the BBR windowed min-RTT filter returns a value that is at most every RTT sample in the active window and achieved by some active sample.",
+  "status": "open",
+  "solvers": []
+}

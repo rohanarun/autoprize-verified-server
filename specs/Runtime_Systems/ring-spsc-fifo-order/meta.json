@@ -1,0 +1,9 @@
+{
+  "slug": "ring-spsc-fifo-order",
+  "title": "SPSC Ring Buffer Logical FIFO Element Conservation",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Enqueuing and dequeuing elements in a bounded FIFO ring buffer preserves exact element conservation: enqueued = dequeued + buffered.",
+  "status": "open",
+  "solvers": []
+}

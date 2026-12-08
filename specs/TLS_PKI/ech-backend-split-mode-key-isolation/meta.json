@@ -1,0 +1,9 @@
+{
+  "slug": "ech-backend-split-mode-key-isolation",
+  "title": "ECH Split-Mode Client-Facing vs Backend Server Key Isolation",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove ECH split-mode privilege separation prevents the client-facing server from signing TLS CertificateVerify and the backend from decrypting ECH.",
+  "status": "open",
+  "solvers": []
+}

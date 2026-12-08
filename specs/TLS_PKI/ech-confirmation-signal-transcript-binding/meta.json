@@ -1,0 +1,9 @@
+{
+  "slug": "ech-confirmation-signal-transcript-binding",
+  "title": "ECH ServerHello.random 8-Byte Accept Confirmation Zeroing Invariance",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove overwriting the last 8 bytes of ServerHello.random with ECH accept_confirmation leaves the zeroed transcript input invariant.",
+  "status": "open",
+  "solvers": []
+}

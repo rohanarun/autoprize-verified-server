@@ -1,0 +1,9 @@
+{
+  "slug": "prom-histogram-bucket-cumulative-order",
+  "title": "Prometheus histogram cumulative bucket monotonicity invariant",
+  "area": "Observability / Prometheus",
+  "difficulty": "very hard",
+  "summary": "Prove that observing any sequence of values into a Prometheus histogram with sorted `le` boundaries preserves non-decreasing cumulative bucket counts.",
+  "status": "open",
+  "solvers": []
+}

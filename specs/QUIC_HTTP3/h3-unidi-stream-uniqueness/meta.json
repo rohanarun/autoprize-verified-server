@@ -1,0 +1,9 @@
+{
+  "slug": "h3-unidi-stream-uniqueness",
+  "title": "RFC 9114 HTTP/3 Critical Unidirectional Stream Uniqueness",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Each HTTP/3 peer may open at most one Control, one QPACK Encoder, and one QPACK Decoder unidirectional stream; duplicates fail with H3_STREAM_CREATION_ERROR.",
+  "status": "open",
+  "solvers": []
+}

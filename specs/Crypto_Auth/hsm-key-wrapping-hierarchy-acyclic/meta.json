@@ -1,0 +1,9 @@
+{
+  "slug": "hsm-key-wrapping-hierarchy-acyclic",
+  "title": "HSM Tiered Key-Wrapping Hierarchy Irreflexivity & Acyclicity",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that strict-tier HSM key wrapping (Root > KEK > DEK) is irreflexive, asymmetric, and has no wrapping cycles.",
+  "status": "open",
+  "solvers": []
+}

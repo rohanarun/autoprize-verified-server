@@ -1,0 +1,26 @@
+namespace Autoprize
+
+def hrrMagic : List UInt8 :=
+  [0xCF, 0x21, 0xAD, 0x74, 0xE5, 0x9A, 0x61, 0x11,
+   0xBE, 0x1D, 0x8C, 0x02, 0x1E, 0x65, 0xB8, 0x91,
+   0xC2, 0xA2, 0x11, 0x16, 0x7A, 0xBB, 0x8C, 0x5E,
+   0x07, 0x9E, 0x09, 0xE2, 0xC8, 0xA8, 0x33, 0x9C]
+
+def tls12DowngradeSuffix : List UInt8 :=
+  [0x44, 0x4F, 0x57, 0x4E, 0x47, 0x52, 0x44, 0x01]
+
+inductive ShKind where
+  | helloRetryRequest
+  | serverHello
+deriving DecidableEq
+
+def classifyServerHello (rand : List UInt8) : ShKind :=
+  if rand = hrrMagic then .helloRetryRequest else .serverHello
+
+def Statement : Prop :=
+  hrrMagic.length = 32 ∧
+  classifyServerHello hrrMagic = .helloRetryRequest ∧
+  hrrMagic.drop 24 ≠ tls12DowngradeSuffix ∧
+  (∀ r : List UInt8, classifyServerHello r = .serverHello → r ≠ hrrMagic)
+
+end Autoprize

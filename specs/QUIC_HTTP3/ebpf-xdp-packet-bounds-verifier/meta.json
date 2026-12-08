@@ -1,0 +1,9 @@
+{
+  "slug": "ebpf-xdp-packet-bounds-verifier",
+  "title": "eBPF XDP Verifier Packet Pointer Bounds Soundness",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that the eBPF XDP verifier's data + off + width <= data_end check guarantees every accessed byte lies strictly within the packet buffer.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-extract-salt-default-normalization",
+  "title": "RFC 5869 HKDF-Extract Default Salt Normalization & Idempotence",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove HKDF-Extract salt normalization replaces an empty salt with hashLen zero bytes and is idempotent.",
+  "status": "open",
+  "solvers": []
+}

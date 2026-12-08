@@ -1,0 +1,9 @@
+{
+  "slug": "h3-datagram-quarter-stream-id",
+  "title": "RFC 9297 HTTP/3 Datagram Quarter Stream ID Bijection",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Client-initiated bidirectional QUIC stream IDs satisfy id % 4 = 0, making quarterStreamId = id / 4 a bijection with inverse 4 * q.",
+  "status": "open",
+  "solvers": []
+}

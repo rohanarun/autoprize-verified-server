@@ -1,0 +1,9 @@
+{
+  "slug": "raft2-log-matching-prefix",
+  "title": "Raft Log Matching Prefix Agreement",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "If two Raft logs share the same term at an index and each entry uniquely determines its prefix via chained hashes/prevTerms, their prefixes are identical.",
+  "status": "open",
+  "solvers": []
+}

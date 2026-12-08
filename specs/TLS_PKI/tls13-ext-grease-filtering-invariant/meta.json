@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-grease-filtering-invariant",
+  "title": "RFC 8701 GREASE Value Recognition & Negotiation Filtering",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove RFC 8701 GREASE predicate matches the 16 0x?a?a code points and filtering GREASE guarantees negotiation never selects a GREASE value.",
+  "status": "open",
+  "solvers": []
+}

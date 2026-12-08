@@ -1,0 +1,9 @@
+{
+  "slug": "ebpf-tc-cgroup-verdict-priority",
+  "title": "eBPF Multi-Program Chain Drop-Wins Verdict Combiner",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that the eBPF cgroup/XDP multi-program verdict combiner is associative, idempotent, and guarantees Drop overrides all other verdicts.",
+  "status": "open",
+  "solvers": []
+}

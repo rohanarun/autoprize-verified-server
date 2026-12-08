@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-ct-byte-eq-soundness",
+  "title": "Constant-Time XOR-Accumulated Byte Array Equality Soundness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove constant-time XOR-OR accumulator equality returns true iff two UInt8 lists are identical.",
+  "status": "open",
+  "solvers": []
+}

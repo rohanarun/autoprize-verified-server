@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-loadbalancer-health-drain-routing",
+  "title": "L7 load balancer health-check and drain-aware routing safety",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that an L7 load balancer filtering backends by `healthy && !draining` never selects an unhealthy or draining node, and returns `none` iff no eligible backend exists.",
+  "status": "open",
+  "solvers": []
+}

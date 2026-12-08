@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-cert-compression-expansion-cap",
+  "title": "RFC 8879 TLS Certificate Compression Expansion Cap & Algorithm Guard",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove RFC 8879 compressed certificate validation enforces both offered-algorithm membership and max uncompressed length cap.",
+  "status": "open",
+  "solvers": []
+}

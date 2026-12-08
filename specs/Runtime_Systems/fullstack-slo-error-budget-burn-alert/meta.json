@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-slo-error-budget-burn-alert",
+  "title": "HTTP metrics composed with SLO error-budget burn-rate alerting soundness",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that an SLO burn-rate alert firing when `total >= minSample` and `errors * sloDenom > total * maxErrNum` never fires below `minSample` and never fires when `errors = 0`.",
+  "status": "open",
+  "solvers": []
+}

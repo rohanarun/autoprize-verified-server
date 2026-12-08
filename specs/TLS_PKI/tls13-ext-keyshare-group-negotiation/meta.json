@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-keyshare-group-negotiation",
+  "title": "TLS 1.3 KeyShare Direct Match vs HelloRetryRequest Group Negotiation",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 group negotiation selects a mutually supported group and avoids HRR whenever a offered KeyShare is server-supported.",
+  "status": "open",
+  "solvers": []
+}

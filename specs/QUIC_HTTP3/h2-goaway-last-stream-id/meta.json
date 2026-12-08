@@ -1,0 +1,9 @@
+{
+  "slug": "h2-goaway-last-stream-id",
+  "title": "RFC 9113 HTTP/2 GOAWAY lastStreamId Non-Increasing Monotonicity",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Processing successive GOAWAY frames monotonically decreases the effective lastStreamId watermark, shrinking the set of permitted stream IDs.",
+  "status": "open",
+  "solvers": []
+}

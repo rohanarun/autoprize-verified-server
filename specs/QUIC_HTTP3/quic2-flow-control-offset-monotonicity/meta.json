@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-flow-control-offset-monotonicity",
+  "title": "QUIC Connection and Stream Flow-Control Credit Invariant",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC MAX_DATA updates are monotonically non-decreasing and sent bytes never exceed the advertised connection flow-control limit.",
+  "status": "open",
+  "solvers": []
+}

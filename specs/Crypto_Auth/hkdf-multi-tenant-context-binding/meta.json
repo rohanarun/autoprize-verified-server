@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-multi-tenant-context-binding",
+  "title": "Multi-Tenant HKDF Info Triple Domain Separation",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove length-delimited encoding of (tenantId, purpose, keyVersion) into HKDF info is injective.",
+  "status": "open",
+  "solvers": []
+}

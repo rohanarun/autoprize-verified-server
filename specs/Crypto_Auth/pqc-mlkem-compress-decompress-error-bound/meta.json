@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-compress-decompress-error-bound",
+  "title": "ML-KEM Compress_d and Decompress_d Output Range Bounds",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "very hard",
+  "summary": "Prove FIPS 203 ML-KEM Compress_d maps into [0, 2^d - 1] and Decompress_d maps into [0, q - 1] for all ML-KEM compression widths.",
+  "status": "open",
+  "solvers": []
+}

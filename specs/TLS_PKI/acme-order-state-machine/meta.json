@@ -1,0 +1,9 @@
+{
+  "slug": "acme-order-state-machine",
+  "title": "RFC 8555 ACME Order State Machine Terminal Invariant",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "In the ACME order lifecycle (pending -> ready -> processing -> valid / invalid), both valid and invalid are absorbing terminal states.",
+  "status": "open",
+  "solvers": []
+}

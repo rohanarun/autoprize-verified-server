@@ -1,0 +1,9 @@
+{
+  "slug": "mvcc-first-committer-wins",
+  "title": "MVCC First-Committer-Wins Write-Write Conflict Exclusion",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Under First-Committer-Wins, two concurrent transactions writing the same key cannot both commit.",
+  "status": "open",
+  "solvers": []
+}

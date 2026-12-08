@@ -1,0 +1,9 @@
+{
+  "slug": "dane-rrset-disjunctive-match",
+  "title": "RFC 7671 DANE TLSA RRset Disjunctive Matching",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A certificate matches a TLSA RRset iff at least one usable TLSA record matches, so adding rollover records preserves existing matches.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h1-cookie-domain-path-match",
+  "title": "RFC 6265 Cookie Domain-Match and Path-Match Boundary Isolation",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "RFC 6265 label-based domain matching prevents sibling suffix spoofing (example.com vs notexample.com) and segment-based path matching prevents /app vs /apple.",
+  "status": "open",
+  "solvers": []
+}

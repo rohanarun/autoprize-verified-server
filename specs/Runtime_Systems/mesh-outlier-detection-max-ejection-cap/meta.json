@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-outlier-detection-max-ejection-cap",
+  "title": "Envoy Outlier Detection maxEjectionPercent Safety Cap",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that Envoy outlier detection respects maxEjectionPercent and leaves at least one healthy host unejected whenever maxPct < 100 and totalHosts > 0.",
+  "status": "open",
+  "solvers": []
+}

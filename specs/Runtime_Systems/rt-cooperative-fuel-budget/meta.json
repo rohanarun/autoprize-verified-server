@@ -1,0 +1,9 @@
+{
+  "slug": "rt-cooperative-fuel-budget",
+  "title": "Cooperative Async Executor Per-Poll Fuel Budget Bound",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "A cooperative task poll with initial fuel B that consumes at least 1 fuel per step yields or completes in at most B steps.",
+  "status": "open",
+  "solvers": []
+}

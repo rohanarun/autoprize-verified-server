@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-shamir-threshold-cardinality",
+  "title": "Shamir Secret Sharing Threshold Qualification Boundary",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove a minimal t-of-n Shamir share set loses qualification when any share is removed and stays qualified when a new share is added.",
+  "status": "open",
+  "solvers": []
+}

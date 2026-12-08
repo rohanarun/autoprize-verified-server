@@ -1,0 +1,9 @@
+{
+  "slug": "wg-rekey-after-messages-cap",
+  "title": "WireGuard REJECT_AFTER_MESSAGES Nonce Cap and Session Isolation",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard never sends a packet with nonce >= rejectLimit and never reuses a (sessionId, nonce) pair across rekeys.",
+  "status": "open",
+  "solvers": []
+}

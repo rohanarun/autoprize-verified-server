@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-ct-select-mux-laws",
+  "title": "Constant-Time Bitwise Conditional Select Algebraic Laws",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove constant-time byte multiplexer ctSelect satisfies selection at 0xff/0x00, idempotence, and mask complementation.",
+  "status": "open",
+  "solvers": []
+}

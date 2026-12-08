@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-rate-limit-global-local-hierarchy",
+  "title": "Two-Tier Local and Global Service Mesh Rate-Limit Bound",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that requiring admission by both local sidecar and global rate-limit quotas bounds total admitted requests by min(localCap, globalCap).",
+  "status": "open",
+  "solvers": []
+}

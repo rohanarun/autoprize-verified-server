@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-stream-id-parity-roles",
+  "title": "QUIC Stream ID Role Partition and Monotonic Allocation",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that RFC 9000 stream ID lower-two-bit encoding partitions all stream IDs into four disjoint role classes and is preserved by +4 allocation.",
+  "status": "open",
+  "solvers": []
+}

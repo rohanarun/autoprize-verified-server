@@ -1,0 +1,9 @@
+{
+  "slug": "lsm-wal-lsn-monotonicity",
+  "title": "Write-Ahead Log LSN Strict Monotonicity Invariant",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Appending records to a WAL strictly increases the next LSN and keeps the log strictly ordered by LSN.",
+  "status": "open",
+  "solvers": []
+}

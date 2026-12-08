@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-extract-zero-ikm-nondegenerate",
+  "title": "TLS 1.3 Zero-IKM Fallback Distinctness from Non-Zero Secrets",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove TLS 1.3 all-zero IKM of length hashLen has exact length hashLen and never equals any secret containing a non-zero byte.",
+  "status": "open",
+  "solvers": []
+}

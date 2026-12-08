@@ -1,0 +1,9 @@
+{
+  "slug": "crl-number-monotonicity",
+  "title": "CRL Number Monotonicity and Replay Protection",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A CRL cache that requires non-decreasing crlNumber and thisUpdate prevents rollback to any earlier CRL across arbitrary update sequences.",
+  "status": "open",
+  "solvers": []
+}

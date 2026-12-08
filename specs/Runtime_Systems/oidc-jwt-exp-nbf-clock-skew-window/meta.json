@@ -1,0 +1,9 @@
+{
+  "slug": "oidc-jwt-exp-nbf-clock-skew-window",
+  "title": "JWT exp/nbf Temporal Validity Window with Clock-Skew Monotonicity",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that JWT temporal validation with clock skew rejects expired tokens, rejects not-yet-valid tokens, and widens monotonically with larger skew.",
+  "status": "open",
+  "solvers": []
+}

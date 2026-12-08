@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-deadline-propagation-v2",
+  "title": "gRPC Deadline Propagation Monotonicity Across Call Chains",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Propagating grpc-timeout across microservice hops via min(parentDeadline, now + hopTimeout) never extends the root deadline and preserves expiration.",
+  "status": "open",
+  "solvers": []
+}

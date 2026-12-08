@@ -1,0 +1,9 @@
+{
+  "slug": "ebpf-stack-frame-depth-and-bounds",
+  "title": "eBPF 512-Byte Per-Frame Stack and 8-Frame Call Depth Bound",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that eBPF bpf-to-bpf call chains respecting the 8-frame depth cap and 512-byte frame size never exceed 4096 bytes of total stack.",
+  "status": "open",
+  "solvers": []
+}

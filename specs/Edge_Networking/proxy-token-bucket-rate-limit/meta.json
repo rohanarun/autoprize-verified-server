@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-token-bucket-rate-limit",
+  "title": "Reverse Proxy Token-Bucket Rate Limiter Burst and Throughput Bound",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that a token-bucket rate limiter keeps available tokens <= burst and bounds total admitted cost by initTokens + elapsed * rate.",
+  "status": "open",
+  "solvers": []
+}

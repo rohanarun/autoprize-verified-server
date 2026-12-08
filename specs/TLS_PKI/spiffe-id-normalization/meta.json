@@ -1,0 +1,9 @@
+{
+  "slug": "spiffe-id-normalization",
+  "title": "SPIFFE ID Canonical Structure and Path Segment Validation",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Valid SPIFFE IDs forbid empty, '.', and '..' path segments and roundtrip uniquely through slash-delimited serialization.",
+  "status": "open",
+  "solvers": []
+}

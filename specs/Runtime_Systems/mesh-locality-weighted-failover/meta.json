@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-locality-weighted-failover",
+  "title": "Envoy Locality-Weighted Priority Failover Strict Tiering",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that locality-weighted priority failover routes 100% to the highest-priority (lowest index) tier with positive healthy capacity.",
+  "status": "open",
+  "solvers": []
+}

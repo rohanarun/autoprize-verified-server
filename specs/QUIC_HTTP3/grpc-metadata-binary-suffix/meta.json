@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-metadata-binary-suffix",
+  "title": "gRPC Custom Metadata -bin Suffix Namespace Disjointness",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "gRPC binary metadata keys (ending in -bin) and ASCII metadata keys (not ending in -bin) form strictly disjoint validated namespaces.",
+  "status": "open",
+  "solvers": []
+}

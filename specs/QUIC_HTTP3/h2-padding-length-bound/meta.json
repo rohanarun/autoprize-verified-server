@@ -1,0 +1,9 @@
+{
+  "slug": "h2-padding-length-bound",
+  "title": "RFC 9113 HTTP/2 Frame Padding Length Arithmetic Bound",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "A valid PADDED HTTP/2 frame requires padLen < payloadLen, yielding unpadded data length payloadLen - 1 - padLen < payloadLen.",
+  "status": "open",
+  "solvers": []
+}

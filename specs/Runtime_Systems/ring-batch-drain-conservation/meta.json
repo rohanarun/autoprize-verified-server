@@ -1,0 +1,9 @@
+{
+  "slug": "ring-batch-drain-conservation",
+  "title": "Ring Buffer Batch Drain Conservation and Bounds",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Batch-enqueueing and batch-draining a ring buffer preserves head <= tail, tail - head <= cap, and total drained + buffered = total pushed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "mvcc-ssi-rw-antidependency-acyclicity",
+  "title": "SSI Dangerous Structure Absence Prevents RW-Cycles",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "very hard",
+  "summary": "In Serializable Snapshot Isolation, preventing any node from having both an incoming and outgoing rw-edge eliminates all rw-cycles.",
+  "status": "open",
+  "solvers": []
+}

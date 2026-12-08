@@ -1,0 +1,9 @@
+{
+  "slug": "aead-key-rotation-usage-limit",
+  "title": "AEAD Key Rotation Epoch-Sequence Uniqueness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that an AEAD key-rotation state machine enforcing a per-epoch usage cap never emits a duplicate (epoch, seq) pair.",
+  "status": "open",
+  "solvers": []
+}

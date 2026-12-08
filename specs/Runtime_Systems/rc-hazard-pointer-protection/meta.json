@@ -1,0 +1,9 @@
+{
+  "slug": "rc-hazard-pointer-protection",
+  "title": "Hazard Pointer Memory Reclamation Safety",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Reclaiming only retired pointers absent from every thread's hazard slot guarantees no thread holds a hazard pointer to a freed object.",
+  "status": "open",
+  "solvers": []
+}

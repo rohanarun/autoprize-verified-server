@@ -1,0 +1,9 @@
+{
+  "slug": "h1-vary-header-key-match",
+  "title": "RFC 9111 Vary Header Cache Key Matching",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Vary: * never matches any cached response; otherwise Vary matching is reflexive, symmetric, and transitive on request header maps.",
+  "status": "open",
+  "solvers": []
+}

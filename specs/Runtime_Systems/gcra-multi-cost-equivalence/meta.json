@@ -1,0 +1,9 @@
+{
+  "slug": "gcra-multi-cost-equivalence",
+  "title": "Multi-unit GCRA emission equivalence to repeated unit emissions",
+  "area": "Rate Limiting / GCRA",
+  "difficulty": "very hard",
+  "summary": "Prove that emitting a batch of `c` units at time `now >= tat` in multi-cost GCRA produces the exact same `tat` as `c` consecutive unit emissions at `now` when `c > 0`.",
+  "status": "open",
+  "solvers": []
+}

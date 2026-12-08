@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-pncounter-semilattice",
+  "title": "CRDT PN-Counter Join-Semilattice Laws",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Pointwise-max merge on PN-Counter (P, N) pairs is commutative, associative, and idempotent.",
+  "status": "open",
+  "solvers": []
+}

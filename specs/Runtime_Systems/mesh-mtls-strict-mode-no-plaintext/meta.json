@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-mtls-strict-mode-no-plaintext",
+  "title": "Service Mesh STRICT mTLS Mode Zero-Plaintext Guarantee",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Verify that a sidecar configured with PeerAuthentication STRICT mode never admits a plaintext or unverified-certificate connection.",
+  "status": "open",
+  "solvers": []
+}

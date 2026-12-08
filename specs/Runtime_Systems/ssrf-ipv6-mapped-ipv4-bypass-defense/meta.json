@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-ipv6-mapped-ipv4-bypass-defense",
+  "title": "SSRF IPv4-Mapped IPv6 Normalization Bypass Prevention",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that unwrapping IPv4-mapped IPv6 addresses (::ffff:a.b.c.d) before checking the IPv4 blocklist blocks mapped loopback and IMDS addresses identically.",
+  "status": "open",
+  "solvers": []
+}

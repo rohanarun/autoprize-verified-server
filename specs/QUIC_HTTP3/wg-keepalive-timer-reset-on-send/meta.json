@@ -1,0 +1,9 @@
+{
+  "slug": "wg-keepalive-timer-reset-on-send",
+  "title": "WireGuard PersistentKeepalive Idle-Time Bound",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that WireGuard PersistentKeepalive resets idleTicks on data send or keepalive emission, keeping idleTicks bounded by the keepalive interval.",
+  "status": "open",
+  "solvers": []
+}

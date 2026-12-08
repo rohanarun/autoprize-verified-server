@@ -1,0 +1,9 @@
+{
+  "slug": "aead-chunked-stream-final-flag-uniqueness",
+  "title": "Chunked AEAD Stream Nonce Uniqueness & Truncation Resistance",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "very hard",
+  "summary": "Prove STREAM-style chunked AEAD assigns pairwise distinct nonces to chunks and prevents any proper prefix from authenticating as a complete stream.",
+  "status": "open",
+  "solvers": []
+}

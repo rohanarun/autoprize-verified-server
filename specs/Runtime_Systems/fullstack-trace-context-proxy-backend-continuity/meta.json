@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-trace-context-proxy-backend-continuity",
+  "title": "End-to-end W3C traceId continuity across proxy, auth, backend, and DB hops",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that propagating a W3C trace context across arbitrary server hops (allocating fresh `spanId` per hop while copying `traceId` and `sampled`) preserves `traceId` and `sampled` end-to-end.",
+  "status": "open",
+  "solvers": []
+}

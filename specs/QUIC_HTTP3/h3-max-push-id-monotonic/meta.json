@@ -1,0 +1,9 @@
+{
+  "slug": "h3-max-push-id-monotonic",
+  "title": "RFC 9114 HTTP/3 MAX_PUSH_ID Monotonicity and CANCEL_PUSH Permanence",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "MAX_PUSH_ID only increases, CANCEL_PUSH permanently blacklists a push ID, and a push is permitted iff id <= maxPushId and not cancelled.",
+  "status": "open",
+  "solvers": []
+}

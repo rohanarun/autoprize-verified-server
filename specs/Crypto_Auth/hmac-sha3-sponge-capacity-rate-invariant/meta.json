@@ -1,0 +1,9 @@
+{
+  "slug": "hmac-sha3-sponge-capacity-rate-invariant",
+  "title": "FIPS 202 SHA-3 Sponge Rate and Capacity Conservation",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove all four FIPS 202 SHA-3 instances satisfy rate + capacity = 1600, capacity = 2 * digestBits, and 64 | rate.",
+  "status": "open",
+  "solvers": []
+}

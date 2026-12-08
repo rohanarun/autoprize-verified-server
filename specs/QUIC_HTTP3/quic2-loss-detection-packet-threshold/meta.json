@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-loss-detection-packet-threshold",
+  "title": "QUIC RFC 9002 Packet-Threshold Loss Detection Monotonicity",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that RFC 9002 packet-threshold loss detection is monotonic in largestAcked and never marks more packets lost than were sent in flight.",
+  "status": "open",
+  "solvers": []
+}

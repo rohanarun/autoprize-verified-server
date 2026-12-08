@@ -1,0 +1,9 @@
+{
+  "slug": "h1-multi-range-coalescing",
+  "title": "HTTP Multi-Range Adjacent and Overlapping Interval Coalescing",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "very hard",
+  "summary": "Coalescing a sorted list of overlapping or adjacent byte intervals preserves exact byte-offset membership while producing strictly separated intervals.",
+  "status": "open",
+  "solvers": []
+}

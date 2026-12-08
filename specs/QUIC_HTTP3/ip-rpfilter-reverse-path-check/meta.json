@@ -1,0 +1,9 @@
+{
+  "slug": "ip-rpfilter-reverse-path-check",
+  "title": "Strict uRPF Reverse-Path Filtering Spoof Rejection",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that strict Reverse Path Filtering drops every packet whose source IP's FIB egress interface disagrees with its ingress interface.",
+  "status": "open",
+  "solvers": []
+}

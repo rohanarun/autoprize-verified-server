@@ -1,0 +1,9 @@
+{
+  "slug": "lock-seqlock-even-version",
+  "title": "Seqlock Parity Invariant Between Writer Active Flag and Sequence Number",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "In a seqlock, the sequence counter is odd if and only if a writer is currently active, and even when quiescent.",
+  "status": "open",
+  "solvers": []
+}

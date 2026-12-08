@@ -1,0 +1,9 @@
+{
+  "slug": "dtls13-handshake-reassembly-completeness",
+  "title": "RFC 9147 DTLS Handshake Fragment Reassembly Coverage Lower Bound",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "very hard",
+  "summary": "Prove that if a list of DTLS handshake fragments covers every byte index i < totalLen, then totalLen > 0 implies some fragment starts at offset 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "dtls13-cid-header-routing-determinism",
+  "title": "RFC 9146/9147 DTLS 1.3 Connection ID Peer-Migration Routing Invariance",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove DTLS 1.3 CID routing resolves to the exact same connection handle regardless of peer IP/port NAT rebinding.",
+  "status": "open",
+  "solvers": []
+}

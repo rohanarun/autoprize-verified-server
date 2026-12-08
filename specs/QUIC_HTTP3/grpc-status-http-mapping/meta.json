@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-status-http-mapping",
+  "title": "gRPC HTTP/2 Non-200 Status Code Mapping Non-OK Invariant",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Mapping a non-200 HTTP/2 status code without grpc-status to a gRPC status code never produces OK (0) and follows the official gRPC mapping table.",
+  "status": "open",
+  "solvers": []
+}

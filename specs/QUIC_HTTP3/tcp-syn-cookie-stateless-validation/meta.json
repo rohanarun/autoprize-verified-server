@@ -1,0 +1,9 @@
+{
+  "slug": "tcp-syn-cookie-stateless-validation",
+  "title": "TCP SYN-Cookie Stateless Allocation and Freshness Guard",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that a SYN-cookie server allocates zero TCBs on SYN arrival and only allocates a TCB on a fresh, MAC-verified ACK.",
+  "status": "open",
+  "solvers": []
+}

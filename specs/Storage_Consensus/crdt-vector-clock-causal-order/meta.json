@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-vector-clock-causal-order",
+  "title": "Vector Clock Merge Least-Upper-Bound Property",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Pointwise-max merge of two vector clocks is the least upper bound in the causal partial order.",
+  "status": "open",
+  "solvers": []
+}

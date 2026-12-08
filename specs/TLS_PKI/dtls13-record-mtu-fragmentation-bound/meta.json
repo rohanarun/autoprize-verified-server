@@ -1,0 +1,9 @@
+{
+  "slug": "dtls13-record-mtu-fragmentation-bound",
+  "title": "RFC 9147 DTLS 1.3 Path-MTU Record Fragmentation Wire-Size Cap",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove fragmenting a DTLS handshake payload by (mtu - overhead) bounds every emitted datagram by mtu and preserves full payload.",
+  "status": "open",
+  "solvers": []
+}

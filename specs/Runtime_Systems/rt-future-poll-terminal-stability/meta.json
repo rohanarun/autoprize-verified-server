@@ -1,0 +1,9 @@
+{
+  "slug": "rt-future-poll-terminal-stability",
+  "title": "Async Future Terminal State Permanence",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Once an async Future reaches Ready or Cancelled, no subsequent runtime transition can revert it to Pending or change its terminal outcome.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "dane-dnssec-rrsig-window",
+  "title": "DNSSEC RRSIG Delegation Chain Validity Intersection",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A DNSSEC delegation chain's RRSIGs are all valid at time t iff t lies in the intersection of every signature's [inception, expiration] window.",
+  "status": "open",
+  "solvers": []
+}

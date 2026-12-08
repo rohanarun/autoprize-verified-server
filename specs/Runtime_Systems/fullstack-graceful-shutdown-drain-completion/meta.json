@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-graceful-shutdown-drain-completion",
+  "title": "Graceful server shutdown state machine (Running -> Draining -> Stopped) drain invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a server transitioning `Running -> Draining -> Stopped` accepts zero new requests once `Draining` or `Stopped`, and enters `Stopped` only when `inFlight = 0` and `walFlushed = true`.",
+  "status": "open",
+  "solvers": []
+}

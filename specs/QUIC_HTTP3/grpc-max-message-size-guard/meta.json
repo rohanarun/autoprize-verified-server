@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-max-message-size-guard",
+  "title": "gRPC Max Receive Message Size RESOURCE_EXHAUSTED Guard",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "A gRPC message exceeding maxMsgSize fails with RESOURCE_EXHAUSTED (code 8), and raising maxMsgSize monotonically enlarges accepted messages.",
+  "status": "open",
+  "solvers": []
+}

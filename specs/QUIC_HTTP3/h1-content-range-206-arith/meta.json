@@ -1,0 +1,9 @@
+{
+  "slug": "h1-content-range-206-arith",
+  "title": "RFC 9110 206 Partial Content Content-Range Arithmetic",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "A valid satisfied byte range start-end/total has positive payload length end - start + 1 <= total, and full-resource ranges equal total.",
+  "status": "open",
+  "solvers": []
+}

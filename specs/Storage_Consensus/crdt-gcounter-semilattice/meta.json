@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-gcounter-semilattice",
+  "title": "CRDT G-Counter Join-Semilattice Laws",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Pointwise-max merge on G-Counter vectors satisfies commutativity, associativity, and idempotence.",
+  "status": "open",
+  "solvers": []
+}

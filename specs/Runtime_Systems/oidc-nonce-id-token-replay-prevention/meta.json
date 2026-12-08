@@ -1,0 +1,9 @@
+{
+  "slug": "oidc-nonce-id-token-replay-prevention",
+  "title": "OIDC ID Token Nonce Single-Use Anti-Replay Verification",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that an OIDC client tracking consumed nonces never accepts an ID token with a replayed nonce and keeps its consumed-nonce list duplicate-free.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-mtls-cert-rbac-principal-binding",
+  "title": "mTLS client certificate validation composed with RBAC authorization",
+  "area": "Full-Stack Compositional",
+  "difficulty": "hard",
+  "summary": "Prove that deriving an RBAC principal from an mTLS client certificate guarantees no revoked, expired, or untrusted-CA certificate ever authorizes an application action.",
+  "status": "open",
+  "solvers": []
+}

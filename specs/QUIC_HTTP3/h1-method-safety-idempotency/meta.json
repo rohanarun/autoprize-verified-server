@@ -1,0 +1,9 @@
+{
+  "slug": "h1-method-safety-idempotency",
+  "title": "RFC 9110 HTTP Method Safety, Idempotency, and Cacheability Matrix",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Every safe HTTP method is idempotent, PUT/DELETE are idempotent but unsafe, and POST/PATCH/CONNECT are neither safe nor idempotent.",
+  "status": "open",
+  "solvers": []
+}

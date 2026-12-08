@@ -1,0 +1,9 @@
+{
+  "slug": "dane-tlsa-usage-semantics",
+  "title": "RFC 6698 DANE TLSA Certificate Usage Mode Semantics",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "TLSA modes PKIX-TA (0) and PKIX-EE (1) require PKIX validation alongside pin matching, while DANE-TA (2) and DANE-EE (3) bypass the system PKIX store.",
+  "status": "open",
+  "solvers": []
+}

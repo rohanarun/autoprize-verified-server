@@ -1,0 +1,9 @@
+{
+  "slug": "gcra-tat-monotonicity",
+  "title": "GCRA Theoretical Arrival Time (TAT) monotonicity invariant",
+  "area": "Rate Limiting / GCRA",
+  "difficulty": "hard",
+  "summary": "Prove that in the Generic Cell Rate Algorithm (GCRA), the Theoretical Arrival Time `tat` is monotonically non-decreasing across every step, whether a request is admitted or rejected.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "hsm-dual-control-quorum-approval",
+  "title": "HSM M-of-N Dual-Control Quorum Administration Safety",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "very hard",
+  "summary": "Prove that under M-of-N HSM quorum policy (M \u2265 2), no single officer can unilaterally authorize a sensitive operation.",
+  "status": "open",
+  "solvers": []
+}

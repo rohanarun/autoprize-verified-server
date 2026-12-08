@@ -1,0 +1,9 @@
+{
+  "slug": "spiffe-trust-domain-federation",
+  "title": "SPIFFE Trust Domain Federation Bundle Isolation",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A workload verifies an SVID only if its trust domain is local or explicitly federated, rejecting unfederated cross-domain SVIDs.",
+  "status": "open",
+  "solvers": []
+}

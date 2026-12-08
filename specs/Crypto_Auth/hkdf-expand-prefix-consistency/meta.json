@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-expand-prefix-consistency",
+  "title": "RFC 5869 HKDF-Expand Output Prefix Consistency",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that truncating a longer HKDF-Expand output to L1 bytes equals calling HKDF-Expand directly for L1 bytes.",
+  "status": "open",
+  "solvers": []
+}

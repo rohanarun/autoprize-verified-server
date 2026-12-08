@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-http-smuggling-cl-te-rejection",
+  "title": "RFC 9112 HTTP Request Smuggling CL/TE Ambiguity Rejection",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that rejecting HTTP requests with both Transfer-Encoding and Content-Length or conflicting Content-Length values yields a unique unambiguous framing mode.",
+  "status": "open",
+  "solvers": []
+}

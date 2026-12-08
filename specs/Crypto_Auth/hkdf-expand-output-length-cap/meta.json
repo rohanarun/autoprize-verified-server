@@ -1,0 +1,9 @@
+{
+  "slug": "hkdf-expand-output-length-cap",
+  "title": "RFC 5869 HKDF-Expand 255-Block Counter Bound",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that for any output length L \u2264 255 * hashLen (with hashLen > 0), HKDF-Expand needs at most 255 blocks and covers all L bytes.",
+  "status": "open",
+  "solvers": []
+}

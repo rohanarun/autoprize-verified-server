@@ -1,0 +1,9 @@
+{
+  "slug": "erasure-stripe-storage-overhead",
+  "title": "Erasure Coding Storage Advantage Over R-Way Replication",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "A (k, m) erasure-coded stripe uses strictly fewer bytes than R-way replication whenever k + m < R * k and block size > 0.",
+  "status": "open",
+  "solvers": []
+}

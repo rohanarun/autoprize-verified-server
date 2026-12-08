@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-proxy-waf-http-smuggling-barrier",
+  "title": "Reverse-proxy framing normalization + WAF + backend smuggling barrier",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that when an edge proxy rejects ambiguous `CL+TE` requests and forwards a canonical `(bodyLen, bodyHash)` inspected by the WAF, the backend never executes a payload that was not WAF-approved.",
+  "status": "open",
+  "solvers": []
+}

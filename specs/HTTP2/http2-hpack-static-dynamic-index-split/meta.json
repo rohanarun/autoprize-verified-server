@@ -4,6 +4,8 @@
   "area": "HTTP/2",
   "difficulty": "hard",
   "summary": "Prove that HPACK's 1-based unified index space cleanly partitions static indices `1..staticLen` and dynamic indices `staticLen+1..staticLen+dynLen`, returning `none` for `0` and out-of-range indices.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

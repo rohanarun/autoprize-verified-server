@@ -1,0 +1,9 @@
+{
+  "slug": "hpack-static-dynamic-index",
+  "title": "RFC 7541 HPACK Unified Static and Dynamic Index Space",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Prepending a new dynamic entry shifts every existing dynamic entry's HPACK index by +1 while leaving static indices 1..61 invariant.",
+  "status": "open",
+  "solvers": []
+}

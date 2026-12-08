@@ -1,0 +1,9 @@
+{
+  "slug": "ebpf-xdp-headroom-adjust-bounds",
+  "title": "eBPF bpf_xdp_adjust_head Buffer Extent Conservation",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that valid bpf_xdp_adjust_head prepend and strip operations conserve headroom + pktLen and never underflow headroom or packet length.",
+  "status": "open",
+  "solvers": []
+}

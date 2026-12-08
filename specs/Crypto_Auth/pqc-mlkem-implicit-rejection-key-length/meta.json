@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-implicit-rejection-key-length",
+  "title": "ML-KEM Fujisaki-Okamoto Implicit Rejection Totality & Output Length",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove ML-KEM decapsulation always returns a 32-byte shared secret on both valid and invalid ciphertexts without exposing a failure branch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-secret-rotation-zero-downtime-pipeline",
+  "title": "Unified TLS/JWT/Webhook dual-key secret rotation cutover safety",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a unified dual-key verifier across TLS tickets, JWTs, and webhooks accepts both `oldKey` and `newKey` during the overlap window `[0, cutoverTs)` and uniformly rejects `oldKey` once `cutoverTs <= now`.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mldsa-rejection-z-inf-norm",
+  "title": "ML-DSA Signing Rejection Sampling Infinity-Norm Check Soundness",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove ML-DSA infinity-norm rejection check guarantees every coefficient lies strictly within (-B, B) and is monotone in the bound B.",
+  "status": "open",
+  "solvers": []
+}

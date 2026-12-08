@@ -1,0 +1,9 @@
+{
+  "slug": "h2-flow-control-window",
+  "title": "RFC 9113 HTTP/2 Flow-Control Window Overflow and Credit Invariant",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "very hard",
+  "summary": "HTTP/2 DATA consumption and WINDOW_UPDATE credits preserve 0 <= streamWin <= MAX_WIN and 0 <= connWin <= MAX_WIN across all valid transitions.",
+  "status": "open",
+  "solvers": []
+}

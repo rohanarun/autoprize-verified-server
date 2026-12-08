@@ -1,0 +1,9 @@
+{
+  "slug": "uring-poll-timeout-deadline",
+  "title": "Event Loop epoll_wait Timeout Never Overshoots Next Timer",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Computing epoll_wait timeout as min(maxWait, nextDeadline - now) guarantees wake-up time never exceeds nextDeadline.",
+  "status": "open",
+  "solvers": []
+}

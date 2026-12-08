@@ -1,0 +1,9 @@
+{
+  "slug": "timer-exponential-backoff-cap",
+  "title": "Exponential Backoff Retry Delay Monotonicity and Cap",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Capped exponential backoff min(maxDelay, base * 2^attempt) is monotonically non-decreasing in attempt and bounded by maxDelay.",
+  "status": "open",
+  "solvers": []
+}

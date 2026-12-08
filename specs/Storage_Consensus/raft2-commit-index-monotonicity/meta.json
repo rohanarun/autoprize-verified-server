@@ -1,0 +1,9 @@
+{
+  "slug": "raft2-commit-index-monotonicity",
+  "title": "Raft Leader Commit Index Boundedness and Monotonicity",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "A Raft leader's commitIndex never decreases and never exceeds its log length.",
+  "status": "open",
+  "solvers": []
+}

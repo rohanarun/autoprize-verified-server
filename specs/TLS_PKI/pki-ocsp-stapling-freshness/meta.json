@@ -1,0 +1,9 @@
+{
+  "slug": "pki-ocsp-stapling-freshness",
+  "title": "OCSP Stapling Freshness and Must-Staple Enforcement",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A Must-Staple certificate requires a fresh Good OCSP response; Revoked responses are always rejected regardless of Must-Staple.",
+  "status": "open",
+  "solvers": []
+}

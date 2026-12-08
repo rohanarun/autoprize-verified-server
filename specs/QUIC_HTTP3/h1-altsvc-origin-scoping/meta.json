@@ -1,0 +1,9 @@
+{
+  "slug": "h1-altsvc-origin-scoping",
+  "title": "RFC 7838 Alt-Svc Origin Scoping and Clear Isolation",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Clearing Alt-Svc entries for origin O removes all cached alternatives for O without affecting entries for any distinct origin O' != O.",
+  "status": "open",
+  "solvers": []
+}

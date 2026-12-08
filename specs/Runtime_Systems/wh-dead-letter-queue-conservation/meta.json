@@ -1,0 +1,9 @@
+{
+  "slug": "wh-dead-letter-queue-conservation",
+  "title": "Webhook delivery pipeline dead-letter queue event conservation",
+  "area": "Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that a webhook dispatcher moving events between `pending`, `delivered`, and `dlq` preserves exact event conservation `pending + delivered + dlq = enqueued` with zero silent drops.",
+  "status": "open",
+  "solvers": []
+}

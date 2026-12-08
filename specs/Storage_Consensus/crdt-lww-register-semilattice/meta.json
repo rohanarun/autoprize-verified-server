@@ -1,0 +1,9 @@
+{
+  "slug": "crdt-lww-register-semilattice",
+  "title": "CRDT LWW-Register Total-Order Merge Semilattice",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "very hard",
+  "summary": "Merging Last-Writer-Wins Registers by lexicographic (timestamp, replicaId) order is commutative, associative, and idempotent.",
+  "status": "open",
+  "solvers": []
+}

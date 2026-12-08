@@ -1,0 +1,9 @@
+{
+  "slug": "lock-rwlock-mutual-exclusion",
+  "title": "Read-Write Lock Reader-Writer Mutual Exclusion",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Across acquireRead, releaseRead, acquireWrite, and releaseWrite transitions, writers <= 1 and (writers > 0 -> readers = 0).",
+  "status": "open",
+  "solvers": []
+}

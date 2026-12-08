@@ -1,0 +1,9 @@
+{
+  "slug": "mesh-circuit-breaker-half-open-probe-cap",
+  "title": "Service Mesh Circuit Breaker Half-Open Probe Concurrency Cap",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that a service mesh circuit breaker admits zero requests while Open, caps concurrent HalfOpen probes at maxProbes, and trips back to Open on probe failure.",
+  "status": "open",
+  "solvers": []
+}

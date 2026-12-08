@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-h3-quic-migration-auth-continuity",
+  "title": "QUIC connection migration path-validation and RBAC identity continuity",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC connection migration updates `peerAddr` only after `PATH_RESPONSE` challenge validation and never alters the authenticated TLS/RBAC `principalId`.",
+  "status": "open",
+  "solvers": []
+}

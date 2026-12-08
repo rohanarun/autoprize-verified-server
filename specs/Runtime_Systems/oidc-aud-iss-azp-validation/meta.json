@@ -1,0 +1,9 @@
+{
+  "slug": "oidc-aud-iss-azp-validation",
+  "title": "OIDC ID Token Issuer, Audience, and Authorized Party Validation",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that OIDC ID token claim validation rejects tokens with wrong issuer, missing client audience, or multi-audience tokens lacking matching azp.",
+  "status": "open",
+  "solvers": []
+}

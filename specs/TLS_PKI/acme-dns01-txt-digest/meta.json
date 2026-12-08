@@ -1,0 +1,9 @@
+{
+  "slug": "acme-dns01-txt-digest",
+  "title": "ACME DNS-01 Wildcard Identifier Policy and TXT Matching",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "Wildcard ACME identifiers require DNS-01 (rejecting HTTP-01 and TLS-ALPN-01) and validate against the base domain's _acme-challenge TXT RRset.",
+  "status": "open",
+  "solvers": []
+}

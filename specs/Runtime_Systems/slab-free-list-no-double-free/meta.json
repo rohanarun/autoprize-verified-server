@@ -1,0 +1,9 @@
+{
+  "slug": "slab-free-list-no-double-free",
+  "title": "Slab Free-List Ownership Bitmap Prevents Double Free",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Tracking slab slot ownership with a bitmap ensures every slot on the free list is marked unused and prevents double-free.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "rt-cancellation-tree-propagation",
+  "title": "Structured Concurrency Tree Cancellation Propagation",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Propagating cancellation recursively down a structured concurrency task tree leaves every node in the tree cancelled.",
+  "status": "open",
+  "solvers": []
+}

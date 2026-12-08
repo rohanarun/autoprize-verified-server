@@ -4,19 +4,19 @@
 
 Every solved module contains a standalone `Spec.lean` (defining `Autoprize.Statement : Prop`) and a sorry-free, Lean 4.36.0 kernel-verified `Solution.lean` (`Init`/`Std` only, no `Mathlib`, no `native_decide`, only standard axioms `propext`, `Classical.choice`, `Quot.sound`).
 
-## Verification Progress: **158 / 208** Specs Kernel-Verified
+## Verification Progress: **166 / 708** Specs Kernel-Verified
 
 | Stack Layer | Verified / Total | Progress |
 | :--- | ---: | ---: |
-| `Crypto_Auth` | **23** / 23 | 100.0% |
-| `Edge_Networking` | **8** / 18 | 44.4% |
+| `Crypto_Auth` | **23** / 81 | 28.4% |
+| `Edge_Networking` | **9** / 30 | 30.0% |
 | `EndToEnd` | **10** / 20 | 50.0% |
-| `HTTP11` | **18** / 22 | 81.8% |
-| `HTTP2` | **12** / 17 | 70.6% |
-| `QUIC_HTTP3` | **12** / 23 | 52.2% |
-| `Runtime_Systems` | **46** / 46 | 100.0% |
-| `Storage_Consensus` | **11** / 11 | 100.0% |
-| `TLS_PKI` | **18** / 28 | 64.3% |
+| `HTTP11` | **20** / 22 | 90.9% |
+| `HTTP2` | **13** / 17 | 76.5% |
+| `QUIC_HTTP3` | **14** / 123 | 11.4% |
+| `Runtime_Systems` | **46** / 226 | 20.4% |
+| `Storage_Consensus` | **11** / 61 | 18.0% |
+| `TLS_PKI` | **20** / 128 | 15.6% |
 
 ## Independently Verify All Proofs Locally
 

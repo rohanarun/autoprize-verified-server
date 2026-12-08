@@ -1,0 +1,9 @@
+{
+  "slug": "btree-page-slotted-free-space",
+  "title": "Slotted Page Free-Space Accounting Invariant",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Inserting records, deleting records into garbage, and compacting a slotted page preserves total page-size conservation.",
+  "status": "open",
+  "solvers": []
+}

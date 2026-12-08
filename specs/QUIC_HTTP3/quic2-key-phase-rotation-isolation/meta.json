@@ -1,0 +1,9 @@
+{
+  "slug": "quic2-key-phase-rotation-isolation",
+  "title": "QUIC 1-RTT Key Phase Rotation and Generation Isolation",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Verify that QUIC 1-RTT key updates strictly advance the key generation, flip the phase bit, and never encrypt packets at or above the rotation threshold with a retired key.",
+  "status": "open",
+  "solvers": []
+}

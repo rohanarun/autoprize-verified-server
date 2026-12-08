@@ -1,0 +1,9 @@
+{
+  "slug": "acme-tls-alpn01-sni-binding",
+  "title": "RFC 8737 ACME TLS-ALPN-01 Validation Certificate Invariants",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A valid TLS-ALPN-01 certificate must negotiate acme-tls/1, carry exactly one matching SAN, and include a critical acmeIdentifier digest.",
+  "status": "open",
+  "solvers": []
+}

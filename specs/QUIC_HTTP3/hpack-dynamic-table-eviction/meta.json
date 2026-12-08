@@ -1,0 +1,9 @@
+{
+  "slug": "hpack-dynamic-table-eviction",
+  "title": "RFC 7541 HPACK Dynamic Table FIFO Eviction Size Invariant",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "very hard",
+  "summary": "Evicting oldest entries from the HPACK dynamic table before inserting a new entry preserves tableSize <= maxSize at all times.",
+  "status": "open",
+  "solvers": []
+}

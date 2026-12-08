@@ -1,0 +1,9 @@
+{
+  "slug": "paxos-quorum-intersection",
+  "title": "Paxos Weighted Quorum Intersection Property",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "very hard",
+  "summary": "Any two subsets of acceptors whose combined sizes exceed the cluster size n must share at least one acceptor.",
+  "status": "open",
+  "solvers": []
+}

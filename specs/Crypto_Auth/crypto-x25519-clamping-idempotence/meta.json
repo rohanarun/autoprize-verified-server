@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-x25519-clamping-idempotence",
+  "title": "RFC 7748 X25519 Scalar Clamping Idempotence",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove X25519 scalar clamping is idempotent on all byte pairs (b0, b31).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "canary-session-version-stickiness",
+  "title": "Canary Session Version Pinning Invariance Under Weight Shifts",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that a session pinned to an active version does not flap between Stable and Canary when canaryPct is adjusted.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "proxy-sticky-session-cookie-affinity",
+  "title": "Sticky-Session Cookie-to-Backend Affinity and Healthy Fallback",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that sticky-session routing always honors a cookie pointing to a healthy backend and always selects a healthy backend whenever one exists.",
+  "status": "open",
+  "solvers": []
+}

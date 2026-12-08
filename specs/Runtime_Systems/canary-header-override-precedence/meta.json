@@ -1,0 +1,9 @@
+{
+  "slug": "canary-header-override-precedence",
+  "title": "Canary Header Override Precedence Over Probabilistic Split",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that explicit X-Canary header overrides take absolute precedence over weight-based traffic splitting even at 0% or 100% canary weight.",
+  "status": "open",
+  "solvers": []
+}

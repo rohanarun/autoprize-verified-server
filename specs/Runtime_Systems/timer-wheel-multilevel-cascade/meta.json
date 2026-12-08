@@ -1,0 +1,9 @@
+{
+  "slug": "timer-wheel-multilevel-cascade",
+  "title": "Two-Level Hierarchical Timer Wheel Exact Delay Decomposition",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "Any delay d < W0 * W1 uniquely decomposes into coarse slot d / W0 < W1 and fine slot d % W0 < W0.",
+  "status": "open",
+  "solvers": []
+}

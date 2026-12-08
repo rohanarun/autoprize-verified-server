@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-x25519-scalar-clamping-bits",
+  "title": "RFC 7748 X25519 Scalar Clamping Cofactor & High-Bit Invariants",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove X25519 scalar clamping clears the bottom 3 bits (divisible by 8), clears bit 255, and sets bit 254.",
+  "status": "open",
+  "solvers": []
+}

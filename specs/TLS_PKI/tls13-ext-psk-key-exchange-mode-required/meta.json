@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ext-psk-key-exchange-mode-required",
+  "title": "RFC 8446 PSK Key Exchange Mode Co-Presence Guard",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove a server cannot select PSK resumption unless ClientHello offered psk_key_exchange_modes containing a mutually supported mode.",
+  "status": "open",
+  "solvers": []
+}

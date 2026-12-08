@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-webhook-hmac-idem-audit-pipeline",
+  "title": "Inbound webhook HMAC + replay-window + idempotency + audit composition",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that an inbound webhook pipeline composing HMAC verification, timestamp replay window, idempotency deduplication, and audit logging never executes or audits a forged, stale, or replayed delivery.",
+  "status": "open",
+  "solvers": []
+}

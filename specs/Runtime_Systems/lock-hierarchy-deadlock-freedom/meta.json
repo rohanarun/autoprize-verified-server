@@ -1,0 +1,9 @@
+{
+  "slug": "lock-hierarchy-deadlock-freedom",
+  "title": "Strict Lock-Hierarchy Ordering Deadlock Freedom",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "If threads only acquire locks in strictly increasing rank order, the lock wait-for graph is strictly acyclic.",
+  "status": "open",
+  "solvers": []
+}

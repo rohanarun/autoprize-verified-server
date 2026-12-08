@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-wal-fsync-ack-durability",
+  "title": "HTTP 200 write acknowledgment WAL fsync durability invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a storage server advancing `ackedLsn` only up to `flushedLsn` (which is itself `<= appendedLsn`) guarantees `ackedLsn <= flushedLsn <= appendedLsn` across all append, fsync, ack, and crash-recovery events.",
+  "status": "open",
+  "solvers": []
+}

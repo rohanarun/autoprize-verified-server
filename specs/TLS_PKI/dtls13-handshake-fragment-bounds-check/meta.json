@@ -1,0 +1,9 @@
+{
+  "slug": "dtls13-handshake-fragment-bounds-check",
+  "title": "RFC 9147 DTLS Handshake Fragment Bounds & Adjacent Coalescing",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove well-formed DTLS handshake fragments stay within totalLen and coalescing adjacent fragments preserves well-formedness.",
+  "status": "open",
+  "solvers": []
+}

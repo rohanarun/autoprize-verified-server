@@ -1,0 +1,9 @@
+{
+  "slug": "hmac-pbkdf2-iteration-work-factor",
+  "title": "RFC 8018 PBKDF2 Iteration Work-Factor Monotonicity & Lower Bound",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove PBKDF2 total PRF evaluations c * ceil(dkLen / hlen) is at least c for dkLen > 0 and monotone in c and dkLen.",
+  "status": "open",
+  "solvers": []
+}

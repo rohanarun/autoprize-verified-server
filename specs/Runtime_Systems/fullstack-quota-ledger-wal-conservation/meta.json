@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-quota-ledger-wal-conservation",
+  "title": "Billing ledger WAL replay crash-recovery exact balance equivalence",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the persisted WAL of accepted billing top-ups and debits from `initBalance` reproduces the exact live in-memory balance after any crash.",
+  "status": "open",
+  "solvers": []
+}

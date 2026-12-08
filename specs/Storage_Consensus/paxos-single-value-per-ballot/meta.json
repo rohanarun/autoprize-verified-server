@@ -1,0 +1,9 @@
+{
+  "slug": "paxos-single-value-per-ballot",
+  "title": "Paxos Unique Proposer Per Ballot via Modulo Partitioning",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Partitioning ballots by proposer ID (ballot = round * n + pid with pid < n) ensures distinct proposers never generate the same ballot.",
+  "status": "open",
+  "solvers": []
+}

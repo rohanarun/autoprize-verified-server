@@ -1,0 +1,9 @@
+{
+  "slug": "pki-critical-extension-reject",
+  "title": "RFC 5280 Critical Extension Support Enforcement",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A verifier rejects any certificate with an unsupported critical extension while ignoring unsupported non-critical extensions.",
+  "status": "open",
+  "solvers": []
+}

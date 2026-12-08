@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mlkem-cbd-eta-range",
+  "title": "ML-KEM Centered Binomial Distribution CBD_eta Support Bounds",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that an ML-KEM CBD_eta sample constructed from two eta-bit lists lies in [-eta, eta].",
+  "status": "open",
+  "solvers": []
+}

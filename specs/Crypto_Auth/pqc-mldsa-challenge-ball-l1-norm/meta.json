@@ -1,0 +1,9 @@
+{
+  "slug": "pqc-mldsa-challenge-ball-l1-norm",
+  "title": "ML-DSA Challenge Polynomial L1 and L-Infinity Norm Bounds",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove any ML-DSA challenge polynomial with coefficients in {-1, 0, 1} has L1 norm equal to its nonzero count.",
+  "status": "open",
+  "solvers": []
+}

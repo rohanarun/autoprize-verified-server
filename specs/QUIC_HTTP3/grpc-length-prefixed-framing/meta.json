@@ -1,0 +1,9 @@
+{
+  "slug": "grpc-length-prefixed-framing",
+  "title": "gRPC Length-Prefixed Message Framing Roundtrip",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "very hard",
+  "summary": "gRPC length-prefixed framing (1-byte compressed flag 0/1 + 4-byte length + payload) roundtrips for any sequence of messages and rejects flags > 1.",
+  "status": "open",
+  "solvers": []
+}

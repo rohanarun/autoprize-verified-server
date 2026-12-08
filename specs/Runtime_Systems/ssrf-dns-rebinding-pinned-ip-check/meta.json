@@ -1,0 +1,9 @@
+{
+  "slug": "ssrf-dns-rebinding-pinned-ip-check",
+  "title": "SSRF DNS Rebinding Resolve-Validate-Pin Connection Safety",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that pinning the validated resolved IP address prevents DNS rebinding from connecting to a private IP even if DNS records change before dial.",
+  "status": "open",
+  "solvers": []
+}

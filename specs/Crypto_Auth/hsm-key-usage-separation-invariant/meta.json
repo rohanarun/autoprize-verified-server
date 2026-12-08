@@ -1,0 +1,9 @@
+{
+  "slug": "hsm-key-usage-separation-invariant",
+  "title": "HSM Key-Usage Separation & Non-Exportability Ratchet",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove HSM key attributes enforce usage separation and prevent a non-exportable key from ever becoming exportable.",
+  "status": "open",
+  "solvers": []
+}

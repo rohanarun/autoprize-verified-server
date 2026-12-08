@@ -1,0 +1,9 @@
+{
+  "slug": "nat-ephemeral-port-pool-conservation",
+  "title": "NAT Ephemeral Port Pool Size Conservation and Disjointness",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that allocating and releasing NAT ports conserves total pool size (allocated + free) and keeps allocated and free lists disjoint.",
+  "status": "open",
+  "solvers": []
+}

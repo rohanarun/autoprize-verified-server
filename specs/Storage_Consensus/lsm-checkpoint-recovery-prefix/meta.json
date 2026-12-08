@@ -1,0 +1,9 @@
+{
+  "slug": "lsm-checkpoint-recovery-prefix",
+  "title": "WAL Checkpoint Recovery Idempotence and Ordering",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "hard",
+  "summary": "Replaying a strictly ordered WAL after a checkpoint LSN processes only post-checkpoint entries in strictly ascending LSN order.",
+  "status": "open",
+  "solvers": []
+}

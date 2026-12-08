@@ -1,0 +1,9 @@
+{
+  "slug": "hpack-never-indexed-preservation",
+  "title": "RFC 7541 HPACK Never-Indexed Literal Proxy Preservation",
+  "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
+  "difficulty": "hard",
+  "summary": "Forwarding Never-Indexed headers through an HPACK intermediary never inserts them into the dynamic table and preserves the NeverIndexed flag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "pki-cross-sign-chain-selection",
+  "title": "Cross-Signed Trust Anchor Chain Selection Completeness",
+  "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
+  "difficulty": "hard",
+  "summary": "A path selector over candidate cross-signed chains finds a valid unexpired chain whenever at least one valid chain exists.",
+  "status": "open",
+  "solvers": []
+}

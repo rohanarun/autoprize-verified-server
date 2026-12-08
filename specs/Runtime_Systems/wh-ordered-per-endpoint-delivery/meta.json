@@ -1,0 +1,9 @@
+{
+  "slug": "wh-ordered-per-endpoint-delivery",
+  "title": "Per-endpoint strictly monotonic FIFO webhook delivery order",
+  "area": "Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that a per-endpoint webhook dispatcher accepting an event only when `seq = nextSeq` produces a strictly increasing delivered sequence list `[0, 1, ..., k-1]`.",
+  "status": "open",
+  "solvers": []
+}

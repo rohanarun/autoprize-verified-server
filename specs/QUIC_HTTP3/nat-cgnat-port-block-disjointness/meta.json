@@ -1,0 +1,9 @@
+{
+  "slug": "nat-cgnat-port-block-disjointness",
+  "title": "RFC 7422 CGNAT Deterministic Port-Block Disjointness",
+  "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
+  "difficulty": "hard",
+  "summary": "Prove that deterministic CGNAT port-block allocation assigns strictly disjoint port ranges to distinct subscribers within the configured pool.",
+  "status": "open",
+  "solvers": []
+}

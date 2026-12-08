@@ -1,0 +1,9 @@
+{
+  "slug": "crypto-ed25519-cofactor-equation-equivalence",
+  "title": "RFC 8032 Ed25519 Cofactored Verification Implication",
+  "area": "Cryptography & Post-Quantum Primitives",
+  "difficulty": "hard",
+  "summary": "Prove that any Ed25519 signature satisfying the un-cofactored group equation automatically satisfies the 8-cofactored equation.",
+  "status": "open",
+  "solvers": []
+}

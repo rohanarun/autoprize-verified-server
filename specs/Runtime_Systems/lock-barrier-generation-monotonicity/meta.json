@@ -1,0 +1,9 @@
+{
+  "slug": "lock-barrier-generation-monotonicity",
+  "title": "Reusable N-Thread Barrier Generation Accounting",
+  "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
+  "difficulty": "hard",
+  "summary": "In a reusable N-thread barrier (N > 0), arrived < N always holds and totalArrivals = generation * N + arrived.",
+  "status": "open",
+  "solvers": []
+}

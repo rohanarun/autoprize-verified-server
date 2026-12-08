@@ -1,0 +1,9 @@
+{
+  "slug": "rbac-abac-policy-conjunction-soundness",
+  "title": "Composed RBAC + ABAC policy conjunction soundness and monotonicity",
+  "area": "RBAC & Auth",
+  "difficulty": "hard",
+  "summary": "Prove that a combined RBAC + ABAC authorization gate requiring both role permission and attribute clearance is strictly more restrictive than either policy alone and rejects requests failing either check.",
+  "status": "open",
+  "solvers": []
+}

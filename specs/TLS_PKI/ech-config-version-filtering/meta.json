@@ -1,0 +1,9 @@
+{
+  "slug": "ech-config-version-filtering",
+  "title": "ECHConfigList Version 0xfe0d & Cipher Suite Selection Soundness",
+  "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
+  "difficulty": "hard",
+  "summary": "Prove ECHConfig selection only returns a config with version 0xfe0d and at least one mutually supported (KDF, AEAD) suite.",
+  "status": "open",
+  "solvers": []
+}

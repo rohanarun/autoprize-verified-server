@@ -1,0 +1,9 @@
+{
+  "slug": "canary-error-budget-auto-rollback",
+  "title": "Canary SLO Error-Rate Breach Unreachability of Promotion",
+  "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
+  "difficulty": "hard",
+  "summary": "Prove that once a canary rollout breaches its SLO error-rate threshold, it transitions to Aborted and can never reach Promoted.",
+  "status": "open",
+  "solvers": []
+}

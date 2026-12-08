@@ -1,0 +1,9 @@
+{
+  "slug": "erasure-consistent-hash-rack-diversity",
+  "title": "Consistent-Hash Rack-Aware Replica Placement Diversity",
+  "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
+  "difficulty": "very hard",
+  "summary": "Selecting replicas along a hash ring by skipping already-used racks guarantees all selected replicas occupy pairwise distinct racks.",
+  "status": "open",
+  "solvers": []
+}

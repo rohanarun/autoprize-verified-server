@@ -1,0 +1,9 @@
+{
+  "slug": "prom-histogram-merge-associativity",
+  "title": "Prometheus histogram bucket merge commutativity and monotonicity preservation",
+  "area": "Observability / Prometheus",
+  "difficulty": "hard",
+  "summary": "Prove that element-wise merging of two cumulative Prometheus histogram bucket count lists is commutative, associative, and preserves cumulative non-decreasing order.",
+  "status": "open",
+  "solvers": []
+}

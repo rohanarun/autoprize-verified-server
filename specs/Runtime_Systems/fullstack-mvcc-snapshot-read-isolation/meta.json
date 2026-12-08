@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-mvcc-snapshot-read-isolation",
+  "title": "HTTP GET MVCC snapshot-isolation visibility soundness",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP GET executing under MVCC snapshot timestamp `snapTs` only ever observes committed row versions with `commitTs <= snapTs`, never observing aborted or future-committed versions.",
+  "status": "open",
+  "solvers": []
+}

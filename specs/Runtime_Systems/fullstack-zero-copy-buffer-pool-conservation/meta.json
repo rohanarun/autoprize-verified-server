@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-zero-copy-buffer-pool-conservation",
+  "title": "Zero-copy TLS/HTTP/socket shared buffer pool leak-free conservation",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that a zero-copy buffer pool transferring slabs across `free -> tls -> http -> write -> free` preserves exact slab conservation `free + tls + http + write = totalBuffers` with zero leaks.",
+  "status": "open",
+  "solvers": []
+}

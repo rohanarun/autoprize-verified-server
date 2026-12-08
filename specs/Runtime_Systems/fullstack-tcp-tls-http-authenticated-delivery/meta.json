@@ -1,0 +1,9 @@
+{
+  "slug": "fullstack-tcp-tls-http-authenticated-delivery",
+  "title": "End-to-end TCP + TLS 1.3 + HTTP authenticated handler delivery invariant",
+  "area": "Full-Stack Compositional",
+  "difficulty": "very hard",
+  "summary": "Prove that in a layered server state machine composing TCP (`Closed -> Established`), TLS 1.3 (`Unverified -> Verified`), and HTTP request dispatch, zero application handler executions occur unless both TCP is `Established` and TLS is `Verified`.",
+  "status": "open",
+  "solvers": []
+}

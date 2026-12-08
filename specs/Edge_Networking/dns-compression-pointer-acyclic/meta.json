@@ -1,0 +1,9 @@
+{
+  "slug": "dns-compression-pointer-acyclic",
+  "title": "RFC 1035 \u00a74.1.4 DNS compression pointer strict-backward termination",
+  "area": "DNS & Edge Networking",
+  "difficulty": "very hard",
+  "summary": "Prove that restricting DNS message compression pointers to strictly backward offsets (`target < pos`) guarantees name decompression terminates in at most `pos + 1` steps, preventing pointer-loop DoS.",
+  "status": "open",
+  "solvers": []
+}

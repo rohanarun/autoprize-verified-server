@@ -1,0 +1,11 @@
+{
+  "slug": "mlkem-cbd-centered-binomial-bound",
+  "title": "ML-KEM CBD_eta centered binomial noise sampler bounds (FIPS 203 \u00a74.2.2)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove that NIST FIPS 203 Centered Binomial Distribution sampling CBD_eta (eta in {2, 3}) always produces coefficients strictly within [-eta, eta] for all bitstreams.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

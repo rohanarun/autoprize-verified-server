@@ -1,0 +1,13 @@
+{
+  "slug": "rolling-deploy-min-available",
+  "title": "Zero-downtime rolling deployment minAvailable invariant",
+  "area": "containers & orchestration",
+  "difficulty": "very hard",
+  "summary": "Prove that a rolling deployment controller obeying maxUnavailable never lets healthy serving replicas drop below desired - maxUnavailable during a rollout.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

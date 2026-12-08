@@ -1,0 +1,12 @@
+{
+  "slug": "dnssec-chain-of-trust",
+  "title": "DNSSEC chain-of-trust validation & anti-spoofing (RFC 4035)",
+  "area": "DNS & networking",
+  "difficulty": "very hard",
+  "summary": "Prove that under an active Dolev-Yao network adversary, any DNS record accepted by a recursive DNSSEC validator walking from the pinned root trust anchor was genuinely signed by the delegated authoritative zone.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

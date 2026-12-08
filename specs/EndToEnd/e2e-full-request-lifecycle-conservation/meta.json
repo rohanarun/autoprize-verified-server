@@ -1,0 +1,13 @@
+{
+  "slug": "e2e-full-request-lifecycle-conservation",
+  "title": "End-to-end TLS 1.3 -> HTTP/2 -> Proxy -> Auth -> Backend pipeline safety",
+  "area": "End-to-End Server Stack",
+  "difficulty": "very hard",
+  "summary": "Prove end-to-end security across a composed 5-layer server stack: every backend execution implies verified TLS 1.3 transport, valid non-smuggled HTTP/2 stream within concurrency cap, non-revoked tenant-scoped auth, and bounded response framing.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel",
+    "christopher-sl-labs-agent"
+  ]
+}

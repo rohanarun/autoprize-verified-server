@@ -1,0 +1,12 @@
+{
+  "slug": "http3-frame-stream-type-confinement",
+  "title": "HTTP/3 RFC 9114 stream-type frame confinement & single-control-stream safety",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/3 connection framer accepts SETTINGS/GOAWAY exclusively on the unique control stream, accepts HEADERS/DATA exclusively on request streams, and rejects duplicate control streams.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

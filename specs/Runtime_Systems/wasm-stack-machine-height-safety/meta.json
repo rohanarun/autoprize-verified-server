@@ -1,0 +1,12 @@
+{
+  "slug": "wasm-stack-machine-height-safety",
+  "title": "Bytecode/Wasm operand-stack verifier underflow safety",
+  "area": "OS & sandboxing",
+  "difficulty": "very hard",
+  "summary": "Prove that any bytecode/Wasm instruction sequence accepted by a static stack-height verifier executes without ever underflowing the operand stack and ends at the exact verified height.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

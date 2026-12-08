@@ -1,0 +1,11 @@
+{
+  "slug": "csrf-synchronizer-token-safety",
+  "title": "CSRF synchronizer-token binding & cross-site forgery immunity",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a web server binding unguessable CSRF tokens to authenticated sessions rejects all cross-site forged POST requests under an active attacker who cannot read victim session tokens.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

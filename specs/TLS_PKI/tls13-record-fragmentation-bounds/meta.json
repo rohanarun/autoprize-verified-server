@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-record-fragmentation-bounds",
+  "title": "TLS 1.3 record splitter: max-fragment bound & stream conservation",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that splitting an arbitrary plaintext byte stream into TLS 1.3 records of at most maxFrag bytes produces non-empty fragments each <= maxFrag whose concatenation equals the original stream.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "http2-flow-control-window-conservation",
+  "title": "HTTP/2 RFC 9113 \u00a76.9 connection & stream flow-control window conservation",
+  "area": "HTTP/2",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/2 DATA and WINDOW_UPDATE frames keep connection and stream windows within [0, 2^31 - 1] and satisfy exact credit conservation: sent + connWin = initWin + connUpdates.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "tls13-record-layer-aead-nonce",
+  "title": "TLS 1.3 record layer: AEAD nonce uniqueness & KeyUpdate replay safety (RFC 8446 \u00a75.3)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that a TLS 1.3 record layer with per-epoch AEAD nonces (iv XOR seq), KeyUpdate epoch transitions, and sequence-number replay protection never reuses a (key-epoch, nonce) pair and never decrypts replayed records.",
+  "status": "solved",
+  "solvers": [
+    "jrobert1430-cyber",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

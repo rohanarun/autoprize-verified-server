@@ -1,0 +1,13 @@
+{
+  "slug": "opentelemetry-span-dag-acyclicity",
+  "title": "OpenTelemetry distributed trace span-tree acyclicity",
+  "area": "observability",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning strictly increasing span IDs where every child span has parentId < spanId guarantees the distributed trace graph contains zero cycles.",
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

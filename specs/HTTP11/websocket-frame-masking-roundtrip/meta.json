@@ -1,0 +1,12 @@
+{
+  "slug": "websocket-frame-masking-roundtrip",
+  "title": "WebSocket RFC 6455 XOR payload masking involution & framing",
+  "area": "HTTP & networking",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 6455 \u00a75.3 4-byte rotating XOR WebSocket payload masking is an exact length-preserving involution for arbitrary payloads and masking keys.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

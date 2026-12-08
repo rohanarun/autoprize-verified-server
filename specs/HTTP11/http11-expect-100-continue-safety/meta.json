@@ -1,0 +1,11 @@
+{
+  "slug": "http11-expect-100-continue-safety",
+  "title": "HTTP/1.1 Expect: 100-continue interim/final response protocol safety",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/1.1 Expect: 100-continue server never emits a 100 Continue after a final response and never accepts a request body after rejecting with 417/4xx.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

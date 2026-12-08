@@ -1,0 +1,13 @@
+{
+  "slug": "http11-conditional-etag-concurrency",
+  "title": "HTTP/1.1 If-Match ETag optimistic concurrency & lost-update prevention",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP If-Match conditional PUT/PATCH monotonically advances resource ETag versions and rejects every stale write without mutating state.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak",
+    "daniel"
+  ]
+}

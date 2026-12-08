@@ -1,0 +1,11 @@
+{
+  "slug": "nat-port-mapping-uniqueness",
+  "title": "NAT gateway port-mapping injectivity & collision freedom",
+  "area": "networking & firewall",
+  "difficulty": "very hard",
+  "summary": "Prove that a container/edge NAT gateway maintains injective internal-to-external port mappings so two distinct internal endpoints never share the same external port.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

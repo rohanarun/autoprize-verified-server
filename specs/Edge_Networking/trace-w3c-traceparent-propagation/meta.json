@@ -1,0 +1,9 @@
+{
+  "slug": "trace-w3c-traceparent-propagation",
+  "title": "W3C Trace Context traceparent propagation & unique span-ID chain",
+  "area": "Observability & Proxy",
+  "difficulty": "hard",
+  "summary": "Prove that propagating W3C Trace Context across arbitrary proxy/service hops strictly preserves the root `traceId` while assigning each hop a strictly fresh `spanId` with zero span-ID collisions.",
+  "status": "open",
+  "solvers": []
+}

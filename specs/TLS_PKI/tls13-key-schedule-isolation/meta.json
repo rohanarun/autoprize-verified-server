@@ -1,0 +1,11 @@
+{
+  "slug": "tls13-key-schedule-isolation",
+  "title": "TLS 1.3 HKDF key-schedule domain separation (RFC 8446 \u00a77.1)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3's HKDF-Expand-Label key schedule produces pairwise distinct client/server handshake and application traffic secrets bound to the exact transcript hash.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "http-range-request-bounds",
+  "title": "HTTP/1.1 Range byte-slicer bounds & exactness (RFC 9110 \u00a714)",
+  "area": "HTTP & servers",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP Range request handler (bytes=start-end) rejects invalid ranges with 416 and returns an exact in-bounds slice whose length equals end - start + 1.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

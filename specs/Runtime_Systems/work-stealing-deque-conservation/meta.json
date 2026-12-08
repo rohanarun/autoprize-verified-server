@@ -1,0 +1,12 @@
+{
+  "slug": "work-stealing-deque-conservation",
+  "title": "Async runtime work-stealing deque task conservation",
+  "area": "OS & server runtime",
+  "difficulty": "very hard",
+  "summary": "Prove that a work-stealing scheduler deque (local push/pop from back, remote steal from front) conserves total tasks across queued and completed pools with zero lost or duplicated tasks.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

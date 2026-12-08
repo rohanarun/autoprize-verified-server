@@ -1,0 +1,11 @@
+{
+  "slug": "http11-keepalive-reuse-safety",
+  "title": "HTTP/1.1 persistent keep-alive connection reuse state safety",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/1.1 connection pool never returns a connection to Idle while unread response bytes remain or after a framing/protocol error.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

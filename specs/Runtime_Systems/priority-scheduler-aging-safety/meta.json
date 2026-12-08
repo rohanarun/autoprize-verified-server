@@ -1,0 +1,12 @@
+{
+  "slug": "priority-scheduler-aging-safety",
+  "title": "Server runtime aging priority scheduler: valid dispatch & starvation bound",
+  "area": "OS & server runtime",
+  "difficulty": "very hard",
+  "summary": "Prove that a server task scheduler with bounded priority aging always dispatches a runnable task of maximal effective priority and prevents indefinite starvation.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

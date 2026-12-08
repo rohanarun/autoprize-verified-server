@@ -1,0 +1,9 @@
+{
+  "slug": "http-content-encoding-pipeline-order",
+  "title": "RFC 9110 \u00a78.4 stacked HTTP Content-Encoding reverse-order decode roundtrip",
+  "area": "HTTP/1.1",
+  "difficulty": "very hard",
+  "summary": "Prove that applying a pipeline of invertible HTTP Content-Encodings (e.g. gzip then brotli) and decoding in exact reverse order recovers the original entity body.",
+  "status": "open",
+  "solvers": []
+}

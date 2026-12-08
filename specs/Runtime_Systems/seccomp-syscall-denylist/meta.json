@@ -1,0 +1,12 @@
+{
+  "slug": "seccomp-syscall-denylist",
+  "title": "Seccomp BPF syscall filter enforcement",
+  "area": "OS & sandboxing",
+  "difficulty": "very hard",
+  "summary": "Prove that a seccomp BPF denylist filter rejects every denied syscall with EPERM and never allows a blocked syscall to reach kernel execution.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

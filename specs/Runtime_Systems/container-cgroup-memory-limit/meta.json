@@ -1,0 +1,12 @@
+{
+  "slug": "container-cgroup-memory-limit",
+  "title": "Container cgroup memory accounting & OOM-limit safety",
+  "area": "containers & orchestration",
+  "difficulty": "very hard",
+  "summary": "Prove that a container cgroup memory controller tracking per-process allocations never allows aggregate container memory usage to exceed memLimit.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

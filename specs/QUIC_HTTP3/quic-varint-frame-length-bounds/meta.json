@@ -1,0 +1,9 @@
+{
+  "slug": "quic-varint-frame-length-bounds",
+  "title": "QUIC / HTTP/3 TLV frame stream parser: exact byte conservation & bounds",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that encoding a list of (type, payload) HTTP/3 frames as `[type, payload.length] ++ payload` and decoding them recovers the exact original list of frames.",
+  "status": "open",
+  "solvers": []
+}

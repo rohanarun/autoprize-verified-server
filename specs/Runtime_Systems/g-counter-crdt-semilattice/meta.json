@@ -1,0 +1,12 @@
+{
+  "slug": "g-counter-crdt-semilattice",
+  "title": "G-Counter & PN-Counter CRDT join-semilattice convergence",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that a distributed G-Counter CRDT with componentwise max merge forms a commutative, associative, idempotent join-semilattice whose total value is monotone under merges and increments.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "quic-draining-close-absorption",
+  "title": "QUIC RFC 9000 \u00a710.2 Closing/Draining terminal state absorption",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that once a QUIC connection enters Closing or Draining (via CONNECTION_CLOSE), it never returns to Handshake/Established and emits zero new application STREAM frames.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

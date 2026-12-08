@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-cookie-host-prefix-security",
+  "title": "RFC 6265bis __Host- cookie prefix end-to-end enforcement",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP client/proxy validating RFC 6265bis __Host- cookies only stores a __Host- cookie when received over TLS with Secure=true, Domain=none, and Path='/'.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "circuit-breaker-failover-safety",
+  "title": "Ingress circuit breaker & upstream failover safety",
+  "area": "load balancing & ingress",
+  "difficulty": "very hard",
+  "summary": "Prove that a reverse-proxy circuit breaker (Closed / Open / HalfOpen) never forwards traffic while Open, bounds HalfOpen probes to at most 1 in-flight request, and trips Open on threshold failures.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

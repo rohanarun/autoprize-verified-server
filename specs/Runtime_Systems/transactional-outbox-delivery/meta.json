@@ -1,0 +1,12 @@
+{
+  "slug": "transactional-outbox-delivery",
+  "title": "Transactional Outbox pattern: atomic event durability",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that the Transactional Outbox pattern guarantees every committed domain event is either still pending in the outbox or has been acknowledged as published (zero lost events).",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

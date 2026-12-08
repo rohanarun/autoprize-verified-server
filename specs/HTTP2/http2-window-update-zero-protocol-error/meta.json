@@ -1,0 +1,9 @@
+{
+  "slug": "http2-window-update-zero-protocol-error",
+  "title": "HTTP/2 RFC 9113 \u00a76.9 WINDOW_UPDATE zero-increment & 2^31-1 overflow guard",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/2 WINDOW_UPDATE handler flags a protocol error on increment = 0 or overflow > 2^31 - 1, and strictly increases the window on every valid update.",
+  "status": "open",
+  "solvers": []
+}

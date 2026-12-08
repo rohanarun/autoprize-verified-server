@@ -1,0 +1,12 @@
+{
+  "slug": "mlkem-compress-decompress-error",
+  "title": "ML-KEM Compress_d / Decompress_d error bound (FIPS 203 \u00a74.2.1)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove the exact NIST FIPS 203 rounding-error bound for ML-KEM Compress_d and Decompress_d across all compression widths 1 <= d <= 11 and all coefficients x < 3329.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

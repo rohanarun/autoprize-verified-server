@@ -1,0 +1,11 @@
+{
+  "slug": "x509-cert-chain-validity",
+  "title": "X.509 certificate chain validation: isCA, expiry & pathLen (RFC 5280)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that an RFC 5280 X.509 chain validator enforces validity windows [notBefore, notAfter], intermediate isCA=true, and pathLenConstraint bounds across arbitrary chain depths.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

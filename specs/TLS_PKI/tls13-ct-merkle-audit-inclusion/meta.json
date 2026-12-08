@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-ct-merkle-audit-inclusion",
+  "title": "RFC 6962 Certificate Transparency Merkle audit-path inclusion soundness",
+  "area": "TLS 1.3 / PKI",
+  "difficulty": "very hard",
+  "summary": "Prove that under a collision-resistant Merkle parent hash, two Certificate Transparency leaves with the same audit path and the same Merkle tree root must have identical leaf hashes.",
+  "status": "open",
+  "solvers": []
+}

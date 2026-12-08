@@ -1,0 +1,11 @@
+{
+  "slug": "kafka-partition-offset-monotonicity",
+  "title": "Append-only broker partition offset immutability & HWM safety",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that a Kafka-style replicated log partition keeps committed offsets immutable, strictly sequential, and never allows consumer commits past the high-watermark.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

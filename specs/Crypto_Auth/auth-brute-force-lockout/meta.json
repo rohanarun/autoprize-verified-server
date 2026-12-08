@@ -1,0 +1,12 @@
+{
+  "slug": "auth-brute-force-lockout",
+  "title": "Auth server brute-force lockout & cooldown enforcement",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a login server tracking consecutive failed attempts locks accounts at maxFails and rejects all login attempts while now < lockedUntil.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-sni-san-hostname-binding",
+  "title": "TLS SNI-to-X.509 SAN wildcard hostname matching confinement",
+  "area": "TLS 1.3",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 6125 single-label wildcard SAN matching never matches multi-label subdomains, never matches the bare apex domain, and is reflexive on exact hostnames.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

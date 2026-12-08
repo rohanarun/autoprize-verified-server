@@ -1,0 +1,13 @@
+{
+  "slug": "prometheus-monotonic-counter",
+  "title": "Prometheus monotonic telemetry counter invariant",
+  "area": "observability",
+  "difficulty": "very hard",
+  "summary": "Prove that a Prometheus-style monotonic counter incremented by non-negative deltas is monotonically non-decreasing across all future observations.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

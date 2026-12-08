@@ -1,0 +1,12 @@
+{
+  "slug": "hkdf-key-ratchet-forward-secrecy",
+  "title": "Symmetric KDF key ratchet forward-secrecy uniqueness",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that an injective symmetric KDF key ratchet generates strictly distinct traffic keys at every epoch and never reuses a past epoch's key.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

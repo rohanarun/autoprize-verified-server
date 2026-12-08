@@ -1,0 +1,9 @@
+{
+  "slug": "http2-flow-control-per-stream-isolation",
+  "title": "HTTP/2 multi-stream flow-control non-interference & connection conservation",
+  "area": "HTTP/2",
+  "difficulty": "very hard",
+  "summary": "Prove that sending DATA on HTTP/2 stream `s1` decrements `s1`'s window and the connection window while leaving every other stream `s2 != s1`'s window strictly invariant.",
+  "status": "open",
+  "solvers": []
+}

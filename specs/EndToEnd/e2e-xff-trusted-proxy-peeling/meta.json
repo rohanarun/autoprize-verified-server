@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-xff-trusted-proxy-peeling",
+  "title": "Reverse proxy X-Forwarded-For right-to-left trusted-proxy IP peeling",
+  "area": "End-to-End Server Stack",
+  "difficulty": "very hard",
+  "summary": "Prove that peeling trusted proxy IPs from the right of X-Forwarded-For always returns the rightmost untrusted IP, completely immune to attacker-spoofed IPs prepended on the left.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

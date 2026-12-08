@@ -1,0 +1,9 @@
+{
+  "slug": "dns-doh-doq-response-txid-binding",
+  "title": "DNS-over-HTTPS/QUIC resolver (txId, qname, qtype) Kaminsky anti-poisoning",
+  "area": "DNS & Edge Networking",
+  "difficulty": "very hard",
+  "summary": "Prove that a stub/recursive DNS resolver matching responses on the full `(txId, qname, qtype)` tuple and consuming each pending query once never caches an unsolicited or duplicate DNS response.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "lru-cache-capacity-coherence",
+  "title": "Bounded LRU server cache: capacity, uniqueness & lookup coherence",
+  "area": "storage & servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a bounded LRU cache of capacity cap >= 1 never exceeds cap entries, maintains unique keys, and always returns the most recently inserted value for a key.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

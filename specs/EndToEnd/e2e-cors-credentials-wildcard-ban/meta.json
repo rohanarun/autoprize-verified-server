@@ -1,0 +1,13 @@
+{
+  "slug": "e2e-cors-credentials-wildcard-ban",
+  "title": "End-to-end CORS middleware: credentialed wildcard '*' prohibition",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that a CORS response builder never emits Access-Control-Allow-Origin: * alongside Access-Control-Allow-Credentials: true, and any credentialed response reflects only an allowlisted origin.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel",
+    "chikchikchak"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "merkle-transparency-log-inclusion",
+  "title": "Certificate Transparency Merkle inclusion-proof soundness (RFC 9162)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that under a collision-resistant hash function, any valid Merkle audit inclusion proof against a Certificate Transparency tree root guarantees the leaf exists at that exact path in the tree.",
+  "status": "solved",
+  "solvers": [
+    "jrobert1430-cyber",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "http-varint-quic-prefix-roundtrip",
+  "title": "RFC 9000 \u00a716 / HTTP/3 variable-length integer 1-byte & 2-byte roundtrip",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that RFC 9000 \u00a716 variable-length integer encoding for values < 16384 (2-bit length prefix 00 for < 64, 01 for 64..16383) roundtrips identically through decoding.",
+  "status": "open",
+  "solvers": []
+}

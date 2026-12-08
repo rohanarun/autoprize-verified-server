@@ -1,0 +1,12 @@
+{
+  "slug": "bloom-filter-zero-false-negatives",
+  "title": "LSM-tree Bloom filter zero-false-negative invariant",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that an SSTable Bloom filter with arbitrary k hash functions and bitset size m >= 1 has zero false negatives across arbitrary sequences of key insertions.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

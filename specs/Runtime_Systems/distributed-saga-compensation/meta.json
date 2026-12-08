@@ -1,0 +1,11 @@
+{
+  "slug": "distributed-saga-compensation",
+  "title": "Distributed Saga orchestrator: reverse-order compensation safety",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that a distributed Saga orchestrator rolling back after a step failure executes compensations in exact LIFO reverse order until zero uncompensated steps remain.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

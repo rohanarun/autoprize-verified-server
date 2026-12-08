@@ -1,0 +1,11 @@
+{
+  "slug": "quic-connection-id-routing",
+  "title": "QUIC connection migration & CID session isolation (RFC 9000)",
+  "area": "networking & transport",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC connection ID (CID) routing preserves session identity across client IP/port migrations and never delivers packets across distinct sessions or to retired CIDs.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

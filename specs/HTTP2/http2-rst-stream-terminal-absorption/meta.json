@@ -1,0 +1,12 @@
+{
+  "slug": "http2-rst-stream-terminal-absorption",
+  "title": "HTTP/2 RFC 9113 \u00a76.4 RST_STREAM terminal closed-state absorption",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that once an HTTP/2 stream receives RST_STREAM or completes both half-closes into Closed, it can never transition back to Open or accept further DATA frames.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

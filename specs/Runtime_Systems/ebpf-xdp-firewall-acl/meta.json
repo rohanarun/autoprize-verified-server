@@ -1,0 +1,12 @@
+{
+  "slug": "ebpf-xdp-firewall-acl",
+  "title": "eBPF/XDP ingress firewall: blocklist precedence & default-deny",
+  "area": "networking & firewall",
+  "difficulty": "very hard",
+  "summary": "Prove that an eBPF/XDP packet filter always drops blocklisted IPs (even if also in an allowlist), enforces default-deny, and only passes explicitly allowed non-blocked packets.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

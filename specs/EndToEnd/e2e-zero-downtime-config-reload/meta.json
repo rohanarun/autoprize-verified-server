@@ -1,0 +1,9 @@
+{
+  "slug": "e2e-zero-downtime-config-reload",
+  "title": "Reverse-proxy zero-downtime atomic config reload & generation pinning",
+  "area": "End-to-End Server Stack",
+  "difficulty": "very hard",
+  "summary": "Prove that under atomic blue/green config reloads, every in-flight request pins its starting config generation (<= activeGen), completes on that exact generation, and never observes a future generation.",
+  "status": "open",
+  "solvers": []
+}

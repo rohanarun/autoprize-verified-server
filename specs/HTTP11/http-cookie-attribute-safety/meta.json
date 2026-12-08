@@ -1,0 +1,12 @@
+{
+  "slug": "http-cookie-attribute-safety",
+  "title": "HTTP Set-Cookie serializer: HttpOnly, Secure & no injection",
+  "area": "HTTP & web security",
+  "difficulty": "very hard",
+  "summary": "Prove that a session Set-Cookie builder rejects cookie values containing CR, LF, or semicolons so attackers cannot inject arbitrary cookie attributes.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

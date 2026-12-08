@@ -1,0 +1,11 @@
+{
+  "slug": "quic-max-data-credit-monotonicity",
+  "title": "QUIC RFC 9000 \u00a74.1 MAX_DATA connection flow-control monotonicity",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC MAX_DATA updates are monotonically non-decreasing (ignoring stale reordered MAX_DATA frames) and total bytes sent across all streams never exceed maxData.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

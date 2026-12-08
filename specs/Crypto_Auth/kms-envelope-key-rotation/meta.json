@@ -1,0 +1,12 @@
+{
+  "slug": "kms-envelope-key-rotation",
+  "title": "Cloud KMS envelope encryption & KEK rotation equivalence",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that rotating a Cloud KMS Key Encryption Key (KEK) by re-wrapping the Data Encryption Key (DEK) preserves exact plaintext decryption without re-encrypting bulk data.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

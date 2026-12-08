@@ -1,0 +1,9 @@
+{
+  "slug": "quic-stateless-reset-token-isolation",
+  "title": "QUIC RFC 9000 \u00a710.3 stateless-reset token self-loop prevention",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that a QUIC endpoint keeping peer-issued reset tokens disjoint from self-issued tokens never triggers a stateless-reset loop and only closes on a matching peer token.",
+  "status": "open",
+  "solvers": []
+}

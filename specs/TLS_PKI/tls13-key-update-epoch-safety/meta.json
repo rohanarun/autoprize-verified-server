@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-key-update-epoch-safety",
+  "title": "TLS 1.3 post-handshake KeyUpdate epoch & AEAD nonce uniqueness",
+  "area": "TLS 1.3",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3 KeyUpdate monotonically advances the key epoch, resets record sequence numbers, and guarantees every emitted (epoch, seq) AEAD nonce pair is strictly unique.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

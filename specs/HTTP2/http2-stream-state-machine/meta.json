@@ -1,0 +1,12 @@
+{
+  "slug": "http2-stream-state-machine",
+  "title": "HTTP/2 multiplexed stream & flow-control window safety (RFC 9113)",
+  "area": "HTTP & servers",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP/2 server's stream state machine and flow-control windows never underflow, never overflow 2^31 - 1, never accept DATA on closed streams, and honor GOAWAY.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

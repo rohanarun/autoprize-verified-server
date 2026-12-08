@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-session-ticket-rotation-pfs",
+  "title": "TLS 1.3 STEK ring rotation & forward-secrecy ticket expiration",
+  "area": "TLS 1.3",
+  "difficulty": "very hard",
+  "summary": "Prove that a TLS 1.3 session-ticket key (STEK) ring that retains at most W epochs purges all keys older than currentEpoch - W, guaranteeing expired tickets can never be decrypted.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

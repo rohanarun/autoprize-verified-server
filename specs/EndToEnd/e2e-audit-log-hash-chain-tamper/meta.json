@@ -1,0 +1,9 @@
+{
+  "slug": "e2e-audit-log-hash-chain-tamper",
+  "title": "Server tamper-evident security audit log hash-chain integrity",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that under a collision-resistant chain hash, two append-only server audit logs of equal length ending in the same tip digest must contain identical sequences of security events.",
+  "status": "open",
+  "solvers": []
+}

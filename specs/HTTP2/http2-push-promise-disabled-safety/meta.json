@@ -1,0 +1,13 @@
+{
+  "slug": "http2-push-promise-disabled-safety",
+  "title": "HTTP/2 SETTINGS_ENABLE_PUSH=0 server-push prohibition",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that once an HTTP/2 client sets SETTINGS_ENABLE_PUSH=0, the server can never promise or reserve any new push stream.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel",
+    "chikchikchak"
+  ]
+}

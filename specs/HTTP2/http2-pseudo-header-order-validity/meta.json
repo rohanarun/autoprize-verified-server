@@ -1,0 +1,13 @@
+{
+  "slug": "http2-pseudo-header-order-validity",
+  "title": "HTTP/2 RFC 9113 \u00a78.3 pseudo-header ordering & uniqueness validator",
+  "area": "HTTP/2",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP/2 header-block validator enforces that all pseudo-headers precede regular headers and no pseudo-header appears more than once.",
+  "status": "solved",
+  "solvers": [
+    "daniel",
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

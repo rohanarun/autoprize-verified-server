@@ -1,0 +1,13 @@
+{
+  "slug": "election-safety",
+  "title": "Raft election safety",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "With one vote per server per term, no term ever has two leaders.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

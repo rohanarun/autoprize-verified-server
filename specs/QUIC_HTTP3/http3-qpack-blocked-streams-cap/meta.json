@@ -1,0 +1,9 @@
+{
+  "slug": "http3-qpack-blocked-streams-cap",
+  "title": "HTTP/3 RFC 9204 \u00a72.1.2 SETTINGS_QPACK_BLOCKED_STREAMS concurrency cap",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that a QPACK decoder/encoder enforcing `SETTINGS_QPACK_BLOCKED_STREAMS` never has more concurrently blocked streams than `maxBlocked`, and unblocks streams whenever `insertCount` catches up.",
+  "status": "open",
+  "solvers": []
+}

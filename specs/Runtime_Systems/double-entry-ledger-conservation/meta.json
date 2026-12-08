@@ -1,0 +1,12 @@
+{
+  "slug": "double-entry-ledger-conservation",
+  "title": "Payment server double-entry ledger balance conservation",
+  "area": "billing & fintech",
+  "difficulty": "very hard",
+  "summary": "Prove that a double-entry payment ledger over n accounts strictly conserves total system funds across arbitrary transfers and never lets any account balance drop below zero.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "wal-page-lsn-protocol",
+  "title": "ARIES WAL protocol: pageLSN <= flushedWalLSN before disk write",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove the fundamental ARIES Write-Ahead Logging rule: no modified data page is ever written to disk unless its pageLSN <= flushedWalLSN.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

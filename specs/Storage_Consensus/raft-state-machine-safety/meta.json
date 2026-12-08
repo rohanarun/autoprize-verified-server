@@ -1,0 +1,12 @@
+{
+  "slug": "raft-state-machine-safety",
+  "title": "Raft leader completeness & state machine safety (Ongaro \u00a75.4)",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "Prove full Raft State Machine Safety: across arbitrary elections (with log up-to-date voting), replications, and quorum commitments, no two servers ever commit different commands at the same index.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

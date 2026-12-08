@@ -1,0 +1,12 @@
+{
+  "slug": "quic-path-validation-migration-safety",
+  "title": "QUIC RFC 9000 \u00a78.2 PATH_CHALLENGE/PATH_RESPONSE connection migration safety",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that a QUIC endpoint only migrates its active peer path to a new address after receiving a PATH_RESPONSE carrying the exact token issued in a prior PATH_CHALLENGE for that address.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

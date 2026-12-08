@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-http-cache-private-tenant-isolation",
+  "title": "Shared reverse-proxy HTTP cache: private/no-store/Auth tenant isolation",
+  "area": "End-to-End Server Stack",
+  "difficulty": "very hard",
+  "summary": "Prove that a shared CDN/reverse-proxy cache never stores responses marked Cache-Control: private or no-store, or responses to Authorization-bearing requests without explicit public directive.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

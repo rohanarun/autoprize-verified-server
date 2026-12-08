@@ -1,0 +1,11 @@
+{
+  "slug": "quic-loss-recovery-ack-monotonicity",
+  "title": "QUIC ACK processing & no-retransmit-after-ACK safety (RFC 9002)",
+  "area": "networking & transport",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC ACK-range processing maintains monotonically increasing largestAcked, only acknowledges genuinely sent packet numbers, and never retransmits acknowledged packets.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

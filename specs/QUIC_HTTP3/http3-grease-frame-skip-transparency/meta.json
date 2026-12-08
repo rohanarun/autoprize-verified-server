@@ -1,0 +1,9 @@
+{
+  "slug": "http3-grease-frame-skip-transparency",
+  "title": "HTTP/3 RFC 9114 \u00a77.2.8 GREASE reserved frame skipping transparency",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that filtering out RFC 9114 \u00a77.2.8 GREASE frame types (`ftype >= 33 \u2227 (ftype - 33) % 31 = 0`) is idempotent, preserves all standard HTTP/3 frames (0, 1, 4, 7), and leaves zero GREASE frames in the output.",
+  "status": "open",
+  "solvers": []
+}

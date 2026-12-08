@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-websocket-upgrade-handshake-safety",
+  "title": "RFC 6455 HTTP/1.1-to-WebSocket upgrade handshake & masking enforcement",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP server upgrades a connection to WebSocket only on HTTP/1.1 GET with valid Upgrade/Connection/Version=13/Key headers, and rejects every unmasked client-to-server WebSocket frame.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-early-data-max-size-bound",
+  "title": "TLS 1.3 RFC 8446 \u00a74.6.1 max_early_data_size cumulative byte bound",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that a TLS 1.3 server accepting 0-RTT early-data records strictly enforces the ticket's max_early_data_size cap across arbitrary record sequences.",
+  "status": "open",
+  "solvers": []
+}

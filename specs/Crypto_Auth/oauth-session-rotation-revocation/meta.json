@@ -1,0 +1,12 @@
+{
+  "slug": "oauth-session-rotation-revocation",
+  "title": "Server auth: refresh-token rotation & replay-revocation safety",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that an OAuth2/session server with refresh-token rotation and reuse detection permanently revokes compromised token families on replay and never accepts revoked tokens.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

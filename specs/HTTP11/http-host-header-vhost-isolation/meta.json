@@ -1,0 +1,12 @@
+{
+  "slug": "http-host-header-vhost-isolation",
+  "title": "Reverse-proxy Host header virtual-host routing isolation",
+  "area": "HTTP & reverse proxy",
+  "difficulty": "very hard",
+  "summary": "Prove that a multi-tenant ingress router never routes an unrecognized or missing Host header to an internal admin backend and routes every registered host deterministically.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "slug": "path-normalization",
+  "title": "No directory traversal",
+  "area": "web servers",
+  "difficulty": "hard",
+  "summary": "A static file server's path resolution never yields '..' and resolves paths compositionally.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

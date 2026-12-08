@@ -1,0 +1,11 @@
+{
+  "slug": "http-cors-origin-isolation",
+  "title": "HTTP CORS credentialed-origin isolation (Fetch Standard)",
+  "area": "HTTP & web security",
+  "difficulty": "very hard",
+  "summary": "Prove that a server's CORS middleware never emits wildcard '*' with credentials, never reflects untrusted origins, and rejects cross-origin credentialed requests outside the allowlist.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

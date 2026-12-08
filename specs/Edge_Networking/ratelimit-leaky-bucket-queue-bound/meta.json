@@ -1,0 +1,9 @@
+{
+  "slug": "ratelimit-leaky-bucket-queue-bound",
+  "title": "Reverse-proxy leaky-bucket traffic shaper queue-capacity & conservation",
+  "area": "Reverse Proxy & Load Balancing",
+  "difficulty": "hard",
+  "summary": "Prove that a leaky-bucket traffic shaper never overflows `capacity` and preserves exact packet conservation `admitted = queued + drained` across all arrivals and drain ticks.",
+  "status": "open",
+  "solvers": []
+}

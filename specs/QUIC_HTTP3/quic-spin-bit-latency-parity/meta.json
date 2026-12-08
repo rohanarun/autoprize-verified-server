@@ -1,0 +1,9 @@
+{
+  "slug": "quic-spin-bit-latency-parity",
+  "title": "QUIC RFC 9000 \u00a717.4 latency spin-bit RTT roundtrip parity invariant",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC's client/server spin-bit protocol toggles the client spin bit exactly once per complete RTT echo cycle, maintaining exact parity `clientSpin = (cycles % 2 = 1)`.",
+  "status": "open",
+  "solvers": []
+}

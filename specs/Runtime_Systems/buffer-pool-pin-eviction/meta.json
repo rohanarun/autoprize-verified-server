@@ -1,0 +1,12 @@
+{
+  "slug": "buffer-pool-pin-eviction",
+  "title": "Database buffer pool: pinned-page protection & dirty-flush safety",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that a database buffer pool manager never evicts a pinned page (pinCount > 0) and never evicts a dirty page without flushing it to disk first.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

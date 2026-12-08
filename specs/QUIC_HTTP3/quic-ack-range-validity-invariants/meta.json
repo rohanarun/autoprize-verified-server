@@ -1,0 +1,12 @@
+{
+  "slug": "quic-ack-range-validity-invariants",
+  "title": "QUIC RFC 9000 \u00a719.3 ACK frame well-ordered range & largest-acked bound",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that a valid QUIC ACK frame's decoded packet-number ranges are non-empty, strictly descending, pairwise disjoint, and bounded above by largestAcked.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

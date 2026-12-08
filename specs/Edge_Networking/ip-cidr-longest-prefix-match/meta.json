@@ -1,0 +1,12 @@
+{
+  "slug": "ip-cidr-longest-prefix-match",
+  "title": "IP CIDR routing table longest-prefix-match optimality",
+  "area": "DNS & networking",
+  "difficulty": "very hard",
+  "summary": "Prove that a CIDR forwarding table lookup always selects a matching route whose prefix length is >= every other matching route in the table.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

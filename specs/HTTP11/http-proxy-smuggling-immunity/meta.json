@@ -1,0 +1,12 @@
+{
+  "slug": "http-proxy-smuggling-immunity",
+  "title": "HTTP/1.1 reverse-proxy request-smuggling immunity",
+  "area": "HTTP & reverse proxy",
+  "difficulty": "very hard",
+  "summary": "Prove that a strict HTTP/1.1 front-end reverse proxy canonicalizing Content-Length & pipelined requests yields an identical request sequence at the back-end origin server (zero request smuggling).",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

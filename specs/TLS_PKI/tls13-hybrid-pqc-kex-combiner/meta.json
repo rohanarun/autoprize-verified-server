@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-hybrid-pqc-kex-combiner",
+  "title": "TLS 1.3 hybrid X25519 + ML-KEM-768 key combiner binding & separation",
+  "area": "TLS 1.3 / PQC",
+  "difficulty": "very hard",
+  "summary": "Prove that a hybrid TLS 1.3 key combiner `KDF(ss_classical, ss_pqc, transcript)` preserves domain separation and uniqueness whenever EITHER the classical or post-quantum shared secret differs (or the transcript differs).",
+  "status": "open",
+  "solvers": []
+}

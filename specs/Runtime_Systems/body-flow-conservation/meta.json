@@ -1,0 +1,14 @@
+{
+  "slug": "body-flow-conservation",
+  "title": "Human body Kirchhoff blood-flow conservation",
+  "area": "virtual human",
+  "difficulty": "warm-up",
+  "summary": "In a typed whole-body circulatory graph, internal organ flows cancel and subgraph net flow equals boundary inflow minus outflow.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

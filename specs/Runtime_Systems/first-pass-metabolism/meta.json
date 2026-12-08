@@ -1,0 +1,15 @@
+{
+  "slug": "first-pass-metabolism",
+  "title": "Oral drug first-pass metabolism topology",
+  "area": "virtual human",
+  "difficulty": "warm-up",
+  "summary": "Every directed vascular path from the gut to any systemic organ in the PBPK body graph must pass through the liver.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "LegatronX",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

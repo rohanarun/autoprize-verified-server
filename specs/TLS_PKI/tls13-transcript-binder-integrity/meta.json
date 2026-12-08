@@ -1,0 +1,11 @@
+{
+  "slug": "tls13-transcript-binder-integrity",
+  "title": "TLS 1.3 handshake transcript binding & tamper rejection",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that under a collision-resistant transcript hash, a TLS 1.3 Finished check over the accumulated handshake transcript accepts iff the client and server observed identical message sequences.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

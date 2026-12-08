@@ -1,0 +1,9 @@
+{
+  "slug": "http2-ping-ack-echo-correspondence",
+  "title": "HTTP/2 RFC 9113 \u00a76.7 PING / PING(ACK) opaque payload anti-spoofing",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/2 PING tracker only accepts PING(ACK) frames matching an outstanding opaque payload, consumes each payload once, and never accepts unsolicited or duplicate PING(ACK)s.",
+  "status": "open",
+  "solvers": []
+}

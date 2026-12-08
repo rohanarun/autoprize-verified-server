@@ -1,0 +1,11 @@
+{
+  "slug": "http11-crlf-header-injection-immunity",
+  "title": "HTTP/1.1 header serializer CRLF injection & response-splitting immunity",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that validating every header name and value to forbid CR (13) and LF (10) guarantees that the serialized HTTP/1.1 header block has exact line count equal to the number of headers.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "ocsp-stapling-revocation-safety",
+  "title": "TLS OCSP stapling revocation & freshness safety (RFC 6960)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that a TLS client enforcing OCSP stapling rejects revoked certificates even before cert expiry and rejects expired OCSP staples.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "mldsa-hint-usehint-recovery",
+  "title": "ML-DSA MakeHint / UseHint high-bits recovery (FIPS 204 \u00a78.3)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove the NIST FIPS 204 ML-DSA (Dilithium) signature-verification hint lemma: for all 0 <= r < 8380417 and |z| <= 95232, UseHint(MakeHint(z, r), r) = HighBits(r + z mod q).",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

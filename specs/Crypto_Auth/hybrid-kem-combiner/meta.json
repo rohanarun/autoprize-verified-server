@@ -1,0 +1,14 @@
+{
+  "slug": "hybrid-kem-combiner",
+  "title": "Hybrid X25519 + ML-KEM-768 combiner",
+  "area": "post-quantum crypto",
+  "difficulty": "warm-up",
+  "summary": "Fixed-width transcript framing binds both classical and post-quantum secrets, ciphertexts, and public keys against downgrade attacks.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

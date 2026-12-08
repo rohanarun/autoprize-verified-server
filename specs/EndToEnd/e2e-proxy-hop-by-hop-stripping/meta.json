@@ -1,0 +1,13 @@
+{
+  "slug": "e2e-proxy-hop-by-hop-stripping",
+  "title": "Reverse proxy RFC 9110 \u00a77.6.1 hop-by-hop header stripping completeness",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that a reverse-proxy header forwarder removes every standard hop-by-hop header plus every custom header nominated in the Connection header while preserving all other end-to-end headers.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

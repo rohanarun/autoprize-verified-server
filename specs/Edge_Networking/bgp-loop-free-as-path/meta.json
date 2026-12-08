@@ -1,0 +1,12 @@
+{
+  "slug": "bgp-loop-free-as-path",
+  "title": "BGP AS-PATH loop prevention invariant (RFC 4271)",
+  "area": "DNS & networking",
+  "difficulty": "very hard",
+  "summary": "Prove that a BGP router rejecting advertisements containing its own AS number guarantees every accepted route has a duplicate-free, loop-free AS-PATH.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

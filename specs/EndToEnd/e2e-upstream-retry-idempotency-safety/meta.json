@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-upstream-retry-idempotency-safety",
+  "title": "Reverse-proxy upstream retry idempotency & non-duplication safety",
+  "area": "End-to-End Server Stack",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP reverse proxy retrying failed upstream connections never sends a non-idempotent method (POST/PATCH) more than once after request bytes have been flushed.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "btree-internal-separator-routing",
+  "title": "B-tree internal node separator routing invariant",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that routing a lookup key k through a sorted list of B-tree internal separator keys always returns a valid child index in [0, keys.length] whose adjacent separators strictly bracket k.",
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

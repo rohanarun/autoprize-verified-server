@@ -1,0 +1,13 @@
+{
+  "slug": "token-bucket",
+  "title": "Rate limiter guarantee",
+  "area": "API gateways",
+  "difficulty": "hard",
+  "summary": "A token-bucket limiter admits at most cap + rate\u00b7w requests in any window of length w.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

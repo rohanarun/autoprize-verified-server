@@ -1,0 +1,11 @@
+{
+  "slug": "quic-key-phase-rotation-safety",
+  "title": "QUIC RFC 9001 \u00a76 1-RTT key-phase bit parity & generation monotonicity",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 1-RTT key updates strictly increment the key generation while toggling the 1-bit key phase in exact parity with `generation % 2`, and every emitted packet's key phase matches its generation.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

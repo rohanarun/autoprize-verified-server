@@ -1,0 +1,15 @@
+{
+  "slug": "constant-time-select",
+  "title": "Constant-time branchless select & swap",
+  "area": "post-quantum crypto",
+  "difficulty": "warm-up",
+  "summary": "Branchless bitwise conditional select and swap match their branching spec on every UInt32 without secret-dependent branches.",
+  "status": "solved",
+  "solvers": [
+    "LegatronX",
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

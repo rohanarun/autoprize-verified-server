@@ -1,0 +1,16 @@
+{
+  "slug": "bounded-queue",
+  "title": "Bounded request queue",
+  "area": "servers",
+  "difficulty": "warm-up",
+  "summary": "A server's fixed-capacity request queue never overflows and serves requests in arrival order.",
+  "status": "solved",
+  "solvers": [
+    "LegatronX",
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "jrobert1430-cyber",
+    "daniel"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "secret-redaction-log-scrubber",
+  "title": "Structured server log secret-redaction safety",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a server log scrubber replacing any token in the registered secrets set guarantees zero secret tokens appear in any emitted log stream.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

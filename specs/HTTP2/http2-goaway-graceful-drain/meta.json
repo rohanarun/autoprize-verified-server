@@ -1,0 +1,11 @@
+{
+  "slug": "http2-goaway-graceful-drain",
+  "title": "HTTP/2 RFC 9113 \u00a76.8 GOAWAY graceful shutdown & lastStreamId enforcement",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that after an HTTP/2 server sends GOAWAY(lastStreamId), no stream with id > lastStreamId is ever opened, and consecutive GOAWAY frames can only tighten lastStreamId monotonically.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

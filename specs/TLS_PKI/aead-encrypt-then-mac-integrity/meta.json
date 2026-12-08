@@ -1,0 +1,12 @@
+{
+  "slug": "aead-encrypt-then-mac-integrity",
+  "title": "Encrypt-then-MAC AEAD ciphertext & AD integrity",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that an Encrypt-then-MAC AEAD scheme using an injective MAC over (ad, iv, ct) rejects any tampered ciphertext, IV, or associated data and round-trips honestly encrypted plaintexts.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "slab-allocator-no-double-free",
+  "title": "Kernel slab allocator: no double-free & disjoint live/free pools",
+  "area": "OS & sandboxing",
+  "difficulty": "very hard",
+  "summary": "Prove that a fixed-capacity kernel slab allocator maintains disjoint live and free lists, conserves total slot count, and prevents double-free corruption.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "dynamo-quorum-rw-intersection",
+  "title": "Dynamo quorum R + W > N read-after-write intersection",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "Prove that in an N-replica Dynamo/Cassandra store with R + W > N, every read quorum intersects every write quorum in at least one replica carrying the latest write.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

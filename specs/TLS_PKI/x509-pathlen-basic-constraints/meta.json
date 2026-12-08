@@ -1,0 +1,12 @@
+{
+  "slug": "x509-pathlen-basic-constraints",
+  "title": "X.509 RFC 5280 BasicConstraints isCA & pathLenConstraint soundness",
+  "area": "TLS 1.3 / PKI",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 5280 certificate chain verification enforces isCA=true on every intermediate/root issuer and guarantees the number of intermediate CA certificates below any constrained CA never exceeds its pathLenConstraint.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

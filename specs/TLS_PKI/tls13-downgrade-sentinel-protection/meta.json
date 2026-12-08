@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-downgrade-sentinel-protection",
+  "title": "TLS 1.3 RFC 8446 downgrade sentinel detection & handshake abort",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that a TLS 1.3 client checking the RFC 8446 \u00a74.1.3 ServerHello.random downgrade sentinel never completes a downgraded TLS 1.2/1.1 handshake.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

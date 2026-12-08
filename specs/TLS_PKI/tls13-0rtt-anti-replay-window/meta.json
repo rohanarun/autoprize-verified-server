@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-0rtt-anti-replay-window",
+  "title": "TLS 1.3 0-RTT strike-register anti-replay & idempotency enforcement",
+  "area": "TLS 1.3",
+  "difficulty": "very hard",
+  "summary": "Prove that a TLS 1.3 0-RTT server combining a strike register with an idempotency gate never executes any early-data ticket twice and never executes non-idempotent 0-RTT requests.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

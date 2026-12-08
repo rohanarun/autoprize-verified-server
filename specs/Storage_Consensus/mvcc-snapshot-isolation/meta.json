@@ -1,0 +1,12 @@
+{
+  "slug": "mvcc-snapshot-isolation",
+  "title": "MVCC database snapshot isolation & lost-update freedom",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that an MVCC database server with First-Committer-Wins enforces both repeatable snapshot reads and lost-update freedom across arbitrary concurrent transactions.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

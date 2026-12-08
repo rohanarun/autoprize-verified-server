@@ -1,0 +1,12 @@
+{
+  "slug": "write-back-cache-coherence-mesi",
+  "title": "MESI multi-core cache coherence (SWMR & data value invariant)",
+  "area": "storage & servers",
+  "difficulty": "very hard",
+  "summary": "Prove the Single-Writer Multiple-Reader (SWMR) and data-value coherence invariants of the MESI cache-coherence protocol across n CPU cores.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

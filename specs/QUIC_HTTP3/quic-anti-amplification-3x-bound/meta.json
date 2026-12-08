@@ -1,0 +1,12 @@
+{
+  "slug": "quic-anti-amplification-3x-bound",
+  "title": "QUIC RFC 9000 \u00a78.1 3x anti-amplification bound before address validation",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that before QUIC peer address validation completes, a server never transmits more than 3 times the total bytes received from the unvalidated client address.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

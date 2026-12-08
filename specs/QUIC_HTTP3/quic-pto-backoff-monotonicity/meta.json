@@ -1,0 +1,9 @@
+{
+  "slug": "quic-pto-backoff-monotonicity",
+  "title": "QUIC RFC 9002 \u00a76.2 Probe Timeout (PTO) exponential backoff & ACK reset",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC's PTO exponential backoff strictly doubles on every consecutive timeout (when `basePto > 0`), satisfies `currentPto = basePto * 2^ptoCount`, and resets cleanly to `basePto` on ACK.",
+  "status": "open",
+  "solvers": []
+}

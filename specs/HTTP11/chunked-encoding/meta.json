@@ -1,0 +1,13 @@
+{
+  "slug": "chunked-encoding",
+  "title": "HTTP/1.1 chunked round trip",
+  "area": "HTTP",
+  "difficulty": "very hard",
+  "summary": "Chunked transfer encoding (RFC 9112 \u00a77.1): decode (encode chunks) = the concatenated body.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

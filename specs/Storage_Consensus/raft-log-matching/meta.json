@@ -1,0 +1,13 @@
+{
+  "slug": "raft-log-matching",
+  "title": "Raft log matching across arbitrary traces",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove the Raft Log Matching Property: if two logs share an entry with the same index and term, all preceding entries are identical.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

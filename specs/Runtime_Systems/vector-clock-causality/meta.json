@@ -1,0 +1,13 @@
+{
+  "slug": "vector-clock-causality",
+  "title": "Vector clock happens-before causality preservation",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that in an n-node asynchronous distributed system, Lamport/Mattern vector clocks strictly respect causal happens-before: every causal step strictly advances the vector clock.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

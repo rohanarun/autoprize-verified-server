@@ -1,0 +1,12 @@
+{
+  "slug": "quic-pn-space-isolation-monotonicity",
+  "title": "QUIC RFC 9000 \u00a712.3 packet-number space isolation & strict monotonicity",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC's three packet-number spaces (Initial, Handshake, ApplicationData) advance independently and strictly monotonically, guaranteeing no packet number is ever reused within any space.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

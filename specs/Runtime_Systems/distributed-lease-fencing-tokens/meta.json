@@ -1,0 +1,12 @@
+{
+  "slug": "distributed-lease-fencing-tokens",
+  "title": "Distributed lock lease & fencing-token storage safety",
+  "area": "distributed systems",
+  "difficulty": "very hard",
+  "summary": "Prove that a storage server enforcing monotonic fencing tokens prevents a paused/expired distributed lock holder from ever overwriting a newer lock holder's committed write.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "mldsa-highbits-lowbits-hint",
+  "title": "ML-DSA Decompose & Power2Round exactness (FIPS 204 \u00a78.3)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove exact reconstruction and tight centered range bounds for NIST FIPS 204 ML-DSA (Dilithium) Decompose (q = 8380417, gamma2 = 95232) and Power2Round (d = 13) for all r < q.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "http11-trailer-field-allowlist",
+  "title": "HTTP/1.1 chunked trailer header-allowlist & forbidden-field isolation",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that merging HTTP/1.1 chunked trailer fields through a forbidden-header filter never introduces framing or authentication headers (Host, Content-Length, Transfer-Encoding, Authorization) into the merged request.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

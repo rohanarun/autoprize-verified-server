@@ -1,0 +1,13 @@
+{
+  "slug": "mlkem-ntt-orthogonality",
+  "title": "ML-KEM 128-point NTT inversion",
+  "area": "post-quantum cryptography",
+  "difficulty": "very hard",
+  "summary": "Prove that the 128-point Number Theoretic Transform over Z/3329Z (FIPS 203) is inverted by INTT for every input vector.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

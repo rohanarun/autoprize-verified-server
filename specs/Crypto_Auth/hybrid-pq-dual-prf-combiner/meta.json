@@ -1,0 +1,12 @@
+{
+  "slug": "hybrid-pq-dual-prf-combiner",
+  "title": "Hybrid X25519 + ML-KEM-1024 dual-PRF key combiner binding",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove that a dual-PRF hybrid KEM combiner binding (ssClassical, ssPQ, ctClassical, ctPQ, pkPQ, context) prevents silent substitution of any classical or post-quantum component.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

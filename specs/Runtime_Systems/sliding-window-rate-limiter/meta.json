@@ -1,0 +1,11 @@
+{
+  "slug": "sliding-window-rate-limiter",
+  "title": "Sliding-window log API rate limiter exactness",
+  "area": "API gateways",
+  "difficulty": "very hard",
+  "summary": "Prove that a sliding-window log API rate limiter evicting timestamps <= t - window admits at most limit requests in every window (t - window, t].",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

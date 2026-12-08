@@ -1,0 +1,9 @@
+{
+  "slug": "http2-header-list-size-cap",
+  "title": "HTTP/2 RFC 9113 \u00a76.5.2 SETTINGS_MAX_HEADER_LIST_SIZE enforcement",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/2 header-list decoder accumulating RFC 9113 entry sizes (`nameLen + valLen + 32`) rejects any header list exceeding `maxHeaderListSize` and preserves exact byte accounting.",
+  "status": "open",
+  "solvers": []
+}

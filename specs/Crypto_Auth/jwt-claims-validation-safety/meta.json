@@ -1,0 +1,12 @@
+{
+  "slug": "jwt-claims-validation-safety",
+  "title": "JWT validator: alg=none rejection, exp/nbf window & aud binding (RFC 7519)",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a JWT verification middleware rejects alg=none tokens, expired tokens (now >= exp), premature tokens (now < nbf), and wrong-audience tokens.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

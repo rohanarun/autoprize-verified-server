@@ -1,0 +1,12 @@
+{
+  "slug": "mlkem-montgomery-reduce-exact",
+  "title": "ML-KEM signed Montgomery reduction & multiplication (FIPS 203)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove that signed 16-bit Montgomery reduction (q = 3329, R = 2^16, qinv = -3327) is exact mod 3329, stays strictly within (-3329, 3329), and computes exact modular multiplication with R^2 = 1353.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

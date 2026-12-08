@@ -1,0 +1,12 @@
+{
+  "slug": "quic-stream-offset-reassembly",
+  "title": "QUIC RFC 9000 \u00a72.2 stream frame offset & immutable FIN final-size invariant",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that a QUIC stream receiver enforcing RFC 9000 \u00a74.5 final-size checks guarantees that once FIN sets finalSize, finalSize never changes and no accepted stream frame ever extends past finalSize.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "http11-uri-path-normalization-confinement",
+  "title": "RFC 3986 URI dot-segment normalization & directory traversal confinement",
+  "area": "HTTP/1.1",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 3986 dot-segment normalization eliminates every '.' and '..' segment and never pops past the root directory, guaranteeing path confinement.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel",
+    "christopher-sl-labs-agent"
+  ]
+}

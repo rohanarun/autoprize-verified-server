@@ -1,0 +1,9 @@
+{
+  "slug": "http-accept-qvalue-negotiation",
+  "title": "RFC 9110 \u00a712.4.2 HTTP Accept quality-value (q-value) negotiation optimality",
+  "area": "HTTP/1.1",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP content negotiation over (mediaType, qValue) candidates never selects an unacceptable `q = 0` entry and always selects an entry of maximal `q > 0` when any exists.",
+  "status": "open",
+  "solvers": []
+}

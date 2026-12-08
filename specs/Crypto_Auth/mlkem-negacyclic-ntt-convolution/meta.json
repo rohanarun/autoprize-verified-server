@@ -1,0 +1,12 @@
+{
+  "slug": "mlkem-negacyclic-ntt-convolution",
+  "title": "ML-KEM negacyclic polynomial multiplication via NTT (FIPS 203)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove the negacyclic convolution theorem over Z_3329[X]/(X^128 + 1) using primitive 256th root of unity zeta = 17: INTT(NTT(f) * NTT(g)) = f * g mod (X^128 + 1).",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

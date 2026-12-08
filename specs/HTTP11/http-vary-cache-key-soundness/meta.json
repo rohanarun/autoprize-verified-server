@@ -1,0 +1,9 @@
+{
+  "slug": "http-vary-cache-key-soundness",
+  "title": "RFC 9111 \u00a74.1 HTTP Vary header secondary cache-key non-collision",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that projecting request headers onto the Vary field list produces distinct cache keys whenever two requests differ on any Vary-nominated header.",
+  "status": "open",
+  "solvers": []
+}

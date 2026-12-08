@@ -1,0 +1,13 @@
+{
+  "slug": "raid5-xor-parity-recovery",
+  "title": "RAID-5 XOR parity single-disk failure recovery",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that XORing any failed disk's surviving peers with the RAID-5 parity block recovers the exact lost block across arbitrary n-disk stripes.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

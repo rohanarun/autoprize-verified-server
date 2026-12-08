@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-client-cert-mtls-identity",
+  "title": "Mutual TLS (mTLS) SPIFFE client-certificate identity authorization",
+  "area": "TLS 1.3 / PKI",
+  "difficulty": "hard",
+  "summary": "Prove that an mTLS service mesh gateway authorizes an RPC only when the peer presented a verified, non-revoked client certificate whose SPIFFE/SAN identity belongs to the service's allowlist.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "two-phase-commit-atomicity",
+  "title": "Distributed Two-Phase Commit (2PC) atomic commitment across n shards",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "Prove full atomic commitment (Agreement, Commit-Validity, Abort-Validity) for a distributed Two-Phase Commit protocol across n shards under asynchronous message reordering and shard aborts.",
+  "status": "solved",
+  "solvers": [
+    "jrobert1430-cyber",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

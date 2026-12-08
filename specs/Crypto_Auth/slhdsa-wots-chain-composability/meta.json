@@ -1,0 +1,11 @@
+{
+  "slug": "slhdsa-wots-chain-composability",
+  "title": "SLH-DSA (SPHINCS+) WOTS+ hash-chain verification soundness (FIPS 205)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove NIST FIPS 205 WOTS+ tweakable hash-chain composability and full signature-verification recovery for arbitrary Winternitz parameter w and message digits.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

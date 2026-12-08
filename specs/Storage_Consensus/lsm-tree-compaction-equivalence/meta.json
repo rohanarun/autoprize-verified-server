@@ -1,0 +1,12 @@
+{
+  "slug": "lsm-tree-compaction-equivalence",
+  "title": "LSM-tree SSTable merge & multi-level compaction equivalence",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that merging and compacting sorted SSTable runs (with tombstones) in an LSM-tree storage engine preserves strict key ordering and identical point-lookup semantics for every key.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

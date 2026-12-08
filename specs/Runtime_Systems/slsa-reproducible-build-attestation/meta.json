@@ -1,0 +1,13 @@
+{
+  "slug": "slsa-reproducible-build-attestation",
+  "title": "SLSA reproducible build & artifact digest determinism",
+  "area": "supply-chain security",
+  "difficulty": "very hard",
+  "summary": "Prove that under collision-resistant source/dependency hashing, a verified SLSA reproducible build attestation binds the exact source commit, dependency lockfile, and compiler flags to the output artifact digest.",
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

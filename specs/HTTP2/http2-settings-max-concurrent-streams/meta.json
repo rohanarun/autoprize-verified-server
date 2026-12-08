@@ -1,0 +1,11 @@
+{
+  "slug": "http2-settings-max-concurrent-streams",
+  "title": "HTTP/2 SETTINGS_MAX_CONCURRENT_STREAMS active stream cap",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/2 server enforcing SETTINGS_MAX_CONCURRENT_STREAMS never has more active (open/half-closed) streams than the negotiated limit, even when the limit is lowered dynamically.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

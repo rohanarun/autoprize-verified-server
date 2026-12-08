@@ -1,0 +1,11 @@
+{
+  "slug": "tls13-alpn-negotiation-soundness",
+  "title": "TLS 1.3 ALPN protocol negotiation: mutual support & server priority",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that ALPN server selection always chooses a protocol supported by both peers, chooses none iff the lists are disjoint, and picks the highest-priority server protocol.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

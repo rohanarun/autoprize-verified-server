@@ -1,0 +1,12 @@
+{
+  "slug": "http11-content-length-duplicate-rejection",
+  "title": "RFC 9112 \u00a76.3 duplicate Content-Length conflict detection & collapse",
+  "area": "HTTP/1.1",
+  "difficulty": "hard",
+  "summary": "Prove that an HTTP/1.1 Content-Length validator accepts a list of Content-Length header values iff all values are identical, and returns that unique length.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

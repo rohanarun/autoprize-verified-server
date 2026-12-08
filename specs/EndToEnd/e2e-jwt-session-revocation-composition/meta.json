@@ -1,0 +1,12 @@
+{
+  "slug": "e2e-jwt-session-revocation-composition",
+  "title": "End-to-end JWT + monotonic revocation-list authentication middleware",
+  "area": "End-to-End Server Stack",
+  "difficulty": "very hard",
+  "summary": "Prove that an auth middleware combining JWT signature/expiry/issuer/audience checks with a monotonically growing revocation list never dispatches an expired, wrong-audience, or revoked token.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

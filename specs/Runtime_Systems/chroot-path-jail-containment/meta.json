@@ -1,0 +1,11 @@
+{
+  "slug": "chroot-path-jail-containment",
+  "title": "Static file server chroot/jail directory containment",
+  "area": "web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that resolving any untrusted relative path segments against a server root prefix (stripping '.' and popping on '..' without crossing root) always yields a path prefixed by baseDir.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

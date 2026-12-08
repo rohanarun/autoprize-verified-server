@@ -1,0 +1,9 @@
+{
+  "slug": "quic-max-streams-bidirectional-cap",
+  "title": "QUIC RFC 9000 \u00a74.6 MAX_STREAMS bidirectional stream-sequence cap",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC MAX_STREAMS updates are monotonically non-decreasing (ignoring stale reordered frames) and every opened client bidirectional stream has sequence number `sid / 4 < maxStreams`.",
+  "status": "open",
+  "solvers": []
+}

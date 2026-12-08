@@ -1,0 +1,11 @@
+{
+  "slug": "rbac-capability-isolation",
+  "title": "Zero-trust multi-tenant capability & RBAC isolation",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that a multi-tenant server's capability delegation & RBAC engine enforces strict cross-tenant isolation, monotone permission attenuation, and immediate revocation across arbitrary delegation chains.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

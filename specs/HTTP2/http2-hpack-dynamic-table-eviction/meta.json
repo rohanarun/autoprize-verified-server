@@ -1,0 +1,12 @@
+{
+  "slug": "http2-hpack-dynamic-table-eviction",
+  "title": "HTTP/2 RFC 7541 HPACK dynamic table FIFO eviction & size-cap invariant",
+  "area": "HTTP/2",
+  "difficulty": "very hard",
+  "summary": "Prove that HPACK dynamic table insertion and max-size resize always maintain total table size <= maxSize, with exact RFC 7541 entry overhead (nameLen + valLen + 32).",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

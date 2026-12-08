@@ -1,0 +1,13 @@
+{
+  "slug": "usage-quota-lifetime-cap",
+  "title": "Free-tier lifetime API quota cap enforcement",
+  "area": "billing & fintech",
+  "difficulty": "very hard",
+  "summary": "Prove that a per-user lifetime API quota gate (check-and-increment) never grants more than maxQuota total requests for any user across arbitrary concurrent users.",
+  "status": "solved",
+  "solvers": [
+    "thijsmissiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

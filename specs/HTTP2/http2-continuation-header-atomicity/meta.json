@@ -1,0 +1,12 @@
+{
+  "slug": "http2-continuation-header-atomicity",
+  "title": "HTTP/2 RFC 9113 \u00a76.10 CONTINUATION header-block atomicity",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that while an HTTP/2 header block is open (waiting for END_HEADERS), no frame on any other stream or non-CONTINUATION frame can be accepted without aborting the connection.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak"
+  ]
+}

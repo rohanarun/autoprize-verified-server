@@ -1,0 +1,13 @@
+{
+  "slug": "http11-chunked-framing-soundness",
+  "title": "HTTP/1.1 chunked transfer-encoding state machine & byte conservation",
+  "area": "HTTP/1.1",
+  "difficulty": "very hard",
+  "summary": "Prove that an HTTP/1.1 chunked transfer-encoding decoder conserves total decoded payload bytes across arbitrary chunk sequences and only reaches Done upon the zero-length terminating chunk.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "chikchikchak",
+    "daniel"
+  ]
+}

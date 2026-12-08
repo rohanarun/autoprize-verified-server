@@ -1,0 +1,12 @@
+{
+  "slug": "http2-rfc9218-priority-fairness",
+  "title": "HTTP/2 & HTTP/3 RFC 9218 Extensible Priorities urgency scheduler",
+  "area": "HTTP/2",
+  "difficulty": "very hard",
+  "summary": "Prove that an RFC 9218 Extensible Priorities scheduler always selects a runnable stream with minimal urgency (highest priority, 0 = most urgent, 7 = least urgent) from any non-empty ready queue.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

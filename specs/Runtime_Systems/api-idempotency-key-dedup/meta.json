@@ -1,0 +1,11 @@
+{
+  "slug": "api-idempotency-key-dedup",
+  "title": "Payment API idempotency-key deduplication & exactly-once execution",
+  "area": "API gateways",
+  "difficulty": "very hard",
+  "summary": "Prove that a payment/API gateway storing Idempotency-Key results executes each unique key at most once and always returns the original response on retries.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "grpc-deadline-propagation",
+  "title": "gRPC cascading deadline propagation & budget containment",
+  "area": "networking & transport",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating RPC deadlines down an arbitrary call tree never exceeds the root request's deadline and rejects calls once remaining budget reaches zero.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen",
+    "daniel"
+  ]
+}

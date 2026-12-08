@@ -1,0 +1,11 @@
+{
+  "slug": "arp-cache-ttl-expiry",
+  "title": "ARP neighbor table TTL eviction & freshness invariant",
+  "area": "DNS & networking",
+  "difficulty": "very hard",
+  "summary": "Prove that an ARP/neighbor cache pruning expired entries on clock advance never serves stale MAC mappings whose expiresAt <= now.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "slug": "audit-log-hash-chain-tamper",
+  "title": "Tamper-evident server audit log hash-chain integrity",
+  "area": "observability",
+  "difficulty": "very hard",
+  "summary": "Prove that under a collision-resistant hash function, two append-only server audit logs with identical final chain-head hashes must have identical log entries at every position.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

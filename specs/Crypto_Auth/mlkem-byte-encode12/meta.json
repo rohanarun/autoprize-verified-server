@@ -1,0 +1,13 @@
+{
+  "slug": "mlkem-byte-encode12",
+  "title": "ML-KEM ByteEncode\u2081\u2082 / ByteDecode\u2081\u2082 (FIPS 203)",
+  "area": "post-quantum crypto",
+  "difficulty": "warm-up",
+  "summary": "Packing pairs of 12-bit coefficients mod 3329 into 3 bytes is an exact, canonical, non-malleable round trip.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

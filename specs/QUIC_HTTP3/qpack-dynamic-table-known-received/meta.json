@@ -1,0 +1,12 @@
+{
+  "slug": "qpack-dynamic-table-known-received",
+  "title": "HTTP/3 RFC 9204 QPACK KnownReceivedCount & eviction pinning safety",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "very hard",
+  "summary": "Prove that a QPACK encoder maintaining `droppedCount <= knownReceivedCount <= insertCount` never evicts an entry still referenced by an unacknowledged header block and never references a dropped entry.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

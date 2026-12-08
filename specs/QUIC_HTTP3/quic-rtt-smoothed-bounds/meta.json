@@ -1,0 +1,9 @@
+{
+  "slug": "quic-rtt-smoothed-bounds",
+  "title": "QUIC RFC 9002 \u00a75.3 min_rtt monotonic lower-bound invariant",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC's RFC 9002 min_rtt estimator is monotonically non-increasing across positive RTT samples and bounds every observed sample from below.",
+  "status": "open",
+  "solvers": []
+}

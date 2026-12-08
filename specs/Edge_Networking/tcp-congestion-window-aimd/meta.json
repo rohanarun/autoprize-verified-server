@@ -1,0 +1,12 @@
+{
+  "slug": "tcp-congestion-window-aimd",
+  "title": "TCP Reno AIMD congestion-window & in-flight safety (RFC 5681)",
+  "area": "networking & transport",
+  "difficulty": "very hard",
+  "summary": "Prove that a TCP Reno congestion controller (slow start, congestion avoidance, fast recovery, timeout) always keeps cwnd >= mss, ssthresh >= 2*mss, and inFlight <= min(cwnd, rwnd).",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

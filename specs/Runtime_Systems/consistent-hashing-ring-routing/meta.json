@@ -1,0 +1,12 @@
+{
+  "slug": "consistent-hashing-ring-routing",
+  "title": "Consistent-hashing ingress router: minimal disruption & determinism",
+  "area": "load balancing & ingress",
+  "difficulty": "very hard",
+  "summary": "Prove that a consistent-hashing ring load balancer always routes to a live backend and adding a new server only remaps keys that move to the new server (minimal disruption).",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

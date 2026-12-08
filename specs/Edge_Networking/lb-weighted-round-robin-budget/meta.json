@@ -1,0 +1,9 @@
+{
+  "slug": "lb-weighted-round-robin-budget",
+  "title": "Nginx Smooth Weighted Round-Robin (SWRR) zero-sum weight conservation",
+  "area": "Reverse Proxy & Load Balancing",
+  "difficulty": "very hard",
+  "summary": "Prove that Nginx's Smooth Weighted Round-Robin load-balancing step preserves the exact zero-sum invariant `sum currentWeight = 0` across all backends on every request dispatch.",
+  "status": "open",
+  "solvers": []
+}

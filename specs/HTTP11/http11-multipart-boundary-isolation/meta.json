@@ -1,0 +1,12 @@
+{
+  "slug": "http11-multipart-boundary-isolation",
+  "title": "HTTP multipart framing: delimiter-free part encoding & exact roundtrip",
+  "area": "HTTP/1.1",
+  "difficulty": "very hard",
+  "summary": "Prove that joining boundary-free multipart payloads with a unique boundary delimiter and splitting on that delimiter recovers the exact original list of parts.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

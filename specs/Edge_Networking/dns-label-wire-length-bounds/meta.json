@@ -1,0 +1,9 @@
+{
+  "slug": "dns-label-wire-length-bounds",
+  "title": "RFC 1035 \u00a72.3.4 DNS hostname label & 255-byte wire-length validation",
+  "area": "DNS & Edge Networking",
+  "difficulty": "hard",
+  "summary": "Prove that a DNS name validator enforcing `0 < label.length <= 63` and wire length `<= 255` guarantees every valid name has at most 127 labels and wire length strictly bounded by 255.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,11 @@
+{
+  "slug": "http2-stream-id-parity-monotonicity",
+  "title": "HTTP/2 RFC 9113 \u00a75.1.1 stream ID parity & strict monotonicity",
+  "area": "HTTP/2",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 client-initiated stream IDs are strictly increasing odd integers, server-initiated stream IDs are strictly increasing even integers, and the two sets are always disjoint.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

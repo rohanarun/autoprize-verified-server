@@ -1,0 +1,12 @@
+{
+  "slug": "oauth-pkce-s256-binding",
+  "title": "OAuth 2.0 PKCE S256 authorization-code binding (RFC 7636)",
+  "area": "auth & web servers",
+  "difficulty": "very hard",
+  "summary": "Prove that under collision-resistant SHA-256, OAuth 2.0 PKCE S256 code exchange only succeeds when the redeemer presents the exact code_verifier bound to the authorization request.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

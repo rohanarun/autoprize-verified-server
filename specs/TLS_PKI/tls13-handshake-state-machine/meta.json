@@ -1,0 +1,12 @@
+{
+  "slug": "tls13-handshake-state-machine",
+  "title": "TLS 1.3 handshake authentication & downgrade immunity (RFC 8446)",
+  "area": "TLS & transport security",
+  "difficulty": "very hard",
+  "summary": "Prove that under an active Dolev-Yao network adversary, a TLS 1.3 client completing a handshake shares the exact transcript, cipher suite, and derived traffic key with the honest server.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

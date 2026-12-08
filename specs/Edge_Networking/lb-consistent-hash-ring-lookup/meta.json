@@ -1,0 +1,9 @@
+{
+  "slug": "lb-consistent-hash-ring-lookup",
+  "title": "Consistent-hashing load balancer ring lookup completeness & wraparound",
+  "area": "Reverse Proxy & Load Balancing",
+  "difficulty": "hard",
+  "summary": "Prove that consistent-hashing ring lookup always selects a live backend node in the ring (when non-empty), picking the first node with `hash >= key` or wrapping around to the ring head.",
+  "status": "open",
+  "solvers": []
+}

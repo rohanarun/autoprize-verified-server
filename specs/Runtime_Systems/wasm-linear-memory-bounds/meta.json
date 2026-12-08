@@ -1,0 +1,13 @@
+{
+  "slug": "wasm-linear-memory-bounds",
+  "title": "WebAssembly linear memory bounds-check safety",
+  "area": "OS & sandboxing",
+  "difficulty": "very hard",
+  "summary": "Prove that a WebAssembly sandbox bounds-checking (base + offset + width <= memSize) prevents every out-of-bounds read/write across arbitrary linear memory accesses.",
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

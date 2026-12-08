@@ -1,0 +1,14 @@
+{
+  "slug": "bond-graph-exclusions",
+  "title": "Molecular bond-graph 1\u20133 exclusions",
+  "area": "virtual human",
+  "difficulty": "warm-up",
+  "summary": "Bounded-distance reachability on a protein's covalent bond graph is monotone, symmetric, and composable.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

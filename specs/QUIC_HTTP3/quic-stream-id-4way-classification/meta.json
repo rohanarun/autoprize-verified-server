@@ -1,0 +1,9 @@
+{
+  "slug": "quic-stream-id-4way-classification",
+  "title": "QUIC RFC 9000 \u00a72.1 2-bit stream ID 4-way classification & encoding roundtrip",
+  "area": "HTTP/3 / QUIC",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC's 2-bit stream-ID encoding (`4 * seq + tag`) bijectively maps `(StreamClass, seq)` to `Nat`, partitioning all stream IDs into 4 pairwise-disjoint classes.",
+  "status": "open",
+  "solvers": []
+}

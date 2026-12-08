@@ -1,0 +1,12 @@
+{
+  "slug": "wal-crash-recovery-acid",
+  "title": "WAL crash recovery: ACID atomicity & durability",
+  "area": "storage & databases",
+  "difficulty": "very hard",
+  "summary": "Prove that an ARIES-style write-ahead log (WAL) with dirty-page flushes, aborts, and sudden crashes always recovers the exact state of committed transactions and zero uncommitted writes.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "tls13-psk-mode-dhe-forward-secrecy",
+  "title": "TLS 1.3 RFC 8446 \u00a74.2.9 psk_dhe_ke forward-secrecy resumption guard",
+  "area": "TLS 1.3",
+  "difficulty": "hard",
+  "summary": "Prove that a TLS 1.3 server requiring forward secrecy (`requirePfs = true`) never completes a PSK resumption handshake without an ephemeral (EC)DHE key exchange.",
+  "status": "open",
+  "solvers": []
+}

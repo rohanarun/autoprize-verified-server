@@ -1,0 +1,12 @@
+{
+  "slug": "spsc-ring-buffer-fifo",
+  "title": "Lock-free SPSC ring buffer capacity & FIFO ordering",
+  "area": "OS & sandboxing",
+  "difficulty": "very hard",
+  "summary": "Prove that a single-producer single-consumer (SPSC) bounded ring buffer never overflows capacity and dequeues items in exact FIFO order.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

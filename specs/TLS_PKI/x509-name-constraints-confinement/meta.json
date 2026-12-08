@@ -1,0 +1,12 @@
+{
+  "slug": "x509-name-constraints-confinement",
+  "title": "X.509 RFC 5280 NameConstraints permitted/excluded DNS subtree confinement",
+  "area": "TLS 1.3 / PKI",
+  "difficulty": "very hard",
+  "summary": "Prove that X.509 NameConstraints evaluation across a certificate chain guarantees excluded DNS subtrees always override permitted subtrees and any CA constraint in the chain confines the leaf hostname.",
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
+}

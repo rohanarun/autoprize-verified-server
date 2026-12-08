@@ -1,0 +1,12 @@
+{
+  "slug": "chain-replication-linearizability",
+  "title": "Chain Replication prefix-monotonicity & tail-visibility safety",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "Prove that in Chain Replication (head -> ... -> tail), every node's log is a prefix of its predecessor's log, so any write visible at the tail is durably replicated at every node in the chain.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
+}

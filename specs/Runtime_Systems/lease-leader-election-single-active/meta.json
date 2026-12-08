@@ -1,0 +1,11 @@
+{
+  "slug": "lease-leader-election-single-active",
+  "title": "Lease-based controller leader election: single active leader",
+  "area": "containers & orchestration",
+  "difficulty": "very hard",
+  "summary": "Prove that a lease-based leader election service (Kubernetes/etcd Lease) guarantees at most one active leader holds a non-expired lease at any timestamp.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "slug": "mlkem-barrett-reduction",
+  "title": "ML-KEM Barrett reduction (FIPS 203)",
+  "area": "post-quantum crypto",
+  "difficulty": "warm-up",
+  "summary": "Constant-time Barrett reduction mod q = 3329 is exact and keeps every int16 coefficient strictly within [-1664, 1664].",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

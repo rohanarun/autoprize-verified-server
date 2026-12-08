@@ -1,0 +1,11 @@
+{
+  "slug": "k8s-pod-resource-quota",
+  "title": "Cluster scheduler CPU & memory capacity quota enforcement",
+  "area": "containers & orchestration",
+  "difficulty": "very hard",
+  "summary": "Prove that a container scheduler admitting pods only when remaining CPU and memory suffice never overcommits a node's CPU or memory capacity.",
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
+}

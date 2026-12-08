@@ -1,0 +1,13 @@
+{
+  "slug": "mutex-lock-ordering-deadlock-freedom",
+  "title": "Server mutex rank-ordering deadlock freedom",
+  "area": "OS & server runtime",
+  "difficulty": "very hard",
+  "summary": "Prove that if every server thread acquires mutexes in strictly increasing rank order (rank(held) < rank(requested)), no circular wait-for deadlock cycle can ever occur.",
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
+}

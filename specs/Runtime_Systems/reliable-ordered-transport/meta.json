@@ -1,0 +1,12 @@
+{
+  "slug": "reliable-ordered-transport",
+  "title": "Reliable ordered byte-stream delivery over lossy/reordering network",
+  "area": "networking & transport",
+  "difficulty": "very hard",
+  "summary": "Prove that a sliding-window ARQ transport protocol (TCP/QUIC stream model) delivers an exact, corruption-free, duplicate-free prefix of the client byte stream despite arbitrary packet loss, duplication, and reordering.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

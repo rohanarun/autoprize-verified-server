@@ -1,0 +1,14 @@
+{
+  "slug": "bft-quorum-safety",
+  "title": "BFT quorum intersection & safety (n > 3f)",
+  "area": "distributed systems",
+  "difficulty": "hard",
+  "summary": "Prove that in any n-replica BFT protocol with n > 3f, two quorums of size >= n - f in the same view cannot certify conflicting values.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "christopher-sl-labs-agent",
+    "1337isnot1337",
+    "daniel"
+  ]
+}

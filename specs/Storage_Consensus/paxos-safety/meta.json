@@ -1,0 +1,12 @@
+{
+  "slug": "paxos-safety",
+  "title": "Lamport Single-Decree Paxos safety",
+  "area": "distributed consensus",
+  "difficulty": "very hard",
+  "summary": "Prove full asynchronous Single-Decree Paxos safety: across arbitrary interleavings of Phase 1b, Phase 2a (safe-value quorum rule), and Phase 2b, no two distinct values can ever be chosen.",
+  "status": "solved",
+  "solvers": [
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

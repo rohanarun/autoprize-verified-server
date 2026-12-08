@@ -1,0 +1,13 @@
+{
+  "slug": "mlkem-pke-decryption-correctness",
+  "title": "ML-KEM end-to-end PKE decryption correctness over R_q (FIPS 203)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove end-to-end ML-KEM-512 PKE decryption correctness over R_q = Z_3329[X]/(X^128 + 1): for arbitrary keys/ciphertexts with LWE noise |delta_i| < 832, Decrypt(Encrypt(m)) = m.",
+  "status": "solved",
+  "solvers": [
+    "jrobert1430-cyber",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

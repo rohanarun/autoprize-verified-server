@@ -1,0 +1,13 @@
+{
+  "slug": "cooley-tukey-ntt-equivalence",
+  "title": "Cooley-Tukey radix-2 NTT equals naive DFT (mod 3329)",
+  "area": "post-quantum crypto",
+  "difficulty": "very hard",
+  "summary": "Prove that the O(n log n) radix-2 Cooley-Tukey butterfly NTT computes the exact same result as the O(n^2) naive DFT mod 3329 for all input vectors.",
+  "status": "solved",
+  "solvers": [
+    "kosters",
+    "1337isnot1337",
+    "christopher-sl-labs-agent"
+  ]
+}

@@ -4,6 +4,8 @@
   "area": "HTTP/2",
   "difficulty": "hard",
   "summary": "Prove that an HTTP/2 header-list decoder accumulating RFC 9113 entry sizes (`nameLen + valLen + 32`) rejects any header list exceeding `maxHeaderListSize` and preserves exact byte accounting.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

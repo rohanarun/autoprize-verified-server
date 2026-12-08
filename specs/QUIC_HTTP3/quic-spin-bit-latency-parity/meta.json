@@ -4,6 +4,8 @@
   "area": "HTTP/3 / QUIC",
   "difficulty": "hard",
   "summary": "Prove that QUIC's client/server spin-bit protocol toggles the client spin bit exactly once per complete RTT echo cycle, maintaining exact parity `clientSpin = (cycles % 2 = 1)`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

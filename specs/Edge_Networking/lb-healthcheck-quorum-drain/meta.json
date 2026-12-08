@@ -4,6 +4,8 @@
   "area": "Reverse Proxy & Load Balancing",
   "difficulty": "hard",
   "summary": "Prove that a reverse-proxy health checker only routes traffic to backends in `Healthy` state and requires consecutive probe thresholds before flipping health status.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

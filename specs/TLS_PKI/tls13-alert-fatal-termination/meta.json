@@ -4,6 +4,8 @@
   "area": "TLS 1.3",
   "difficulty": "hard",
   "summary": "Prove that once a TLS 1.3 endpoint sends or receives a fatal alert, the connection permanently enters Terminated and emits zero subsequent records.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "hard",
   "summary": "Prove that an HTTP client enforcing an RFC 6797 HSTS cache always upgrades plaintext HTTP requests to HTTPS for any origin with an active (`now < expiry`) HSTS entry.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

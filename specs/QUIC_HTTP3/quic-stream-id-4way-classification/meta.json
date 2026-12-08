@@ -4,6 +4,8 @@
   "area": "HTTP/3 / QUIC",
   "difficulty": "hard",
   "summary": "Prove that QUIC's 2-bit stream-ID encoding (`4 * seq + tag`) bijectively maps `(StreamClass, seq)` to `Nat`, partitioning all stream IDs into 4 pairwise-disjoint classes.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

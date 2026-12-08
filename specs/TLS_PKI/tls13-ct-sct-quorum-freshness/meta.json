@@ -4,6 +4,8 @@
   "area": "TLS 1.3 / PKI",
   "difficulty": "hard",
   "summary": "Prove that a Certificate Transparency policy validator accepting a certificate only when >= quorum distinct trusted logs signed non-future SCTs guarantees both freshness and log diversity.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

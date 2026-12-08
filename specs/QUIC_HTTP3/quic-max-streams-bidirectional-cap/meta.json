@@ -4,6 +4,8 @@
   "area": "HTTP/3 / QUIC",
   "difficulty": "hard",
   "summary": "Prove that QUIC MAX_STREAMS updates are monotonically non-decreasing (ignoring stale reordered frames) and every opened client bidirectional stream has sequence number `sid / 4 < maxStreams`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

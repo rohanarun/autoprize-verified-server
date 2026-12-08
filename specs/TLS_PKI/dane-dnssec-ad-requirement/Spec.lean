@@ -13,7 +13,10 @@ def daneDecision (dnssec : DNSSECStatus) (tlsaOk pkixOk : Bool) : Bool :=
   | DNSSECStatus.insecure => pkixOk
 
 def Statement : Prop :=
-  (∀ (t p : Bool), daneDecision DNSSECStatus.bogus t p = false) ∧
+  (∀ (s : DNSSECStatus) (t p : Bool),
+    daneDecision s t p = true →
+    s ≠ DNSSECStatus.bogus ∧
+    ((s = DNSSECStatus.secure ∧ t = true) ∨ (s = DNSSECStatus.insecure ∧ p = true))) ∧
   (∀ (t1 t2 p : Bool), daneDecision DNSSECStatus.insecure t1 p = daneDecision DNSSECStatus.insecure t2 p) ∧
   (∀ (t p1 p2 : Bool), daneDecision DNSSECStatus.secure t p1 = daneDecision DNSSECStatus.secure t p2)
 

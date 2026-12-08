@@ -4,6 +4,8 @@
   "area": "HTTP/2",
   "difficulty": "hard",
   "summary": "Prove that an HTTP/2 PING tracker only accepts PING(ACK) frames matching an outstanding opaque payload, consumes each payload once, and never accepts unsolicited or duplicate PING(ACK)s.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

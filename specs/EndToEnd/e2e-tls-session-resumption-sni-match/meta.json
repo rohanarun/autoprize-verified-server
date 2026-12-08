@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "hard",
   "summary": "Prove that a multi-tenant TLS 1.3 server issuing SNI-bound session tickets never resumes a session for a different virtual host SNI than the one originally authenticated.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

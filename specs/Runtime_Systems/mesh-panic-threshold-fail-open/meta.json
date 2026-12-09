@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Prove that Envoy's panic threshold mode guarantees a non-empty routing pool whenever total hosts > 0, even if zero hosts pass health checks.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

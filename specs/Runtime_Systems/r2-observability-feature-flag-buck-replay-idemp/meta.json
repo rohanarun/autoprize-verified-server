@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-replay-idemp",
+  "title": "Feature Flag Rollout Monotonicity: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Feature Flag Rollout Monotonicity log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

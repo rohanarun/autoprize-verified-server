@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-mtls-rbac-db-e2e-deadline-mono",
+  "title": "mTLS -> SPIFFE -> RBAC -> MVCC: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across mTLS -> SPIFFE -> RBAC -> MVCC never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

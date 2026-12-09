@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-bounded-reach",
+  "title": "Half-Open Single-Probe Concurrency: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in Half-Open Single-Probe Concurrency always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

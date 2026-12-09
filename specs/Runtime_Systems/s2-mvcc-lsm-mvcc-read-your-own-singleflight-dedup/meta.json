@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-singleflight-dedup",
+  "title": "MVCC Read-Your-Own-Writes Rule: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC Read-Your-Own-Writes Rule issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

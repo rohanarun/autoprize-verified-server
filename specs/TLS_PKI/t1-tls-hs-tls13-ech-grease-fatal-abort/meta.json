@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-ech-grease-fatal-abort",
+  "title": "TLS 1.3 ECH GREASE Fallback: Fatal Error Immediately Forces Closed State",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of TLS 1.3 ECH GREASE Fallback immediately transitions to closed state 6.",
+  "status": "open",
+  "solvers": []
+}

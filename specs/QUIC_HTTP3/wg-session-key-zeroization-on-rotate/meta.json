@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that rotating WireGuard's 3-slot keypair ring (prev, curr, next) preserves key ordering and zeroizes retired keys.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

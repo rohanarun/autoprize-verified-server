@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-varint-range",
+  "title": "Consistent Ring Hash Monotonicity: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Consistent Ring Hash Monotonicity 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

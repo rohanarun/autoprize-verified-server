@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-cwnd-floor",
+  "title": "Weighted Fair Queuing Virtual Time: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Weighted Fair Queuing Virtual Time never drops cwnd below minimum floor 64.",
+  "status": "open",
+  "solvers": []
+}

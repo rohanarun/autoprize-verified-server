@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-ttl-dec-safe",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in TCP 4-Way FIN / TIME_WAIT FSM strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

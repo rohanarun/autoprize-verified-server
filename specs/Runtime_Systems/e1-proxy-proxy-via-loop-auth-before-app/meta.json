@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-auth-before-app",
+  "title": "Proxy Via-Header Loop Detection: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Proxy Via-Header Loop Detection cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

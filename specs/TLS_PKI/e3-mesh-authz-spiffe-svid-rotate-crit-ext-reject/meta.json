@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-svid-rotate-crit-ext-reject",
+  "title": "SPIFFE X509-SVID Rotation Overlap: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE X509-SVID Rotation Overlap rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

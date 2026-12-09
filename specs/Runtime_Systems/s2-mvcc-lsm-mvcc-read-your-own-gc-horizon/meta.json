@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-gc-horizon",
+  "title": "MVCC Read-Your-Own-Writes Rule: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that MVCC Read-Your-Own-Writes Rule never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

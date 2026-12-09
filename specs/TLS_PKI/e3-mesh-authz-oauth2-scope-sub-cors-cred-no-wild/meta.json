@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-scope-sub-cors-cred-no-wild",
+  "title": "OAuth2 Scope Attenuation Lattice: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 Scope Attenuation Lattice forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

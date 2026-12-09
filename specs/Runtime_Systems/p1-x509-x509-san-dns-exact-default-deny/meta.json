@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-san-dns-exact-default-deny",
+  "title": "X.509 SAN Exact DNS Match: Default-Deny Policy Baseline",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 SAN Exact DNS Match denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

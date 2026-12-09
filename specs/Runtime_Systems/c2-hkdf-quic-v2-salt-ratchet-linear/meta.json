@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-v2-salt-ratchet-linear",
+  "title": "QUIC v2 Initial Salt Derivation: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the QUIC v2 Initial Salt Derivation traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,9 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "A TLSA record with SPKI selector (1) continues to match after certificate renewal whenever the SubjectPublicKeyInfo is unchanged.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-dup-cl-reject",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

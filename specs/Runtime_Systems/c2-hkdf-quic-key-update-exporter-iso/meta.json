@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-exporter-iso",
+  "title": "QUIC Key Phase Update Derivation: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC Key Phase Update Derivation exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

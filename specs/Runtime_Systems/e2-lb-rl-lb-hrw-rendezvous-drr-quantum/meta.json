@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-hrw-rendezvous-drr-quantum",
+  "title": "Rendezvous/HRW Weight Stability: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Rendezvous/HRW Weight Stability consumes at most deficit + 8 bytes.",
+  "status": "open",
+  "solvers": []
+}

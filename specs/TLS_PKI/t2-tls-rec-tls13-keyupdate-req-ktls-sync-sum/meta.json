@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-keyupdate-req-ktls-sync-sum",
+  "title": "TLS 1.3 KeyUpdate Request: Offload TX/RX Byte-Counter Conservation",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that transferring n bytes across TLS 1.3 KeyUpdate Request preserves pending + sent = total.",
+  "status": "open",
+  "solvers": []
+}

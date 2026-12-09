@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-spsc-ring-bounds-stack-depth-cap",
+  "title": "SPSC Ring Buffer Non-Overwrite: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SPSC Ring Buffer Non-Overwrite stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

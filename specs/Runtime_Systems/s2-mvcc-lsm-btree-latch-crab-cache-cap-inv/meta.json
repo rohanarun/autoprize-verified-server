@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-latch-crab-cache-cap-inv",
+  "title": "B+-Tree Latch-Crabbing Deadlock Free: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in B+-Tree Latch-Crabbing Deadlock Free never exceeds capacity 64.",
+  "status": "open",
+  "solvers": []
+}

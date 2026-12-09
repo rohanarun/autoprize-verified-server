@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-ct-cswap-inv",
+  "title": "ECDSA P-384 Low-S Canonical: Constant-Time Conditional Swap Involution",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that applying ECDSA P-384 Low-S Canonical conditional swap twice with the same secret bit restores (a, b).",
+  "status": "open",
+  "solvers": []
+}

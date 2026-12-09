@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-aad-bind",
+  "title": "Ascon-128a: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the Ascon-128a MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

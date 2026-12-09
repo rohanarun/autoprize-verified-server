@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-pipeline-fifo",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS 0x20 Mixed-Case Anti-Spoof never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-cbd-noise-bound",
+  "title": "Classic McEliece 348864: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 4 bounded error terms in Classic McEliece 348864 stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

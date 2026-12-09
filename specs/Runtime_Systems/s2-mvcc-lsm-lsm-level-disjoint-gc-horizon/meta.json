@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-gc-horizon",
+  "title": "LSM L1+ SSTable Disjoint Ranges: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM L1+ SSTable Disjoint Ranges never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

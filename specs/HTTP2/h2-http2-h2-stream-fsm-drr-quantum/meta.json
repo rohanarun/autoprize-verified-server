@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-fsm-drr-quantum",
+  "title": "HTTP/2 Stream Lifecycle FSM: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 Stream Lifecycle FSM consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

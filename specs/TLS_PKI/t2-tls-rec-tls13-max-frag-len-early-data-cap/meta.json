@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-max-frag-len-early-data-cap",
+  "title": "TLS 1.3 MaxFragmentLength: MaxEarlyDataSize Cumulative Cap",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that cumulative early-data chunks in TLS 1.3 MaxFragmentLength never exceed 2048.",
+  "status": "open",
+  "solvers": []
+}

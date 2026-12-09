@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-continuation-atom-bucket-refill-cap",
+  "title": "HTTP/2 CONTINUATION Block Atomicity: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 CONTINUATION Block Atomicity never exceeds burst capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

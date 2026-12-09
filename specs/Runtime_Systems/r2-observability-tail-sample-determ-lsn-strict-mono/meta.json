@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-lsn-strict-mono",
+  "title": "Trace-ID Consistent Sampling: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Trace-ID Consistent Sampling strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

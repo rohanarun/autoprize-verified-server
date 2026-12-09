@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-alert-flood-alert-flood-cap",
+  "title": "Warning Alert Flood Cap: Warning Alert Counter Hard Termination",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that Warning Alert Flood Cap aborts once consecutive warning alerts reach 4.",
+  "status": "open",
+  "solvers": []
+}

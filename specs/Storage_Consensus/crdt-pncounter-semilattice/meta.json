@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Pointwise-max merge on PN-Counter (P, N) pairs is commutative, associative, and idempotent.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

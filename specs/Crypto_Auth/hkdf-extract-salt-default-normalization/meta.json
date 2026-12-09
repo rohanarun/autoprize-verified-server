@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove HKDF-Extract salt normalization replaces an empty salt with hashLen zero bytes and is idempotent.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

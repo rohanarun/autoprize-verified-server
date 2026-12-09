@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-ots-index-mono",
+  "title": "Ed25519 Cofactor-Free Verify: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Ed25519 Cofactor-Free Verify never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

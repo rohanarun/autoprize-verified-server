@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-domain-sep",
+  "title": "OAuth2 DPoP Binding KDF: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct OAuth2 DPoP Binding KDF derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

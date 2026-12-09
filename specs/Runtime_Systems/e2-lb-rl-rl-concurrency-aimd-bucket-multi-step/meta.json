@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-concurrency-aimd-bucket-multi-step",
+  "title": "Adaptive AIMD Concurrency Limit: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Adaptive AIMD Concurrency Limit preserve tokens <= 512.",
+  "status": "open",
+  "solvers": []
+}

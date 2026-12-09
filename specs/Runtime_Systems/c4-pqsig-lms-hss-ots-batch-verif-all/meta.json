@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-lms-hss-ots-batch-verif-all",
+  "title": "LMS/HSS One-Time Key Guard: Batch Verification Soundness Over Non-Empty List",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that if every signature in a LMS/HSS One-Time Key Guard batch passes verification, appending another valid signature preserves batch validity.",
+  "status": "open",
+  "solvers": []
+}

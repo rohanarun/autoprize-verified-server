@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm-batch-seq-sum",
+  "title": "AES-128-CCM: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive AES-128-CCM nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

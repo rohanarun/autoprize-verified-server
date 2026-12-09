@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-san-ip-v6-default-deny",
+  "title": "X.509 SAN IPv6 Exact Match: Default-Deny Policy Baseline",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 SAN IPv6 Exact Match denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

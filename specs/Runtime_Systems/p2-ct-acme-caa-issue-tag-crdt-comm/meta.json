@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-crdt-comm",
+  "title": "DNS CAA issue Tag Enforcement: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the DNS CAA issue Tag Enforcement pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

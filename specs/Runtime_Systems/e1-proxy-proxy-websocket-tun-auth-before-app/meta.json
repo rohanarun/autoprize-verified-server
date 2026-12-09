@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-websocket-tun-auth-before-app",
+  "title": "Proxy WebSocket Tunnel Upgrade: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Proxy WebSocket Tunnel Upgrade cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

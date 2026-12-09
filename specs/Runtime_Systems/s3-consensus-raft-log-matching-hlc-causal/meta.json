@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-hlc-causal",
+  "title": "Raft Log Matching Prefix Invariant: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft Log Matching Prefix Invariant produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

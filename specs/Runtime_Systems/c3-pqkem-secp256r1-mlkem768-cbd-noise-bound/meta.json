@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-secp256r1-mlkem768-cbd-noise-bound",
+  "title": "P-256+ML-KEM-768 Hybrid: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 3 bounded error terms in P-256+ML-KEM-768 Hybrid stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

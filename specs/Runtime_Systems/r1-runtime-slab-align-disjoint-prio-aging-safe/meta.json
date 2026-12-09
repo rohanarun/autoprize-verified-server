@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-prio-aging-safe",
+  "title": "Slab Allocator Alignment/Disjoint: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-drain-503-auth-before-app",
+  "title": "Graceful Drain Reject New Conn: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Graceful Drain Reject New Conn cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

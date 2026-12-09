@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-loop-cl-te-reject",
+  "title": "DNS Compression Pointer Acyclicity: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Compression Pointer Acyclicity rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-latch-crab-mvcc-vis-mono",
+  "title": "B+-Tree Latch-Crabbing Deadlock Free: MVCC Snapshot Visibility Monotonicity",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that a version visible at snapshot ts1 in B+-Tree Latch-Crabbing Deadlock Free remains visible at any later snapshot ts2 before deletion.",
+  "status": "open",
+  "solvers": []
+}

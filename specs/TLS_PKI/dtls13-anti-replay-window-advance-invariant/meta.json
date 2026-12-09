@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "very hard",
   "summary": "Prove that in every reachable DTLS 1.3 anti-replay window state, all seen entries satisfy s \u2264 maxSeq < s + W.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-goaway-lastid-window-overflow",
+  "title": "HTTP/2 GOAWAY Last-Stream-ID Gate: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 GOAWAY Last-Stream-ID Gate rejects any credit increment that would exceed cap 1024.",
+  "status": "open",
+  "solvers": []
+}

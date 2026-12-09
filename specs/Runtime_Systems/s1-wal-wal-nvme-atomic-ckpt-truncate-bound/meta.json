@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-ckpt-truncate-bound",
+  "title": "NVMe Atomic Write Boundary Guard: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that NVMe Atomic Write Boundary Guard never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

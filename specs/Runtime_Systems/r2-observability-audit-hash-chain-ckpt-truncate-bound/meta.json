@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-audit-hash-chain-ckpt-truncate-bound",
+  "title": "Tamper-Evident Audit Hash Chain: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Tamper-Evident Audit Hash Chain never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

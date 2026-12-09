@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ttl-dec-mss-clamp-range",
+  "title": "IPv4 TTL Decrement & Zero-Drop: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in IPv4 TTL Decrement & Zero-Drop always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-bucket-refill-cap",
+  "title": "Power-of-Two-Choices Queue Bound: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Power-of-Two-Choices Queue Bound never exceeds burst capacity 128.",
+  "status": "open",
+  "solvers": []
+}

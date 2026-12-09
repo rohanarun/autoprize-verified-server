@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-seqlock-even",
+  "title": "eBPF 512-Byte Stack Depth Bound: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that eBPF 512-Byte Stack Depth Bound writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

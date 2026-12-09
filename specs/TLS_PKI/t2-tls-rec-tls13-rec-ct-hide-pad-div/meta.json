@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rec-ct-hide-pad-div",
+  "title": "TLS 1.3 ContentType Hiding: Padded Record Length Exact Divisibility",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3 ContentType Hiding padded record length is always an exact multiple of 1.",
+  "status": "open",
+  "solvers": []
+}

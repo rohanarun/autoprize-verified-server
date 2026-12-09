@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-window-overflow",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC MAX_STREAMS Bidi/Uni Cap rejects any credit increment that would exceed cap 128.",
+  "status": "open",
+  "solvers": []
+}

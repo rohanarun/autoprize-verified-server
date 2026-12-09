@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-grpc-trailers-terminal-absorb",
+  "title": "Proxy gRPC Trailer Preservation: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Proxy gRPC Trailer Preservation enters terminal state 8, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

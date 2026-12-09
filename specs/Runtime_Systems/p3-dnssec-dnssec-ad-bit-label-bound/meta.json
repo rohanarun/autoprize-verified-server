@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-label-bound",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC Authenticated Data (AD) Bit parser enforces every field length <= 16 and total length <= 64.",
+  "status": "open",
+  "solvers": []
+}

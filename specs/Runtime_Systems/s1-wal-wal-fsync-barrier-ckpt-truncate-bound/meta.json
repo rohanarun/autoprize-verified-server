@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fsync-barrier-ckpt-truncate-bound",
+  "title": "fsync Durability Barrier Ordering: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that fsync Durability Barrier Ordering never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

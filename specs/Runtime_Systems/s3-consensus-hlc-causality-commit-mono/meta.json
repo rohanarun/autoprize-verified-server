@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-commit-mono",
+  "title": "Hybrid Logical Clock Monotonicity: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Hybrid Logical Clock Monotonicity commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

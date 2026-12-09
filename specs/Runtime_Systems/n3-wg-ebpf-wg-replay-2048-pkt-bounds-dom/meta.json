@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-pkt-bounds-dom",
+  "title": "WireGuard 2048-Bit Counter Window: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

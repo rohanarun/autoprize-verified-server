@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-prio-aging-safe",
+  "title": "Hazard Pointer Safe Reclamation: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hazard Pointer Safe Reclamation aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

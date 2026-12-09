@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-eku-client-default-deny",
+  "title": "X.509 EKU id-kp-clientAuth: Default-Deny Policy Baseline",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 EKU id-kp-clientAuth denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

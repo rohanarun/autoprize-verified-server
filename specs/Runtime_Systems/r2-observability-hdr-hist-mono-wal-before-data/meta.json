@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-hdr-hist-mono-wal-before-data",
+  "title": "HDR Histogram Bucket Monotonicity: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that HDR Histogram Bucket Monotonicity permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

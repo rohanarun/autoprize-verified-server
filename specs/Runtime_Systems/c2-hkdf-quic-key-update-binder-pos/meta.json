@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-binder-pos",
+  "title": "QUIC Key Phase Update Derivation: PSK Binder Offset Strictly Inside ClientHello",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that the QUIC Key Phase Update Derivation PSK binder prefix length is strictly smaller than the full ClientHello length.",
+  "status": "open",
+  "solvers": []
+}

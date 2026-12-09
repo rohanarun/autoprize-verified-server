@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-burst-quota",
+  "title": "Ascon-128a: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that Ascon-128a never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

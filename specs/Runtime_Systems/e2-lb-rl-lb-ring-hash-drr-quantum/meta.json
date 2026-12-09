@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-drr-quantum",
+  "title": "Consistent Ring Hash Monotonicity: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Consistent Ring Hash Monotonicity consumes at most deficit + 16 bytes.",
+  "status": "open",
+  "solvers": []
+}

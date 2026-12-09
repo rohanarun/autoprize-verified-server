@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-fatal-abort",
+  "title": "WebTransport Session Lifecycle: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of WebTransport Session Lifecycle immediately transitions to closed state 7.",
+  "status": "open",
+  "solvers": []
+}

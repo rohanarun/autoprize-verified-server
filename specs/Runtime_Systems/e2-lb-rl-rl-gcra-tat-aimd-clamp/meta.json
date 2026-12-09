@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-aimd-clamp",
+  "title": "GCRA Theoretical Arrival Time: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in GCRA Theoretical Arrival Time keep concurrency inside [1, 10000].",
+  "status": "open",
+  "solvers": []
+}

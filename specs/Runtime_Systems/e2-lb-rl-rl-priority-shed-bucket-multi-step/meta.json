@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-priority-shed-bucket-multi-step",
+  "title": "Priority Load-Shedding Threshold: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Priority Load-Shedding Threshold preserve tokens <= 100.",
+  "status": "open",
+  "solvers": []
+}

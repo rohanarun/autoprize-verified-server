@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-replay-64-sack-interval",
+  "title": "DTLS 1.3 64-Bit Replay Window: SACK / ACK Interval Merge Containment",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in DTLS 1.3 64-Bit Replay Window contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

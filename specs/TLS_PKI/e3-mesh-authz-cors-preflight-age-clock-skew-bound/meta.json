@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-preflight-age-clock-skew-bound",
+  "title": "CORS Preflight Max-Age Clamp: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 600 is always rejected by CORS Preflight Max-Age Clamp.",
+  "status": "open",
+  "solvers": []
+}

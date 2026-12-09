@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-key-phase-bit-hpack-evict",
+  "title": "QUIC 1-RTT Key Phase Transition: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC 1-RTT Key Phase Transition after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

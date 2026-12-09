@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-multi-key-iso",
+  "title": "Ascon-128a: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client Ascon-128a directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

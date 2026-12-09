@@ -4,6 +4,9 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "In the CRL revocation transition system, permanent revocation reasons are absorbing states reachable from active or hold states.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

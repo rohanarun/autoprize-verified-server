@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-lsm-disjoint",
+  "title": "LSM L1+ SSTable Disjoint Ranges: LSM SSTable Key-Range Disjointness",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted non-overlapping LSM L1+ SSTable Disjoint Ranges SSTables [lo1, hi1] and [lo2, hi2] with hi1 < lo2 share no key.",
+  "status": "open",
+  "solvers": []
+}

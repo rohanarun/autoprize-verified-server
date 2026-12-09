@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-id-strict-inc",
+  "title": "gRPC Deadline Propagation Monotonic: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC Deadline Propagation Monotonic preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-shift-bound",
+  "title": "TCP SACK Scoreboard Interval Merge: Window Shift Distance Non-Negative & Exact",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that advancing TCP SACK Scoreboard Interval Merge to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

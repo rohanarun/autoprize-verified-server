@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-initial-salt-exporter-iso",
+  "title": "QUIC v1 Initial Salt Derivation: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC v1 Initial Salt Derivation exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

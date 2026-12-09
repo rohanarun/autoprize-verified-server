@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-timer-slot-wrap",
+  "title": "Chase-Lev Work-Stealing Deque: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Chase-Lev Work-Stealing Deque lands inside [0, 2048).",
+  "status": "open",
+  "solvers": []
+}

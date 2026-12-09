@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-kid-jwks-pin-alg-none-reject",
+  "title": "JWT kid JWKS Pinning (No Path): Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that JWT kid JWKS Pinning (No Path) rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

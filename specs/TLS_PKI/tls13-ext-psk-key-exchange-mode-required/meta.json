@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove a server cannot select PSK resumption unless ClientHello offered psk_key_exchange_modes containing a mutually supported mode.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

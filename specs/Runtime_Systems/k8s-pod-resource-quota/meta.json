@@ -6,6 +6,7 @@
   "summary": "Prove that a container scheduler admitting pods only when remaining CPU and memory suffice never overcommits a node's CPU or memory capacity.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

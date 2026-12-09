@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-ecn-cwr-sack-interval",
+  "title": "TCP ECN ECE/CWR Signaling FSM: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in TCP ECN ECE/CWR Signaling FSM contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

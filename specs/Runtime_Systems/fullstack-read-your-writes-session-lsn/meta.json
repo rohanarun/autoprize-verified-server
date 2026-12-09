@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that a read router dispatching a session carrying `sessionLsn` only to replicas with `replica.appliedLsn >= sessionLsn` (or falling back to primary with `primaryLsn >= sessionLsn`) always satisfies read-your-writes consistency.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

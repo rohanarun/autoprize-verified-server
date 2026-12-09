@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-anti-amp-3x",
+  "title": "CIDR Longest-Prefix Match Order: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that CIDR Longest-Prefix Match Order never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

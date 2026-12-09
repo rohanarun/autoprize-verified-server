@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-sack-interval",
+  "title": "ECMP 5-Tuple Flow Affinity: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in ECMP 5-Tuple Flow Affinity contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

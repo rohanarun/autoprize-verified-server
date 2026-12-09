@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-grease-frame-skip-concurrent-cap",
+  "title": "HTTP/3 Reserved/GREASE Frame Skip: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/3 Reserved/GREASE Frame Skip admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

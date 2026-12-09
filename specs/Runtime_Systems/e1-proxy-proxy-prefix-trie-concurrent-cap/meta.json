@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-concurrent-cap",
+  "title": "Proxy Longest-Prefix Route Match: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Proxy Longest-Prefix Route Match admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doh-rfc8484-wire-pipeline-fifo",
+  "title": "DoH RFC 8484 Wire Format Framing: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DoH RFC 8484 Wire Format Framing never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

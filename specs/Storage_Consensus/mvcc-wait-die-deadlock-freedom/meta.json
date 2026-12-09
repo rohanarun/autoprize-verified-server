@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Under Wait-Die concurrency control, every wait-for edge strictly increases transaction timestamp, ruling out wait-for cycles.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "saatvik-viniak"
+  ]
 }

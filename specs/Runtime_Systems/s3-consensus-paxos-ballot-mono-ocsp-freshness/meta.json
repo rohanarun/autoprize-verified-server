@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-ballot-mono-ocsp-freshness",
+  "title": "Multi-Paxos Ballot Monotonicity: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Multi-Paxos Ballot Monotonicity rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

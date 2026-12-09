@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-batch-seq-sum",
+  "title": "Ascon-128a: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive Ascon-128a nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

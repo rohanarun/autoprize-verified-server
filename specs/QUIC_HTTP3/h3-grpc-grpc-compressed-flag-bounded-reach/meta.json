@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-bounded-reach",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in gRPC Compressed-Flag Bit 0/1 Check always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

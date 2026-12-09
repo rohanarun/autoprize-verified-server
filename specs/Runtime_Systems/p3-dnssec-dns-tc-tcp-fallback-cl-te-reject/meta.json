@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-tc-tcp-fallback-cl-te-reject",
+  "title": "DNS Truncation TC->TCP Fallback: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Truncation TC->TCP Fallback rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

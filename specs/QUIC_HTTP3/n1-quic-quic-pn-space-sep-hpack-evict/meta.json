@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-hpack-evict",
+  "title": "QUIC Initial/HS/App PN Spaces: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC Initial/HS/App PN Spaces after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

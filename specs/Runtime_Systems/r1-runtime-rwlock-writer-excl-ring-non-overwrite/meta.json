@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-rwlock-writer-excl-ring-non-overwrite",
+  "title": "RWLock Writer Mutual Exclusion: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that RWLock Writer Mutual Exclusion enqueue preserves head <= tail <= head + 64.",
+  "status": "open",
+  "solvers": []
+}

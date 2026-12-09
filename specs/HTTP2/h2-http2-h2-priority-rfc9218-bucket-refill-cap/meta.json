@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-priority-rfc9218-bucket-refill-cap",
+  "title": "HTTP/2 RFC 9218 Extensible Priority: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 RFC 9218 Extensible Priority never exceeds burst capacity 8.",
+  "status": "open",
+  "solvers": []
+}

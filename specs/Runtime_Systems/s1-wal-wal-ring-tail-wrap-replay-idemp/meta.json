@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-replay-idemp",
+  "title": "Circular WAL Tail-Wrap Safety: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Circular WAL Tail-Wrap Safety log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

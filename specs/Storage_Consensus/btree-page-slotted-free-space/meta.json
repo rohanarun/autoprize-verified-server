@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Inserting records, deleting records into garbage, and compacting a slotted page preserves total page-size conservation.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

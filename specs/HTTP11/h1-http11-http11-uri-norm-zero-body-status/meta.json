@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-uri-norm-zero-body-status",
+  "title": "HTTP/1.1 Dot-Segment Path Norm: Zero-Body Status Code Framing Rule",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Dot-Segment Path Norm enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

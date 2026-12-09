@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "very hard",
   "summary": "Prove that presenting an already-used refresh token revokes the entire token family permanently and blocks all subsequent refreshes in that family.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

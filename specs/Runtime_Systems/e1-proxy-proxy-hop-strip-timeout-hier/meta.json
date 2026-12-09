@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-timeout-hier",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Downstream-to-Upstream Deadline Attenuation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across RFC 9110 Hop-by-Hop Header Strip hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

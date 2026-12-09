@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hpke-pq-combiner-fo-implicit-rej",
+  "title": "HPKE Hybrid KEM Combiner: Fujisaki-Okamoto Implicit Rejection Selection",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that HPKE Hybrid KEM Combiner decapsulation returns the re-encrypted shared secret iff ciphertext verification succeeds.",
+  "status": "open",
+  "solvers": []
+}

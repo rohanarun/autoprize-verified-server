@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-2pc-unanimous",
+  "title": "Raft Log Matching Prefix Invariant: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Log Matching Prefix Invariant commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

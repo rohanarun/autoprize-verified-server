@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-salt-entropy",
+  "title": "Noise Protocol Chaining Key Split: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in Noise Protocol Chaining Key Split always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

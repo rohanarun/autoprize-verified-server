@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-newreno-cwnd-drr-quantum",
+  "title": "QUIC NewReno Congestion Window: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC NewReno Congestion Window consumes at most deficit + 1200 bytes.",
+  "status": "open",
+  "solvers": []
+}

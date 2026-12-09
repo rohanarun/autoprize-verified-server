@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-crypto-offset-varint-range",
+  "title": "QUIC CRYPTO Frame Reassembly: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC CRYPTO Frame Reassembly 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

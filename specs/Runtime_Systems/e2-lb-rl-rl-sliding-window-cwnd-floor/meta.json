@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-cwnd-floor",
+  "title": "Sliding Window Log Accuracy: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Sliding Window Log Accuracy never drops cwnd below minimum floor 60.",
+  "status": "open",
+  "solvers": []
+}

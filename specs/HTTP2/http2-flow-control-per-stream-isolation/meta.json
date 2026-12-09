@@ -4,6 +4,9 @@
   "area": "HTTP/2",
   "difficulty": "very hard",
   "summary": "Prove that sending DATA on HTTP/2 stream `s1` decrements `s1`'s window and the connection window while leaving every other stream `s2 != s1`'s window strictly invariant.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel"
+  ]
 }

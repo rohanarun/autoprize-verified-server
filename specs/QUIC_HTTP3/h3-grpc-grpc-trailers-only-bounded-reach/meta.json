@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-bounded-reach",
+  "title": "gRPC Trailers-Only Status Framing: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in gRPC Trailers-Only Status Framing always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

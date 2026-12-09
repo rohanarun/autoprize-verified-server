@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "hard",
   "summary": "Enforcing active < maxConcurrent on stream open preserves active <= maxConcurrent across arbitrary open/close event sequences.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

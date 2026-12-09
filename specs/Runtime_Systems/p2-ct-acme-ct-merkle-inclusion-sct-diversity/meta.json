@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-inclusion-sct-diversity",
+  "title": "CT Merkle Audit Path Inclusion: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Merkle Audit Path Inclusion enforces at least 4 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

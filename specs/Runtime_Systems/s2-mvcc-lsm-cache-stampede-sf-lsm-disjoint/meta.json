@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-lsm-disjoint",
+  "title": "Singleflight Cache-Stampede Guard: LSM SSTable Key-Range Disjointness",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted non-overlapping Singleflight Cache-Stampede Guard SSTables [lo1, hi1] and [lo2, hi2] with hi1 < lo2 share no key.",
+  "status": "open",
+  "solvers": []
+}

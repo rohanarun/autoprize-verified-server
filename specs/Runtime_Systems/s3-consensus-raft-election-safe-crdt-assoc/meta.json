@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-election-safe-crdt-assoc",
+  "title": "Raft Election Safety (<=1/Term): CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Election Safety (<=1/Term) merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-varint-range",
+  "title": "Fixed Window Counter Reset: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Fixed Window Counter Reset 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

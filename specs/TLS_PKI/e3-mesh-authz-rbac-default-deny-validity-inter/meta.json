@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-rbac-default-deny-validity-inter",
+  "title": "RBAC Default-Deny Enforcement: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in RBAC Default-Deny Enforcement is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

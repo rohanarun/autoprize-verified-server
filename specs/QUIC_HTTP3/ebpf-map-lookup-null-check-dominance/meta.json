@@ -4,6 +4,9 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that an eBPF register returned by bpf_map_lookup_elem can only be dereferenced after a non-null branch check transitions it from PtrOrNull to PtrNonNull.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

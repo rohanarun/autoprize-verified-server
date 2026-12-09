@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-goaway-shrink",
+  "title": "gRPC Trailers-Only Status Framing: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in gRPC Trailers-Only Status Framing can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

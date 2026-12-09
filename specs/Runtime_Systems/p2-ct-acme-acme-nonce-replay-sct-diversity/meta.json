@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-sct-diversity",
+  "title": "ACME Replay-Nonce Single-Use: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME Replay-Nonce Single-Use enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

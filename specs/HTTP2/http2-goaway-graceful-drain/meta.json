@@ -6,6 +6,7 @@
   "summary": "Prove that after an HTTP/2 server sends GOAWAY(lastStreamId), no stream with id > lastStreamId is ever opened, and consecutive GOAWAY frames can only tighten lastStreamId monotonically.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

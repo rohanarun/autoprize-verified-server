@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-terminal-absorb",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once gRPC Compressed-Flag Bit 0/1 Check enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

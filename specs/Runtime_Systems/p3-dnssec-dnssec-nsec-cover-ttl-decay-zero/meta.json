@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec-cover-ttl-decay-zero",
+  "title": "DNSSEC NSEC Non-Existence Cover: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNSSEC NSEC Non-Existence Cover monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

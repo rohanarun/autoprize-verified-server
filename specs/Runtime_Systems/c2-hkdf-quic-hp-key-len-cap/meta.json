@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-len-cap",
+  "title": "QUIC Header Protection Key: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Header Protection Key rejects any HKDF-Expand output length exceeding 255 * 16 bytes.",
+  "status": "open",
+  "solvers": []
+}

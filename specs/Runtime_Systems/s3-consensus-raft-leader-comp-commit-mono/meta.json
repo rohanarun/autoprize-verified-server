@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-commit-mono",
+  "title": "Raft Leader Completeness Quorum: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Raft Leader Completeness Quorum commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-dag-acyclic-drain-to-zero",
+  "title": "Distributed Span Parent DAG: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Distributed Span Parent DAG reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

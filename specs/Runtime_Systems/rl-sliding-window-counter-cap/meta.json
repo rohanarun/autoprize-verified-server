@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "very hard",
   "summary": "Prove that a sliding-window log rate limiter pruning entries older than `t - W` and admitting only when active count `< limit` never retains more than `limit` timestamps in its active window.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

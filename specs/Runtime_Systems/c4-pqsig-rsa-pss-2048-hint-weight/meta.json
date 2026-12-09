@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-2048-hint-weight",
+  "title": "RSA-PSS-2048 MGF1 Verification: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that RSA-PSS-2048 MGF1 Verification rejects any signature whose hint vector Hamming weight exceeds omega=32.",
+  "status": "open",
+  "solvers": []
+}

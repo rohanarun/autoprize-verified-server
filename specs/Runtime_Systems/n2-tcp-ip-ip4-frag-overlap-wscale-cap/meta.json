@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-wscale-cap",
+  "title": "IPv4 RFC 1858 Fragment Overlap: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that IPv4 RFC 1858 Fragment Overlap clamps shift factors to at most 1500, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

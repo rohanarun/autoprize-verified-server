@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-idle-reap-phase-mono",
+  "title": "Idle Keep-Alive Pool Reaping: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Idle Keep-Alive Pool Reaping never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

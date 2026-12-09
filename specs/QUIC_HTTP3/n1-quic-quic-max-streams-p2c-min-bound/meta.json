@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-p2c-min-bound",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC MAX_STREAMS Bidi/Uni Cap always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

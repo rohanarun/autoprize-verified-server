@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Prove that appending peer IPs on the right of X-Forwarded-For preserves the exact rightmost trusted hop regardless of client-spoofed prefix headers.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

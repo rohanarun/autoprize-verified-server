@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-retry-budget-cap",
+  "title": "Retry Budget <= 20% Cap: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Retry Budget <= 20% Cap denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

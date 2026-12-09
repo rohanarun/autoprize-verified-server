@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-pipeline-fifo",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

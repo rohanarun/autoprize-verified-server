@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-sct-diversity",
+  "title": "Two-Phase Commit Atomicity: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Two-Phase Commit Atomicity enforces at least 5 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

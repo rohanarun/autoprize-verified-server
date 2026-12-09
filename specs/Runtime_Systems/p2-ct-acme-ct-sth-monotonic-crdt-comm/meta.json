@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-sth-monotonic-crdt-comm",
+  "title": "CT Signed Tree Head Monotonicity: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the CT Signed Tree Head Monotonicity pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

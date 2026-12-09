@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "hard",
   "summary": "Prove that in the Generic Cell Rate Algorithm (GCRA), the Theoretical Arrival Time `tat` is monotonically non-decreasing across every step, whether a request is admitted or rejected.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

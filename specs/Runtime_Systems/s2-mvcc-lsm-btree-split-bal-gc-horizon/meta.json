@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-split-bal-gc-horizon",
+  "title": "B+-Tree Half-Full Split Balance: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that B+-Tree Half-Full Split Balance never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

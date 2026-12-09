@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-stream-data-hpack-evict",
+  "title": "QUIC Per-Stream MAX_STREAM_DATA: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC Per-Stream MAX_STREAM_DATA after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

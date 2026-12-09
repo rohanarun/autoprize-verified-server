@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-least-req-hpack-evict",
+  "title": "Least-Requests Active Counter: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Least-Requests Active Counter after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

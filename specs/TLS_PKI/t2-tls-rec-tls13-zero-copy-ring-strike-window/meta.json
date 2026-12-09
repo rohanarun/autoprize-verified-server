@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-zero-copy-ring-strike-window",
+  "title": "TLS Record Ring Buffer Framing: 0-RTT Strike Register Replay Rejection Window",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS Record Ring Buffer Framing rejects any ticket whose age falls outside [0, 16384].",
+  "status": "open",
+  "solvers": []
+}

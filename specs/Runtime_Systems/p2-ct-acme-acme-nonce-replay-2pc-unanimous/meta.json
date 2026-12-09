@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-2pc-unanimous",
+  "title": "ACME Replay-Nonce Single-Use: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME Replay-Nonce Single-Use commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

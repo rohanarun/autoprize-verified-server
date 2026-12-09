@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-mss-clamp-range",
+  "title": "ECMP 5-Tuple Flow Affinity: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in ECMP 5-Tuple Flow Affinity always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-auth-before-app",
+  "title": "Upstream Connection Pool Cap: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Upstream Connection Pool Cap cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

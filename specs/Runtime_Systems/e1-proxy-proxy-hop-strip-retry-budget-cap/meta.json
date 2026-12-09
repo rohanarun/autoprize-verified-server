@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-retry-budget-cap",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 9110 Hop-by-Hop Header Strip denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

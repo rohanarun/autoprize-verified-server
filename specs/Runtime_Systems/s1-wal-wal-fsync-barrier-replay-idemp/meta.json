@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fsync-barrier-replay-idemp",
+  "title": "fsync Durability Barrier Ordering: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same fsync Durability Barrier Ordering log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ewma-latency-drr-quantum",
+  "title": "Peak-EWMA Latency Selection: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Peak-EWMA Latency Selection consumes at most deficit + 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

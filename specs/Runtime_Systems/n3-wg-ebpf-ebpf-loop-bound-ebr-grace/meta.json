@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-loop-bound-ebr-grace",
+  "title": "eBPF Bounded Loop Termination: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Bounded Loop Termination only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

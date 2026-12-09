@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-counter-mono",
+  "title": "WAL Torn-Write CRC32C Framing: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in WAL Torn-Write CRC32C Framing never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-body-limit-terminal-absorb",
+  "title": "Request Body Size Enforcement: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Request Body Size Enforcement enters terminal state 16, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

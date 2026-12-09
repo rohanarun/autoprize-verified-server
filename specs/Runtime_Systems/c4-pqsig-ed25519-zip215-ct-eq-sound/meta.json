@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-ct-eq-sound",
+  "title": "Ed25519 Cofactor-Free Verify: Constant-Time Byte-Accumulator Equality Soundness",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-OR byte accumulation in Ed25519 Cofactor-Free Verify returns 0 iff both values are identical.",
+  "status": "open",
+  "solvers": []
+}

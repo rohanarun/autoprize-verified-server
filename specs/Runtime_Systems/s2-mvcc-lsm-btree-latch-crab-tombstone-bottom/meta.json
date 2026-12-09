@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-latch-crab-tombstone-bottom",
+  "title": "B+-Tree Latch-Crabbing Deadlock Free: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that B+-Tree Latch-Crabbing Deadlock Free preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

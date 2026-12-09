@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that deriving an RBAC principal from an mTLS client certificate guarantees no revoked, expired, or untrusted-CA certificate ever authorizes an application action.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

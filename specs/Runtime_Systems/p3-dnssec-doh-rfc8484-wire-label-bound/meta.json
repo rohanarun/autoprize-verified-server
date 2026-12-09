@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doh-rfc8484-wire-label-bound",
+  "title": "DoH RFC 8484 Wire Format Framing: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoH RFC 8484 Wire Format Framing parser enforces every field length <= 512 and total length <= 65535.",
+  "status": "open",
+  "solvers": []
+}

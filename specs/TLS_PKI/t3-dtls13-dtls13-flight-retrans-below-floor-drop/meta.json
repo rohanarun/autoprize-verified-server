@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-flight-retrans-below-floor-drop",
+  "title": "DTLS 1.3 Flight Retransmission: Below-Window Replay Packet Drop",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Flight Retransmission rejects any sequence number strictly below highest - 32.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Verify that reverse proxy header sanitization removes all hop-by-hop and Connection-listed headers while preserving all end-to-end headers.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

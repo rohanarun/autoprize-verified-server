@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "very hard",
   "summary": "Prove that emitting a batch of `c` units at time `now >= tat` in multi-cost GCRA produces the exact same `tat` as `c` consecutive unit emissions at `now` when `c > 0`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel",
+    "chikchikchak"
+  ]
 }

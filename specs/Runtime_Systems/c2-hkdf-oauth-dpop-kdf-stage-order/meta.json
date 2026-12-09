@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-stage-order",
+  "title": "OAuth2 DPoP Binding KDF: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 DPoP Binding KDF only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

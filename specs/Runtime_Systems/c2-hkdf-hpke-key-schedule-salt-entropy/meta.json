@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-salt-entropy",
+  "title": "HPKE RFC 9180 Key Schedule: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in HPKE RFC 9180 Key Schedule always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

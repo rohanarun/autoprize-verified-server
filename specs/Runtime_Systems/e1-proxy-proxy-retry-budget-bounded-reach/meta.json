@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-bounded-reach",
+  "title": "Retry Budget <= 20% Cap: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in Retry Budget <= 20% Cap always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

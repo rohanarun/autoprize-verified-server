@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-fatal-abort",
+  "title": "Upstream <= Downstream Timeout: Fatal Error Immediately Forces Closed State",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of Upstream <= Downstream Timeout immediately transitions to closed state 12.",
+  "status": "open",
+  "solvers": []
+}

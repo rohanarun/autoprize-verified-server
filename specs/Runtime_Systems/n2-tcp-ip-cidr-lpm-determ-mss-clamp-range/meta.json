@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-mss-clamp-range",
+  "title": "CIDR Longest-Prefix Match Order: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in CIDR Longest-Prefix Match Order always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

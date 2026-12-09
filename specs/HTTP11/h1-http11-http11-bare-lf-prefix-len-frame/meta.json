@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-bare-lf-prefix-len-frame",
+  "title": "HTTP/1.1 Bare LF Smuggling Reject: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed HTTP/1.1 Bare LF Smuggling Reject frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

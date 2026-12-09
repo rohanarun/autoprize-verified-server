@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove pruning a DTLS 1.3 retransmit queue by an ACK list never increases queue length and removes every acknowledged record ID.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

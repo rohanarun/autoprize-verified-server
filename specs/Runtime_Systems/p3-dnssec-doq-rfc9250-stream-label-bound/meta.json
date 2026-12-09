@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-label-bound",
+  "title": "DoQ RFC 9250 Per-Query Stream: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoQ RFC 9250 Per-Query Stream parser enforces every field length <= 512 and total length <= 65535.",
+  "status": "open",
+  "solvers": []
+}

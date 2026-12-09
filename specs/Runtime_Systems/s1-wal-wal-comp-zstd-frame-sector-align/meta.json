@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-comp-zstd-frame-sector-align",
+  "title": "Compressed WAL Frame Integrity: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Compressed WAL Frame Integrity write size up to 64 bytes is both >= size and divisible by 64.",
+  "status": "open",
+  "solvers": []
+}

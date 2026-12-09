@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pto-backoff-cwnd-floor",
+  "title": "QUIC PTO Exponential Backoff: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC PTO Exponential Backoff never drops cwnd below minimum floor 100.",
+  "status": "open",
+  "solvers": []
+}

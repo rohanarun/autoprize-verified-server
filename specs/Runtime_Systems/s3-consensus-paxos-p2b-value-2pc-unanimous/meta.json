@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-2pc-unanimous",
+  "title": "Paxos Phase-2b Value Safety: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Paxos Phase-2b Value Safety commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

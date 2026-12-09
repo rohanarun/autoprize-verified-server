@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-election-safe-sct-diversity",
+  "title": "Raft Election Safety (<=1/Term): Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Election Safety (<=1/Term) enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

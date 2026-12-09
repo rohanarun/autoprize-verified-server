@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-varint-enc-drr-quantum",
+  "title": "QUIC RFC 9000 VarInt Minimal Enc: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC RFC 9000 VarInt Minimal Enc consumes at most deficit + 64 bytes.",
+  "status": "open",
+  "solvers": []
+}

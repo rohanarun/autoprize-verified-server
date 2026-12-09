@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cubic-cwnd-drr-quantum",
+  "title": "QUIC CUBIC Congestion Window: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC CUBIC Congestion Window consumes at most deficit + 1200 bytes.",
+  "status": "open",
+  "solvers": []
+}

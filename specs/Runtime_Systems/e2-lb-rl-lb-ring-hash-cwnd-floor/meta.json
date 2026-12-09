@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-cwnd-floor",
+  "title": "Consistent Ring Hash Monotonicity: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Consistent Ring Hash Monotonicity never drops cwnd below minimum floor 16.",
+  "status": "open",
+  "solvers": []
+}

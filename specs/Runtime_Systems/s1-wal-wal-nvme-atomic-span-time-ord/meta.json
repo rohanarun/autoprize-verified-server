@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-span-time-ord",
+  "title": "NVMe Atomic Write Boundary Guard: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in NVMe Atomic Write Boundary Guard guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

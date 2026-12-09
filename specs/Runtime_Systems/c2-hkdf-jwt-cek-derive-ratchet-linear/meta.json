@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-ratchet-linear",
+  "title": "JWE Content Encryption Key Derive: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the JWE Content Encryption Key Derive traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

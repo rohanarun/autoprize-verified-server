@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-crdt-assoc",
+  "title": "Raft Joint-Consensus Intersection: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Joint-Consensus Intersection merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

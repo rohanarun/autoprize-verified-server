@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-rst-rapid-reset-window-overflow",
+  "title": "HTTP/2 CVE-2023-44487 Rapid Reset: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 CVE-2023-44487 Rapid Reset rejects any credit increment that would exceed cap 100.",
+  "status": "open",
+  "solvers": []
+}

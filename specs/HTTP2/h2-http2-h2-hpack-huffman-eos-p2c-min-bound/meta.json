@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-p2c-min-bound",
+  "title": "HPACK Huffman EOS Padding Check: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HPACK Huffman EOS Padding Check always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

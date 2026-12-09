@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-ct-select-spec",
+  "title": "ECDSA P-384 Low-S Canonical: Constant-Time Branchless Conditional Select",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that ECDSA P-384 Low-S Canonical branchless selection returns x when mask=1 and y when mask=0.",
+  "status": "open",
+  "solvers": []
+}

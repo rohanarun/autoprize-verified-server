@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a gateway admitting a request only when BOTH edge GCRA (`tat <= now + tau`) and tenant quota (`used + 1 <= cap`) succeed simultaneously satisfies GCRA's sustained-rate TAT bound and the tenant's hard quota cap.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

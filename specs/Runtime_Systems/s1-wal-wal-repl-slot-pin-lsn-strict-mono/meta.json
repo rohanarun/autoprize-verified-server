@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-lsn-strict-mono",
+  "title": "Replication Slot WAL Retention: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Replication Slot WAL Retention strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

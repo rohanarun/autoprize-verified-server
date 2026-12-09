@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-dns-dane-tls-e2e-auth-chain",
+  "title": "DNSSEC -> DANE -> TLS Pinning: End-to-End Authenticated Channel-to-Handler Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC -> DANE -> TLS Pinning permits handler execution only when transport auth, framing, and AuthZ all succeed.",
+  "status": "open",
+  "solvers": []
+}

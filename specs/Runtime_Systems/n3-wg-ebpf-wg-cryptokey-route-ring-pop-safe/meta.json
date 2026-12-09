@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-ring-pop-safe",
+  "title": "WireGuard Cryptokey AllowedIPs: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Cryptokey AllowedIPs dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

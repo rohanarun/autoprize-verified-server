@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-sct-diversity",
+  "title": "Hybrid Logical Clock Monotonicity: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Hybrid Logical Clock Monotonicity enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

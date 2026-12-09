@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-quorum-overlap",
+  "title": "Raft Joint-Consensus Intersection: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 4 out of 7 nodes in Raft Joint-Consensus Intersection overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

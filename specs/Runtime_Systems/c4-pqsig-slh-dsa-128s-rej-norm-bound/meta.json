@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-128s-rej-norm-bound",
+  "title": "SLH-DSA-SHA2-128s (FIPS 205): Rejection Sampling Infinity-Norm Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that SLH-DSA-SHA2-128s (FIPS 205) accepts a candidate signature vector only when its norm stays strictly below gamma - beta.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Prove that OIDC ID token claim validation rejects tokens with wrong issuer, missing client audience, or multi-audience tokens lacking matching azp.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

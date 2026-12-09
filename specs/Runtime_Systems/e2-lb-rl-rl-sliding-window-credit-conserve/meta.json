@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-credit-conserve",
+  "title": "Sliding Window Log Accuracy: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Sliding Window Log Accuracy preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

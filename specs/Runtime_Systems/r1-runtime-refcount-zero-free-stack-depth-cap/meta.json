@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-stack-depth-cap",
+  "title": "Atomic RefCount Zero-Drop Safety: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Atomic RefCount Zero-Drop Safety stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

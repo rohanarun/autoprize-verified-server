@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-replay-idemp",
+  "title": "WAL 2PC Prepare-Before-Vote: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same WAL 2PC Prepare-Before-Vote log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-seqno-newest-btree-split-sum",
+  "title": "LSM Highest-SeqNo Lookup Wins: B+-Tree Node Split Key Conservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that splitting a full LSM Highest-SeqNo Lookup Wins node of 2*m keys produces two half-full nodes whose keys sum to 2*m.",
+  "status": "open",
+  "solvers": []
+}

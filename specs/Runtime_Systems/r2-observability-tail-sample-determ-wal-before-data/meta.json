@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-wal-before-data",
+  "title": "Trace-ID Consistent Sampling: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Trace-ID Consistent Sampling permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

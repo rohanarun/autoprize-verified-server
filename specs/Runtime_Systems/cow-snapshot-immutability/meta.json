@@ -6,6 +6,7 @@
   "summary": "Prove that a Copy-on-Write (ZFS/LMDB/Btrfs) storage engine allocating fresh blocks on write never mutates any logical page visible in an existing snapshot.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

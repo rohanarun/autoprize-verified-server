@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-crash-rec-full-e2e-smuggling-free",
+  "title": "Crash -> WAL Redo -> Raft -> Serve: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of Crash -> WAL Redo -> Raft -> Serve guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

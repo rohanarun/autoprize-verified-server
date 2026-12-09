@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-responder-eku-commit-mono",
+  "title": "OCSP Delegated Responder EKU: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that OCSP Delegated Responder EKU commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

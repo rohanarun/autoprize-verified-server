@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove TLS 1.3 KeyUpdate monotonically advances key generation and resets the per-generation record sequence number to zero.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

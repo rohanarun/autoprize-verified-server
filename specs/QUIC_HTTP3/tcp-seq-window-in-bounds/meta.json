@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that TCP send, cumulative ACK, and non-shrinking window updates preserve sndUna <= sndNxt <= sndUna + sndWnd.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

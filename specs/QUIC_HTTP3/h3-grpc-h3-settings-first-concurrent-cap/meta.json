@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-concurrent-cap",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/3 SETTINGS First-Frame Rule admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-bike-l1-ct-len-exact",
+  "title": "BIKE-L1 QC-MDPC KEM: Encapsulation Output Length Exactness",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that BIKE-L1 QC-MDPC KEM ciphertext concatenation preserves total length across u and v components.",
+  "status": "open",
+  "solvers": []
+}

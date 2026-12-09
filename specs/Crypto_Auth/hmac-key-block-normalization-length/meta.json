@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove RFC 2104 key normalization (hash-then-pad if len > B, else zero-pad) always outputs a key of exact length B.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

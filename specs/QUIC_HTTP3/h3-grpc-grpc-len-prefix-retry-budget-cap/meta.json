@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-retry-budget-cap",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC 5-Byte Length-Prefixed Frame denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

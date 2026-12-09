@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-aging-pos-prio-aging-safe",
+  "title": "Priority Scheduler Aging (0<maxP): Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Scheduler Aging (0<maxP) aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

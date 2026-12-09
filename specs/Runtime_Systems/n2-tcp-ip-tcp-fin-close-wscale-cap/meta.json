@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-wscale-cap",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP 4-Way FIN / TIME_WAIT FSM clamps shift factors to at most 120, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-timer-slot-wrap",
+  "title": "eBPF Register umin/umax Tracking: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in eBPF Register umin/umax Tracking lands inside [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

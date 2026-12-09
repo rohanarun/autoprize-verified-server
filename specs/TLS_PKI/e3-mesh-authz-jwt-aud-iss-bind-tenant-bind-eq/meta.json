@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-aud-iss-bind-tenant-bind-eq",
+  "title": "JWT Audience & Issuer Exact Match: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that JWT Audience & Issuer Exact Match blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

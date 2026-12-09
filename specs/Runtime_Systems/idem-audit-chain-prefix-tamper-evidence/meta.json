@@ -4,6 +4,8 @@
   "area": "Idempotency & Audit",
   "difficulty": "very hard",
   "summary": "Prove that modifying a single historical entry in a hash-chained audit log (`pre ++ [e1] ++ suf` vs `pre ++ [e2] ++ suf` with `e1 \u2260 e2`) always changes the final chain head under an injective hash `H`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

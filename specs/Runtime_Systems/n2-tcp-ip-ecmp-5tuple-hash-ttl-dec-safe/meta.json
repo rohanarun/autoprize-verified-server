@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-ttl-dec-safe",
+  "title": "ECMP 5-Tuple Flow Affinity: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in ECMP 5-Tuple Flow Affinity strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-epoch-lex-order",
+  "title": "IPv4 RFC 1858 Fragment Overlap: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in IPv4 RFC 1858 Fragment Overlap always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

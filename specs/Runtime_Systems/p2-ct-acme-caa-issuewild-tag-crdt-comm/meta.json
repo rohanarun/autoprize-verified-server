@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-crdt-comm",
+  "title": "DNS CAA issuewild Wildcard Guard: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the DNS CAA issuewild Wildcard Guard pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-goaway-shrink",
+  "title": "WebSocket Fragmented Frame FSM: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in WebSocket Fragmented Frame FSM can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

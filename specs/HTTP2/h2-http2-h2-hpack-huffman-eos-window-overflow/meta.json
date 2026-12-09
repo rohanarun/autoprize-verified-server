@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-window-overflow",
+  "title": "HPACK Huffman EOS Padding Check: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HPACK Huffman EOS Padding Check rejects any credit increment that would exceed cap 256.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "hard",
   "summary": "Appending a proxy hop to the right of a Forwarded header preserves the original client at index 0 and makes the new hop the rightmost element.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-hoplimit-high-water-mono",
+  "title": "IPv6 Hop-Limit Decrement Safety: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in IPv6 Hop-Limit Decrement Safety never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

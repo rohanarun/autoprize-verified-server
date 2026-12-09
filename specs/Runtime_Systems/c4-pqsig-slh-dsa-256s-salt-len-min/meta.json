@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-256s-salt-len-min",
+  "title": "SLH-DSA-SHAKE-256s: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that SLH-DSA-SHAKE-256s rejects signatures with salt length below 8 bytes.",
+  "status": "open",
+  "solvers": []
+}

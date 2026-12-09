@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-lsm-newest-wins",
+  "title": "MVCC Read-Your-Own-Writes Rule: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in MVCC Read-Your-Own-Writes Rule selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-3way-hs-epoch-lex-order",
+  "title": "TCP RFC 9293 3-Way Handshake FSM: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP RFC 9293 3-Way Handshake FSM always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

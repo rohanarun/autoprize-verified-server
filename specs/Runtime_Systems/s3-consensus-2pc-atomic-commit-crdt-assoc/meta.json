@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-crdt-assoc",
+  "title": "Two-Phase Commit Atomicity: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Two-Phase Commit Atomicity merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

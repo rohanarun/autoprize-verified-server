@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-epoch-mono",
+  "title": "WireGuard Transport AEAD: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating WireGuard Transport AEAD record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

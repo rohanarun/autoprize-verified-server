@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csp-nonce-unique-crit-ext-reject",
+  "title": "CSP Per-Response Nonce Uniqueness: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CSP Per-Response Nonce Uniqueness rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

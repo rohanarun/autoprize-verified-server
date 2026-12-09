@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-audit-chain-len",
+  "title": "W3C TraceContext traceparent Parse: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to W3C TraceContext traceparent Parse advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

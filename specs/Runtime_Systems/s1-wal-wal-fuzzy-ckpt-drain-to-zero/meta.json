@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fuzzy-ckpt-drain-to-zero",
+  "title": "Fuzzy Checkpoint RecLSN Bound: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Fuzzy Checkpoint RecLSN Bound reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

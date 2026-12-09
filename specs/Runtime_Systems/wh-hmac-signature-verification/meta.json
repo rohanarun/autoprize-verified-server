@@ -4,6 +4,8 @@
   "area": "Webhooks",
   "difficulty": "hard",
   "summary": "Prove that under an injective MAC `M(secret, ts, body)`, a webhook signature verified against `secret` cannot be forged for any different secret, timestamp, or payload body.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-dup-cl-reject",
+  "title": "DNSSEC RRSIG Inception/Expiration: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-sem-permit-conserve",
+  "title": "Atomic RefCount Zero-Drop Safety: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Atomic RefCount Zero-Drop Safety preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

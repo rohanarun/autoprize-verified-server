@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-hlc-causal",
+  "title": "Paxos Phase-2b Value Safety: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Paxos Phase-2b Value Safety produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

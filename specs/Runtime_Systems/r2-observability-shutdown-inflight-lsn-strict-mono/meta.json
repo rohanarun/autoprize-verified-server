@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-inflight-lsn-strict-mono",
+  "title": "Graceful Shutdown In-Flight -> 0: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Graceful Shutdown In-Flight -> 0 strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-window-overflow",
+  "title": "Fixed Window Counter Reset: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Fixed Window Counter Reset rejects any credit increment that would exceed cap 1000.",
+  "status": "open",
+  "solvers": []
+}

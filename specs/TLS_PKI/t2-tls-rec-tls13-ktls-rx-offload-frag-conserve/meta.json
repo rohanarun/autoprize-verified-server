@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-rx-offload-frag-conserve",
+  "title": "kTLS RX Offload Key Sync: Fragmentation Byte Conservation",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that splitting a kTLS RX Offload Key Sync payload into head chunk and tail preserves total byte count.",
+  "status": "open",
+  "solvers": []
+}

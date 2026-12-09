@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-audit-hash-chain-sector-align",
+  "title": "Tamper-Evident Audit Hash Chain: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Tamper-Evident Audit Hash Chain write size up to 1 bytes is both >= size and divisible by 1.",
+  "status": "open",
+  "solvers": []
+}

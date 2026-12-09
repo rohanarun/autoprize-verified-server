@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-ckpt-truncate-bound",
+  "title": "WAL LSN Strict Monotonicity: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL LSN Strict Monotonicity never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

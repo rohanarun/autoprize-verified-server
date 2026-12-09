@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-gc-horizon-ww-conflict",
+  "title": "MVCC Vacuum Safe Horizon Bound: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that MVCC Vacuum Safe Horizon Bound aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

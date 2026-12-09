@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm8-nonce-inj",
+  "title": "AES-128-CCM-8: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the AES-128-CCM-8 epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

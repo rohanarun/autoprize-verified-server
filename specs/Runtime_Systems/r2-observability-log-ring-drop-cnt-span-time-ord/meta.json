@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-span-time-ord",
+  "title": "Async Log Ring Drop Accounting: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Async Log Ring Drop Accounting guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

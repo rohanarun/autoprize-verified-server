@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stateless-reset-credit-conserve",
+  "title": "QUIC Stateless Reset Token Guard: Flow-Control Credit Conservation Law",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in QUIC Stateless Reset Token Guard preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doh-rfc8484-wire-dup-cl-reject",
+  "title": "DoH RFC 8484 Wire Format Framing: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoH RFC 8484 Wire Format Framing accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

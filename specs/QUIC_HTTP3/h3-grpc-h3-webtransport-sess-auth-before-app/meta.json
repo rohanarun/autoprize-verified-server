@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-auth-before-app",
+  "title": "WebTransport Session Lifecycle: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that WebTransport Session Lifecycle cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

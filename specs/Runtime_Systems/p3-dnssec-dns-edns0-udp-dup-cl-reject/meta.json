@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-dup-cl-reject",
+  "title": "EDNS0 UDP Payload Size Clamping: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that EDNS0 UDP Payload Size Clamping accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

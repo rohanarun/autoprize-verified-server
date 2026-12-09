@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-kyber-fo-transform-barrett-red",
+  "title": "Fujisaki-Okamoto Implicit Reject: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying Fujisaki-Okamoto Implicit Reject Barrett reduction mod 3329.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-bloom-no-false-neg-tombstone-bottom",
+  "title": "Bloom Filter Zero False-Negative: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that Bloom Filter Zero False-Negative preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

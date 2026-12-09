@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-loop-bound-seqlock-even",
+  "title": "eBPF Bounded Loop Termination: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that eBPF Bounded Loop Termination writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

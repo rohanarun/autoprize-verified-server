@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-eku-server-pathlen-dec",
+  "title": "X.509 EKU id-kp-serverAuth: Certificate Chain Path-Length Decrement Bound",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in X.509 EKU id-kp-serverAuth strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

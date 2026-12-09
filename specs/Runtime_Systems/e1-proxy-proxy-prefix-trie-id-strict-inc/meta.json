@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-id-strict-inc",
+  "title": "Proxy Longest-Prefix Route Match: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Proxy Longest-Prefix Route Match preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

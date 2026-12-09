@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-lsn-strict-mono",
+  "title": "Circular WAL Tail-Wrap Safety: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Circular WAL Tail-Wrap Safety strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

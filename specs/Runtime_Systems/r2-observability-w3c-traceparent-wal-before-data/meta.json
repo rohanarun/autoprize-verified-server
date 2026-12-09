@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-wal-before-data",
+  "title": "W3C TraceContext traceparent Parse: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that W3C TraceContext traceparent Parse permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

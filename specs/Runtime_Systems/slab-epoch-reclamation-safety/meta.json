@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Retiring objects at epoch e and freeing only when every active reader epoch satisfies readerEpoch > e prevents use-after-free.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

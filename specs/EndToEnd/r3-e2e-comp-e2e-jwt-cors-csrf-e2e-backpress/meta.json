@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-jwt-cors-csrf-e2e-backpress",
+  "title": "JWT -> CORS -> CSRF Edge Gate: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of JWT -> CORS -> CSRF Edge Gate bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

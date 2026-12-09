@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-montgomery-swap-ct-cswap-inv",
+  "title": "Constant-Time Montgomery CSwap: Constant-Time Conditional Swap Involution",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that applying Constant-Time Montgomery CSwap conditional swap twice with the same secret bit restores (a, b).",
+  "status": "open",
+  "solvers": []
+}

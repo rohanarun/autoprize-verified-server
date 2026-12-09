@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-record-mask-rto-backoff-mono",
+  "title": "DTLS 1.3 Record Number Encryption: Exponential Backoff Monotonicity & Ceiling",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Record Number Encryption clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

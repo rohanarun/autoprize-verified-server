@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-clock-skew-bound",
+  "title": "SPIFFE ID Trust-Domain Match: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by SPIFFE ID Trust-Domain Match.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-ecn-cwr-rto-backoff-mono",
+  "title": "TCP ECN ECE/CWR Signaling FSM: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP ECN ECE/CWR Signaling FSM clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

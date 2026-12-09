@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-crdt-comm",
+  "title": "ACME Order Pending->Valid FSM: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the ACME Order Pending->Valid FSM pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

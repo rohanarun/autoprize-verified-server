@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-scope-sub-scope-atten",
+  "title": "OAuth2 Scope Attenuation Lattice: Privilege / Scope Attenuation Monotonicity",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in OAuth2 Scope Attenuation Lattice never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

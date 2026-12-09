@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove DTLS 1.3 CID routing resolves to the exact same connection handle regardless of peer IP/port NAT rebinding.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-concurrency-aimd-varint-range",
+  "title": "Adaptive AIMD Concurrency Limit: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Adaptive AIMD Concurrency Limit 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

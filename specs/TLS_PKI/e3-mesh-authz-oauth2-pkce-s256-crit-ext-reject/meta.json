@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-pkce-s256-crit-ext-reject",
+  "title": "OAuth2 PKCE S256 Verifier Bind: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 PKCE S256 Verifier Bind rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

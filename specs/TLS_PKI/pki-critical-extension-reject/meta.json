@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "A verifier rejects any certificate with an unsupported critical extension while ignoring unsupported non-critical extensions.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

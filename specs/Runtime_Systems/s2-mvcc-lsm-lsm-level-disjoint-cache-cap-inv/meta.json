@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-cache-cap-inv",
+  "title": "LSM L1+ SSTable Disjoint Ranges: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in LSM L1+ SSTable Disjoint Ranges never exceeds capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

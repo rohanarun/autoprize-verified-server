@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-ocsp-freshness",
+  "title": "DNS CAA issue Tag Enforcement: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS CAA issue Tag Enforcement rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cookie-samesite-sec-pathlen-dec",
+  "title": "Cookie __Host- Prefix & SameSite: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in Cookie __Host- Prefix & SameSite strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

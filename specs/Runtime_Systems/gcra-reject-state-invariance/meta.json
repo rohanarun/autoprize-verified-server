@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "hard",
   "summary": "Prove that a burst of rejected arrivals (`now + tau < tat`) leaves GCRA's `tat` completely invariant, preventing rejected floods from inflating TAT.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

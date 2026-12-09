@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-tcp-hdr-parse-timer-slot-wrap",
+  "title": "eBPF TCP Header Offset Bounds: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in eBPF TCP Header Offset Bounds lands inside [0, 1500).",
+  "status": "open",
+  "solvers": []
+}

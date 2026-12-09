@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-sct-diversity",
+  "title": "DNS CAA issue Tag Enforcement: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that DNS CAA issue Tag Enforcement enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

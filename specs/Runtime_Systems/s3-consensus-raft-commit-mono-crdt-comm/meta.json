@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-crdt-comm",
+  "title": "Raft CommitIndex Monotonicity: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft CommitIndex Monotonicity pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

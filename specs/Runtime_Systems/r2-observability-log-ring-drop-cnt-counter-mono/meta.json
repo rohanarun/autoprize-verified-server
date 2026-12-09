@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-counter-mono",
+  "title": "Async Log Ring Drop Accounting: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Async Log Ring Drop Accounting never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

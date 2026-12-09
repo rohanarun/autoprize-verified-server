@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-tri-state-auth-before-app",
+  "title": "Circuit Breaker Closed/Open/Half: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Circuit Breaker Closed/Open/Half cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

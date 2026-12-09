@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-timeout-hier",
+  "title": "Half-Open Single-Probe Concurrency: Downstream-to-Upstream Deadline Attenuation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across Half-Open Single-Probe Concurrency hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

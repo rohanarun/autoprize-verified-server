@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm-tag-trunc",
+  "title": "AES-128-CCM: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-128-CCM rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

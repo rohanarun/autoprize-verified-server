@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-priority-shed-credit-conserve",
+  "title": "Priority Load-Shedding Threshold: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Priority Load-Shedding Threshold preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

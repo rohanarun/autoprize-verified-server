@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-4096-hint-weight",
+  "title": "RSA-PSS-4096 Salt Length Check: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that RSA-PSS-4096 Salt Length Check rejects any signature whose hint vector Hamming weight exceeds omega=64.",
+  "status": "open",
+  "solvers": []
+}

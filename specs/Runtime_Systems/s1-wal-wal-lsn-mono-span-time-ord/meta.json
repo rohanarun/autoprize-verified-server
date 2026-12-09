@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-span-time-ord",
+  "title": "WAL LSN Strict Monotonicity: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in WAL LSN Strict Monotonicity guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

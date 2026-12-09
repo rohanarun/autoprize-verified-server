@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-retry-budget-cap",
+  "title": "QPACK Max Blocked Streams Cap: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Max Blocked Streams Cap denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

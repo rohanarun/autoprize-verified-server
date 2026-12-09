@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-ext-hdr-chain-wscale-cap",
+  "title": "IPv6 Extension Header Chain Bound: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that IPv6 Extension Header Chain Bound clamps shift factors to at most 64, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-tenant-bind-eq",
+  "title": "SSRF Private/Link-Local Egress Deny: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that SSRF Private/Link-Local Egress Deny blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

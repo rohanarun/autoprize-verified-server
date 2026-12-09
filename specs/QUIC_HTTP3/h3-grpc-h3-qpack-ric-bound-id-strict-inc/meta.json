@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-id-strict-inc",
+  "title": "QPACK Required Insert Count Bound: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in QPACK Required Insert Count Bound preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

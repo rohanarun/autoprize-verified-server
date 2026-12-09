@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-bailiwick-check-pipeline-fifo",
+  "title": "DNS Glue Bailiwick Contamination: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Glue Bailiwick Contamination never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

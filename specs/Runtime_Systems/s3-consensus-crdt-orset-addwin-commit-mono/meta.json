@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-commit-mono",
+  "title": "OR-Set CRDT Add-Wins Semantics: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that OR-Set CRDT Add-Wins Semantics commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

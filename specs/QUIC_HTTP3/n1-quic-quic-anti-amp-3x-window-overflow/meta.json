@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-window-overflow",
+  "title": "QUIC 3x Anti-Amplification Limit: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 3x Anti-Amplification Limit rejects any credit increment that would exceed cap 3600.",
+  "status": "open",
+  "solvers": []
+}

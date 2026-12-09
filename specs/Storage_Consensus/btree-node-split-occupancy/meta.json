@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Splitting a full B+Tree internal node of 2*t - 1 keys (plus one inserted key) yields two nodes each within [t - 1, 2*t - 1] keys.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

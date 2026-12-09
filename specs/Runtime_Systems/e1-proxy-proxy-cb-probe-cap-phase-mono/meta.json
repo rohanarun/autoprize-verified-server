@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-phase-mono",
+  "title": "Half-Open Single-Probe Concurrency: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Half-Open Single-Probe Concurrency never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-body-limit-id-strict-inc",
+  "title": "Request Body Size Enforcement: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Request Body Size Enforcement preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

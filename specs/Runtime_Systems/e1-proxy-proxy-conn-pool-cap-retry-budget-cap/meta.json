@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-retry-budget-cap",
+  "title": "Upstream Connection Pool Cap: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Upstream Connection Pool Cap denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

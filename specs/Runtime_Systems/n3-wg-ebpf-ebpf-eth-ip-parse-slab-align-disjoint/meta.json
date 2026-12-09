@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-eth-ip-parse-slab-align-disjoint",
+  "title": "eBPF Eth+IPv4 Header Bounds: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in eBPF Eth+IPv4 Header Bounds occupy strictly disjoint byte ranges of size 34.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that gating OTel span exports with a head-sampling decision and a per-window export budget guarantees exported spans never exceed `maxExports` and every exported span was marked `sampled = true`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

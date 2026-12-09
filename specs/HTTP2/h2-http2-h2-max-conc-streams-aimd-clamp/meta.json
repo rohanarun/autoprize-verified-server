@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-conc-streams-aimd-clamp",
+  "title": "HTTP/2 MAX_CONCURRENT_STREAMS: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 MAX_CONCURRENT_STREAMS keep concurrency inside [1, 100].",
+  "status": "open",
+  "solvers": []
+}

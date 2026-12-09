@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-pipeline-fifo",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DoT RFC 7858 2-Byte Length Prefix never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

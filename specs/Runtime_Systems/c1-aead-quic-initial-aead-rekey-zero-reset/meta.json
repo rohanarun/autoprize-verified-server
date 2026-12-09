@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-initial-aead-rekey-zero-reset",
+  "title": "QUIC Initial Packet AEAD: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC Initial Packet AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

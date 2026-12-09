@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-hlc-causal",
+  "title": "Raft Current-Term Commit Rule: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft Current-Term Commit Rule produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

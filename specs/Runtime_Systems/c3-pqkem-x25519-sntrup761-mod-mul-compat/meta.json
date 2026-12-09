@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-x25519-sntrup761-mod-mul-compat",
+  "title": "X25519+sntrup761 SSH Hybrid: NTT Pointwise Multiplication Modular Homomorphism",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that X25519+sntrup761 SSH Hybrid pointwise modular multiplication is invariant under prior reduction mod 4591.",
+  "status": "open",
+  "solvers": []
+}

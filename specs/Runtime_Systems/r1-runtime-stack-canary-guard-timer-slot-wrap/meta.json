@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-stack-canary-guard-timer-slot-wrap",
+  "title": "Async Task Stack Guard Bounds: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Async Task Stack Guard Bounds lands inside [0, 65536).",
+  "status": "open",
+  "solvers": []
+}

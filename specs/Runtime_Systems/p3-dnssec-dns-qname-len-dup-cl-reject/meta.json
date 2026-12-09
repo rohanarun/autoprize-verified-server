@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-qname-len-dup-cl-reject",
+  "title": "DNS RFC 1035 QNAME Length <= 255: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS RFC 1035 QNAME Length <= 255 accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

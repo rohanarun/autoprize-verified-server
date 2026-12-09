@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-crit-ext-reject",
+  "title": "ABAC Explicit-Deny Precedence: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that ABAC Explicit-Deny Precedence rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

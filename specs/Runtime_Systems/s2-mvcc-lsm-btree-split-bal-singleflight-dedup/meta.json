@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-split-bal-singleflight-dedup",
+  "title": "B+-Tree Half-Full Split Balance: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that B+-Tree Half-Full Split Balance issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

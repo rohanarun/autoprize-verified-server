@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-replay-idemp",
+  "title": "NVMe Atomic Write Boundary Guard: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same NVMe Atomic Write Boundary Guard log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

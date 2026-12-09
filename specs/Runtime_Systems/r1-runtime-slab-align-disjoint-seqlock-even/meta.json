@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-seqlock-even",
+  "title": "Slab Allocator Alignment/Disjoint: SeqLock Even-Version Consistent Read Gate",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that a TLS client enforcing OCSP stapling rejects revoked certificates even before cert expiry and rejects expired OCSP staples.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

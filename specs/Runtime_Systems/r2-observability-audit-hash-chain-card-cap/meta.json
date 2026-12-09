@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-audit-hash-chain-card-cap",
+  "title": "Tamper-Evident Audit Hash Chain: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Tamper-Evident Audit Hash Chain preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

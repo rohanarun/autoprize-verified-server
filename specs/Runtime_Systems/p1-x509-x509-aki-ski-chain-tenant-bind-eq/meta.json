@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-aki-ski-chain-tenant-bind-eq",
+  "title": "X.509 AKI/SKI Chaining Invariant: Zero-Trust Tenant Context Exact Equality",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that X.509 AKI/SKI Chaining Invariant blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

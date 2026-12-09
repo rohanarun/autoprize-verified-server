@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-timeout-hier",
+  "title": "QPACK Known Received Count Mono: Downstream-to-Upstream Deadline Attenuation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across QPACK Known Received Count Mono hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-card-cap",
+  "title": "WAL LSN Strict Monotonicity: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL LSN Strict Monotonicity preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

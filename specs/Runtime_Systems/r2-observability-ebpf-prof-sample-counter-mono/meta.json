@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-ebpf-prof-sample-counter-mono",
+  "title": "Continuous Profiler Sample Budget: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Continuous Profiler Sample Budget never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

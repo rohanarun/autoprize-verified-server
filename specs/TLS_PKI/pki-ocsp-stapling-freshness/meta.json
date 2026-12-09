@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "A Must-Staple certificate requires a fresh Good OCSP response; Revoked responses are always rejected regardless of Must-Staple.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-bounded-reach",
+  "title": "WebSocket Close-Frame Handshake: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 5 forward steps in WebSocket Close-Frame Handshake always reach terminal phase 5.",
+  "status": "open",
+  "solvers": []
+}

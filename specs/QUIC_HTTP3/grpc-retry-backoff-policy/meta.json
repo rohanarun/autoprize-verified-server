@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "hard",
   "summary": "A gRPC call may retry only when uncommitted, status is retryable, attempt < min(maxAttempts, 5), and throttle tokens exceed half capacity.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

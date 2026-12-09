@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-split-bal-cache-cap-inv",
+  "title": "B+-Tree Half-Full Split Balance: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in B+-Tree Half-Full Split Balance never exceeds capacity 256.",
+  "status": "open",
+  "solvers": []
+}

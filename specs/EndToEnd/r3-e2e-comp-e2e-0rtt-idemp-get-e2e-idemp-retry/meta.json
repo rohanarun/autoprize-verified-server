@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-0rtt-idemp-get-e2e-idemp-retry",
+  "title": "0-RTT Strike -> Idempotent GET: End-to-End Crash-Consistent Idempotent Retry",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that deduplicating by idempotency key in 0-RTT Strike -> Idempotent GET applies state mutation at most once across k retries.",
+  "status": "open",
+  "solvers": []
+}

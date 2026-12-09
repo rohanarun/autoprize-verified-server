@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-commit-mono",
+  "title": "ACME DNS-01 TXT Digest Binding: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that ACME DNS-01 TXT Digest Binding commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

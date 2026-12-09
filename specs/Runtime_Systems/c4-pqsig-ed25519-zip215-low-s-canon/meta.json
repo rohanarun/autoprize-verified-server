@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-low-s-canon",
+  "title": "Ed25519 Cofactor-Free Verify: Low-S Canonical Signature Non-Malleability",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that normalizing a high-S value in Ed25519 Cofactor-Free Verify maps it strictly into the lower half of the group order.",
+  "status": "open",
+  "solvers": []
+}

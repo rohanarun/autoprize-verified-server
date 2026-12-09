@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-ring-non-overwrite",
+  "title": "Structured Concurrency Cancel: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Concurrency Cancel enqueue preserves head <= tail <= head + 256.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-waf-sqli-param-tenant-bind-eq",
+  "title": "Parameterized Query Binding Guard: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that Parameterized Query Binding Guard blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

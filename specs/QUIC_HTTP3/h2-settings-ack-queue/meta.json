@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "very hard",
   "summary": "In HTTP/2 SETTINGS negotiation, each non-ACK frame enqueues a pending config and each ACK dequeues the oldest one, maintaining pending.length + acked = sent.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel"
+  ]
 }

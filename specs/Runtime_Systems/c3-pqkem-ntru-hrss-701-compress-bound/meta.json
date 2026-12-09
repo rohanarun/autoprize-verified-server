@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hrss-701-compress-bound",
+  "title": "NTRU-HRSS-701: Ciphertext Compression Bit-Width Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that NTRU-HRSS-701 d-bit coefficient compression produces values strictly below 2^d.",
+  "status": "open",
+  "solvers": []
+}

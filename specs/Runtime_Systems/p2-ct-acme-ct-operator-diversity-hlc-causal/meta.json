@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-hlc-causal",
+  "title": "CT Distinct-Operator Diversity: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in CT Distinct-Operator Diversity produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

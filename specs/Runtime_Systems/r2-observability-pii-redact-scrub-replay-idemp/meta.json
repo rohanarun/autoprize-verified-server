@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-replay-idemp",
+  "title": "Structured Log PII Redaction: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Structured Log PII Redaction log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

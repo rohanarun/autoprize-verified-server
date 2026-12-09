@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-dns-dane-tls-e2e-reload-mono",
+  "title": "DNSSEC -> DANE -> TLS Pinning: Zero-Downtime Config & Key Reload Monotonicity",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that atomic generation swap in DNSSEC -> DANE -> TLS Pinning serves every request with either gen or gen+1, never an older epoch.",
+  "status": "open",
+  "solvers": []
+}

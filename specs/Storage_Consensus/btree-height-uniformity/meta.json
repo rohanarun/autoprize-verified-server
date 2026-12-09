@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "A balanced B-Tree maintains uniform leaf depth across all root-split and root-collapse tree transformations.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

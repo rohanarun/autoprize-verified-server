@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-commit-mono",
+  "title": "PBFT 3f+1 Byzantine Quorum: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that PBFT 3f+1 Byzantine Quorum commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

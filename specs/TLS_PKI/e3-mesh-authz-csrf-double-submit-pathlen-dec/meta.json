@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csrf-double-submit-pathlen-dec",
+  "title": "CSRF Double-Submit Token Match: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in CSRF Double-Submit Token Match strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

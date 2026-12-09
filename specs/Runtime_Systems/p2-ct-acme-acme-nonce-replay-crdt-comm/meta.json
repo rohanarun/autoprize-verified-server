@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-crdt-comm",
+  "title": "ACME Replay-Nonce Single-Use: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the ACME Replay-Nonce Single-Use pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

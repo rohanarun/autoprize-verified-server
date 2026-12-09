@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-quic-h3-grpc-e2e-tenant-iso",
+  "title": "QUIC -> HTTP/3 -> gRPC Pipeline: End-to-End Multi-Layer Tenant Isolation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant ID across ingress, proxy, cache, and storage in QUIC -> HTTP/3 -> gRPC Pipeline prevents cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

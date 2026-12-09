@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-3way-hs-anti-amp-3x",
+  "title": "TCP RFC 9293 3-Way Handshake FSM: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP RFC 9293 3-Way Handshake FSM never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

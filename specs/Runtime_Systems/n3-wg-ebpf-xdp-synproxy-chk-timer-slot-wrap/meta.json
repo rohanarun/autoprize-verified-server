@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-synproxy-chk-timer-slot-wrap",
+  "title": "XDP SYN-Proxy Cookie Verification: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in XDP SYN-Proxy Cookie Verification lands inside [0, 1500).",
+  "status": "open",
+  "solvers": []
+}

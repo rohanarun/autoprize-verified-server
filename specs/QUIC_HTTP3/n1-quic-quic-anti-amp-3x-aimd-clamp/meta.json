@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-aimd-clamp",
+  "title": "QUIC 3x Anti-Amplification Limit: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC 3x Anti-Amplification Limit keep concurrency inside [1, 3600].",
+  "status": "open",
+  "solvers": []
+}

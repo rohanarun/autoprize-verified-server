@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-nonce-inj",
+  "title": "KMS Envelope AEAD: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the KMS Envelope AEAD epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

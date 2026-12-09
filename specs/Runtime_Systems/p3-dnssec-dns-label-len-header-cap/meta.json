@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-label-len-header-cap",
+  "title": "DNS RFC 1035 Label Length <= 63: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS RFC 1035 Label Length <= 63 rejects headers exceeding count 63 or total bytes 255.",
+  "status": "open",
+  "solvers": []
+}

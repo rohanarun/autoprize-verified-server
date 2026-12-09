@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-ptr-strict-back",
+  "title": "EDNS0 UDP Payload Size Clamping: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that EDNS0 UDP Payload Size Clamping pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

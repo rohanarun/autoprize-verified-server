@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-wal-before-data",
+  "title": "WAL LSN Strict Monotonicity: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL LSN Strict Monotonicity permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

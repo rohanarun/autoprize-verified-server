@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-card-cap",
+  "title": "W3C TraceContext traceparent Parse: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that W3C TraceContext traceparent Parse preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

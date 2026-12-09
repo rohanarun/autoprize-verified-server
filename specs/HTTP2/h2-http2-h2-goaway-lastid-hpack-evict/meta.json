@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-goaway-lastid-hpack-evict",
+  "title": "HTTP/2 GOAWAY Last-Stream-ID Gate: Dynamic Table Eviction Capacity Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into HTTP/2 GOAWAY Last-Stream-ID Gate after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

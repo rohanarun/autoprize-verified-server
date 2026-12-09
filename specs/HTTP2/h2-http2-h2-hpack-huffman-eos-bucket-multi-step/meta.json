@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-bucket-multi-step",
+  "title": "HPACK Huffman EOS Padding Check: Multi-Step Token Bucket Invariant Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in HPACK Huffman EOS Padding Check preserve tokens <= 256.",
+  "status": "open",
+  "solvers": []
+}

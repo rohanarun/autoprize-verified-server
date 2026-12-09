@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-id-mono-bucket-multi-step",
+  "title": "HTTP/2 Monotonic Odd/Even Stream IDs: Multi-Step Token Bucket Invariant Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in HTTP/2 Monotonic Odd/Even Stream IDs preserve tokens <= 1024.",
+  "status": "open",
+  "solvers": []
+}

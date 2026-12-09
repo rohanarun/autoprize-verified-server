@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-hlc-causal",
+  "title": "G-Counter CRDT Join-Semilattice: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in G-Counter CRDT Join-Semilattice produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-drr-deficit-bucket-multi-step",
+  "title": "Deficit Round-Robin Conservation: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Deficit Round-Robin Conservation preserve tokens <= 4096.",
+  "status": "open",
+  "solvers": []
+}

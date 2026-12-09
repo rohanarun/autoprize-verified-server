@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Across io_uring SQE submission, kernel completion, and CQE reaping, submitted = inFlight + cqPending + reaped.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

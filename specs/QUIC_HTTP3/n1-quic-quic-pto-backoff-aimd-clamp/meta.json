@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pto-backoff-aimd-clamp",
+  "title": "QUIC PTO Exponential Backoff: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC PTO Exponential Backoff keep concurrency inside [1, 60000].",
+  "status": "open",
+  "solvers": []
+}

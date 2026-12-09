@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-sem-permit-conserve",
+  "title": "Hazard Pointer Safe Reclamation: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Hazard Pointer Safe Reclamation preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "hard",
   "summary": "Prove that a weighted-cost rate limiter admitting requests with cost `c` only when `remaining >= c` preserves `remaining + acceptedCost = budget` and `acceptedCount <= totalRequests`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

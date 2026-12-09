@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac2-pkt-bounds-dom",
+  "title": "WireGuard MAC2 Cookie DoS Gate: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard MAC2 Cookie DoS Gate memory access at [off, off + 16) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

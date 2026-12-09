@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-rekey-bound",
+  "title": "KMS Envelope AEAD: Strict Rekey Threshold Before Nonce Exhaustion",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Envelope AEAD enforces key rotation strictly before sequence overflow.",
+  "status": "open",
+  "solvers": []
+}

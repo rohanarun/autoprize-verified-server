@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p256-rfc6979-hint-weight",
+  "title": "ECDSA P-256 Deterministic Nonce: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that ECDSA P-256 Deterministic Nonce rejects any signature whose hint vector Hamming weight exceeds omega=32.",
+  "status": "open",
+  "solvers": []
+}

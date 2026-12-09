@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac1-ring-pop-safe",
+  "title": "WireGuard MAC1 Load-Shedding: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard MAC1 Load-Shedding dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

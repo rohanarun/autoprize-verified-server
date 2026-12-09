@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-acme-ct-ocsp-e2e-quorum-durability",
+  "title": "ACME -> CT Quorum -> OCSP Staple: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in ACME -> CT Quorum -> OCSP Staple with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

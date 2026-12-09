@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-span-time-ord",
+  "title": "WAL Truncation Safety Horizon: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in WAL Truncation Safety Horizon guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

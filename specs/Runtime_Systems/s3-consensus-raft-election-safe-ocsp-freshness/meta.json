@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-election-safe-ocsp-freshness",
+  "title": "Raft Election Safety (<=1/Term): OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft Election Safety (<=1/Term) rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

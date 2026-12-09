@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-nc-excluded-cors-cred-no-wild",
+  "title": "X.509 NameConstraints Excluded: CORS Wildcard-With-Credentials Rejection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 NameConstraints Excluded forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

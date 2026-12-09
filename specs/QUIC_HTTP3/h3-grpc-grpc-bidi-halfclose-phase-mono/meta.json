@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-phase-mono",
+  "title": "gRPC Bidirectional Half-Close FSM: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in gRPC Bidirectional Half-Close FSM never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

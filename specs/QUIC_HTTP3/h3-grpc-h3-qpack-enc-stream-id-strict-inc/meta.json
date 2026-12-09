@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-enc-stream-id-strict-inc",
+  "title": "QPACK Encoder Unidirectional Stream: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in QPACK Encoder Unidirectional Stream preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

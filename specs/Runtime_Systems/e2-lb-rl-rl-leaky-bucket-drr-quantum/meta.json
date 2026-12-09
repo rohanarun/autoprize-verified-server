@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-drr-quantum",
+  "title": "Leaky Bucket Queue Drain Bound: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Leaky Bucket Queue Drain Bound consumes at most deficit + 50 bytes.",
+  "status": "open",
+  "solvers": []
+}

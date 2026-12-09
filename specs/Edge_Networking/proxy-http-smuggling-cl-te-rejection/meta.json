@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Prove that rejecting HTTP requests with both Transfer-Encoding and Content-Length or conflicting Content-Length values yields a unique unambiguous framing mode.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

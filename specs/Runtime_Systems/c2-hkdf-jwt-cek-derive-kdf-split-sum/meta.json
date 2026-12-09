@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-kdf-split-sum",
+  "title": "JWE Content Encryption Key Derive: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a JWE Content Encryption Key Derive key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

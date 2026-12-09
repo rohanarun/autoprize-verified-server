@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-cl-te-reject",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS 0x20 Mixed-Case Anti-Spoof rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

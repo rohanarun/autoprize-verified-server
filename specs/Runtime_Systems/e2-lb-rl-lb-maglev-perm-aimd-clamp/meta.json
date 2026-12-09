@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-maglev-perm-aimd-clamp",
+  "title": "Maglev Lookup Table Coverage: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Maglev Lookup Table Coverage keep concurrency inside [1, 65537].",
+  "status": "open",
+  "solvers": []
+}

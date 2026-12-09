@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-manifest-ver-lsm-newest-wins",
+  "title": "LSM Manifest Atomic Version Edit: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in LSM Manifest Atomic Version Edit selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

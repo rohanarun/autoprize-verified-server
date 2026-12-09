@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "hard",
   "summary": "Prove that a token bucket processing refill and consume actions always maintains `tokens <= cap` and conserves tokens: `tokens + consumed <= initial + totalRefilled`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-drain-to-zero",
+  "title": "Trace-ID Consistent Sampling: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Trace-ID Consistent Sampling reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

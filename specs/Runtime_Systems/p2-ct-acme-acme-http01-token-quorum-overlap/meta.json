@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-http01-token-quorum-overlap",
+  "title": "ACME HTTP-01 KeyAuth Binding: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 3 nodes in ACME HTTP-01 KeyAuth Binding overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-bucket-refill-cap",
+  "title": "QUIC Initial/HS/App PN Spaces: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC Initial/HS/App PN Spaces never exceeds burst capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

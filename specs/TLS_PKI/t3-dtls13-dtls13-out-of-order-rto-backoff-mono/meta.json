@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-out-of-order-rto-backoff-mono",
+  "title": "DTLS 1.3 Out-of-Order Reassembly: Exponential Backoff Monotonicity & Ceiling",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Out-of-Order Reassembly clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

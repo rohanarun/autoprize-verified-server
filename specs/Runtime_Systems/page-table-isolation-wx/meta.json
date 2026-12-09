@@ -6,6 +6,7 @@
   "summary": "Prove that an MMU page-table manager enforcing W^X (Write XOR Execute) and user/supervisor separation never maps a page both writable and executable or exposes kernel pages to user mode.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

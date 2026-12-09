@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that an HTTP PUT handler requiring `ifMatch = currentVersion` before incrementing `version` ensures at most one of two concurrent requests carrying the same `ifMatch` ETag can succeed.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

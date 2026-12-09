@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-hdr-hist-mono-span-time-ord",
+  "title": "HDR Histogram Bucket Monotonicity: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in HDR Histogram Bucket Monotonicity guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

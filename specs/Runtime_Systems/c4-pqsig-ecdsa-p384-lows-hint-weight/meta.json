@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-hint-weight",
+  "title": "ECDSA P-384 Low-S Canonical: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that ECDSA P-384 Low-S Canonical rejects any signature whose hint vector Hamming weight exceeds omega=48.",
+  "status": "open",
+  "solvers": []
+}

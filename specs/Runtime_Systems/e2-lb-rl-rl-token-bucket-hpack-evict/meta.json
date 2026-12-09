@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-token-bucket-hpack-evict",
+  "title": "Token Bucket Burst & Refill Cap: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Token Bucket Burst & Refill Cap after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

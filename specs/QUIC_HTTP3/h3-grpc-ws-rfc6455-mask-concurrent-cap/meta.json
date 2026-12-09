@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-concurrent-cap",
+  "title": "WebSocket Client-to-Server Masking: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebSocket Client-to-Server Masking admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

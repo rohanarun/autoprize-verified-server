@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-l4-dnat-csum-ebr-grace",
+  "title": "XDP L4 DNAT Checksum Incremental: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP L4 DNAT Checksum Incremental only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

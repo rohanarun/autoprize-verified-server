@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-memtable-freeze-singleflight-dedup",
+  "title": "LSM Immutable MemTable Ordering: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM Immutable MemTable Ordering issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-hlc-causal",
+  "title": "Raft CommitIndex Monotonicity: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft CommitIndex Monotonicity produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

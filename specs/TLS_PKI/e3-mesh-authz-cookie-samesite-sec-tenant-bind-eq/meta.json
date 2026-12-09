@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cookie-samesite-sec-tenant-bind-eq",
+  "title": "Cookie __Host- Prefix & SameSite: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that Cookie __Host- Prefix & SameSite blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

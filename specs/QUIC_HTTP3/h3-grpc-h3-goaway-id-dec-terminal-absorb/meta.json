@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-goaway-id-dec-terminal-absorb",
+  "title": "HTTP/3 GOAWAY Non-Increasing ID: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once HTTP/3 GOAWAY Non-Increasing ID enters terminal state 12, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

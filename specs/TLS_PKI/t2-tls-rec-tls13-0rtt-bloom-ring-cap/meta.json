@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-0rtt-bloom-ring-cap",
+  "title": "TLS 1.3 0-RTT Rotating Bloom: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 0-RTT Rotating Bloom ring-buffer enqueue preserves occupancy <= capacity 8192.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes256-gcm-multi-key-iso",
+  "title": "AES-256-GCM: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client AES-256-GCM directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

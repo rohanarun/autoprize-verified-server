@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-counter-mono",
+  "title": "WAL LSN Strict Monotonicity: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in WAL LSN Strict Monotonicity never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

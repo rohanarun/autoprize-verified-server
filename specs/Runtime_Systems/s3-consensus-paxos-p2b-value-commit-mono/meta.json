@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-commit-mono",
+  "title": "Paxos Phase-2b Value Safety: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Paxos Phase-2b Value Safety commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

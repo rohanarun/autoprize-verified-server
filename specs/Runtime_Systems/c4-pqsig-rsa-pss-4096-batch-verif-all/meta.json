@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-4096-batch-verif-all",
+  "title": "RSA-PSS-4096 Salt Length Check: Batch Verification Soundness Over Non-Empty List",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that if every signature in a RSA-PSS-4096 Salt Length Check batch passes verification, appending another valid signature preserves batch validity.",
+  "status": "open",
+  "solvers": []
+}

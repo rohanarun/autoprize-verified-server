@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that composing PKI chain verification, CT SCT quorum check, TLS SNI matching cert SAN, and HTTP Host == SNI prevents domain fronting across virtual hosts.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-term-mono",
+  "title": "Hybrid Logical Clock Monotonicity: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Hybrid Logical Clock Monotonicity term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

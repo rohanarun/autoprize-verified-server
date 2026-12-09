@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-drr-quantum",
+  "title": "HPACK Huffman EOS Padding Check: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HPACK Huffman EOS Padding Check consumes at most deficit + 8 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-grpc-trailers-bounded-reach",
+  "title": "Proxy gRPC Trailer Preservation: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in Proxy gRPC Trailer Preservation always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

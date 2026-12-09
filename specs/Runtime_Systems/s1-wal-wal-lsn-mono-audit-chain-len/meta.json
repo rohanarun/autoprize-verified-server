@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-audit-chain-len",
+  "title": "WAL LSN Strict Monotonicity: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to WAL LSN Strict Monotonicity advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-id-strict-inc",
+  "title": "WebSocket Control Frame <= 125B: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in WebSocket Control Frame <= 125B preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-burst-quota",
+  "title": "KMS Envelope AEAD: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Envelope AEAD never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

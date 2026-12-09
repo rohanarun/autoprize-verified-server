@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Prove that enforcing TLS SNI == HTTP Host equality prevents domain-fronting misdirected requests from reaching any mismatched virtual host.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

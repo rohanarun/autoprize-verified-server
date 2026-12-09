@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-resp-pkt-bounds-dom",
+  "title": "WireGuard Handshake Response: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Handshake Response memory access at [off, off + 32) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

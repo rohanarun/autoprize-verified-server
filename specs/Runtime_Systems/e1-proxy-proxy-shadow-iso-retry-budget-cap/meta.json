@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-shadow-iso-retry-budget-cap",
+  "title": "Shadow/Mirror Traffic Isolation: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Shadow/Mirror Traffic Isolation denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

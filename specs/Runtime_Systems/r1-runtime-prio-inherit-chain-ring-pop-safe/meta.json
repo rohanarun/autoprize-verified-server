@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-inherit-chain-ring-pop-safe",
+  "title": "Priority Inheritance Inversion Fix: Ring Buffer Consumer Non-Underflow",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Inheritance Inversion Fix dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-hpack-evict",
+  "title": "Sliding Window Log Accuracy: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Sliding Window Log Accuracy after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

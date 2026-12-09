@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-staple-fresh-crdt-comm",
+  "title": "OCSP Stapling Freshness Window: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the OCSP Stapling Freshness Window pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

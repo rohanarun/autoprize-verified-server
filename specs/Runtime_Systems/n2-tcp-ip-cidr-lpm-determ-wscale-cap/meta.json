@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-wscale-cap",
+  "title": "CIDR Longest-Prefix Match Order: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that CIDR Longest-Prefix Match Order clamps shift factors to at most 32, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-ring-non-overwrite",
+  "title": "Slab Allocator Alignment/Disjoint: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint enqueue preserves head <= tail <= head + 4096.",
+  "status": "open",
+  "solvers": []
+}

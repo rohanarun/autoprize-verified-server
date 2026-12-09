@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-stream-data-bucket-multi-step",
+  "title": "QUIC Per-Stream MAX_STREAM_DATA: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC Per-Stream MAX_STREAM_DATA preserve tokens <= 32768.",
+  "status": "open",
+  "solvers": []
+}

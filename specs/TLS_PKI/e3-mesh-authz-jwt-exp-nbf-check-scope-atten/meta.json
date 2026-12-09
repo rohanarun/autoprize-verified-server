@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-exp-nbf-check-scope-atten",
+  "title": "JWT exp/nbf Clock-Skew Window: Privilege / Scope Attenuation Monotonicity",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in JWT exp/nbf Clock-Skew Window never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-aad-bind",
+  "title": "QUIC 1-RTT Packet AEAD: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the QUIC 1-RTT Packet AEAD MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

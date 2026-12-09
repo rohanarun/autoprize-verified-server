@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-wscale-cap",
+  "title": "ICMP Unreachable Rate-Limit Cap: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that ICMP Unreachable Rate-Limit Cap clamps shift factors to at most 100, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

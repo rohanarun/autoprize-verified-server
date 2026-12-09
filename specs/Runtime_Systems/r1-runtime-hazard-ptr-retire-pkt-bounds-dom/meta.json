@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-pkt-bounds-dom",
+  "title": "Hazard Pointer Safe Reclamation: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hazard Pointer Safe Reclamation memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-fatal-abort",
+  "title": "QPACK Decoder Unidirectional Stream: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of QPACK Decoder Unidirectional Stream immediately transitions to closed state 8.",
+  "status": "open",
+  "solvers": []
+}

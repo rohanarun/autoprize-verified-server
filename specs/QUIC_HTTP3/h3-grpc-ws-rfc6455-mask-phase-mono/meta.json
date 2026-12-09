@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-phase-mono",
+  "title": "WebSocket Client-to-Server Masking: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in WebSocket Client-to-Server Masking never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

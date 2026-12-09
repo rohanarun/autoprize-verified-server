@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-rto-backoff-mono",
+  "title": "TCP PAWS Timestamp Wrap Guard: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP PAWS Timestamp Wrap Guard clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

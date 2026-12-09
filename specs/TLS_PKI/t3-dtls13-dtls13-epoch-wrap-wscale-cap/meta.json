@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-epoch-wrap-wscale-cap",
+  "title": "DTLS 1.3 16-Bit Epoch Rollover: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 16-Bit Epoch Rollover clamps shift factors to at most 65535, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

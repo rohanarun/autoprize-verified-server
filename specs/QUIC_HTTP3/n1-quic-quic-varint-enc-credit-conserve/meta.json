@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-varint-enc-credit-conserve",
+  "title": "QUIC RFC 9000 VarInt Minimal Enc: Flow-Control Credit Conservation Law",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in QUIC RFC 9000 VarInt Minimal Enc preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

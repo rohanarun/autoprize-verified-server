@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csrf-double-submit-explicit-deny-dom",
+  "title": "CSRF Double-Submit Token Match: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in CSRF Double-Submit Token Match always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-2pc-unanimous",
+  "title": "Hybrid Logical Clock Monotonicity: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Hybrid Logical Clock Monotonicity commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

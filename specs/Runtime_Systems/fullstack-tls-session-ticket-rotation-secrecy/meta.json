@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that a TLS 1.3 ticket-resumption gate checking active key ID, non-revoked session ID, and ticket expiry never resumes a session signed by a retired key or belonging to a revoked session.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

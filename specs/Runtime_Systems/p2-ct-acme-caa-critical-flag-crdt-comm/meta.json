@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-critical-flag-crdt-comm",
+  "title": "DNS CAA Unknown Critical Reject: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the DNS CAA Unknown Critical Reject pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

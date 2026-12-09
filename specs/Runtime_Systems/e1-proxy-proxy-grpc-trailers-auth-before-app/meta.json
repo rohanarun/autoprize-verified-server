@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-grpc-trailers-auth-before-app",
+  "title": "Proxy gRPC Trailer Preservation: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Proxy gRPC Trailer Preservation cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

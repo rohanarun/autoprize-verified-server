@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-2pc-unanimous",
+  "title": "OCSP Request-Response Nonce Bind: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that OCSP Request-Response Nonce Bind commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

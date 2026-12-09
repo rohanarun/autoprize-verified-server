@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-memtable-freeze-tombstone-bottom",
+  "title": "LSM Immutable MemTable Ordering: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM Immutable MemTable Ordering preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

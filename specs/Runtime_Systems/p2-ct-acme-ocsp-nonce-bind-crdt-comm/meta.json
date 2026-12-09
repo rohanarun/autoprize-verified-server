@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-crdt-comm",
+  "title": "OCSP Request-Response Nonce Bind: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the OCSP Request-Response Nonce Bind pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

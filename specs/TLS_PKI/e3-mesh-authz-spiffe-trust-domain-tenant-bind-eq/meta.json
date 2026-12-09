@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-tenant-bind-eq",
+  "title": "SPIFFE ID Trust-Domain Match: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that SPIFFE ID Trust-Domain Match blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-goaway-lastid-bucket-refill-cap",
+  "title": "HTTP/2 GOAWAY Last-Stream-ID Gate: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 GOAWAY Last-Stream-ID Gate never exceeds burst capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

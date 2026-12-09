@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Once a thread pool enters shuttingDown mode, no new tasks enter and total pending work (queued + inFlight) never increases.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

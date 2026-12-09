@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-counter-mono",
+  "title": "Replication Slot WAL Retention: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Replication Slot WAL Retention never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

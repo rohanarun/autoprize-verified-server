@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-cross-sign-loop-clock-skew-bound",
+  "title": "X.509 Cross-Signed Loop Freedom: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by X.509 Cross-Signed Loop Freedom.",
+  "status": "open",
+  "solvers": []
+}

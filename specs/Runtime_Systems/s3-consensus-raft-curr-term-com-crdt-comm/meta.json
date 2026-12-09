@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-crdt-comm",
+  "title": "Raft Current-Term Commit Rule: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft Current-Term Commit Rule pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

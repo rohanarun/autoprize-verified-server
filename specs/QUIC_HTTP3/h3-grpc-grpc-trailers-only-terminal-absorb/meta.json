@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-terminal-absorb",
+  "title": "gRPC Trailers-Only Status Framing: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once gRPC Trailers-Only Status Framing enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

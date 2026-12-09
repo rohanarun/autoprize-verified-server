@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-least-req-drr-quantum",
+  "title": "Least-Requests Active Counter: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Least-Requests Active Counter consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

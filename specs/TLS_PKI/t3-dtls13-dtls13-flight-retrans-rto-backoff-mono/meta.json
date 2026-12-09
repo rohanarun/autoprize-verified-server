@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-flight-retrans-rto-backoff-mono",
+  "title": "DTLS 1.3 Flight Retransmission: Exponential Backoff Monotonicity & Ceiling",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Flight Retransmission clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

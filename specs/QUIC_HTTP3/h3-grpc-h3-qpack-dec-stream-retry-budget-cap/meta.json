@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-retry-budget-cap",
+  "title": "QPACK Decoder Unidirectional Stream: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Decoder Unidirectional Stream denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

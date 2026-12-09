@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-gc-horizon-cache-cap-inv",
+  "title": "MVCC Vacuum Safe Horizon Bound: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in MVCC Vacuum Safe Horizon Bound never exceeds capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

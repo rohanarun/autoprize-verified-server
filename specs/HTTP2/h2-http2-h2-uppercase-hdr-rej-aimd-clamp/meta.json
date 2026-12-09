@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-uppercase-hdr-rej-aimd-clamp",
+  "title": "HTTP/2 Uppercase Header Rejection: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 Uppercase Header Rejection keep concurrency inside [1, 64].",
+  "status": "open",
+  "solvers": []
+}

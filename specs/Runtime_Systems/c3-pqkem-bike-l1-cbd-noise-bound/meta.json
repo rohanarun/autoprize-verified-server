@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-bike-l1-cbd-noise-bound",
+  "title": "BIKE-L1 QC-MDPC KEM: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 2 bounded error terms in BIKE-L1 QC-MDPC KEM stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

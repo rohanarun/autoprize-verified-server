@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-config-gen-mono-lsn-strict-mono",
+  "title": "Hot-Reload Config Generation Mono: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Hot-Reload Config Generation Mono strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

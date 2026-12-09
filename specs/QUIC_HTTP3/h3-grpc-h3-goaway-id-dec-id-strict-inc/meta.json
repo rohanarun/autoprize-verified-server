@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-goaway-id-dec-id-strict-inc",
+  "title": "HTTP/3 GOAWAY Non-Increasing ID: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in HTTP/3 GOAWAY Non-Increasing ID preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

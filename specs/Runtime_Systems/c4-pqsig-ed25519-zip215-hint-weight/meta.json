@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-hint-weight",
+  "title": "Ed25519 Cofactor-Free Verify: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Ed25519 Cofactor-Free Verify rejects any signature whose hint vector Hamming weight exceeds omega=32.",
+  "status": "open",
+  "solvers": []
+}

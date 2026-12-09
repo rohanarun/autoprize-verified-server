@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-p2c-min-bound",
+  "title": "QUIC Path Migration Challenge/Resp: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Path Migration Challenge/Resp always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

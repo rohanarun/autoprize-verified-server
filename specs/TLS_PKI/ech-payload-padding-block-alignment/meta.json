@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove ECH 32-byte block padding aligns EncodedClientHelloInner length to a multiple of 32 and maps same-bucket lengths identically.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

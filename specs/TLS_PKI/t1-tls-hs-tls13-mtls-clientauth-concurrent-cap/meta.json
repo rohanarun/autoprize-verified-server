@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-mtls-clientauth-concurrent-cap",
+  "title": "TLS 1.3 Mutual TLS ClientAuth: Active Stream / Probe Concurrency Cap",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3 Mutual TLS ClientAuth admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-card-cap",
+  "title": "WAL Torn-Write CRC32C Framing: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL Torn-Write CRC32C Framing preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

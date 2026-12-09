@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-dplpmtud-probe-window-overflow",
+  "title": "QUIC DPLPMTUD Probe Size Clamping: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC DPLPMTUD Probe Size Clamping rejects any credit increment that would exceed cap 1500.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that a canary deployment controller advancing traffic weight only while `canaryErrors < maxErrors` and immediately rolling back `canaryWeight := 0` on breach always maintains `canaryWeight <= 100` and `maxErrors <= canaryErrors -> canaryWeight = 0`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

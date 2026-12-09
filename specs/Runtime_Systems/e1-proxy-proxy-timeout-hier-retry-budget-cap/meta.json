@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-retry-budget-cap",
+  "title": "Upstream <= Downstream Timeout: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Upstream <= Downstream Timeout denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

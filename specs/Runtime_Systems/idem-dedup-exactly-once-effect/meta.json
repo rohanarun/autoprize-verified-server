@@ -4,6 +4,8 @@
   "area": "Idempotency & Audit",
   "difficulty": "very hard",
   "summary": "Prove that an idempotency-key deduplication store executes the side-effect at most once per unique key across arbitrary retries and always returns the stored response for repeated keys.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

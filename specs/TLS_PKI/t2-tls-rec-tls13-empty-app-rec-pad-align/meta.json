@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-empty-app-rec-pad-align",
+  "title": "TLS 1.3 Zero-Length App Record: InnerPlaintext Padding Alignment Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that padding a TLS 1.3 Zero-Length App Record record to a multiple of 1 bytes stays within [len, len + 1).",
+  "status": "open",
+  "solvers": []
+}

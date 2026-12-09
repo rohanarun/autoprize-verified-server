@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-wscale-cap",
+  "title": "TCP RFC 7323 Window Scale <= 14: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP RFC 7323 Window Scale <= 14 clamps shift factors to at most 14, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

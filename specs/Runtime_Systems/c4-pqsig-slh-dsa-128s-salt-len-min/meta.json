@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-128s-salt-len-min",
+  "title": "SLH-DSA-SHA2-128s (FIPS 205): Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that SLH-DSA-SHA2-128s (FIPS 205) rejects signatures with salt length below 7 bytes.",
+  "status": "open",
+  "solvers": []
+}

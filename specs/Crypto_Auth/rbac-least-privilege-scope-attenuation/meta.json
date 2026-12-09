@@ -4,6 +4,8 @@
   "area": "RBAC & Auth",
   "difficulty": "hard",
   "summary": "Prove that delegating/attenuating a token by intersecting scopes and taking `min` of expiration times guarantees the child token's scopes are a subset of the parent's and its expiry never exceeds the parent's.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

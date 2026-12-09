@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-varint-range",
+  "title": "QUIC Initial/HS/App PN Spaces: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC Initial/HS/App PN Spaces 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

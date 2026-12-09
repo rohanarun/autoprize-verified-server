@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-epoch-lex-order",
+  "title": "TCP SACK Scoreboard Interval Merge: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP SACK Scoreboard Interval Merge always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

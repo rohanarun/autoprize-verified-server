@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-quorum-overlap",
+  "title": "Two-Phase Commit Atomicity: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 5 out of 5 nodes in Two-Phase Commit Atomicity overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

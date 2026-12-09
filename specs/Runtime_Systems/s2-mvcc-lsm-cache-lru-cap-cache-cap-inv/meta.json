@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-lru-cap-cache-cap-inv",
+  "title": "LRU Cache Capacity Conservation: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in LRU Cache Capacity Conservation never exceeds capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

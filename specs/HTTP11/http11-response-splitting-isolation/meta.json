@@ -6,6 +6,7 @@
   "summary": "Prove that an HTTP/1.1 pipelined server emits responses in strict FIFO order matching queued request IDs and never emits a response without a corresponding pending request.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

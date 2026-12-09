@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-ping-ack-budget-bucket-refill-cap",
+  "title": "HTTP/2 PING Flood Rate Budget: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 PING Flood Rate Budget never exceeds burst capacity 64.",
+  "status": "open",
+  "solvers": []
+}

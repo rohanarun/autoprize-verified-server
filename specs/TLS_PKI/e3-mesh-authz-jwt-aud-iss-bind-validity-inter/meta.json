@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-aud-iss-bind-validity-inter",
+  "title": "JWT Audience & Issuer Exact Match: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in JWT Audience & Issuer Exact Match is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

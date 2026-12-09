@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-arp-cache-ttl-sack-interval",
+  "title": "ARP Neighbor Cache Expiry Bound: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in ARP Neighbor Cache Expiry Bound contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

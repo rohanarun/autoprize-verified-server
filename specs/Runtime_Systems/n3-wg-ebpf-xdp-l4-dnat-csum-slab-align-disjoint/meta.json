@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-l4-dnat-csum-slab-align-disjoint",
+  "title": "XDP L4 DNAT Checksum Incremental: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in XDP L4 DNAT Checksum Incremental occupy strictly disjoint byte ranges of size 40.",
+  "status": "open",
+  "solvers": []
+}

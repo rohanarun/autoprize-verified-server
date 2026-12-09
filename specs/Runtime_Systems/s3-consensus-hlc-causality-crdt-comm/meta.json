@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-crdt-comm",
+  "title": "Hybrid Logical Clock Monotonicity: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Hybrid Logical Clock Monotonicity pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-2048-ct-eq-sound",
+  "title": "RSA-PSS-2048 MGF1 Verification: Constant-Time Byte-Accumulator Equality Soundness",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-OR byte accumulation in RSA-PSS-2048 MGF1 Verification returns 0 iff both values are identical.",
+  "status": "open",
+  "solvers": []
+}

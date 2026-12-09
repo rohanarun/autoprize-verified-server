@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-credit-conserve",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Flow-Control Credit Conservation Law",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in QUIC MAX_STREAMS Bidi/Uni Cap preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-crdt-comm",
+  "title": "Delta CRL Base-Number Merge: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the Delta CRL Base-Number Merge pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

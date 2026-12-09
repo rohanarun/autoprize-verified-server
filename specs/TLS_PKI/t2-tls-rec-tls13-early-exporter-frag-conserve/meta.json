@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-early-exporter-frag-conserve",
+  "title": "TLS 1.3 Early Exporter Guard: Fragmentation Byte Conservation",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that splitting a TLS 1.3 Early Exporter Guard payload into head chunk and tail preserves total byte count.",
+  "status": "open",
+  "solvers": []
+}

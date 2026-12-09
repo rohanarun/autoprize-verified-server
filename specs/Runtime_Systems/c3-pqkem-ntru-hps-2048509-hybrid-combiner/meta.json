@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hps-2048509-hybrid-combiner",
+  "title": "NTRU-HPS-2048-509: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the NTRU-HPS-2048-509 hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

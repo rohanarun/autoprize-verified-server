@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-inflight-counter-mono",
+  "title": "Graceful Shutdown In-Flight -> 0: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Graceful Shutdown In-Flight -> 0 never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

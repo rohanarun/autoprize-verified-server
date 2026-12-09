@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "very hard",
   "summary": "Prove constructing ClientHelloOuter strips all extensions marked sensitive (such as inner PSK and target SNI) from the cleartext wire list.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

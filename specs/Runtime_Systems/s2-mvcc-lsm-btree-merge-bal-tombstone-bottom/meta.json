@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-merge-bal-tombstone-bottom",
+  "title": "B+-Tree Underflow Merge Balance: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that B+-Tree Underflow Merge Balance preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

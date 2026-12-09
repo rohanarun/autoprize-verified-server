@@ -4,6 +4,9 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Two MPSC producers with distinct tickets t1 < t2 within the same capacity window (t2 - t1 < cap) write to distinct physical ring slots.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen"
+  ]
 }

@@ -6,6 +6,7 @@
   "summary": "Prove NIST FIPS 205 WOTS+ tweakable hash-chain composability and full signature-verification recovery for arbitrary Winternitz parameter w and message digits.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

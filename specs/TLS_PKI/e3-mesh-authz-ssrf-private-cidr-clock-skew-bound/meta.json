@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-clock-skew-bound",
+  "title": "SSRF Private/Link-Local Egress Deny: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by SSRF Private/Link-Local Egress Deny.",
+  "status": "open",
+  "solvers": []
+}

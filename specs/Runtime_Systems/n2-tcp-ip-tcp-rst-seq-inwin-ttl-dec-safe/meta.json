@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-rst-seq-inwin-ttl-dec-safe",
+  "title": "TCP RFC 5961 In-Window RST Check: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in TCP RFC 5961 In-Window RST Check strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

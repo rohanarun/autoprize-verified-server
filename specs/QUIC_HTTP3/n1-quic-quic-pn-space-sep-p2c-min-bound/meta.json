@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-p2c-min-bound",
+  "title": "QUIC Initial/HS/App PN Spaces: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Initial/HS/App PN Spaces always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Idempotency & Audit",
   "difficulty": "hard",
   "summary": "Prove that reusing an idempotency key with a different request payload fingerprint returns `Conflict` without mutating the cache or incrementing the execution count.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

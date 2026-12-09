@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hedge-cap-retry-budget-cap",
+  "title": "Hedged Request Fan-Out Cap: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Hedged Request Fan-Out Cap denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

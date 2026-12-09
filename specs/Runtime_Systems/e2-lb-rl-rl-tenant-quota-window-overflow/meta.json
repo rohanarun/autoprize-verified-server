@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-tenant-quota-window-overflow",
+  "title": "Multi-Tenant Fair Quota Isolation: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Multi-Tenant Fair Quota Isolation rejects any credit increment that would exceed cap 1000.",
+  "status": "open",
+  "solvers": []
+}

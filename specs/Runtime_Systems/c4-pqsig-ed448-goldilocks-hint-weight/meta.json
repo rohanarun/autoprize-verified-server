@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed448-goldilocks-hint-weight",
+  "title": "Ed448 Goldilocks Verify: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Ed448 Goldilocks Verify rejects any signature whose hint vector Hamming weight exceeds omega=57.",
+  "status": "open",
+  "solvers": []
+}

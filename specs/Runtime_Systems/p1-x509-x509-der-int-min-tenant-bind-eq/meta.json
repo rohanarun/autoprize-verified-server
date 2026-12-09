@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-der-int-min-tenant-bind-eq",
+  "title": "ASN.1 DER Minimal Integer Encoding: Zero-Trust Tenant Context Exact Equality",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that ASN.1 DER Minimal Integer Encoding blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

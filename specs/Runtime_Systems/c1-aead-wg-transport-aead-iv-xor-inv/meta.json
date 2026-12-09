@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-iv-xor-inv",
+  "title": "WireGuard Transport AEAD: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the WireGuard Transport AEAD packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

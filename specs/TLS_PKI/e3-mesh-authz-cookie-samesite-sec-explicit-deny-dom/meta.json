@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cookie-samesite-sec-explicit-deny-dom",
+  "title": "Cookie __Host- Prefix & SameSite: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in Cookie __Host- Prefix & SameSite always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-resp-prio-aging-safe",
+  "title": "WireGuard Handshake Response: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Handshake Response aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-timestamp-ord-replay-idemp",
+  "title": "Span Start <= End Monotonicity: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Span Start <= End Monotonicity log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

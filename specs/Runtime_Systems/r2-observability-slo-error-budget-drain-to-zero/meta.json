@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-slo-error-budget-drain-to-zero",
+  "title": "SLO Error-Budget Burn Rate: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in SLO Error-Budget Burn Rate reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

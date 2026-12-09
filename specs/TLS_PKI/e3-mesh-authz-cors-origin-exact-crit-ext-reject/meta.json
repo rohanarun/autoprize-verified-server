@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-origin-exact-crit-ext-reject",
+  "title": "CORS Exact Origin (No Wild+Creds): Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CORS Exact Origin (No Wild+Creds) rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

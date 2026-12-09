@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-canary-split-retry-budget-cap",
+  "title": "Canary Weight Sum == 100%: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Canary Weight Sum == 100% denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

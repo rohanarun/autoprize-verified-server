@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-obs-fold-header-cap",
+  "title": "HTTP/1.1 Obsolete Line-Fold Reject: Header Count & Total Byte Budget Enforcement",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Obsolete Line-Fold Reject rejects headers exceeding count 64 or total bytes 4096.",
+  "status": "open",
+  "solvers": []
+}

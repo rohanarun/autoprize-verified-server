@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-loss-thresh-3-window-overflow",
+  "title": "QUIC 3-Packet Reordering Loss: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 3-Packet Reordering Loss rejects any credit increment that would exceed cap 64.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-futex-wait-wake-ring-non-overwrite",
+  "title": "Futex Lost-Wakeup Freedom: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Futex Lost-Wakeup Freedom enqueue preserves head <= tail <= head + 256.",
+  "status": "open",
+  "solvers": []
+}

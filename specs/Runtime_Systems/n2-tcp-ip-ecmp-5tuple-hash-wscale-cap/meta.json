@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-wscale-cap",
+  "title": "ECMP 5-Tuple Flow Affinity: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that ECMP 5-Tuple Flow Affinity clamps shift factors to at most 64, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

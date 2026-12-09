@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-waf-sqli-param-crit-ext-reject",
+  "title": "Parameterized Query Binding Guard: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that Parameterized Query Binding Guard rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

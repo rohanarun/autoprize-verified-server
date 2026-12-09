@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-pkt-bounds-dom",
+  "title": "Slab Allocator Alignment/Disjoint: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint memory access at [off, off + 64) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

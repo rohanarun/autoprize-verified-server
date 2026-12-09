@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-high-water-mono",
+  "title": "TCP SACK Scoreboard Interval Merge: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in TCP SACK Scoreboard Interval Merge never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-secp384r1-mlkem1024-barrett-red",
+  "title": "P-384+ML-KEM-1024 Hybrid: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying P-384+ML-KEM-1024 Hybrid Barrett reduction mod 3329.",
+  "status": "open",
+  "solvers": []
+}

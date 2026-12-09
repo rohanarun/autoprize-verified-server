@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-varint-range",
+  "title": "HPACK Huffman EOS Padding Check: Variable-Length Integer Tier Range Partition",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that HPACK Huffman EOS Padding Check 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

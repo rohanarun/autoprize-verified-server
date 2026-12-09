@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-initial-aead-burst-quota",
+  "title": "QUIC Initial Packet AEAD: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Initial Packet AEAD never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

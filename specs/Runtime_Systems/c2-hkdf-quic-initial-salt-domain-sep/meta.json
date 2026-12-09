@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-initial-salt-domain-sep",
+  "title": "QUIC v1 Initial Salt Derivation: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct QUIC v1 Initial Salt Derivation derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

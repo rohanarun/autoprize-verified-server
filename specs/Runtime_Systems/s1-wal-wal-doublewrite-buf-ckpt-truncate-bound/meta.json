@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-doublewrite-buf-ckpt-truncate-bound",
+  "title": "Doublewrite Buffer Torn-Page Fix: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Doublewrite Buffer Torn-Page Fix never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

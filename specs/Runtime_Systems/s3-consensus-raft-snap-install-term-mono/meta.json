@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-term-mono",
+  "title": "Raft InstallSnapshot Term/Index: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft InstallSnapshot Term/Index term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

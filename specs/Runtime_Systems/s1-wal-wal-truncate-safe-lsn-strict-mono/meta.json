@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-lsn-strict-mono",
+  "title": "WAL Truncation Safety Horizon: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in WAL Truncation Safety Horizon strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

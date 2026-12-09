@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-rekey-after-msg-prio-aging-safe",
+  "title": "WireGuard REKEY_AFTER_MESSAGES: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard REKEY_AFTER_MESSAGES aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

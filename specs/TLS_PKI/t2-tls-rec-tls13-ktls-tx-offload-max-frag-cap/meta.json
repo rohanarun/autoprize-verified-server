@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-tx-offload-max-frag-cap",
+  "title": "kTLS TX Offload SeqNo Sync: Record / Fragment Length Upper Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that kTLS TX Offload SeqNo Sync fragmentation emits chunks strictly bounded by 16384 bytes.",
+  "status": "open",
+  "solvers": []
+}

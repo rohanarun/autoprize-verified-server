@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-terminal-absorb",
+  "title": "Proxy Via-Header Loop Detection: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Proxy Via-Header Loop Detection enters terminal state 8, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

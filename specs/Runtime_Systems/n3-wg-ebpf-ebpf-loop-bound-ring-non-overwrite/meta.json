@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-loop-bound-ring-non-overwrite",
+  "title": "eBPF Bounded Loop Termination: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Bounded Loop Termination enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

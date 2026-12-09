@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-ring-pop-safe",
+  "title": "eBPF 512-Byte Stack Depth Bound: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF 512-Byte Stack Depth Bound dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

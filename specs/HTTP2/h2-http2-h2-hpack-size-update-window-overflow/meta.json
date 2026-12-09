@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-size-update-window-overflow",
+  "title": "HPACK Dynamic Table Size Update: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HPACK Dynamic Table Size Update rejects any credit increment that would exceed cap 4096.",
+  "status": "open",
+  "solvers": []
+}

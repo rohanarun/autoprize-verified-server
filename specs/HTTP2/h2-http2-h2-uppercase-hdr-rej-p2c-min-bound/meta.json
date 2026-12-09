@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-uppercase-hdr-rej-p2c-min-bound",
+  "title": "HTTP/2 Uppercase Header Rejection: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 Uppercase Header Rejection always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-cache-ttl-decay-pipeline-fifo",
+  "title": "DNS Resolver Cache TTL Decay: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Resolver Cache TTL Decay never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

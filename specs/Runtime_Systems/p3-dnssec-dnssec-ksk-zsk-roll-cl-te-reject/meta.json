@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-cl-te-reject",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC KSK/ZSK Double-Sign Roll rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

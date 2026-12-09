@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-cl-data-match-cwnd-floor",
+  "title": "HTTP/2 Content-Length vs DATA Sum: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 Content-Length vs DATA Sum never drops cwnd below minimum floor 1024.",
+  "status": "open",
+  "solvers": []
+}

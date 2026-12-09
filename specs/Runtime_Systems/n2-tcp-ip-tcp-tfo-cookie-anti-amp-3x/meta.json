@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-anti-amp-3x",
+  "title": "TCP Fast Open Cookie Validation: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP Fast Open Cookie Validation never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

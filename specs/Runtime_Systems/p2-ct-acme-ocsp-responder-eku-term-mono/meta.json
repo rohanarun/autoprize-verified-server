@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-responder-eku-term-mono",
+  "title": "OCSP Delegated Responder EKU: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the OCSP Delegated Responder EKU term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

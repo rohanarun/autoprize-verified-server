@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-concurrent-cap",
+  "title": "gRPC Deadline Propagation Monotonic: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Deadline Propagation Monotonic admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

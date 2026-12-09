@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-acl-trie-prio-aging-safe",
+  "title": "XDP LPM ACL Drop-First Precedence: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP LPM ACL Drop-First Precedence aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

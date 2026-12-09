@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-prevote-term-ocsp-freshness",
+  "title": "Raft PreVote Term Stability: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft PreVote Term Stability rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

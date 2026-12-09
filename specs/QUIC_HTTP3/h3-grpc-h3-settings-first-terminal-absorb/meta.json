@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-terminal-absorb",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once HTTP/3 SETTINGS First-Frame Rule enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

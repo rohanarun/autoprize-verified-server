@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-p2c-min-bound",
+  "title": "QUIC 3x Anti-Amplification Limit: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 3x Anti-Amplification Limit always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

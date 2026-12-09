@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-crdt-comm",
+  "title": "Raft ReadIndex Linearizability: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft ReadIndex Linearizability pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

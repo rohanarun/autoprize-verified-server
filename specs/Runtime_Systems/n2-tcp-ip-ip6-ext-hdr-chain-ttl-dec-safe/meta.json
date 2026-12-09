@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-ext-hdr-chain-ttl-dec-safe",
+  "title": "IPv6 Extension Header Chain Bound: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in IPv6 Extension Header Chain Bound strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

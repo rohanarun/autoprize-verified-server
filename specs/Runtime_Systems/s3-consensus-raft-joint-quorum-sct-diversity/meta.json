@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-sct-diversity",
+  "title": "Raft Joint-Consensus Intersection: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Joint-Consensus Intersection enforces at least 4 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

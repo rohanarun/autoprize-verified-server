@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-256-compress-bound",
+  "title": "HQC-256 Code-Based KEM: Ciphertext Compression Bit-Width Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that HQC-256 Code-Based KEM d-bit coefficient compression produces values strictly below 2^d.",
+  "status": "open",
+  "solvers": []
+}

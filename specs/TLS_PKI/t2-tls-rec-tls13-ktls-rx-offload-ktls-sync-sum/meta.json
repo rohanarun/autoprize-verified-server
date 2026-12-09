@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-rx-offload-ktls-sync-sum",
+  "title": "kTLS RX Offload Key Sync: Offload TX/RX Byte-Counter Conservation",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that transferring n bytes across kTLS RX Offload Key Sync preserves pending + sent = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-sct-quorum-3-2pc-unanimous",
+  "title": "CT 3-Log SCT Quorum Policy: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT 3-Log SCT Quorum Policy commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-newreno-cwnd-window-overflow",
+  "title": "QUIC NewReno Congestion Window: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC NewReno Congestion Window rejects any credit increment that would exceed cap 65536.",
+  "status": "open",
+  "solvers": []
+}

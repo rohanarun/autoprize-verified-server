@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Rounding an offset up to a positive alignment a via ((off + a - 1) / a) * a yields a multiple of a within [off, off + a).",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

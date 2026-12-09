@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-ckpt-truncate-bound",
+  "title": "WAL 2PC Prepare-Before-Vote: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL 2PC Prepare-Before-Vote never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

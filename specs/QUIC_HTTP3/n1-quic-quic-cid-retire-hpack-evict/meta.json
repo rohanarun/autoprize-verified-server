@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cid-retire-hpack-evict",
+  "title": "QUIC Active CID Limit & Retire: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC Active CID Limit & Retire after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

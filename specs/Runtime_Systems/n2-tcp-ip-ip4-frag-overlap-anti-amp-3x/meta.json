@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-anti-amp-3x",
+  "title": "IPv4 RFC 1858 Fragment Overlap: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that IPv4 RFC 1858 Fragment Overlap never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

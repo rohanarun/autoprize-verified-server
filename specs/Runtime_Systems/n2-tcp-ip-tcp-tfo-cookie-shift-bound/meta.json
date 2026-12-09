@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-shift-bound",
+  "title": "TCP Fast Open Cookie Validation: Window Shift Distance Non-Negative & Exact",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that advancing TCP Fast Open Cookie Validation to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

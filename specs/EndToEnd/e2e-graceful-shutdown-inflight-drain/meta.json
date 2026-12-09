@@ -4,6 +4,9 @@
   "area": "End-to-End Server Stack",
   "difficulty": "hard",
   "summary": "Prove that a server's graceful shutdown state machine (`Running -> Draining -> Stopped`) rejects all new requests once Draining, only enters Stopped at `inFlight = 0`, and conserves `accepted = inFlight + finished`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

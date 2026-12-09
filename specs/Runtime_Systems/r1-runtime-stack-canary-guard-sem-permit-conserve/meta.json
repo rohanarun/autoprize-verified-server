@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-stack-canary-guard-sem-permit-conserve",
+  "title": "Async Task Stack Guard Bounds: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Async Task Stack Guard Bounds preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

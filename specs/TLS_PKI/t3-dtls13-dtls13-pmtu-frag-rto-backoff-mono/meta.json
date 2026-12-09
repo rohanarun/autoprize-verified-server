@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-pmtu-frag-rto-backoff-mono",
+  "title": "DTLS 1.3 PMTU Handshake Fragment: Exponential Backoff Monotonicity & Ceiling",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 PMTU Handshake Fragment clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

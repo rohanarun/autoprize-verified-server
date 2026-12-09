@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-retry-budget-cap",
+  "title": "WebSocket Client-to-Server Masking: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebSocket Client-to-Server Masking denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

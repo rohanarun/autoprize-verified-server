@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-mpsc-queue-fifo-sem-permit-conserve",
+  "title": "MPSC Intrusive Queue Ordering: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in MPSC Intrusive Queue Ordering preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

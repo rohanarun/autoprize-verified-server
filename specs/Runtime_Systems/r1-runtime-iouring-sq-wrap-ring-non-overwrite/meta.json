@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-iouring-sq-wrap-ring-non-overwrite",
+  "title": "io_uring SQ Head/Tail Wrap Math: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that io_uring SQ Head/Tail Wrap Math enqueue preserves head <= tail <= head + 4096.",
+  "status": "open",
+  "solvers": []
+}

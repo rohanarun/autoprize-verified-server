@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-alg-none-reject",
+  "title": "SSRF Private/Link-Local Egress Deny: Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SSRF Private/Link-Local Egress Deny rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

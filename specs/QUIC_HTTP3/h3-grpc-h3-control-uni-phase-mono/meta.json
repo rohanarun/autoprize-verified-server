@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-control-uni-phase-mono",
+  "title": "HTTP/3 Single Control Stream: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in HTTP/3 Single Control Stream never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

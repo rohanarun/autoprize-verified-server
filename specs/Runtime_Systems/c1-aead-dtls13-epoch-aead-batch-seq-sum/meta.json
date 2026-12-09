@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-batch-seq-sum",
+  "title": "DTLS 1.3 Epoch AEAD: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive DTLS 1.3 Epoch AEAD nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

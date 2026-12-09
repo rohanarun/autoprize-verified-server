@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that IPv4 CIDR subnet containment is reflexive and transitive, and that any IP matching a sub-prefix also matches its super-prefix.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

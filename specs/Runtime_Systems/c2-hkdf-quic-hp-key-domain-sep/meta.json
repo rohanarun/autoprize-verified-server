@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-domain-sep",
+  "title": "QUIC Header Protection Key: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct QUIC Header Protection Key derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-span-time-ord",
+  "title": "ARIES CLR Undo Idempotence: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in ARIES CLR Undo Idempotence guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

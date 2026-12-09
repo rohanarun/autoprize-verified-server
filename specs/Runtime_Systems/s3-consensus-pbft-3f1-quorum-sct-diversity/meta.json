@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-sct-diversity",
+  "title": "PBFT 3f+1 Byzantine Quorum: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that PBFT 3f+1 Byzantine Quorum enforces at least 5 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

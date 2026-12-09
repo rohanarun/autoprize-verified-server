@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-split-bal-bloom-no-fn",
+  "title": "B+-Tree Half-Full Split Balance: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into B+-Tree Half-Full Split Balance, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

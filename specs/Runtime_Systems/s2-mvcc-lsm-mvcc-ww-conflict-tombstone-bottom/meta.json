@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ww-conflict-tombstone-bottom",
+  "title": "MVCC First-Committer-Wins Guard: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC First-Committer-Wins Guard preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-init-window-delta-drr-quantum",
+  "title": "HTTP/2 SETTINGS Initial Window Delta: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 SETTINGS Initial Window Delta consumes at most deficit + 8192 bytes.",
+  "status": "open",
+  "solvers": []
+}

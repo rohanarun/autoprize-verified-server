@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-label-card-counter-mono",
+  "title": "Metric Label Cardinality Cap: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Metric Label Cardinality Cap never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-epoch-lex-order",
+  "title": "CIDR Longest-Prefix Match Order: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in CIDR Longest-Prefix Match Order always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

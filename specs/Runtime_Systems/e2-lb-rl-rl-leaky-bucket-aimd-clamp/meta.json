@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-aimd-clamp",
+  "title": "Leaky Bucket Queue Drain Bound: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Leaky Bucket Queue Drain Bound keep concurrency inside [1, 1000].",
+  "status": "open",
+  "solvers": []
+}

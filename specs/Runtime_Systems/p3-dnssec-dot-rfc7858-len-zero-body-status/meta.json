@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-zero-body-status",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoT RFC 7858 2-Byte Length Prefix enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

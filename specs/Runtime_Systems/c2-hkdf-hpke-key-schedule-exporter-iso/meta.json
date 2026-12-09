@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-exporter-iso",
+  "title": "HPKE RFC 9180 Key Schedule: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that HPKE RFC 9180 Key Schedule exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

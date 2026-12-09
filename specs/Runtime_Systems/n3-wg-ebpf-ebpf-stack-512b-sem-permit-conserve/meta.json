@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-sem-permit-conserve",
+  "title": "eBPF 512-Byte Stack Depth Bound: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in eBPF 512-Byte Stack Depth Bound preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

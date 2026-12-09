@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-svid-rotate-cors-cred-no-wild",
+  "title": "SPIFFE X509-SVID Rotation Overlap: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE X509-SVID Rotation Overlap forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

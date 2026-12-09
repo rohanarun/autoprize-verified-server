@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-commit-mono",
+  "title": "Delta CRL Base-Number Merge: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Delta CRL Base-Number Merge commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

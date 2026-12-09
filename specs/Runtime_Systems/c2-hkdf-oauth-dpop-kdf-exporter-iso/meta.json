@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-exporter-iso",
+  "title": "OAuth2 DPoP Binding KDF: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that OAuth2 DPoP Binding KDF exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

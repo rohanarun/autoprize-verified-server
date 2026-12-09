@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-frame-size-drr-quantum",
+  "title": "HTTP/2 SETTINGS_MAX_FRAME_SIZE: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 SETTINGS_MAX_FRAME_SIZE consumes at most deficit + 16384 bytes.",
+  "status": "open",
+  "solvers": []
+}

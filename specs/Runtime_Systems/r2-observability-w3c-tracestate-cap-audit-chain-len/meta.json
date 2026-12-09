@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-tracestate-cap-audit-chain-len",
+  "title": "W3C tracestate 32-Member Cap: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to W3C tracestate 32-Member Cap advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

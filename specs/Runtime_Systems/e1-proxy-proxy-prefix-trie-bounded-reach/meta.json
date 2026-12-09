@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-bounded-reach",
+  "title": "Proxy Longest-Prefix Route Match: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 16 forward steps in Proxy Longest-Prefix Route Match always reach terminal phase 16.",
+  "status": "open",
+  "solvers": []
+}

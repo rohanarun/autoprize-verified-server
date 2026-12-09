@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-loss-thresh-3-p2c-min-bound",
+  "title": "QUIC 3-Packet Reordering Loss: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 3-Packet Reordering Loss always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

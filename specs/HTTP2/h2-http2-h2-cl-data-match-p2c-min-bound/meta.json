@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-cl-data-match-p2c-min-bound",
+  "title": "HTTP/2 Content-Length vs DATA Sum: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 Content-Length vs DATA Sum always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-cl-te-reject",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 2-0-1 TA Constraint rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

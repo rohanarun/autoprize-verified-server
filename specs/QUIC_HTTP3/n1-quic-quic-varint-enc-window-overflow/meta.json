@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-varint-enc-window-overflow",
+  "title": "QUIC RFC 9000 VarInt Minimal Enc: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC RFC 9000 VarInt Minimal Enc rejects any credit increment that would exceed cap 16384.",
+  "status": "open",
+  "solvers": []
+}

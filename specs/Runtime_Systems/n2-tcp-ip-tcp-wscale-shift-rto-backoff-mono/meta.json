@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-rto-backoff-mono",
+  "title": "TCP RFC 7323 Window Scale <= 14: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP RFC 7323 Window Scale <= 14 clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

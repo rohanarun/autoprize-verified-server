@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-below-floor-drop",
+  "title": "TCP PAWS Timestamp Wrap Guard: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP PAWS Timestamp Wrap Guard rejects any sequence number strictly below highest - 1024.",
+  "status": "open",
+  "solvers": []
+}

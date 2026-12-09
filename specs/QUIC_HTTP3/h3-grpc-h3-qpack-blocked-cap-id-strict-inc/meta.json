@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-id-strict-inc",
+  "title": "QPACK Max Blocked Streams Cap: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in QPACK Max Blocked Streams Cap preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

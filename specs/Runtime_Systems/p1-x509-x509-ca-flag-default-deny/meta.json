@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-ca-flag-default-deny",
+  "title": "X.509 BasicConstraints CA Flag: Default-Deny Policy Baseline",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 BasicConstraints CA Flag denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

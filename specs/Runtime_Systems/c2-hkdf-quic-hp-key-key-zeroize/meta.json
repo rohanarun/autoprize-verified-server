@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-key-zeroize",
+  "title": "QUIC Header Protection Key: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting QUIC Header Protection Key clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

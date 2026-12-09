@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-tls13-record-aead-burst-quota",
+  "title": "TLS 1.3 Record AEAD: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Record AEAD never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

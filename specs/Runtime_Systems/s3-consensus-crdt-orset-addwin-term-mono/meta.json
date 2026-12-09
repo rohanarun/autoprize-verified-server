@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-term-mono",
+  "title": "OR-Set CRDT Add-Wins Semantics: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the OR-Set CRDT Add-Wins Semantics term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

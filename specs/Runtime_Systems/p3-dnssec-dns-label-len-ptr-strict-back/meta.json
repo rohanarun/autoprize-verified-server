@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-label-len-ptr-strict-back",
+  "title": "DNS RFC 1035 Label Length <= 63: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS RFC 1035 Label Length <= 63 pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

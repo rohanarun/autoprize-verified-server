@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-window-overflow-cwnd-floor",
+  "title": "HTTP/2 2^31-1 Window Overflow: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 2^31-1 Window Overflow never drops cwnd below minimum floor 65535.",
+  "status": "open",
+  "solvers": []
+}

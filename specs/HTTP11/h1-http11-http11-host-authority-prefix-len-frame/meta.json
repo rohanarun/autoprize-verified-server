@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-host-authority-prefix-len-frame",
+  "title": "HTTP/1.1 Host vs URI Authority: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed HTTP/1.1 Host vs URI Authority frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

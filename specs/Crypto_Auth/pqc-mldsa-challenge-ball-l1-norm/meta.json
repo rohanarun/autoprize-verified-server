@@ -4,6 +4,8 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove any ML-DSA challenge polynomial with coefficients in {-1, 0, 1} has L1 norm equal to its nonzero count.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

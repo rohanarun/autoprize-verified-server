@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-full-1rtt-terminal-absorb",
+  "title": "TLS 1.3 Full 1-RTT Handshake: Terminal / Closed State Absorbing Invariant",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once TLS 1.3 Full 1-RTT Handshake enters terminal state 7, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-loop-bound-pkt-bounds-dom",
+  "title": "eBPF Bounded Loop Termination: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Bounded Loop Termination memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

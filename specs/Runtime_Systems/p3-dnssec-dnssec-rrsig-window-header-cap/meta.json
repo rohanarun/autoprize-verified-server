@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-header-cap",
+  "title": "DNSSEC RRSIG Inception/Expiration: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration rejects headers exceeding count 3600 or total bytes 86400.",
+  "status": "open",
+  "solvers": []
+}

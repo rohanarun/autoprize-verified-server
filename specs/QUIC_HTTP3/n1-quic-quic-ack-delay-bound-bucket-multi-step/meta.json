@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-ack-delay-bound-bucket-multi-step",
+  "title": "QUIC RFC 9002 ACK Delay Clamping: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC RFC 9002 ACK Delay Clamping preserve tokens <= 1000.",
+  "status": "open",
+  "solvers": []
+}

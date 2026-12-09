@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-256s-ct-cswap-inv",
+  "title": "SLH-DSA-SHAKE-256s: Constant-Time Conditional Swap Involution",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that applying SLH-DSA-SHAKE-256s conditional swap twice with the same secret bit restores (a, b).",
+  "status": "open",
+  "solvers": []
+}

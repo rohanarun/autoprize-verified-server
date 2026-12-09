@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-tri-state-retry-budget-cap",
+  "title": "Circuit Breaker Closed/Open/Half: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Circuit Breaker Closed/Open/Half denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

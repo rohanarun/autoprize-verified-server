@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-replay-converge-card-cap",
+  "title": "Crash Replay Idempotent Convergence: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Crash Replay Idempotent Convergence preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

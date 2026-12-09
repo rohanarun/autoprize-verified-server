@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-lsn-strict-mono",
+  "title": "NVMe Atomic Write Boundary Guard: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in NVMe Atomic Write Boundary Guard strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-middlebox-ccs-auth-before-app",
+  "title": "TLS 1.3 Middlebox Compat CCS: Authentication Precedes Application Data",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Middlebox Compat CCS cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

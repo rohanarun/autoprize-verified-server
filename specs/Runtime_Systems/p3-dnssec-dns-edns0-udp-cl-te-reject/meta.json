@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-cl-te-reject",
+  "title": "EDNS0 UDP Payload Size Clamping: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that EDNS0 UDP Payload Size Clamping rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

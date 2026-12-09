@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-mss-clamp-range",
+  "title": "ICMP Unreachable Rate-Limit Cap: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in ICMP Unreachable Rate-Limit Cap always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-id-strict-inc",
+  "title": "WebSocket Fragmented Frame FSM: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in WebSocket Fragmented Frame FSM preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

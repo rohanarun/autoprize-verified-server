@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-record-mask-mss-clamp-range",
+  "title": "DTLS 1.3 Record Number Encryption: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in DTLS 1.3 Record Number Encryption always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

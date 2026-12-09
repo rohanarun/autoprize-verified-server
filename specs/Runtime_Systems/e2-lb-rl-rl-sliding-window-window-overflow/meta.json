@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-window-overflow",
+  "title": "Sliding Window Log Accuracy: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Sliding Window Log Accuracy rejects any credit increment that would exceed cap 1000.",
+  "status": "open",
+  "solvers": []
+}

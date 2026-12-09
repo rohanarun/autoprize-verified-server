@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-staple-fresh-ocsp-freshness",
+  "title": "OCSP Stapling Freshness Window: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that OCSP Stapling Freshness Window rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

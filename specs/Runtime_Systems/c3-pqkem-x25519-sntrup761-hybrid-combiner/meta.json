@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-x25519-sntrup761-hybrid-combiner",
+  "title": "X25519+sntrup761 SSH Hybrid: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the X25519+sntrup761 SSH Hybrid hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

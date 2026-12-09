@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-high-water-mono",
+  "title": "IPv4 RFC 1858 Fragment Overlap: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in IPv4 RFC 1858 Fragment Overlap never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

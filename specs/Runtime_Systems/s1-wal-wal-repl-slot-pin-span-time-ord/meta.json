@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-span-time-ord",
+  "title": "Replication Slot WAL Retention: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Replication Slot WAL Retention guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

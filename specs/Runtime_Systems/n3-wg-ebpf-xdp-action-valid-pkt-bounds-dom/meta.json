@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-action-valid-pkt-bounds-dom",
+  "title": "XDP Verdict Pass/Drop/Tx/Redirect: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP Verdict Pass/Drop/Tx/Redirect memory access at [off, off + 14) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

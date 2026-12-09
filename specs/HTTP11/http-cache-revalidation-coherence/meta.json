@@ -6,6 +6,7 @@
   "summary": "Prove that an HTTP reverse-proxy cache honoring Cache-Control: no-store and ETag validation never caches private/no-store responses and never serves a stale body mismatched with its ETag.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

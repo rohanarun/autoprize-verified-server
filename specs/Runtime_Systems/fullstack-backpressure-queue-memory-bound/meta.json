@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a server shedding excess requests with HTTP 503 whenever `queuedMem + activeMem + reqBytes > maxMem` never exceeds `maxMem` and conserves memory across enqueue, start-work, and finish-work.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

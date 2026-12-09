@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-seqlock-even",
+  "title": "eBPF RingBuf Reserve/Submit Pair: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that eBPF RingBuf Reserve/Submit Pair writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-idle-reap-terminal-absorb",
+  "title": "Idle Keep-Alive Pool Reaping: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Idle Keep-Alive Pool Reaping enters terminal state 12, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

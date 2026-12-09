@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-ocsp-freshness",
+  "title": "Raft CommitIndex Monotonicity: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft CommitIndex Monotonicity rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-host-required-ttl-decay-zero",
+  "title": "HTTP/1.1 Mandatory Host Header: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in HTTP/1.1 Mandatory Host Header monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

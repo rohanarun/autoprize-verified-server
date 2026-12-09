@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stream-fin-size-credit-conserve",
+  "title": "QUIC Stream Final Size Invariant: Flow-Control Credit Conservation Law",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in QUIC Stream Final Size Invariant preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

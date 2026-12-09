@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-shadow-iso-terminal-absorb",
+  "title": "Shadow/Mirror Traffic Isolation: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Shadow/Mirror Traffic Isolation enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-cl-te-reject",
+  "title": "DNSSEC NSEC3 Iteration Cap: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC NSEC3 Iteration Cap rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

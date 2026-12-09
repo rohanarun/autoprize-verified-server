@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-multi-key-iso",
+  "title": "DTLS 1.3 Epoch AEAD: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client DTLS 1.3 Epoch AEAD directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

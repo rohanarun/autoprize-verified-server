@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-term-mono",
+  "title": "Raft Current-Term Commit Rule: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft Current-Term Commit Rule term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

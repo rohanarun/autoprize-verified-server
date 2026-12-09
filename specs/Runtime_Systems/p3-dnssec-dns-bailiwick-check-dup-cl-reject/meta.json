@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-bailiwick-check-dup-cl-reject",
+  "title": "DNS Glue Bailiwick Contamination: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Glue Bailiwick Contamination accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

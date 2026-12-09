@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-tc-tcp-fallback-label-bound",
+  "title": "DNS Truncation TC->TCP Fallback: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Truncation TC->TCP Fallback parser enforces every field length <= 512 and total length <= 4096.",
+  "status": "open",
+  "solvers": []
+}

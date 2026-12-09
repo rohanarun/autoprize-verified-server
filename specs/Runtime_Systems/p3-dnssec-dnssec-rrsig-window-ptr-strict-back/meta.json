@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-ptr-strict-back",
+  "title": "DNSSEC RRSIG Inception/Expiration: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-early-exporter-seq-strict-lt",
+  "title": "TLS 1.3 Early Exporter Guard: Sequence Number Overflow Boundary Guard",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Early Exporter Guard halts before the sequence counter wraps around 1024.",
+  "status": "open",
+  "solvers": []
+}

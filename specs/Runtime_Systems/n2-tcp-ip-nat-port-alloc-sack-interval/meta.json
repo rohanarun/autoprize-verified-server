@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-nat-port-alloc-sack-interval",
+  "title": "NAT Ephemeral Port Disjointness: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in NAT Ephemeral Port Disjointness contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

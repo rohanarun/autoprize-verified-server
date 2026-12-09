@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-hpke-base-aead-epoch-mono",
+  "title": "HPKE Base Mode AEAD: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating HPKE Base Mode AEAD record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

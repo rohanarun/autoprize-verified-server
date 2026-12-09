@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-dup-cl-header-cap",
+  "title": "HTTP/1.1 Duplicate Content-Length: Header Count & Total Byte Budget Enforcement",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Duplicate Content-Length rejects headers exceeding count 64 or total bytes 8192.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-prevote-term-2pc-unanimous",
+  "title": "Raft PreVote Term Stability: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft PreVote Term Stability commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

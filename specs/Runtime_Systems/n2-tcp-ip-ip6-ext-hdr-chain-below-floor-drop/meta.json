@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-ext-hdr-chain-below-floor-drop",
+  "title": "IPv6 Extension Header Chain Bound: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv6 Extension Header Chain Bound rejects any sequence number strictly below highest - 64.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-sntrup761-ct-len-exact",
+  "title": "Streamlined NTRU Prime 761: Encapsulation Output Length Exactness",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that Streamlined NTRU Prime 761 ciphertext concatenation preserves total length across u and v components.",
+  "status": "open",
+  "solvers": []
+}

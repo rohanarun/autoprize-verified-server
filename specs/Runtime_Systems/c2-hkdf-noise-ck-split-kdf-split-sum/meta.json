@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-kdf-split-sum",
+  "title": "Noise Protocol Chaining Key Split: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a Noise Protocol Chaining Key Split key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

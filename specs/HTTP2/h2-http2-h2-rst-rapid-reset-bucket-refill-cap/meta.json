@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-rst-rapid-reset-bucket-refill-cap",
+  "title": "HTTP/2 CVE-2023-44487 Rapid Reset: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 CVE-2023-44487 Rapid Reset never exceeds burst capacity 100.",
+  "status": "open",
+  "solvers": []
+}

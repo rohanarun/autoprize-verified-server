@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-ttl-dec-safe",
+  "title": "TCP RFC 7323 Window Scale <= 14: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in TCP RFC 7323 Window Scale <= 14 strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

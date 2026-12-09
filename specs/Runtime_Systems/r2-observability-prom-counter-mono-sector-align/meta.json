@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-counter-mono-sector-align",
+  "title": "Prometheus Counter Non-Decreasing: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Prometheus Counter Non-Decreasing write size up to 1 bytes is both >= size and divisible by 1.",
+  "status": "open",
+  "solvers": []
+}

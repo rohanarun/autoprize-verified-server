@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-salt-entropy",
+  "title": "MLS Epoch Secret Ratchet: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in MLS Epoch Secret Ratchet always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

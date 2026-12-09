@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-lease-read-crdt-assoc",
+  "title": "Raft Leader Lease Clock Bound: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Leader Lease Clock Bound merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

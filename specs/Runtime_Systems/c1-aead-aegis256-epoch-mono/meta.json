@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis256-epoch-mono",
+  "title": "AEGIS-256: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating AEGIS-256 record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doh-rfc8484-wire-ptr-strict-back",
+  "title": "DoH RFC 8484 Wire Format Framing: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoH RFC 8484 Wire Format Framing pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

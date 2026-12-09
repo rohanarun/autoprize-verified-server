@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-hoplimit-wscale-cap",
+  "title": "IPv6 Hop-Limit Decrement Safety: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that IPv6 Hop-Limit Decrement Safety clamps shift factors to at most 255, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

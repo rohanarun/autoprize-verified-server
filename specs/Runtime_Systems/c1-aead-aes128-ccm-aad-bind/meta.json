@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm-aad-bind",
+  "title": "AES-128-CCM: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the AES-128-CCM MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

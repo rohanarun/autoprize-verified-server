@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-server-hts-transcript-mono",
+  "title": "TLS 1.3 Server Handshake Traffic Secret: Transcript Hash Prefix Length Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that appending handshake messages to the TLS 1.3 Server Handshake Traffic Secret transcript strictly increases byte length for non-empty frames.",
+  "status": "open",
+  "solvers": []
+}

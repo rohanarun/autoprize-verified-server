@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-retry-budget-cap",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC-over-HTTP/2 Status Mapping denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

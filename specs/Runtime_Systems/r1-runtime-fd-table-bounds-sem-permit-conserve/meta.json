@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-fd-table-bounds-sem-permit-conserve",
+  "title": "File Descriptor Table Bounds: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in File Descriptor Table Bounds preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

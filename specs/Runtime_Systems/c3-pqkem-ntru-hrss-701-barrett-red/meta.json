@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hrss-701-barrett-red",
+  "title": "NTRU-HRSS-701: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying NTRU-HRSS-701 Barrett reduction mod 8192.",
+  "status": "open",
+  "solvers": []
+}

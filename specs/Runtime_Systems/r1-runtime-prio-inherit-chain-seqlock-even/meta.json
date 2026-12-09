@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-inherit-chain-seqlock-even",
+  "title": "Priority Inheritance Inversion Fix: SeqLock Even-Version Consistent Read Gate",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that Priority Inheritance Inversion Fix writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

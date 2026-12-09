@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-terminal-absorb",
+  "title": "Idempotent-Only Method Retry Gate: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Idempotent-Only Method Retry Gate enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

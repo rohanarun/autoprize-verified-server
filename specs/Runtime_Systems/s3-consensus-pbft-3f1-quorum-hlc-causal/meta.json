@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-hlc-causal",
+  "title": "PBFT 3f+1 Byzantine Quorum: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in PBFT 3f+1 Byzantine Quorum produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

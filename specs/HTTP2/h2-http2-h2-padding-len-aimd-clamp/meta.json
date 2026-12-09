@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-padding-len-aimd-clamp",
+  "title": "HTTP/2 Frame Padding Bound Check: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 Frame Padding Bound Check keep concurrency inside [1, 255].",
+  "status": "open",
+  "solvers": []
+}

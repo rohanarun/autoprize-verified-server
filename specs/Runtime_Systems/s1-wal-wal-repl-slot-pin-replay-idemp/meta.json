@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-replay-idemp",
+  "title": "Replication Slot WAL Retention: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Replication Slot WAL Retention log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

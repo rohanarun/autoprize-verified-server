@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-shift-bound",
+  "title": "IPv4 RFC 1858 Fragment Overlap: Window Shift Distance Non-Negative & Exact",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that advancing IPv4 RFC 1858 Fragment Overlap to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

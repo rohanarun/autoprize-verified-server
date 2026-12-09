@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-loss-thresh-3-bucket-multi-step",
+  "title": "QUIC 3-Packet Reordering Loss: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC 3-Packet Reordering Loss preserve tokens <= 64.",
+  "status": "open",
+  "solvers": []
+}

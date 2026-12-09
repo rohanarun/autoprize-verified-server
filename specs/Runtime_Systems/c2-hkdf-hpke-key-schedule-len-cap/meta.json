@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-len-cap",
+  "title": "HPKE RFC 9180 Key Schedule: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that HPKE RFC 9180 Key Schedule rejects any HKDF-Expand output length exceeding 255 * 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

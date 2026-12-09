@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-exporter-iso",
+  "title": "Noise Protocol Chaining Key Split: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that Noise Protocol Chaining Key Split exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

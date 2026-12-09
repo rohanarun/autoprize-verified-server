@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-bike-l1-barrett-red",
+  "title": "BIKE-L1 QC-MDPC KEM: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying BIKE-L1 QC-MDPC KEM Barrett reduction mod 257.",
+  "status": "open",
+  "solvers": []
+}

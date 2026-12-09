@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-bounded-reach",
+  "title": "QPACK Max Blocked Streams Cap: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in QPACK Max Blocked Streams Cap always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

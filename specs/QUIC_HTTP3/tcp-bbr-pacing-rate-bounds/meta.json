@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Verify that BBR pacing rate calculation is monotonic in bottleneck bandwidth and satisfies Drain <= Cruise <= ProbeBW ordering.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

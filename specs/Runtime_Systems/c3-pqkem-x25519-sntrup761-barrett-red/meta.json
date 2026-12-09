@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-x25519-sntrup761-barrett-red",
+  "title": "X25519+sntrup761 SSH Hybrid: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying X25519+sntrup761 SSH Hybrid Barrett reduction mod 4591.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-key-zeroize",
+  "title": "Noise Protocol Chaining Key Split: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting Noise Protocol Chaining Key Split clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

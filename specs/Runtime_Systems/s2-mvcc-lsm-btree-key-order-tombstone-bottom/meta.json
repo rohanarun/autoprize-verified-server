@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-key-order-tombstone-bottom",
+  "title": "B+-Tree Sorted Key Invariant: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that B+-Tree Sorted Key Invariant preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

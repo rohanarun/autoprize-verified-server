@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-term-mono",
+  "title": "Two-Phase Commit Atomicity: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Two-Phase Commit Atomicity term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a multi-tenant HTTP cache keyed by `(tenantId, pathId)` guarantees strict non-interference: writing or caching an entry for `tenantA` never alters any cache lookup for `tenantB \u2260 tenantA`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

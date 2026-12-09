@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-quorum-overlap",
+  "title": "Delta CRL Base-Number Merge: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Delta CRL Base-Number Merge overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

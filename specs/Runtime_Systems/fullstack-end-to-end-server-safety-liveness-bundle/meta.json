@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove a grand compositional invariant combining TLS admission, RBAC check, tenant quota cap, idempotent WAL commit, audit-log lockstep, and graceful drain into a single end-to-end server state machine.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

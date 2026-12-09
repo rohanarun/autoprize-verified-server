@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-phase-mono",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in gRPC-over-HTTP/2 Status Mapping never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

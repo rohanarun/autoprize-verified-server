@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-secp384r1-mlkem1024-fo-implicit-rej",
+  "title": "P-384+ML-KEM-1024 Hybrid: Fujisaki-Okamoto Implicit Rejection Selection",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that P-384+ML-KEM-1024 Hybrid decapsulation returns the re-encrypted shared secret iff ciphertext verification succeeds.",
+  "status": "open",
+  "solvers": []
+}

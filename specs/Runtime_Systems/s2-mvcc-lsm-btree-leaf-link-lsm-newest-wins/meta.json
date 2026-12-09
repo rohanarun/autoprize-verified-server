@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-leaf-link-lsm-newest-wins",
+  "title": "B+-Tree Right-Sibling Link Order: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in B+-Tree Right-Sibling Link Order selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

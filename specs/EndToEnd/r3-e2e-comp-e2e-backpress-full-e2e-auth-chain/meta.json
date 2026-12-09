@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-backpress-full-e2e-auth-chain",
+  "title": "HTTP/2 Window -> Sem -> io_uring: End-to-End Authenticated Channel-to-Handler Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 Window -> Sem -> io_uring permits handler execution only when transport auth, framing, and AuthZ all succeed.",
+  "status": "open",
+  "solvers": []
+}

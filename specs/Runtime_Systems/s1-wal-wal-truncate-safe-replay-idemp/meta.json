@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-replay-idemp",
+  "title": "WAL Truncation Safety Horizon: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same WAL Truncation Safety Horizon log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

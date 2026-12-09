@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "A wildcard SAN pattern `*.a.b` matches only single-label subdomains with equal tail labels, never bare domains, multi-label subdomains, or TLD wildcards.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

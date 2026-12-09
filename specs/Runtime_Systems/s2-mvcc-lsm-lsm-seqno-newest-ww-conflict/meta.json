@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-seqno-newest-ww-conflict",
+  "title": "LSM Highest-SeqNo Lookup Wins: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Highest-SeqNo Lookup Wins aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

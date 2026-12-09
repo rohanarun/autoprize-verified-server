@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-timer-wheel-slot-ring-pop-safe",
+  "title": "Hashed Timer Wheel Slot Bounds: Ring Buffer Consumer Non-Underflow",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hashed Timer Wheel Slot Bounds dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-bloom-no-false-neg-ww-conflict",
+  "title": "Bloom Filter Zero False-Negative: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that Bloom Filter Zero False-Negative aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

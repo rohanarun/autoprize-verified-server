@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac1-ring-non-overwrite",
+  "title": "WireGuard MAC1 Load-Shedding: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard MAC1 Load-Shedding enqueue preserves head <= tail <= head + 148.",
+  "status": "open",
+  "solvers": []
+}

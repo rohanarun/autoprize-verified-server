@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-san-wildcard-cors-cred-no-wild",
+  "title": "X.509 SAN Leftmost Wildcard: CORS Wildcard-With-Credentials Rejection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 SAN Leftmost Wildcard forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-dup-cl-reject",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS 0x20 Mixed-Case Anti-Spoof accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

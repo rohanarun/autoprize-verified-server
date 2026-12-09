@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-shift-bound",
+  "title": "ECMP 5-Tuple Flow Affinity: Window Shift Distance Non-Negative & Exact",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that advancing ECMP 5-Tuple Flow Affinity to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

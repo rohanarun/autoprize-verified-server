@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-term-mono",
+  "title": "G-Counter CRDT Join-Semilattice: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the G-Counter CRDT Join-Semilattice term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

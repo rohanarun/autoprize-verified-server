@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-l4-dnat-csum-ring-pop-safe",
+  "title": "XDP L4 DNAT Checksum Incremental: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP L4 DNAT Checksum Incremental dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

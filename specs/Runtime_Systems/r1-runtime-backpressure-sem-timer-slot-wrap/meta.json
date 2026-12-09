@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-backpressure-sem-timer-slot-wrap",
+  "title": "Bounded Semaphore Permit Conserv: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Bounded Semaphore Permit Conserv lands inside [0, 512).",
+  "status": "open",
+  "solvers": []
+}

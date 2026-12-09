@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-id-strict-inc",
+  "title": "Proxy Via-Header Loop Detection: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Proxy Via-Header Loop Detection preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

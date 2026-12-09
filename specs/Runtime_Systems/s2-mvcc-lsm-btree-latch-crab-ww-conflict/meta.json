@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-latch-crab-ww-conflict",
+  "title": "B+-Tree Latch-Crabbing Deadlock Free: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that B+-Tree Latch-Crabbing Deadlock Free aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

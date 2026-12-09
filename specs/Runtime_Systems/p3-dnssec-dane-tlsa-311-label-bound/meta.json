@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-label-bound",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match parser enforces every field length <= 32 and total length <= 64.",
+  "status": "open",
+  "solvers": []
+}

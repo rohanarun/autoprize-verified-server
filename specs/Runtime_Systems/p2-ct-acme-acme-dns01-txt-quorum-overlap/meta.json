@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-quorum-overlap",
+  "title": "ACME DNS-01 TXT Digest Binding: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 3 nodes in ACME DNS-01 TXT Digest Binding overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

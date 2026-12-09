@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-ballot-mono-2pc-unanimous",
+  "title": "Multi-Paxos Ballot Monotonicity: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Multi-Paxos Ballot Monotonicity commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

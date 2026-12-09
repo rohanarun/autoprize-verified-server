@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-ecn-cwr-mss-clamp-range",
+  "title": "TCP ECN ECE/CWR Signaling FSM: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP ECN ECE/CWR Signaling FSM always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

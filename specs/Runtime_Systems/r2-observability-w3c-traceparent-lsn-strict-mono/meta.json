@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-lsn-strict-mono",
+  "title": "W3C TraceContext traceparent Parse: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in W3C TraceContext traceparent Parse strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

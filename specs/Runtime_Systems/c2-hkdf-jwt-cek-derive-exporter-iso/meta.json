@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-exporter-iso",
+  "title": "JWE Content Encryption Key Derive: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that JWE Content Encryption Key Derive exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

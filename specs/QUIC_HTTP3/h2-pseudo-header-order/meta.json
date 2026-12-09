@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "hard",
   "summary": "In a valid HTTP/2 header block, all pseudo-headers appear strictly before all regular headers, so no regular header precedes a pseudo-header.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

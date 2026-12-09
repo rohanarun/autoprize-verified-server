@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-seqno-newest-lsm-newest-wins",
+  "title": "LSM Highest-SeqNo Lookup Wins: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in LSM Highest-SeqNo Lookup Wins selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

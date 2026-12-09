@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-http01-token-sct-diversity",
+  "title": "ACME HTTP-01 KeyAuth Binding: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME HTTP-01 KeyAuth Binding enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

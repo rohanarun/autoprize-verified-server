@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-ttl-decay-zero",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNSSEC Authenticated Data (AD) Bit monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

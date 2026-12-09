@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-dyn-evict-p2c-min-bound",
+  "title": "HPACK Dynamic Table Eviction: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HPACK Dynamic Table Eviction always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

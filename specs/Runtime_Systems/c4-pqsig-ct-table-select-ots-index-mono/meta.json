@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-table-select-ots-index-mono",
+  "title": "Constant-Time S-Box Select: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Constant-Time S-Box Select never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

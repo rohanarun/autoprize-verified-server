@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-continuation-atom-cwnd-floor",
+  "title": "HTTP/2 CONTINUATION Block Atomicity: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 CONTINUATION Block Atomicity never drops cwnd below minimum floor 256.",
+  "status": "open",
+  "solvers": []
+}

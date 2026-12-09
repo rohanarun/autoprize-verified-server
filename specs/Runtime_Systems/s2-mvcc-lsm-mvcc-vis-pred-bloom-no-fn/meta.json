@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-vis-pred-bloom-no-fn",
+  "title": "MVCC Snapshot Visibility Predicate: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into MVCC Snapshot Visibility Predicate, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

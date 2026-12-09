@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ssi-rw-cycle-gc-horizon",
+  "title": "SSI rw-Antidependency Cycle Guard: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that SSI rw-Antidependency Cycle Guard never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-crdt-assoc",
+  "title": "ACME Replay-Nonce Single-Use: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that the ACME Replay-Nonce Single-Use merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

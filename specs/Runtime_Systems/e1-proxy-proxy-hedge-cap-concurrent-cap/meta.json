@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hedge-cap-concurrent-cap",
+  "title": "Hedged Request Fan-Out Cap: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Hedged Request Fan-Out Cap admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

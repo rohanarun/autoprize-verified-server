@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-key-zeroize",
+  "title": "QUIC Key Phase Update Derivation: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting QUIC Key Phase Update Derivation clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

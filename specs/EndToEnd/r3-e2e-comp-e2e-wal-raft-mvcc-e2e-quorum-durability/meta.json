@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-wal-raft-mvcc-e2e-quorum-durability",
+  "title": "WAL -> Raft Quorum -> MVCC Read: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in WAL -> Raft Quorum -> MVCC Read with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

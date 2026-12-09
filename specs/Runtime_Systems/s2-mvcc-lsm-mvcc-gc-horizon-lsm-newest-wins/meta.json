@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-gc-horizon-lsm-newest-wins",
+  "title": "MVCC Vacuum Safe Horizon Bound: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in MVCC Vacuum Safe Horizon Bound selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

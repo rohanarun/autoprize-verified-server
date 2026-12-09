@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-epoch-lex-order",
+  "title": "TCP PAWS Timestamp Wrap Guard: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP PAWS Timestamp Wrap Guard always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

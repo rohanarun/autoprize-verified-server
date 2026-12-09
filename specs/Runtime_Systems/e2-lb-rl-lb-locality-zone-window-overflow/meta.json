@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-window-overflow",
+  "title": "Zone-Aware Locality Failover: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Zone-Aware Locality Failover rejects any credit increment that would exceed cap 100.",
+  "status": "open",
+  "solvers": []
+}

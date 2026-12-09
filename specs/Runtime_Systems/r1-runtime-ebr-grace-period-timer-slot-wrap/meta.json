@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-ebr-grace-period-timer-slot-wrap",
+  "title": "Epoch-Based Reclamation Safety: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Epoch-Based Reclamation Safety lands inside [0, 64).",
+  "status": "open",
+  "solvers": []
+}

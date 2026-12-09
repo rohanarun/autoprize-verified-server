@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-padding-len-cwnd-floor",
+  "title": "HTTP/2 Frame Padding Bound Check: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 Frame Padding Bound Check never drops cwnd below minimum floor 16.",
+  "status": "open",
+  "solvers": []
+}

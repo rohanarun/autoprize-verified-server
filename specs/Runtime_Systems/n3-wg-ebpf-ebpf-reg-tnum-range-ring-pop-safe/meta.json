@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-ring-pop-safe",
+  "title": "eBPF Register umin/umax Tracking: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Register umin/umax Tracking dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

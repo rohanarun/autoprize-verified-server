@@ -4,6 +4,8 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Total bytes stored across L levels with base capacity B and growth ratio r >= 2 is bounded by B * (r^L - 1) / (r - 1).",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-saga-comp-order-2pc-unanimous",
+  "title": "Saga Reverse Compensation Order: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Saga Reverse Compensation Order commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

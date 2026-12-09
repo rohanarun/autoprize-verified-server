@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-auth-before-app",
+  "title": "Idempotent-Only Method Retry Gate: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Idempotent-Only Method Retry Gate cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

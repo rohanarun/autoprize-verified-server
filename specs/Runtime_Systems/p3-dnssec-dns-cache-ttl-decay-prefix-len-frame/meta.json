@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-cache-ttl-decay-prefix-len-frame",
+  "title": "DNS Resolver Cache TTL Decay: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNS Resolver Cache TTL Decay frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-lsm-disjoint",
+  "title": "MVCC Read-Your-Own-Writes Rule: LSM SSTable Key-Range Disjointness",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted non-overlapping MVCC Read-Your-Own-Writes Rule SSTables [lo1, hi1] and [lo2, hi2] with hi1 < lo2 share no key.",
+  "status": "open",
+  "solvers": []
+}

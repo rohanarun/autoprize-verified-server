@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-bounded-reach",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in RFC 9110 Hop-by-Hop Header Strip always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

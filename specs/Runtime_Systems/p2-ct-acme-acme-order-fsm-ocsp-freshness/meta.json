@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-ocsp-freshness",
+  "title": "ACME Order Pending->Valid FSM: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that ACME Order Pending->Valid FSM rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-128-cbd-noise-bound",
+  "title": "HQC-128 Code-Based KEM: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 2 bounded error terms in HQC-128 Code-Based KEM stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

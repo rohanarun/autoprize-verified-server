@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-batch-seq-sum",
+  "title": "QUIC 1-RTT Packet AEAD: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive QUIC 1-RTT Packet AEAD nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

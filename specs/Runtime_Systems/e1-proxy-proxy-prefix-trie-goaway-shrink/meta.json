@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-goaway-shrink",
+  "title": "Proxy Longest-Prefix Route Match: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in Proxy Longest-Prefix Route Match can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

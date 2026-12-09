@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-salt-len-min",
+  "title": "Ed25519 Cofactor-Free Verify: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Ed25519 Cofactor-Free Verify rejects signatures with salt length below 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

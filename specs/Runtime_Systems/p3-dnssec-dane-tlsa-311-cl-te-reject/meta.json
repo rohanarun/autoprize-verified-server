@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-cl-te-reject",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

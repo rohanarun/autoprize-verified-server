@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-retry-budget-cap",
+  "title": "WebSocket Fragmented Frame FSM: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebSocket Fragmented Frame FSM denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

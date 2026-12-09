@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-2pc-unanimous",
+  "title": "Single-Decree Paxos Quorum Overlap: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Single-Decree Paxos Quorum Overlap commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

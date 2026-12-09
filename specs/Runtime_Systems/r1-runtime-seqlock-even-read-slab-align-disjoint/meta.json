@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-seqlock-even-read-slab-align-disjoint",
+  "title": "SeqLock Even-Version Read Check: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in SeqLock Even-Version Read Check occupy strictly disjoint byte ranges of size 2.",
+  "status": "open",
+  "solvers": []
+}

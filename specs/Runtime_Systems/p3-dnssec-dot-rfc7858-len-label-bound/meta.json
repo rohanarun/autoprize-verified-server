@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-label-bound",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoT RFC 7858 2-Byte Length Prefix parser enforces every field length <= 512 and total length <= 65535.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-svid-rotate-alg-none-reject",
+  "title": "SPIFFE X509-SVID Rotation Overlap: Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE X509-SVID Rotation Overlap rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

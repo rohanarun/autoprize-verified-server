@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ww-conflict-lsm-disjoint",
+  "title": "MVCC First-Committer-Wins Guard: LSM SSTable Key-Range Disjointness",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted non-overlapping MVCC First-Committer-Wins Guard SSTables [lo1, hi1] and [lo2, hi2] with hi1 < lo2 share no key.",
+  "status": "open",
+  "solvers": []
+}

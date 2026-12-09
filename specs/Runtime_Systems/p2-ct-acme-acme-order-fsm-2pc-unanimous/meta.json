@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-2pc-unanimous",
+  "title": "ACME Order Pending->Valid FSM: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME Order Pending->Valid FSM commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-rekey-bound",
+  "title": "AEGIS-128L: Strict Rekey Threshold Before Nonce Exhaustion",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AEGIS-128L enforces key rotation strictly before sequence overflow.",
+  "status": "open",
+  "solvers": []
+}

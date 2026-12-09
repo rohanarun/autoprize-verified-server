@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-pkt-bounds-dom",
+  "title": "eBPF Register umin/umax Tracking: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Register umin/umax Tracking memory access at [off, off + 8) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-salt-entropy",
+  "title": "JWE Content Encryption Key Derive: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in JWE Content Encryption Key Derive always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

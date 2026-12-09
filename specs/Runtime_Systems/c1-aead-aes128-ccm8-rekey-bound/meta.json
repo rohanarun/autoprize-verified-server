@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm8-rekey-bound",
+  "title": "AES-128-CCM-8: Strict Rekey Threshold Before Nonce Exhaustion",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-128-CCM-8 enforces key rotation strictly before sequence overflow.",
+  "status": "open",
+  "solvers": []
+}

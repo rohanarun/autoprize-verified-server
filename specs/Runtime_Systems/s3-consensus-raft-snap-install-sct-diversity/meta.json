@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-sct-diversity",
+  "title": "Raft InstallSnapshot Term/Index: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft InstallSnapshot Term/Index enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

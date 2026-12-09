@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-ptr-strict-back",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC KSK/ZSK Double-Sign Roll pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

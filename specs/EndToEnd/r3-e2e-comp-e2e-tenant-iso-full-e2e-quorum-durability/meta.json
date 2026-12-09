@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-tenant-iso-full-e2e-quorum-durability",
+  "title": "Tenant Isolation Proxy->Cache->DB: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in Tenant Isolation Proxy->Cache->DB with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

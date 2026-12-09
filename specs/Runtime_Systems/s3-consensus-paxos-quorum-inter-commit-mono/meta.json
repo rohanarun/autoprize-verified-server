@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-commit-mono",
+  "title": "Single-Decree Paxos Quorum Overlap: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Single-Decree Paxos Quorum Overlap commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

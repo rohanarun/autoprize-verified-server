@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a mutation handler gated by JWT signature verification, expiry, JTI revocation list, and RBAC permission check never mutates state on any invalid, expired, revoked, or unauthorized token.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

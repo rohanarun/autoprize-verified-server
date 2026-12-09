@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-tracestate-cap-replay-idemp",
+  "title": "W3C tracestate 32-Member Cap: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same W3C tracestate 32-Member Cap log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

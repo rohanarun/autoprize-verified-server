@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-sni-match-terminal-absorb",
+  "title": "TLS 1.3 SNI Hostname Binding: Terminal / Closed State Absorbing Invariant",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once TLS 1.3 SNI Hostname Binding enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

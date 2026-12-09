@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-timer-wheel-slot-sem-permit-conserve",
+  "title": "Hashed Timer Wheel Slot Bounds: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Hashed Timer Wheel Slot Bounds preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

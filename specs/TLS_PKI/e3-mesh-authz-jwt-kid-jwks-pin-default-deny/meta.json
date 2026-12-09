@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-kid-jwks-pin-default-deny",
+  "title": "JWT kid JWKS Pinning (No Path): Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that JWT kid JWKS Pinning (No Path) denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

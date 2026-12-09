@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-stage-order",
+  "title": "JWE Content Encryption Key Derive: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that JWE Content Encryption Key Derive only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

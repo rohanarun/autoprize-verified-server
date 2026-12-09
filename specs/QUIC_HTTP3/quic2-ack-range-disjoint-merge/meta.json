@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "very hard",
   "summary": "Prove that inserting a newly acknowledged packet number into a sorted, non-overlapping QUIC ACK range list preserves strict separation and exact membership.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

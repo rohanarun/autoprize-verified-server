@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-sct-diversity",
+  "title": "Delta CRL Base-Number Merge: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that Delta CRL Base-Number Merge enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

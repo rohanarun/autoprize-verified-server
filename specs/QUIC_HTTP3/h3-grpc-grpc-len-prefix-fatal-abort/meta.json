@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-fatal-abort",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC 5-Byte Length-Prefixed Frame immediately transitions to closed state 8.",
+  "status": "open",
+  "solvers": []
+}

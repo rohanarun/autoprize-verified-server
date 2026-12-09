@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-outlier-eject-id-strict-inc",
+  "title": "Outlier Detection Max-Ejection %: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Outlier Detection Max-Ejection % preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

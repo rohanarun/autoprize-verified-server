@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-frame-size-bucket-refill-cap",
+  "title": "HTTP/2 SETTINGS_MAX_FRAME_SIZE: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 SETTINGS_MAX_FRAME_SIZE never exceeds burst capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

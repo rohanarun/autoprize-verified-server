@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csp-nonce-unique-pathlen-dec",
+  "title": "CSP Per-Response Nonce Uniqueness: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in CSP Per-Response Nonce Uniqueness strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

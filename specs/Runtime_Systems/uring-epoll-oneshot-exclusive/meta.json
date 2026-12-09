@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Under EPOLLONESHOT, dispatching a file descriptor disarms it so at most one worker owns the descriptor at any time.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

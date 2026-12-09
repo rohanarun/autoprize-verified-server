@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-iouring-sq-wrap-seqlock-even",
+  "title": "io_uring SQ Head/Tail Wrap Math: SeqLock Even-Version Consistent Read Gate",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that io_uring SQ Head/Tail Wrap Math writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

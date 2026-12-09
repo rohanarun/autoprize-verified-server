@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-rekey-zero-reset",
+  "title": "WireGuard Transport AEAD: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that WireGuard Transport AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

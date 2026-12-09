@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-terminal-absorb",
+  "title": "WebSocket Control Frame <= 125B: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once WebSocket Control Frame <= 125B enters terminal state 5, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

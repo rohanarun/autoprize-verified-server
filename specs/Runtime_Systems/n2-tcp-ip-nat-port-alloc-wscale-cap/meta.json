@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-nat-port-alloc-wscale-cap",
+  "title": "NAT Ephemeral Port Disjointness: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that NAT Ephemeral Port Disjointness clamps shift factors to at most 16384, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

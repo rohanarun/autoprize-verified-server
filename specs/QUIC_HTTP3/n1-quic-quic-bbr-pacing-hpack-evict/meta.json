@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-bbr-pacing-hpack-evict",
+  "title": "QUIC BBR Pacing Gain Conservation: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC BBR Pacing Gain Conservation after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

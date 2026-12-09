@@ -4,6 +4,9 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "Effective revocation cutoff is min(revocationDate, invalidityDate); lowering invalidityDate monotonically invalidates more retrospective timestamps.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

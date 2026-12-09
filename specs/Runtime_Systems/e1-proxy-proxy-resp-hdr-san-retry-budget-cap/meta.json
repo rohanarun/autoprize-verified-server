@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-resp-hdr-san-retry-budget-cap",
+  "title": "Response Header Injection Strip: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Response Header Injection Strip denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

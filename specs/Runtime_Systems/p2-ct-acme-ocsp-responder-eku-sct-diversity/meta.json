@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-responder-eku-sct-diversity",
+  "title": "OCSP Delegated Responder EKU: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that OCSP Delegated Responder EKU enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

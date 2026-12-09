@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-stage-order",
+  "title": "QUIC Key Phase Update Derivation: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Key Phase Update Derivation only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-nonce-inj",
+  "title": "OCB3-AES-256: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the OCB3-AES-256 epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

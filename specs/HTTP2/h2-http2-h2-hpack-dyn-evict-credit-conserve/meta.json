@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-dyn-evict-credit-conserve",
+  "title": "HPACK Dynamic Table Eviction: Flow-Control Credit Conservation Law",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in HPACK Dynamic Table Eviction preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-ech-inner-bounded-reach",
+  "title": "TLS 1.3 ECH Inner/Outer Split: Bounded Completion Within Max Protocol Flights",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 7 forward steps in TLS 1.3 ECH Inner/Outer Split always reach terminal phase 7.",
+  "status": "open",
+  "solvers": []
+}

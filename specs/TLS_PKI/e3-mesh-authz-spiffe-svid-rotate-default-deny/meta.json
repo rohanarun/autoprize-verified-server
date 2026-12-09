@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-svid-rotate-default-deny",
+  "title": "SPIFFE X509-SVID Rotation Overlap: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE X509-SVID Rotation Overlap denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-rst-seq-inwin-epoch-lex-order",
+  "title": "TCP RFC 5961 In-Window RST Check: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP RFC 5961 In-Window RST Check always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

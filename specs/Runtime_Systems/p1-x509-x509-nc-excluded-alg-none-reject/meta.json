@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-nc-excluded-alg-none-reject",
+  "title": "X.509 NameConstraints Excluded: Null/None Algorithm Rejection Invariant",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 NameConstraints Excluded rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

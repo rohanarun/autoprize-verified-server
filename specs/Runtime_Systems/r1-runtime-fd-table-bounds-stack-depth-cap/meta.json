@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-fd-table-bounds-stack-depth-cap",
+  "title": "File Descriptor Table Bounds: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that File Descriptor Table Bounds stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-id-strict-inc",
+  "title": "QPACK Known Received Count Mono: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in QPACK Known Received Count Mono preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

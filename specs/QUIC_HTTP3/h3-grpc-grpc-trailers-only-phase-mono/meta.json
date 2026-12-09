@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-phase-mono",
+  "title": "gRPC Trailers-Only Status Framing: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in gRPC Trailers-Only Status Framing never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

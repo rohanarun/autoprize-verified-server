@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-fatal-abort",
+  "title": "QPACK Required Insert Count Bound: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of QPACK Required Insert Count Bound immediately transitions to closed state 16.",
+  "status": "open",
+  "solvers": []
+}

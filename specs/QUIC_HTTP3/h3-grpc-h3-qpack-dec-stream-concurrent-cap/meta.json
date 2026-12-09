@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-concurrent-cap",
+  "title": "QPACK Decoder Unidirectional Stream: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Decoder Unidirectional Stream admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

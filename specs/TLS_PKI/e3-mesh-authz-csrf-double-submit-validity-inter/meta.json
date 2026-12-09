@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csrf-double-submit-validity-inter",
+  "title": "CSRF Double-Submit Token Match: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in CSRF Double-Submit Token Match is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

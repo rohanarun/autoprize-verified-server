@@ -6,6 +6,7 @@
   "summary": "Prove that a lease-based leader election service (Kubernetes/etcd Lease) guarantees at most one active leader holds a non-expired lease at any timestamp.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-spsc-ring-bounds-seqlock-even",
+  "title": "SPSC Ring Buffer Non-Overwrite: SeqLock Even-Version Consistent Read Gate",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that SPSC Ring Buffer Non-Overwrite writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

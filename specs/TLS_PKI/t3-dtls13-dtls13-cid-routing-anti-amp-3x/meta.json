@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-cid-routing-anti-amp-3x",
+  "title": "DTLS 1.3 Connection ID Routing: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 Connection ID Routing never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

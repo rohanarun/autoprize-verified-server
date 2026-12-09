@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-mss-clamp-ttl-dec-safe",
+  "title": "TCP MSS Clamping Floor/Ceiling: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in TCP MSS Clamping Floor/Ceiling strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that an async worker pool supporting submit, start, complete, fail, and cancel preserves exact task conservation `queued + inFlight + completed + failed + cancelled = submitted`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

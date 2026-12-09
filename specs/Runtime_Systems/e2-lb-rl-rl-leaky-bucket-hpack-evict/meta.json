@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-hpack-evict",
+  "title": "Leaky Bucket Queue Drain Bound: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Leaky Bucket Queue Drain Bound after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

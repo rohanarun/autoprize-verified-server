@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-card-cap",
+  "title": "Replication Slot WAL Retention: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Replication Slot WAL Retention preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

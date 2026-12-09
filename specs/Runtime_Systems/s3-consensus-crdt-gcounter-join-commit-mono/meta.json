@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-commit-mono",
+  "title": "G-Counter CRDT Join-Semilattice: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that G-Counter CRDT Join-Semilattice commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

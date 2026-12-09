@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ssh-chacha-aead-epoch-mono",
+  "title": "SSH ChaCha20-Poly1305: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating SSH ChaCha20-Poly1305 record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

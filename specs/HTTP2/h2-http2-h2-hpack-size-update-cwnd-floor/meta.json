@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-size-update-cwnd-floor",
+  "title": "HPACK Dynamic Table Size Update: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HPACK Dynamic Table Size Update never drops cwnd below minimum floor 64.",
+  "status": "open",
+  "solvers": []
+}

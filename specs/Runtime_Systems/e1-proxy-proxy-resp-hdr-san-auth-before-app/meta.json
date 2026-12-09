@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-resp-hdr-san-auth-before-app",
+  "title": "Response Header Injection Strip: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Response Header Injection Strip cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

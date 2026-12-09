@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-2048-merkle-height",
+  "title": "RSA-PSS-2048 MGF1 Verification: Merkle Auth Path Length Equals Tree Height",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that climbing a RSA-PSS-2048 MGF1 Verification Merkle authentication path of length h reduces leaf index by 2^h.",
+  "status": "open",
+  "solvers": []
+}

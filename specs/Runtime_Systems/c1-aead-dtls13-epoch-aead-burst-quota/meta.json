@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-burst-quota",
+  "title": "DTLS 1.3 Epoch AEAD: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Epoch AEAD never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

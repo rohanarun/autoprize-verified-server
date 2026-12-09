@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-sct-diversity",
+  "title": "CT Distinct-Operator Diversity: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Distinct-Operator Diversity enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

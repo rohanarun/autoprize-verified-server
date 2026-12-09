@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-128s-ots-index-mono",
+  "title": "SLH-DSA-SHA2-128s (FIPS 205): Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that SLH-DSA-SHA2-128s (FIPS 205) never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

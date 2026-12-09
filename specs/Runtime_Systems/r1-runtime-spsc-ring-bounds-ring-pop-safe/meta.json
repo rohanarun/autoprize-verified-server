@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-spsc-ring-bounds-ring-pop-safe",
+  "title": "SPSC Ring Buffer Non-Overwrite: Ring Buffer Consumer Non-Underflow",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SPSC Ring Buffer Non-Overwrite dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

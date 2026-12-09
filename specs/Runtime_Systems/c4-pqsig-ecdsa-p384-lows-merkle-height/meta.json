@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-merkle-height",
+  "title": "ECDSA P-384 Low-S Canonical: Merkle Auth Path Length Equals Tree Height",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that climbing a ECDSA P-384 Low-S Canonical Merkle authentication path of length h reduces leaf index by 2^h.",
+  "status": "open",
+  "solvers": []
+}

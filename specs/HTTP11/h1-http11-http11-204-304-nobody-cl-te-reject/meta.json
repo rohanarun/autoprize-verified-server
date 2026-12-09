@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-204-304-nobody-cl-te-reject",
+  "title": "HTTP/1.1 204/304 Zero-Body Rule: Conflicting Framing Headers Rejection",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 204/304 Zero-Body Rule rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

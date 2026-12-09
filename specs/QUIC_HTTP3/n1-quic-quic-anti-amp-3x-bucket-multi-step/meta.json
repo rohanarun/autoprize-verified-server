@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-bucket-multi-step",
+  "title": "QUIC 3x Anti-Amplification Limit: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC 3x Anti-Amplification Limit preserve tokens <= 3600.",
+  "status": "open",
+  "solvers": []
+}

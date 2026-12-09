@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "very hard",
   "summary": "HPACK N-bit prefix integer encoding (for 1 <= N <= 8) and base-128 continuation decoding roundtrip exactly for all natural numbers.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel"
+  ]
 }

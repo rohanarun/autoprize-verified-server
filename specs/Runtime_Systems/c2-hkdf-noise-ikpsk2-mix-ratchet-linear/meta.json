@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ikpsk2-mix-ratchet-linear",
+  "title": "Noise IKpsk2 PSK MixKey: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the Noise IKpsk2 PSK MixKey traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

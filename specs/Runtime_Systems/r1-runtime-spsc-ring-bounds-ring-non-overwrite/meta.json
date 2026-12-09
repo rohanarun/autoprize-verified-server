@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-spsc-ring-bounds-ring-non-overwrite",
+  "title": "SPSC Ring Buffer Non-Overwrite: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SPSC Ring Buffer Non-Overwrite enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

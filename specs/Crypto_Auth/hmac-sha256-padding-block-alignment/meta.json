@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove SHA-256 message padding always yields a positive multiple of 64 bytes strictly larger than the input length.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

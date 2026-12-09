@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-token-bucket-bucket-refill-cap",
+  "title": "Token Bucket Burst & Refill Cap: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Token Bucket Burst & Refill Cap never exceeds burst capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

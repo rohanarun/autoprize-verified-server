@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-cwnd-floor",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC MAX_STREAMS Bidi/Uni Cap never drops cwnd below minimum floor 4.",
+  "status": "open",
+  "solvers": []
+}

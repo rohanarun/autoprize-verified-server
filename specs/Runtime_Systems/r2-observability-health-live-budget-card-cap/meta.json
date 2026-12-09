@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-live-budget-card-cap",
+  "title": "Liveness Probe Failure Threshold: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Liveness Probe Failure Threshold preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

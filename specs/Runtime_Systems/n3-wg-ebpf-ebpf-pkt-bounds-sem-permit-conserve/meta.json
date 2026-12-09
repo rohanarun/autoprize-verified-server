@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-pkt-bounds-sem-permit-conserve",
+  "title": "eBPF Packet data/data_end Guard: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in eBPF Packet data/data_end Guard preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

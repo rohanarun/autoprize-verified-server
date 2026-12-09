@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-tx-offload-alert-flood-cap",
+  "title": "kTLS TX Offload SeqNo Sync: Warning Alert Counter Hard Termination",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that kTLS TX Offload SeqNo Sync aborts once consecutive warning alerts reach 64.",
+  "status": "open",
+  "solvers": []
+}

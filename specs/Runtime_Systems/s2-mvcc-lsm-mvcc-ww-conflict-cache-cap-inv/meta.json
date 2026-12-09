@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ww-conflict-cache-cap-inv",
+  "title": "MVCC First-Committer-Wins Guard: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in MVCC First-Committer-Wins Guard never exceeds capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-auth-before-app",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that RFC 9110 Hop-by-Hop Header Strip cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

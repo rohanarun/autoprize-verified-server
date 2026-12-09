@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-rto-backoff-mono",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP 4-Way FIN / TIME_WAIT FSM clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

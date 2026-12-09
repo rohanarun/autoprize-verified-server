@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-maglev-perm-p2c-min-bound",
+  "title": "Maglev Lookup Table Coverage: Power-of-Two-Choices Load Selection Optimality",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Maglev Lookup Table Coverage always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

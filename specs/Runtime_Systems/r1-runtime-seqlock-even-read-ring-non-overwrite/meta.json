@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-seqlock-even-read-ring-non-overwrite",
+  "title": "SeqLock Even-Version Read Check: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SeqLock Even-Version Read Check enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

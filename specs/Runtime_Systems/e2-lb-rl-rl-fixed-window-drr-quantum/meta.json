@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-drr-quantum",
+  "title": "Fixed Window Counter Reset: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Fixed Window Counter Reset consumes at most deficit + 60 bytes.",
+  "status": "open",
+  "solvers": []
+}

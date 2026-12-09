@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-tombstone-gc-lsm-newest-wins",
+  "title": "LSM Tombstone Bottom-Level GC: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in LSM Tombstone Bottom-Level GC selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-2pc-unanimous",
+  "title": "PBFT 3f+1 Byzantine Quorum: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that PBFT 3f+1 Byzantine Quorum commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-arp-cache-ttl-high-water-mono",
+  "title": "ARP Neighbor Cache Expiry Bound: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in ARP Neighbor Cache Expiry Bound never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

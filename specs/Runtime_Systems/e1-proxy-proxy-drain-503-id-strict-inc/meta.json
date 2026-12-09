@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-drain-503-id-strict-inc",
+  "title": "Graceful Drain Reject New Conn: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Graceful Drain Reject New Conn preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

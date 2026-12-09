@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-chunk-total",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DNSSEC KSK/ZSK Double-Sign Roll chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

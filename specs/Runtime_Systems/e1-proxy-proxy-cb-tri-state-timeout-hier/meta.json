@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-tri-state-timeout-hier",
+  "title": "Circuit Breaker Closed/Open/Half: Downstream-to-Upstream Deadline Attenuation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across Circuit Breaker Closed/Open/Half hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

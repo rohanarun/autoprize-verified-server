@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-2pc-unanimous",
+  "title": "DNS CAA issuewild Wildcard Guard: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that DNS CAA issuewild Wildcard Guard commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

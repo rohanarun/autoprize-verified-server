@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-ebr-grace-period-ring-non-overwrite",
+  "title": "Epoch-Based Reclamation Safety: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Epoch-Based Reclamation Safety enqueue preserves head <= tail <= head + 64.",
+  "status": "open",
+  "solvers": []
+}

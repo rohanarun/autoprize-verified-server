@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-sem-permit-conserve",
+  "title": "Slab Allocator Alignment/Disjoint: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Slab Allocator Alignment/Disjoint preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

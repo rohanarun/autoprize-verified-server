@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-varint-range",
+  "title": "Leaky Bucket Queue Drain Bound: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Leaky Bucket Queue Drain Bound 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

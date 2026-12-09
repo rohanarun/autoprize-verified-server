@@ -4,6 +4,9 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that the eBPF XDP verifier's data + off + width <= data_end check guarantees every accessed byte lies strictly within the packet buffer.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

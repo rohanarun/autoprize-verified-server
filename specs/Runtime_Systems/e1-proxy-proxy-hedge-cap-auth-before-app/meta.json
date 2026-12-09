@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hedge-cap-auth-before-app",
+  "title": "Hedged Request Fan-Out Cap: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Hedged Request Fan-Out Cap cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

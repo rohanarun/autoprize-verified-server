@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-ocsp-freshness",
+  "title": "Single-Decree Paxos Quorum Overlap: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Single-Decree Paxos Quorum Overlap rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

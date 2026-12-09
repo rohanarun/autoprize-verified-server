@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-bucket-multi-step",
+  "title": "Distributed Rate-Limit Delta Sync: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Distributed Rate-Limit Delta Sync preserve tokens <= 10000.",
+  "status": "open",
+  "solvers": []
+}

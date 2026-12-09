@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-nc-excluded-explicit-deny-dom",
+  "title": "X.509 NameConstraints Excluded: Explicit-Deny Dominance Over Allow",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in X.509 NameConstraints Excluded always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

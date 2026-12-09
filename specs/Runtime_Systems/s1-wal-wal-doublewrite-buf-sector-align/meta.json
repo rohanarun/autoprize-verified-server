@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-doublewrite-buf-sector-align",
+  "title": "Doublewrite Buffer Torn-Page Fix: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Doublewrite Buffer Torn-Page Fix write size up to 4096 bytes is both >= size and divisible by 4096.",
+  "status": "open",
+  "solvers": []
+}

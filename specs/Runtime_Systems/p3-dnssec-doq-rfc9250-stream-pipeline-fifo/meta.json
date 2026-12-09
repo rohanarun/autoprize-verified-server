@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-pipeline-fifo",
+  "title": "DoQ RFC 9250 Per-Query Stream: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DoQ RFC 9250 Per-Query Stream never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

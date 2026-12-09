@@ -4,6 +4,9 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "A certificate matches a TLSA RRset iff at least one usable TLSA record matches, so adding rollover records preserves existing matches.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

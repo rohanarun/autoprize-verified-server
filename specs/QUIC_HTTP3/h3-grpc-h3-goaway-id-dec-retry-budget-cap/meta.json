@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-goaway-id-dec-retry-budget-cap",
+  "title": "HTTP/3 GOAWAY Non-Increasing ID: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/3 GOAWAY Non-Increasing ID denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

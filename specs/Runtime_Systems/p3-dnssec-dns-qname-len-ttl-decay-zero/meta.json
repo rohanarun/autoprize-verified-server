@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-qname-len-ttl-decay-zero",
+  "title": "DNS RFC 1035 QNAME Length <= 255: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNS RFC 1035 QNAME Length <= 255 monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

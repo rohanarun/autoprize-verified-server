@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-stack-depth-cap",
+  "title": "eBPF Register umin/umax Tracking: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Register umin/umax Tracking stack frame allocation never exceeds the 4096-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

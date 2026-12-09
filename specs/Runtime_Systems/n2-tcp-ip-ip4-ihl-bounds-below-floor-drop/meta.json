@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ihl-bounds-below-floor-drop",
+  "title": "IPv4 IHL >= 5 & TotalLen Bounds: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv4 IHL >= 5 & TotalLen Bounds rejects any sequence number strictly below highest - 60.",
+  "status": "open",
+  "solvers": []
+}

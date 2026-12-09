@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-rx-offload-ring-cap",
+  "title": "kTLS RX Offload Key Sync: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that kTLS RX Offload Key Sync ring-buffer enqueue preserves occupancy <= capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

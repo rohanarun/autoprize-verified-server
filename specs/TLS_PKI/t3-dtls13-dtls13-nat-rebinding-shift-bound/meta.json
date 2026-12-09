@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-nat-rebinding-shift-bound",
+  "title": "DTLS 1.3 NAT Rebinding CID Guard: Window Shift Distance Non-Negative & Exact",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that advancing DTLS 1.3 NAT Rebinding CID Guard to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

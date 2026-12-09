@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-keepalive-drain-chunk-total",
+  "title": "HTTP/1.1 Keep-Alive Body Drain: Chunked Body Cumulative Byte Conservation",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of HTTP/1.1 Keep-Alive Body Drain chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

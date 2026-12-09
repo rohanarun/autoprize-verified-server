@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-ct-eq-sound",
+  "title": "ECDSA P-384 Low-S Canonical: Constant-Time Byte-Accumulator Equality Soundness",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-OR byte accumulation in ECDSA P-384 Low-S Canonical returns 0 iff both values are identical.",
+  "status": "open",
+  "solvers": []
+}

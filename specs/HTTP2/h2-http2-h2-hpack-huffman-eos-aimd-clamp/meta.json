@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-aimd-clamp",
+  "title": "HPACK Huffman EOS Padding Check: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HPACK Huffman EOS Padding Check keep concurrency inside [1, 256].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-zero-body-status",
+  "title": "DNSSEC NSEC3 Iteration Cap: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC NSEC3 Iteration Cap enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

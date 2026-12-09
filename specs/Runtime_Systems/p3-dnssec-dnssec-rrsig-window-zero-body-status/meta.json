@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-zero-body-status",
+  "title": "DNSSEC RRSIG Inception/Expiration: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

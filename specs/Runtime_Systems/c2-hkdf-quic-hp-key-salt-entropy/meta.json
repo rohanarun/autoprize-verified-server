@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-salt-entropy",
+  "title": "QUIC Header Protection Key: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in QUIC Header Protection Key always yields a 16-byte salt.",
+  "status": "open",
+  "solvers": []
+}

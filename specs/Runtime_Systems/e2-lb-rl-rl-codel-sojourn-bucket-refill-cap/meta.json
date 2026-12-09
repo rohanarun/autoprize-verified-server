@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-codel-sojourn-bucket-refill-cap",
+  "title": "CoDel Queue Sojourn Target Drop: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling CoDel Queue Sojourn Target Drop never exceeds burst capacity 100.",
+  "status": "open",
+  "solvers": []
+}

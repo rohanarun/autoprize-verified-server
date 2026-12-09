@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-zero-copy-ring-early-data-cap",
+  "title": "TLS Record Ring Buffer Framing: MaxEarlyDataSize Cumulative Cap",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that cumulative early-data chunks in TLS Record Ring Buffer Framing never exceed 16384.",
+  "status": "open",
+  "solvers": []
+}

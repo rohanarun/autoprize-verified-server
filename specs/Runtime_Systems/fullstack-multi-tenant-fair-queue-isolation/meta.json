@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that isolating tenants into separate bounded queues (`capA`, `capB`) guarantees that a flood of enqueue events from tenant A never modifies tenant B's queue depth and never breaches either cap.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

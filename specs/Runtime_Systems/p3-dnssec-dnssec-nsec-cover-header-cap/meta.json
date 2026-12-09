@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec-cover-header-cap",
+  "title": "DNSSEC NSEC Non-Existence Cover: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC NSEC Non-Existence Cover rejects headers exceeding count 64 or total bytes 256.",
+  "status": "open",
+  "solvers": []
+}

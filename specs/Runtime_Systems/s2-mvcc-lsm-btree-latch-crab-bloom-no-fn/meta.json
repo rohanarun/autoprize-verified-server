@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-latch-crab-bloom-no-fn",
+  "title": "B+-Tree Latch-Crabbing Deadlock Free: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into B+-Tree Latch-Crabbing Deadlock Free, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

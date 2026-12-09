@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove RFC 8446 session-ticket validation rejects zero or >604800s lifetimes and prevents resumption past issuedAt + 604800.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

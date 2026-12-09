@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a client gateway combining a circuit breaker (`Closed | Open`) with a retry budget never dispatches upstream calls while `Open` and bounds total retries by `maxRetries`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

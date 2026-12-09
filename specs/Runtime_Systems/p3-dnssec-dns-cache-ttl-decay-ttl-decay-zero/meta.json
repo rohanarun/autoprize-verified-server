@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-cache-ttl-decay-ttl-decay-zero",
+  "title": "DNS Resolver Cache TTL Decay: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNS Resolver Cache TTL Decay monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

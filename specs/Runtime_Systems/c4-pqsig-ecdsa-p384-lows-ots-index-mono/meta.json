@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-ots-index-mono",
+  "title": "ECDSA P-384 Low-S Canonical: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that ECDSA P-384 Low-S Canonical never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

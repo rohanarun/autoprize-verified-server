@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "hard",
   "summary": "Prove that a prepaid usage billing ledger supporting top-ups, debits, and refunds preserves exact balance conservation `balance + totalDebited = init + totalTopups + totalRefunded` without overdraft.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

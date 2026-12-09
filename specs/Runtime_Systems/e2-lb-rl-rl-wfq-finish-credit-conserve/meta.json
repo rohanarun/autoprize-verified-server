@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-credit-conserve",
+  "title": "Weighted Fair Queuing Virtual Time: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Weighted Fair Queuing Virtual Time preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

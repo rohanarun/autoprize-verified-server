@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-bounded-reach",
+  "title": "QPACK Decoder Unidirectional Stream: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in QPACK Decoder Unidirectional Stream always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

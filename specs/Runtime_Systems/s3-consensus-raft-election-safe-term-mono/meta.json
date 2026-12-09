@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-election-safe-term-mono",
+  "title": "Raft Election Safety (<=1/Term): Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft Election Safety (<=1/Term) term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

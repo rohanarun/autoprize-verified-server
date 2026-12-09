@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-xchacha20-poly1305-aad-bind",
+  "title": "XChaCha20-Poly1305: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the XChaCha20-Poly1305 MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-v2-salt-len-cap",
+  "title": "QUIC v2 Initial Salt Derivation: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC v2 Initial Salt Derivation rejects any HKDF-Expand output length exceeding 255 * 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

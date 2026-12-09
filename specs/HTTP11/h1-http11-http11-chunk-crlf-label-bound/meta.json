@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-chunk-crlf-label-bound",
+  "title": "HTTP/1.1 Chunk Trailer CRLF: Wire Label / Field Length Upper Bound",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Chunk Trailer CRLF parser enforces every field length <= 64 and total length <= 8192.",
+  "status": "open",
+  "solvers": []
+}

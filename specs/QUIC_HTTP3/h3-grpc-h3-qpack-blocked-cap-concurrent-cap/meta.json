@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-concurrent-cap",
+  "title": "QPACK Max Blocked Streams Cap: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Max Blocked Streams Cap admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

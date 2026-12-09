@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-wrr-smooth-credit-conserve",
+  "title": "Smooth Weighted Round-Robin: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Smooth Weighted Round-Robin preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

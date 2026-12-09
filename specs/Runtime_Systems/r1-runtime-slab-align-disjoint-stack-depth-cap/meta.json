@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-stack-depth-cap",
+  "title": "Slab Allocator Alignment/Disjoint: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint stack frame allocation never exceeds the 4096-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

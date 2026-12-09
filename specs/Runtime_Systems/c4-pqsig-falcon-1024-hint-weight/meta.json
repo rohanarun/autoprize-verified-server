@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-falcon-1024-hint-weight",
+  "title": "FN-DSA / Falcon-1024: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that FN-DSA / Falcon-1024 rejects any signature whose hint vector Hamming weight exceeds omega=1024.",
+  "status": "open",
+  "solvers": []
+}

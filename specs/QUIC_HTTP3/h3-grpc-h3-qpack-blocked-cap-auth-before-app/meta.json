@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-auth-before-app",
+  "title": "QPACK Max Blocked Streams Cap: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that QPACK Max Blocked Streams Cap cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

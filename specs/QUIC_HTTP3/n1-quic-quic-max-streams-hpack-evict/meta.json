@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-hpack-evict",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC MAX_STREAMS Bidi/Uni Cap after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

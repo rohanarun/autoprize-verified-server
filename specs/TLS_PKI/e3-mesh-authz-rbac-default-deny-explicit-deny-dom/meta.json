@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-rbac-default-deny-explicit-deny-dom",
+  "title": "RBAC Default-Deny Enforcement: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in RBAC Default-Deny Enforcement always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

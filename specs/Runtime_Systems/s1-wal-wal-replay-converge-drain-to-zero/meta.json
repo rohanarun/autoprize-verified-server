@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-replay-converge-drain-to-zero",
+  "title": "Crash Replay Idempotent Convergence: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Crash Replay Idempotent Convergence reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

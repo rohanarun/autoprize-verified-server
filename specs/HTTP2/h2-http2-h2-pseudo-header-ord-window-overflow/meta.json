@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-pseudo-header-ord-window-overflow",
+  "title": "HTTP/2 Pseudo-Header Ordering: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 Pseudo-Header Ordering rejects any credit increment that would exceed cap 16.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-hdr-hist-mono-ckpt-truncate-bound",
+  "title": "HDR Histogram Bucket Monotonicity: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that HDR Histogram Bucket Monotonicity never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

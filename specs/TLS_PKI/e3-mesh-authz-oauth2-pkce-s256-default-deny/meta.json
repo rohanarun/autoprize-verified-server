@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-pkce-s256-default-deny",
+  "title": "OAuth2 PKCE S256 Verifier Bind: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 PKCE S256 Verifier Bind denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

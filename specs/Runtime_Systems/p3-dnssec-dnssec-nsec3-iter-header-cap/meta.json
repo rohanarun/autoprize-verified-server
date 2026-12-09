@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-header-cap",
+  "title": "DNSSEC NSEC3 Iteration Cap: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC NSEC3 Iteration Cap rejects headers exceeding count 50 or total bytes 150.",
+  "status": "open",
+  "solvers": []
+}

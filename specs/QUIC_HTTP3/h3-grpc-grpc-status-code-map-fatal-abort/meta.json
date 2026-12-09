@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-fatal-abort",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC-over-HTTP/2 Status Mapping immediately transitions to closed state 8.",
+  "status": "open",
+  "solvers": []
+}

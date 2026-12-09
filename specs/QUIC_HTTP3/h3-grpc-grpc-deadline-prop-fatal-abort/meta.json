@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-fatal-abort",
+  "title": "gRPC Deadline Propagation Monotonic: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC Deadline Propagation Monotonic immediately transitions to closed state 10.",
+  "status": "open",
+  "solvers": []
+}

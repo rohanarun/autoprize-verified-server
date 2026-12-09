@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-sct-quorum-3-sct-diversity",
+  "title": "CT 3-Log SCT Quorum Policy: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT 3-Log SCT Quorum Policy enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

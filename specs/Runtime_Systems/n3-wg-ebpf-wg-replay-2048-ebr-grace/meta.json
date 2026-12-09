@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-ebr-grace",
+  "title": "WireGuard 2048-Bit Counter Window: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

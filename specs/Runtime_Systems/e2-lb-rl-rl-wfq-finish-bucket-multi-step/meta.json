@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-bucket-multi-step",
+  "title": "Weighted Fair Queuing Virtual Time: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Weighted Fair Queuing Virtual Time preserve tokens <= 4096.",
+  "status": "open",
+  "solvers": []
+}

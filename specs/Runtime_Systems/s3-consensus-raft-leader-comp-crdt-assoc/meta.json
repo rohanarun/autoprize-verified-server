@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-crdt-assoc",
+  "title": "Raft Leader Completeness Quorum: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Leader Completeness Quorum merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

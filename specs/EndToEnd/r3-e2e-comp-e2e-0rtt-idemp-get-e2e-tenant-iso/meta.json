@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-0rtt-idemp-get-e2e-tenant-iso",
+  "title": "0-RTT Strike -> Idempotent GET: End-to-End Multi-Layer Tenant Isolation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant ID across ingress, proxy, cache, and storage in 0-RTT Strike -> Idempotent GET prevents cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

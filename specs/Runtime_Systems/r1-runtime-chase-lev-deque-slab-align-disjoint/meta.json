@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-slab-align-disjoint",
+  "title": "Chase-Lev Work-Stealing Deque: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Chase-Lev Work-Stealing Deque occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

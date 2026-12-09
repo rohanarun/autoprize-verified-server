@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove DTLS 1.3 epoch numbers partition into plaintext (0), 0-RTT (1), handshake (2), and application data (\u22653), preventing plaintext epoch-0 confusion.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

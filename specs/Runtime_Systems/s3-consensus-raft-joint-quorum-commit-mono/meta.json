@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-commit-mono",
+  "title": "Raft Joint-Consensus Intersection: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Raft Joint-Consensus Intersection commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

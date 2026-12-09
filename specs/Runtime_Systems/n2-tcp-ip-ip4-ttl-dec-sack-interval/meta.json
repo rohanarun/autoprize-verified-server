@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ttl-dec-sack-interval",
+  "title": "IPv4 TTL Decrement & Zero-Drop: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in IPv4 TTL Decrement & Zero-Drop contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

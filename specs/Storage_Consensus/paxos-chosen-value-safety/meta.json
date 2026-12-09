@@ -4,6 +4,8 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "very hard",
   "summary": "If a value is accepted by a majority quorum at ballot b, any Phase-1 prepare quorum observes at least one acceptor with maxAccepted >= b.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen"
+  ]
 }

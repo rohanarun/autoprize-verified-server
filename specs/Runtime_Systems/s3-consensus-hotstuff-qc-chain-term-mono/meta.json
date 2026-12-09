@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hotstuff-qc-chain-term-mono",
+  "title": "HotStuff 3-Chain QC Safety: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the HotStuff 3-Chain QC Safety term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

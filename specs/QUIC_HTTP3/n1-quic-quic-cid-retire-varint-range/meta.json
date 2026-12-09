@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cid-retire-varint-range",
+  "title": "QUIC Active CID Limit & Retire: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC Active CID Limit & Retire 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

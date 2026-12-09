@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-tombstone-bottom",
+  "title": "Cuckoo Filter Kickout Bound: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that Cuckoo Filter Kickout Bound preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

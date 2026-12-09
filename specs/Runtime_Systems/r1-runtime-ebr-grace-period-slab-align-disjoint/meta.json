@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-ebr-grace-period-slab-align-disjoint",
+  "title": "Epoch-Based Reclamation Safety: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Epoch-Based Reclamation Safety occupy strictly disjoint byte ranges of size 3.",
+  "status": "open",
+  "solvers": []
+}

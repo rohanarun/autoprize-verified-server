@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-cl-te-reject",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-subtx-savepoint-drain-to-zero",
+  "title": "Savepoint Rollback LSN Bound: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Savepoint Rollback LSN Bound reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

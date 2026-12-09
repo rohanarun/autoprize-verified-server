@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-comp-zstd-frame-card-cap",
+  "title": "Compressed WAL Frame Integrity: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Compressed WAL Frame Integrity preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

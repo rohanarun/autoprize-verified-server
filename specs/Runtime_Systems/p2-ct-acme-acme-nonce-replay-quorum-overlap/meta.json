@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-quorum-overlap",
+  "title": "ACME Replay-Nonce Single-Use: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 4 nodes in ACME Replay-Nonce Single-Use overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

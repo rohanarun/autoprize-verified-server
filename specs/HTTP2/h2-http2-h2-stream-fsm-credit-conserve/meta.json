@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-fsm-credit-conserve",
+  "title": "HTTP/2 Stream Lifecycle FSM: Flow-Control Credit Conservation Law",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in HTTP/2 Stream Lifecycle FSM preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

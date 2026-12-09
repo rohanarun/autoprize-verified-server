@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-sack-interval",
+  "title": "CIDR Longest-Prefix Match Order: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in CIDR Longest-Prefix Match Order contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

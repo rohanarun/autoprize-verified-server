@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-nat-port-alloc-epoch-lex-order",
+  "title": "NAT Ephemeral Port Disjointness: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in NAT Ephemeral Port Disjointness always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

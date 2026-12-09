@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-128-barrett-red",
+  "title": "HQC-128 Code-Based KEM: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying HQC-128 Code-Based KEM Barrett reduction mod 257.",
+  "status": "open",
+  "solvers": []
+}

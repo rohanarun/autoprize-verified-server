@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-audit-chain-len",
+  "title": "WAL Truncation Safety Horizon: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to WAL Truncation Safety Horizon advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

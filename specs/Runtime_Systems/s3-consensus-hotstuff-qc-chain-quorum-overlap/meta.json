@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hotstuff-qc-chain-quorum-overlap",
+  "title": "HotStuff 3-Chain QC Safety: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 5 out of 7 nodes in HotStuff 3-Chain QC Safety overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

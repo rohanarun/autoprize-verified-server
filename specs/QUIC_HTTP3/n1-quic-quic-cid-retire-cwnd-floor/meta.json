@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cid-retire-cwnd-floor",
+  "title": "QUIC Active CID Limit & Retire: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC Active CID Limit & Retire never drops cwnd below minimum floor 1.",
+  "status": "open",
+  "solvers": []
+}

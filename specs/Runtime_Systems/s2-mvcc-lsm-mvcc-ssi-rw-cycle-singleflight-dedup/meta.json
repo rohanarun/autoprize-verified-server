@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ssi-rw-cycle-singleflight-dedup",
+  "title": "SSI rw-Antidependency Cycle Guard: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that SSI rw-Antidependency Cycle Guard issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

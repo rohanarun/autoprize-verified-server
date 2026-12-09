@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-640-matrix-dim-bytes",
+  "title": "FrodoKEM-640-AES: Module-Lattice Matrix Dimension Byte Accounting",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that the FrodoKEM-640-AES rank-8 public matrix A has exact size 8 * 8 polynomials.",
+  "status": "open",
+  "solvers": []
+}

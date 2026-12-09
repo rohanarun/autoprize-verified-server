@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-chunk-total",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DNSSEC DS-to-DNSKEY Digest Chain chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

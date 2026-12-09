@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-stack-depth-cap",
+  "title": "eBPF RingBuf Reserve/Submit Pair: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF RingBuf Reserve/Submit Pair stack frame allocation never exceeds the 4096-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

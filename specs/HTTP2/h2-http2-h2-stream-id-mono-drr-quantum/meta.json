@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-id-mono-drr-quantum",
+  "title": "HTTP/2 Monotonic Odd/Even Stream IDs: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 Monotonic Odd/Even Stream IDs consumes at most deficit + 2 bytes.",
+  "status": "open",
+  "solvers": []
+}

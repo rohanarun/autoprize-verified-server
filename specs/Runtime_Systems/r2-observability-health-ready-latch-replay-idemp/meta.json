@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-ready-latch-replay-idemp",
+  "title": "Readiness Probe Drain Latch: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Readiness Probe Drain Latch log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

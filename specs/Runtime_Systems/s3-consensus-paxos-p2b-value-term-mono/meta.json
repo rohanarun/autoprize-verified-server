@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-term-mono",
+  "title": "Paxos Phase-2b Value Safety: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Paxos Phase-2b Value Safety term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

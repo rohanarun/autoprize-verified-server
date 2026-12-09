@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-alpn-neg-id-strict-inc",
+  "title": "TLS 1.3 ALPN Negotiation: Stream / Session Identifier Strict Monotonicity",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in TLS 1.3 ALPN Negotiation preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

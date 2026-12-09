@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-header-cap",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS 0x20 Mixed-Case Anti-Spoof rejects headers exceeding count 63 or total bytes 255.",
+  "status": "open",
+  "solvers": []
+}

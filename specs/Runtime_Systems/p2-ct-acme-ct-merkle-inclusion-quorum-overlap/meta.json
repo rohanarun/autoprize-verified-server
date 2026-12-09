@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-inclusion-quorum-overlap",
+  "title": "CT Merkle Audit Path Inclusion: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 4 out of 8 nodes in CT Merkle Audit Path Inclusion overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-cache-cap-inv",
+  "title": "Cuckoo Filter Kickout Bound: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in Cuckoo Filter Kickout Bound never exceeds capacity 512.",
+  "status": "open",
+  "solvers": []
+}

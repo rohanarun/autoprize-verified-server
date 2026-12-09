@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-fatal-abort",
+  "title": "gRPC Trailers-Only Status Framing: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC Trailers-Only Status Framing immediately transitions to closed state 6.",
+  "status": "open",
+  "solvers": []
+}

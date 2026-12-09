@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hrss-701-mod-add-compat",
+  "title": "NTRU-HRSS-701: NTT Pointwise Addition Modular Homomorphism",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that NTRU-HRSS-701 pointwise modular addition is invariant under prior coefficient reduction mod 8192.",
+  "status": "open",
+  "solvers": []
+}

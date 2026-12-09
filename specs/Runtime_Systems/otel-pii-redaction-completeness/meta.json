@@ -4,6 +4,8 @@
   "area": "Observability / Logging",
   "difficulty": "hard",
   "summary": "Prove that a structured-log redactor replacing values of keys in `sensitiveKeys` with `redactedVal` leaves zero unredacted sensitive fields and preserves all non-sensitive fields unchanged.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

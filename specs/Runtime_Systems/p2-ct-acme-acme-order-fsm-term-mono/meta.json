@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-term-mono",
+  "title": "ACME Order Pending->Valid FSM: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the ACME Order Pending->Valid FSM term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

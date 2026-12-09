@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-crdt-assoc",
+  "title": "OR-Set CRDT Add-Wins Semantics: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the OR-Set CRDT Add-Wins Semantics merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

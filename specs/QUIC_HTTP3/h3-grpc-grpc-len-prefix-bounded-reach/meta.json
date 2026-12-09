@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-bounded-reach",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in gRPC 5-Byte Length-Prefixed Frame always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

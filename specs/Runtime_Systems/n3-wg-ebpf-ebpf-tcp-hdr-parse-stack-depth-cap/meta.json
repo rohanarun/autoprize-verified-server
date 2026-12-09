@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-tcp-hdr-parse-stack-depth-cap",
+  "title": "eBPF TCP Header Offset Bounds: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF TCP Header Offset Bounds stack frame allocation never exceeds the 1500-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

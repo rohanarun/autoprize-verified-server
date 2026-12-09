@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-replay-converge-counter-mono",
+  "title": "Crash Replay Idempotent Convergence: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Crash Replay Idempotent Convergence never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

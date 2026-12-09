@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-zero-body-status",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC KSK/ZSK Double-Sign Roll enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

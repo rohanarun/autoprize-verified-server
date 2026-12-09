@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-2pc-unanimous",
+  "title": "ACME DNS-01 TXT Digest Binding: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME DNS-01 TXT Digest Binding commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

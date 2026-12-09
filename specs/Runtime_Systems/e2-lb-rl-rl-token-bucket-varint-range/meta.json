@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-token-bucket-varint-range",
+  "title": "Token Bucket Burst & Refill Cap: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Token Bucket Burst & Refill Cap 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

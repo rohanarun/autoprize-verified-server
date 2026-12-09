@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-waf-h1-proxy-e2e-quorum-durability",
+  "title": "Edge WAF -> HTTP/1.1 -> Proxy: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in Edge WAF -> HTTP/1.1 -> Proxy with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

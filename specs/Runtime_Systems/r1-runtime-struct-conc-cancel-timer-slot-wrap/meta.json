@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-timer-slot-wrap",
+  "title": "Structured Concurrency Cancel: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Structured Concurrency Cancel lands inside [0, 256).",
+  "status": "open",
+  "solvers": []
+}

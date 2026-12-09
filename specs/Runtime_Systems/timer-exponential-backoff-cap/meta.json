@@ -4,6 +4,9 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Capped exponential backoff min(maxDelay, base * 2^attempt) is monotonically non-decreasing in attempt and bounded by maxDelay.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "saatvik-viniak",
+    "Thijs-Missiaen"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-vis-pred-lsm-newest-wins",
+  "title": "MVCC Snapshot Visibility Predicate: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in MVCC Snapshot Visibility Predicate selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

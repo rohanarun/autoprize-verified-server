@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-id-strict-inc",
+  "title": "WebSocket Close-Frame Handshake: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in WebSocket Close-Frame Handshake preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

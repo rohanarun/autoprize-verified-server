@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-stream-data-drr-quantum",
+  "title": "QUIC Per-Stream MAX_STREAM_DATA: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Per-Stream MAX_STREAM_DATA consumes at most deficit + 2048 bytes.",
+  "status": "open",
+  "solvers": []
+}

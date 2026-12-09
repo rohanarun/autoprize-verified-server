@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-pipeline-fifo",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC KSK/ZSK Double-Sign Roll never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

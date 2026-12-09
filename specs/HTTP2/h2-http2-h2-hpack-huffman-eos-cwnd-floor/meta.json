@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-cwnd-floor",
+  "title": "HPACK Huffman EOS Padding Check: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HPACK Huffman EOS Padding Check never drops cwnd below minimum floor 8.",
+  "status": "open",
+  "solvers": []
+}

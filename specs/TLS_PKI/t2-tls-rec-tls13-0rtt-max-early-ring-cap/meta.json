@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-0rtt-max-early-ring-cap",
+  "title": "TLS 1.3 MaxEarlyDataSize Cap: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 MaxEarlyDataSize Cap ring-buffer enqueue preserves occupancy <= capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

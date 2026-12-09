@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-auth-before-app",
+  "title": "WebSocket Fragmented Frame FSM: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that WebSocket Fragmented Frame FSM cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

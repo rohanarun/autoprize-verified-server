@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-span-time-ord",
+  "title": "Structured Log PII Redaction: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Structured Log PII Redaction guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

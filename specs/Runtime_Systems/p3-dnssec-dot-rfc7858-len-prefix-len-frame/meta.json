@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-prefix-len-frame",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DoT RFC 7858 2-Byte Length Prefix frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

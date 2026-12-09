@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-kid-jwks-pin-validity-inter",
+  "title": "JWT kid JWKS Pinning (No Path): Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in JWT kid JWKS Pinning (No Path) is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

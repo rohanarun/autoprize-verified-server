@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-drain-to-zero",
+  "title": "WAL Truncation Safety Horizon: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in WAL Truncation Safety Horizon reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

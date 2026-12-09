@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-fatal-abort",
+  "title": "WebSocket Close-Frame Handshake: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of WebSocket Close-Frame Handshake immediately transitions to closed state 5.",
+  "status": "open",
+  "solvers": []
+}

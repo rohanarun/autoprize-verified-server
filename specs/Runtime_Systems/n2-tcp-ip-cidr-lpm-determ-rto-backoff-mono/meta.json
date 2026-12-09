@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-rto-backoff-mono",
+  "title": "CIDR Longest-Prefix Match Order: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that CIDR Longest-Prefix Match Order clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

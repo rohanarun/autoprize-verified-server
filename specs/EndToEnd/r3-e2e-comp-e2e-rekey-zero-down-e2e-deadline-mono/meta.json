@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-rekey-zero-down-e2e-deadline-mono",
+  "title": "Zero-Downtime Key & Config Reload: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across Zero-Downtime Key & Config Reload never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

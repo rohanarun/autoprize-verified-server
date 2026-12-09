@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-resp-sem-permit-conserve",
+  "title": "WireGuard Handshake Response: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in WireGuard Handshake Response preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

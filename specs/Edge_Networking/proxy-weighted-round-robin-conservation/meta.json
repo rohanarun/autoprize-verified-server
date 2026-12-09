@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "very hard",
   "summary": "Prove that each round of Nginx Smooth Weighted Round-Robin (SWRR) conserves the sum of currentWeight across all backends at zero.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

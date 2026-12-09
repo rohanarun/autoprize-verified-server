@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-state-csrf-alg-none-reject",
+  "title": "OAuth2 State Nonce Anti-CSRF: Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 State Nonce Anti-CSRF rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

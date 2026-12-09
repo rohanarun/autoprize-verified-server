@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-976-cbd-noise-bound",
+  "title": "FrodoKEM-976-SHAKE: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 10 bounded error terms in FrodoKEM-976-SHAKE stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

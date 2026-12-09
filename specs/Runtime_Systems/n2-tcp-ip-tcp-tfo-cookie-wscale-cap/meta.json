@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-wscale-cap",
+  "title": "TCP Fast Open Cookie Validation: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP Fast Open Cookie Validation clamps shift factors to at most 64, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

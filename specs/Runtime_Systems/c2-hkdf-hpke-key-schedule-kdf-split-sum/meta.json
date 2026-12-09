@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-kdf-split-sum",
+  "title": "HPKE RFC 9180 Key Schedule: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a HPKE RFC 9180 Key Schedule key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

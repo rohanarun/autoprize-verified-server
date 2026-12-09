@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-aud-iss-bind-crit-ext-reject",
+  "title": "JWT Audience & Issuer Exact Match: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that JWT Audience & Issuer Exact Match rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

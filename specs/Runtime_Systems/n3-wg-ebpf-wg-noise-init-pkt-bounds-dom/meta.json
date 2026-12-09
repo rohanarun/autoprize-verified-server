@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-init-pkt-bounds-dom",
+  "title": "WireGuard Handshake Initiation: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Handshake Initiation memory access at [off, off + 32) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

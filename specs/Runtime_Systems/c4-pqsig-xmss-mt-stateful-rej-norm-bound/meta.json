@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-xmss-mt-stateful-rej-norm-bound",
+  "title": "XMSS-MT Stateful Index Guard: Rejection Sampling Infinity-Norm Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XMSS-MT Stateful Index Guard accepts a candidate signature vector only when its norm stays strictly below gamma - beta.",
+  "status": "open",
+  "solvers": []
+}

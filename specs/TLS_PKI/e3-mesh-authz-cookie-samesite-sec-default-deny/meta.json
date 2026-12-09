@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cookie-samesite-sec-default-deny",
+  "title": "Cookie __Host- Prefix & SameSite: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that Cookie __Host- Prefix & SameSite denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

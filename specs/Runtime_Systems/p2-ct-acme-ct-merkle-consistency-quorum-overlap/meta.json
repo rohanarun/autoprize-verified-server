@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-consistency-quorum-overlap",
+  "title": "CT Merkle Tree Consistency Proof: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 4 out of 8 nodes in CT Merkle Tree Consistency Proof overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-window-overflow",
+  "title": "Distributed Rate-Limit Delta Sync: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Distributed Rate-Limit Delta Sync rejects any credit increment that would exceed cap 10000.",
+  "status": "open",
+  "solvers": []
+}

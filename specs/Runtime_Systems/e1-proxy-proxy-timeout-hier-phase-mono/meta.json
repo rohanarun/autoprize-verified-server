@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-phase-mono",
+  "title": "Upstream <= Downstream Timeout: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Upstream <= Downstream Timeout never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

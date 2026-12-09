@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-pkt-bounds-dom",
+  "title": "eBPF 512-Byte Stack Depth Bound: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF 512-Byte Stack Depth Bound memory access at [off, off + 8) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

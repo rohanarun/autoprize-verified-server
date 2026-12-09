@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove that once an HSM key slot is zeroized, its key bytes are all zero and no transition can restore Active status or non-zero bytes.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

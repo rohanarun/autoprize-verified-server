@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-grease-frame-skip-bounded-reach",
+  "title": "HTTP/3 Reserved/GREASE Frame Skip: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in HTTP/3 Reserved/GREASE Frame Skip always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-bounded-reach",
+  "title": "WebSocket Control Frame <= 125B: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 5 forward steps in WebSocket Control Frame <= 125B always reach terminal phase 5.",
+  "status": "open",
+  "solvers": []
+}

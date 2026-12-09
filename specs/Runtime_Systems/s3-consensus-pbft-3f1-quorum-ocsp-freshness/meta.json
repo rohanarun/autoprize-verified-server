@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-ocsp-freshness",
+  "title": "PBFT 3f+1 Byzantine Quorum: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that PBFT 3f+1 Byzantine Quorum rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

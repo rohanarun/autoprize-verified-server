@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-pkce-s256-cors-cred-no-wild",
+  "title": "OAuth2 PKCE S256 Verifier Bind: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 PKCE S256 Verifier Bind forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

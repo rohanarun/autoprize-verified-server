@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-ratchet-linear",
+  "title": "MLS Epoch Secret Ratchet: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the MLS Epoch Secret Ratchet traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

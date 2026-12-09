@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-sct-diversity",
+  "title": "TLS Feature Must-Staple Enforce: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that TLS Feature Must-Staple Enforce enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

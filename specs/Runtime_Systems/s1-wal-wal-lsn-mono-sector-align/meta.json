@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-sector-align",
+  "title": "WAL LSN Strict Monotonicity: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a WAL LSN Strict Monotonicity write size up to 1 bytes is both >= size and divisible by 1.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-ckpt-truncate-bound",
+  "title": "WAL Torn-Write CRC32C Framing: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL Torn-Write CRC32C Framing never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

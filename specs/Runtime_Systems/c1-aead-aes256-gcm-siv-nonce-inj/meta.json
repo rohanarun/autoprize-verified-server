@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes256-gcm-siv-nonce-inj",
+  "title": "AES-256-GCM-SIV: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the AES-256-GCM-SIV epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-priority-shed-drr-quantum",
+  "title": "Priority Load-Shedding Threshold: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Priority Load-Shedding Threshold consumes at most deficit + 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-ready-latch-drain-to-zero",
+  "title": "Readiness Probe Drain Latch: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Readiness Probe Drain Latch reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

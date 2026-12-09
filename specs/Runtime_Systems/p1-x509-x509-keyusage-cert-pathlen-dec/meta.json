@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-keyusage-cert-pathlen-dec",
+  "title": "X.509 KeyUsage keyCertSign: Certificate Chain Path-Length Decrement Bound",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in X.509 KeyUsage keyCertSign strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-key-phase-bit-aimd-clamp",
+  "title": "QUIC 1-RTT Key Phase Transition: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC 1-RTT Key Phase Transition keep concurrency inside [1, 32].",
+  "status": "open",
+  "solvers": []
+}

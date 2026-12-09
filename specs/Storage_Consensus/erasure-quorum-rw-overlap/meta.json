@@ -4,6 +4,9 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "very hard",
   "summary": "In a Dynamo-style (N, R, W) replicated store with R + W > N, every read quorum and write quorum overlap in at least R + W - N replicas.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

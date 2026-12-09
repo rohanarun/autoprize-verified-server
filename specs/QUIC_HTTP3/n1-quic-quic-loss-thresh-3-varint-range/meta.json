@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-loss-thresh-3-varint-range",
+  "title": "QUIC 3-Packet Reordering Loss: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC 3-Packet Reordering Loss 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

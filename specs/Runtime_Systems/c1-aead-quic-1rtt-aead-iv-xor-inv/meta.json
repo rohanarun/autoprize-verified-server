@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-iv-xor-inv",
+  "title": "QUIC 1-RTT Packet AEAD: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the QUIC 1-RTT Packet AEAD packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

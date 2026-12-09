@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-aimd-clamp",
+  "title": "Distributed Rate-Limit Delta Sync: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Distributed Rate-Limit Delta Sync keep concurrency inside [1, 10000].",
+  "status": "open",
+  "solvers": []
+}

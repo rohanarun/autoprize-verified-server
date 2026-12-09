@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-phase-mono",
+  "title": "gRPC Deadline Propagation Monotonic: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in gRPC Deadline Propagation Monotonic never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

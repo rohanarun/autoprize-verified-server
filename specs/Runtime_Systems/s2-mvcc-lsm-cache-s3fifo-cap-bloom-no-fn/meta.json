@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-s3fifo-cap-bloom-no-fn",
+  "title": "S3-FIFO Small+Main Queue Bound: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into S3-FIFO Small+Main Queue Bound, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

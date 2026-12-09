@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-card-cap",
+  "title": "Structured Log PII Redaction: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Log PII Redaction preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

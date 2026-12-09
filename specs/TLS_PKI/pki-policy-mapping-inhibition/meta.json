@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "RFC 5280 policy counters (explicitPolicy, inhibitAnyPolicy, policyMapping) never increase along a validated chain and stay zero once zero.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

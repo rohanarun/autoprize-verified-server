@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-eth-ip-parse-stack-depth-cap",
+  "title": "eBPF Eth+IPv4 Header Bounds: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Eth+IPv4 Header Bounds stack frame allocation never exceeds the 1500-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-vis-pred-singleflight-dedup",
+  "title": "MVCC Snapshot Visibility Predicate: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC Snapshot Visibility Predicate issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

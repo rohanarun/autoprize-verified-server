@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-action-valid-ring-pop-safe",
+  "title": "XDP Verdict Pass/Drop/Tx/Redirect: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP Verdict Pass/Drop/Tx/Redirect dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

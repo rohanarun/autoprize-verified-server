@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-kyber-fo-transform-hybrid-combiner",
+  "title": "Fujisaki-Okamoto Implicit Reject: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the Fujisaki-Okamoto Implicit Reject hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

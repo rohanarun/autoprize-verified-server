@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-2pc-unanimous",
+  "title": "CT Distinct-Operator Diversity: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Distinct-Operator Diversity commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

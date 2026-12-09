@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-key-zeroize",
+  "title": "MLS Epoch Secret Ratchet: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting MLS Epoch Secret Ratchet clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

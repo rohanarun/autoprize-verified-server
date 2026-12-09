@@ -4,6 +4,8 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "very hard",
   "summary": "Merging Last-Writer-Wins Registers by lexicographic (timestamp, replicaId) order is commutative, associative, and idempotent.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

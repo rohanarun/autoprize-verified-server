@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-consistency-2pc-unanimous",
+  "title": "CT Merkle Tree Consistency Proof: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Merkle Tree Consistency Proof commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

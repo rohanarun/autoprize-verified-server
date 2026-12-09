@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-tenant-bind-eq",
+  "title": "ABAC Explicit-Deny Precedence: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that ABAC Explicit-Deny Precedence blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

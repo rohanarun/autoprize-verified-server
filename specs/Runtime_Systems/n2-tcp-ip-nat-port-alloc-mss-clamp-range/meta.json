@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-nat-port-alloc-mss-clamp-range",
+  "title": "NAT Ephemeral Port Disjointness: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in NAT Ephemeral Port Disjointness always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

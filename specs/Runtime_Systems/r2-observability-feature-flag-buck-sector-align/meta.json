@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-sector-align",
+  "title": "Feature Flag Rollout Monotonicity: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Feature Flag Rollout Monotonicity write size up to 1 bytes is both >= size and divisible by 1.",
+  "status": "open",
+  "solvers": []
+}

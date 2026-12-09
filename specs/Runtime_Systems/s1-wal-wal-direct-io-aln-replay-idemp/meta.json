@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-direct-io-aln-replay-idemp",
+  "title": "O_DIRECT 4KiB Sector Alignment: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same O_DIRECT 4KiB Sector Alignment log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

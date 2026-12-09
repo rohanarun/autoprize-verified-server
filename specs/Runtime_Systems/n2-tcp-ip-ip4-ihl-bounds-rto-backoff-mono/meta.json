@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ihl-bounds-rto-backoff-mono",
+  "title": "IPv4 IHL >= 5 & TotalLen Bounds: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv4 IHL >= 5 & TotalLen Bounds clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

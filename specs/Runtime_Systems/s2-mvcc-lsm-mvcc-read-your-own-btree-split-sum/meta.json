@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-btree-split-sum",
+  "title": "MVCC Read-Your-Own-Writes Rule: B+-Tree Node Split Key Conservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that splitting a full MVCC Read-Your-Own-Writes Rule node of 2*m keys produces two half-full nodes whose keys sum to 2*m.",
+  "status": "open",
+  "solvers": []
+}

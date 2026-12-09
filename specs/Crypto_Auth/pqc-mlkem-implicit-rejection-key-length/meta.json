@@ -4,6 +4,8 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove ML-KEM decapsulation always returns a 32-byte shared secret on both valid and invalid ciphertexts without exposing a failure branch.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

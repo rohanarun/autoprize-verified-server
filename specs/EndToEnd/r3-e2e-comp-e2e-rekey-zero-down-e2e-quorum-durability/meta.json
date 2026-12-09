@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-rekey-zero-down-e2e-quorum-durability",
+  "title": "Zero-Downtime Key & Config Reload: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in Zero-Downtime Key & Config Reload with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-memcmp-salt-len-min",
+  "title": "Constant-Time Tag Compare: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Constant-Time Tag Compare rejects signatures with salt length below 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

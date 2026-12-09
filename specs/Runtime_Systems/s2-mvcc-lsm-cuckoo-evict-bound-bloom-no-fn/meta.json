@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-bloom-no-fn",
+  "title": "Cuckoo Filter Kickout Bound: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into Cuckoo Filter Kickout Bound, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-pkce-s256-pathlen-dec",
+  "title": "OAuth2 PKCE S256 Verifier Bind: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in OAuth2 PKCE S256 Verifier Bind strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

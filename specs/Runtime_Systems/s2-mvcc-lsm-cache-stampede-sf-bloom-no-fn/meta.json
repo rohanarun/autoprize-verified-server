@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-bloom-no-fn",
+  "title": "Singleflight Cache-Stampede Guard: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into Singleflight Cache-Stampede Guard, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

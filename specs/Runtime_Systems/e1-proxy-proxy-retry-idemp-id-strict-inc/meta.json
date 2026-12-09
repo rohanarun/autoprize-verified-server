@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-id-strict-inc",
+  "title": "Idempotent-Only Method Retry Gate: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Idempotent-Only Method Retry Gate preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-arp-cache-ttl-below-floor-drop",
+  "title": "ARP Neighbor Cache Expiry Bound: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that ARP Neighbor Cache Expiry Bound rejects any sequence number strictly below highest - 300.",
+  "status": "open",
+  "solvers": []
+}

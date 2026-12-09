@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-config-gen-mono-replay-idemp",
+  "title": "Hot-Reload Config Generation Mono: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Hot-Reload Config Generation Mono log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

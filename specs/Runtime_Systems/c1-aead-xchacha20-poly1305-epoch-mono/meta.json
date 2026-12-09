@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-xchacha20-poly1305-epoch-mono",
+  "title": "XChaCha20-Poly1305: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating XChaCha20-Poly1305 record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

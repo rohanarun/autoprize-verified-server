@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-mss-clamp-mss-clamp-range",
+  "title": "TCP MSS Clamping Floor/Ceiling: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP MSS Clamping Floor/Ceiling always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

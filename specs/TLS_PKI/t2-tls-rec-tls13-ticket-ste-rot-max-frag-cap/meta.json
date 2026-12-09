@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ticket-ste-rot-max-frag-cap",
+  "title": "Session Ticket Key Rotation: Record / Fragment Length Upper Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that Session Ticket Key Rotation fragmentation emits chunks strictly bounded by 3600 bytes.",
+  "status": "open",
+  "solvers": []
+}

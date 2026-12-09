@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-rto-backoff-wscale-cap",
+  "title": "DTLS 1.3 Exponential RTO Backoff: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 Exponential RTO Backoff clamps shift factors to at most 60, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

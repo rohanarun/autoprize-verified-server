@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-mvcc-vis-mono",
+  "title": "Singleflight Cache-Stampede Guard: MVCC Snapshot Visibility Monotonicity",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that a version visible at snapshot ts1 in Singleflight Cache-Stampede Guard remains visible at any later snapshot ts2 before deletion.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-ocsp-freshness",
+  "title": "Delta CRL Base-Number Merge: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that Delta CRL Base-Number Merge rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-lsn-strict-mono",
+  "title": "Async Log Ring Drop Accounting: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Async Log Ring Drop Accounting strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

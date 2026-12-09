@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-window-overflow",
+  "title": "QUIC Path Migration Challenge/Resp: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Path Migration Challenge/Resp rejects any credit increment that would exceed cap 16.",
+  "status": "open",
+  "solvers": []
+}

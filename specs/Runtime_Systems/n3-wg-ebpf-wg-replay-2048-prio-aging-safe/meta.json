@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-prio-aging-safe",
+  "title": "WireGuard 2048-Bit Counter Window: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

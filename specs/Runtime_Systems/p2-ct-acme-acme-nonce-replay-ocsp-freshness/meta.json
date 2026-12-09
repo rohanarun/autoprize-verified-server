@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-ocsp-freshness",
+  "title": "ACME Replay-Nonce Single-Use: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that ACME Replay-Nonce Single-Use rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

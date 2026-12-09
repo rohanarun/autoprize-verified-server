@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "very hard",
   "summary": "Prove that WireGuard's RFC 6479 sliding-window anti-replay filter never accepts any counter twice across all reachable transitions.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

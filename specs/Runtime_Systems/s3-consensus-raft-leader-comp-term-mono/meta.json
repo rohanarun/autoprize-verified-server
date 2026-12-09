@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-term-mono",
+  "title": "Raft Leader Completeness Quorum: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft Leader Completeness Quorum term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

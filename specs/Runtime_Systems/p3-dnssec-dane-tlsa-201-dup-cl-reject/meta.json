@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-dup-cl-reject",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 2-0-1 TA Constraint accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

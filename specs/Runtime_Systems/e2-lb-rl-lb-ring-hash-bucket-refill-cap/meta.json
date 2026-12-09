@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-bucket-refill-cap",
+  "title": "Consistent Ring Hash Monotonicity: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Consistent Ring Hash Monotonicity never exceeds burst capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

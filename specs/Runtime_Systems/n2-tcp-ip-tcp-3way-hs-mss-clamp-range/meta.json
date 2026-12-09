@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-3way-hs-mss-clamp-range",
+  "title": "TCP RFC 9293 3-Way Handshake FSM: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP RFC 9293 3-Way Handshake FSM always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

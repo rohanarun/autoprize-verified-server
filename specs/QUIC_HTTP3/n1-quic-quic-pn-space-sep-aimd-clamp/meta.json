@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-aimd-clamp",
+  "title": "QUIC Initial/HS/App PN Spaces: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC Initial/HS/App PN Spaces keep concurrency inside [1, 1024].",
+  "status": "open",
+  "solvers": []
+}

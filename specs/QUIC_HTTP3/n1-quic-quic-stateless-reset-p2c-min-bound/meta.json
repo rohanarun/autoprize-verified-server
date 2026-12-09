@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stateless-reset-p2c-min-bound",
+  "title": "QUIC Stateless Reset Token Guard: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Stateless Reset Token Guard always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

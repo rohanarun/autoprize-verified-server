@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-ttl-decay-zero",
+  "title": "EDNS0 UDP Payload Size Clamping: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in EDNS0 UDP Payload Size Clamping monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

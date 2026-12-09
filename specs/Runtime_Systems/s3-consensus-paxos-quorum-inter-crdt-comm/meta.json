@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-crdt-comm",
+  "title": "Single-Decree Paxos Quorum Overlap: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Single-Decree Paxos Quorum Overlap pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

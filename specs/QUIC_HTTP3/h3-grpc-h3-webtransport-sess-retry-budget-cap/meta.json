@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-retry-budget-cap",
+  "title": "WebTransport Session Lifecycle: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebTransport Session Lifecycle denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

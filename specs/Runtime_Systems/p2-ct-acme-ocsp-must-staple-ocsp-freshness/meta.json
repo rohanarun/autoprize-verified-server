@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-ocsp-freshness",
+  "title": "TLS Feature Must-Staple Enforce: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS Feature Must-Staple Enforce rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

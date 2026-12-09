@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-2pc-unanimous",
+  "title": "Delta CRL Base-Number Merge: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that Delta CRL Base-Number Merge commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

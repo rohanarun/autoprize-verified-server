@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-stage-order",
+  "title": "MLS Epoch Secret Ratchet: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that MLS Epoch Secret Ratchet only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

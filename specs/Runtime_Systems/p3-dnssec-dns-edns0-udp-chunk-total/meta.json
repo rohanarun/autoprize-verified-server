@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-chunk-total",
+  "title": "EDNS0 UDP Payload Size Clamping: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of EDNS0 UDP Payload Size Clamping chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

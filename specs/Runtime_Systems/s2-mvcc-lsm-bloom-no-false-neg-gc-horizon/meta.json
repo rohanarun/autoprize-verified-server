@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-bloom-no-false-neg-gc-horizon",
+  "title": "Bloom Filter Zero False-Negative: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that Bloom Filter Zero False-Negative never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

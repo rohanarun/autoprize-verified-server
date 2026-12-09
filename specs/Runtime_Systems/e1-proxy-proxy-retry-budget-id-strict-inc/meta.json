@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-id-strict-inc",
+  "title": "Retry Budget <= 20% Cap: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Retry Budget <= 20% Cap preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

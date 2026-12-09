@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-deadline-drain-to-zero",
+  "title": "Shutdown Hard-Deadline Bound: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Shutdown Hard-Deadline Bound reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

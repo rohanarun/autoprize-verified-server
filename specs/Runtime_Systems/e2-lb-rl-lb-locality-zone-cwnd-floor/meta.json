@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-cwnd-floor",
+  "title": "Zone-Aware Locality Failover: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Zone-Aware Locality Failover never drops cwnd below minimum floor 10.",
+  "status": "open",
+  "solvers": []
+}

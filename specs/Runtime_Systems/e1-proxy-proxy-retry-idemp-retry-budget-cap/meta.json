@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-retry-budget-cap",
+  "title": "Idempotent-Only Method Retry Gate: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Idempotent-Only Method Retry Gate denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-merge-bal-btree-split-sum",
+  "title": "B+-Tree Underflow Merge Balance: B+-Tree Node Split Key Conservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that splitting a full B+-Tree Underflow Merge Balance node of 2*m keys produces two half-full nodes whose keys sum to 2*m.",
+  "status": "open",
+  "solvers": []
+}

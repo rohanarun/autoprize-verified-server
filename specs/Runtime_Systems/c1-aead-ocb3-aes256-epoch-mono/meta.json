@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-epoch-mono",
+  "title": "OCB3-AES-256: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating OCB3-AES-256 record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-concurrency-aimd-cwnd-floor",
+  "title": "Adaptive AIMD Concurrency Limit: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Adaptive AIMD Concurrency Limit never drops cwnd below minimum floor 16.",
+  "status": "open",
+  "solvers": []
+}

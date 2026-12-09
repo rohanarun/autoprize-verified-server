@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-bucket-multi-step",
+  "title": "Zone-Aware Locality Failover: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Zone-Aware Locality Failover preserve tokens <= 100.",
+  "status": "open",
+  "solvers": []
+}

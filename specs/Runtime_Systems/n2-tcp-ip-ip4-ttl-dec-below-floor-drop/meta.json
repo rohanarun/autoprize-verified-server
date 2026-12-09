@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ttl-dec-below-floor-drop",
+  "title": "IPv4 TTL Decrement & Zero-Drop: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv4 TTL Decrement & Zero-Drop rejects any sequence number strictly below highest - 255.",
+  "status": "open",
+  "solvers": []
+}

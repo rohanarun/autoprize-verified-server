@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-bike-l1-hybrid-combiner",
+  "title": "BIKE-L1 QC-MDPC KEM: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the BIKE-L1 QC-MDPC KEM hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

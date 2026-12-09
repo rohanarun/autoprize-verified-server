@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-timer-slot-wrap",
+  "title": "WireGuard Cryptokey AllowedIPs: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in WireGuard Cryptokey AllowedIPs lands inside [0, 256).",
+  "status": "open",
+  "solvers": []
+}

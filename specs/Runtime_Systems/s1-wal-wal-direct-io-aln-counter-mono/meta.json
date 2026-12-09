@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-direct-io-aln-counter-mono",
+  "title": "O_DIRECT 4KiB Sector Alignment: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in O_DIRECT 4KiB Sector Alignment never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-staple-fresh-commit-mono",
+  "title": "OCSP Stapling Freshness Window: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that OCSP Stapling Freshness Window commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

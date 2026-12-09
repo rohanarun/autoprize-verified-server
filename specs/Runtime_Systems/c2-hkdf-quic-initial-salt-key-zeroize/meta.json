@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-initial-salt-key-zeroize",
+  "title": "QUIC v1 Initial Salt Derivation: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting QUIC v1 Initial Salt Derivation clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

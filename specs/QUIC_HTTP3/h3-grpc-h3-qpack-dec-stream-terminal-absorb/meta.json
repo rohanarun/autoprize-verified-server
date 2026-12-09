@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-terminal-absorb",
+  "title": "QPACK Decoder Unidirectional Stream: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once QPACK Decoder Unidirectional Stream enters terminal state 8, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

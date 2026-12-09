@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-host-required-dup-cl-reject",
+  "title": "HTTP/1.1 Mandatory Host Header: Duplicate Conflicting Content-Length Rejection",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Mandatory Host Header accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

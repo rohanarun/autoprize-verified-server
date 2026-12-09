@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-bloom-no-false-neg-cache-cap-inv",
+  "title": "Bloom Filter Zero False-Negative: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in Bloom Filter Zero False-Negative never exceeds capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

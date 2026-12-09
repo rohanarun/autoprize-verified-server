@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-staple-fresh-sct-diversity",
+  "title": "OCSP Stapling Freshness Window: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that OCSP Stapling Freshness Window enforces at least 1 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

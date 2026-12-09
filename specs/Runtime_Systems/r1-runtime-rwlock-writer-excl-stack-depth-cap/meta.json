@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-rwlock-writer-excl-stack-depth-cap",
+  "title": "RWLock Writer Mutual Exclusion: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that RWLock Writer Mutual Exclusion stack frame allocation never exceeds the 64-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

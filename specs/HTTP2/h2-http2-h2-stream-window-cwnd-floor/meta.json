@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-window-cwnd-floor",
+  "title": "HTTP/2 Per-Stream Flow Window: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 Per-Stream Flow Window never drops cwnd below minimum floor 16384.",
+  "status": "open",
+  "solvers": []
+}

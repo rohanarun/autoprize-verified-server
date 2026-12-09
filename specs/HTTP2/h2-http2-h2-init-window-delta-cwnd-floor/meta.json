@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-init-window-delta-cwnd-floor",
+  "title": "HTTP/2 SETTINGS Initial Window Delta: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 SETTINGS Initial Window Delta never drops cwnd below minimum floor 8192.",
+  "status": "open",
+  "solvers": []
+}

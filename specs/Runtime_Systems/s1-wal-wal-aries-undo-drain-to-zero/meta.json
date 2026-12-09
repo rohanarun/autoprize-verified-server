@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-drain-to-zero",
+  "title": "ARIES CLR Undo Idempotence: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in ARIES CLR Undo Idempotence reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

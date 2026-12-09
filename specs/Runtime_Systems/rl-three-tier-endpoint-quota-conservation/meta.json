@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "very hard",
   "summary": "Prove that a three-tier quota guard (tenant -> user -> endpoint) maintains `endpointUsed <= userUsed <= tenantUsed` and respects all three caps simultaneously.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

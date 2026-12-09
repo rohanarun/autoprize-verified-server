@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-epoch-lex-order",
+  "title": "ICMP Unreachable Rate-Limit Cap: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in ICMP Unreachable Rate-Limit Cap always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-counter-mono",
+  "title": "Trace-ID Consistent Sampling: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Trace-ID Consistent Sampling never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

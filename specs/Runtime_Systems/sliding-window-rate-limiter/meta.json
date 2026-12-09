@@ -6,6 +6,7 @@
   "summary": "Prove that a sliding-window log API rate limiter evicting timestamps <= t - window admits at most limit requests in every window (t - window, t].",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

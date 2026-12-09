@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-ttl-decay-zero",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNS 0x20 Mixed-Case Anti-Spoof monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

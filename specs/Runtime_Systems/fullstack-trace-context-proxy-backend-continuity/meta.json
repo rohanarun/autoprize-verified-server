@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that propagating a W3C trace context across arbitrary server hops (allocating fresh `spanId` per hop while copying `traceId` and `sampled`) preserves `traceId` and `sampled` end-to-end.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

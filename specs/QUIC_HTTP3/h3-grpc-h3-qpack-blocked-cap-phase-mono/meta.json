@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-phase-mono",
+  "title": "QPACK Max Blocked Streams Cap: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in QPACK Max Blocked Streams Cap never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

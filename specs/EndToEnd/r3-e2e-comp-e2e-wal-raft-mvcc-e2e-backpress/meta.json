@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-wal-raft-mvcc-e2e-backpress",
+  "title": "WAL -> Raft Quorum -> MVCC Read: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of WAL -> Raft Quorum -> MVCC Read bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

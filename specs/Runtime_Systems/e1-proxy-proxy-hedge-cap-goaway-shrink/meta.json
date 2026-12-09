@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hedge-cap-goaway-shrink",
+  "title": "Hedged Request Fan-Out Cap: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in Hedged Request Fan-Out Cap can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

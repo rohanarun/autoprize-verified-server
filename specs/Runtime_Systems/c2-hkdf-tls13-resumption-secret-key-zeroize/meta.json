@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-resumption-secret-key-zeroize",
+  "title": "TLS 1.3 Resumption Master Secret: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting TLS 1.3 Resumption Master Secret clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

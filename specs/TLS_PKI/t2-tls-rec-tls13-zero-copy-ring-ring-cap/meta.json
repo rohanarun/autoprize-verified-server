@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-zero-copy-ring-ring-cap",
+  "title": "TLS Record Ring Buffer Framing: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS Record Ring Buffer Framing ring-buffer enqueue preserves occupancy <= capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-ttl-decay-zero",
+  "title": "DoQ RFC 9250 Per-Query Stream: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DoQ RFC 9250 Per-Query Stream monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

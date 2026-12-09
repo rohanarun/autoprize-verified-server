@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-waf-sqli-param-cors-cred-no-wild",
+  "title": "Parameterized Query Binding Guard: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that Parameterized Query Binding Guard forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

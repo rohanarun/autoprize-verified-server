@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-kyber-fo-transform-mod-mul-compat",
+  "title": "Fujisaki-Okamoto Implicit Reject: NTT Pointwise Multiplication Modular Homomorphism",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that Fujisaki-Okamoto Implicit Reject pointwise modular multiplication is invariant under prior reduction mod 3329.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fsync-barrier-wal-before-data",
+  "title": "fsync Durability Barrier Ordering: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that fsync Durability Barrier Ordering permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

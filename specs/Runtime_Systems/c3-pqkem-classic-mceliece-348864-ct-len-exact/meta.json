@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-ct-len-exact",
+  "title": "Classic McEliece 348864: Encapsulation Output Length Exactness",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that Classic McEliece 348864 ciphertext concatenation preserves total length across u and v components.",
+  "status": "open",
+  "solvers": []
+}

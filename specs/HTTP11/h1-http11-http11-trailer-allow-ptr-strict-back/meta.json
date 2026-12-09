@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-trailer-allow-ptr-strict-back",
+  "title": "HTTP/1.1 Forbidden Trailer Strip: Compression Pointer Strict Backward Acyclicity",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Forbidden Trailer Strip pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-ttl-decay-zero",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DoT RFC 7858 2-Byte Length Prefix monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

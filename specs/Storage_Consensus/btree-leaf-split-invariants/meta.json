@@ -6,6 +6,7 @@
   "summary": "Prove that inserting into a sorted B-tree leaf and splitting at midpoint preserves strict ascending key order, exact partition separation (all left keys < pivot <= all right keys), and exact key membership.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

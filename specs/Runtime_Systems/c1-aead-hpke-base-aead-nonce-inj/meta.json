@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-hpke-base-aead-nonce-inj",
+  "title": "HPKE Base Mode AEAD: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the HPKE Base Mode AEAD epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

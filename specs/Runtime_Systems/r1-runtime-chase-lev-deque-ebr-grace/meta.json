@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-ebr-grace",
+  "title": "Chase-Lev Work-Stealing Deque: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Chase-Lev Work-Stealing Deque only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

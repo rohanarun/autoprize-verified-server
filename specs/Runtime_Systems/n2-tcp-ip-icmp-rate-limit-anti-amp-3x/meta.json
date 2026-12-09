@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-anti-amp-3x",
+  "title": "ICMP Unreachable Rate-Limit Cap: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that ICMP Unreachable Rate-Limit Cap never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

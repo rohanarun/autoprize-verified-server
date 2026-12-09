@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ssh-chacha-aead-iv-xor-inv",
+  "title": "SSH ChaCha20-Poly1305: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the SSH ChaCha20-Poly1305 packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

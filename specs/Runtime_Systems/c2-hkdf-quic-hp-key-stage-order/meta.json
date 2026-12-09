@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-stage-order",
+  "title": "QUIC Header Protection Key: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Header Protection Key only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

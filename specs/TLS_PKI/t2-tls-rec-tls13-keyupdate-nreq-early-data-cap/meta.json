@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-keyupdate-nreq-early-data-cap",
+  "title": "TLS 1.3 KeyUpdate NotRequested: MaxEarlyDataSize Cumulative Cap",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that cumulative early-data chunks in TLS 1.3 KeyUpdate NotRequested never exceed 1024.",
+  "status": "open",
+  "solvers": []
+}

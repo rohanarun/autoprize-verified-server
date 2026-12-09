@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-seqlock-even",
+  "title": "Chase-Lev Work-Stealing Deque: SeqLock Even-Version Consistent Read Gate",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that Chase-Lev Work-Stealing Deque writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

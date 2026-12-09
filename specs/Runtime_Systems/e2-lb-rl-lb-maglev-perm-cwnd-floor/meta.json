@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-maglev-perm-cwnd-floor",
+  "title": "Maglev Lookup Table Coverage: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Maglev Lookup Table Coverage never drops cwnd below minimum floor 64.",
+  "status": "open",
+  "solvers": []
+}

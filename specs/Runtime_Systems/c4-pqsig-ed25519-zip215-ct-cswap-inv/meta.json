@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-ct-cswap-inv",
+  "title": "Ed25519 Cofactor-Free Verify: Constant-Time Conditional Swap Involution",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that applying Ed25519 Cofactor-Free Verify conditional swap twice with the same secret bit restores (a, b).",
+  "status": "open",
+  "solvers": []
+}

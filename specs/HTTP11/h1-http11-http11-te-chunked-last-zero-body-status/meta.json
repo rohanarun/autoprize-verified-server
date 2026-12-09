@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-te-chunked-last-zero-body-status",
+  "title": "HTTP/1.1 Chunked Must Be Final TE: Zero-Body Status Code Framing Rule",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Chunked Must Be Final TE enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

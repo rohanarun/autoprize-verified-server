@@ -6,6 +6,7 @@
   "summary": "Prove that QUIC connection ID (CID) routing preserves session identity across client IP/port migrations and never delivers packets across distinct sessions or to retired CIDs.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

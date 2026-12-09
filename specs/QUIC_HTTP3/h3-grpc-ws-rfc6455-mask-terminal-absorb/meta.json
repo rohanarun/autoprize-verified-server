@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-terminal-absorb",
+  "title": "WebSocket Client-to-Server Masking: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once WebSocket Client-to-Server Masking enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

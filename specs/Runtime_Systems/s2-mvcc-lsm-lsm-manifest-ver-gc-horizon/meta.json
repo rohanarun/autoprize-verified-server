@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-manifest-ver-gc-horizon",
+  "title": "LSM Manifest Atomic Version Edit: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Manifest Atomic Version Edit never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

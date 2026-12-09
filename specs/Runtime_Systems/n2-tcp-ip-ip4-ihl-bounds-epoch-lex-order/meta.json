@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ihl-bounds-epoch-lex-order",
+  "title": "IPv4 IHL >= 5 & TotalLen Bounds: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in IPv4 IHL >= 5 & TotalLen Bounds always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

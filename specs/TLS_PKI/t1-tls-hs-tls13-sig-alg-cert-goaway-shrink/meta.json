@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-sig-alg-cert-goaway-shrink",
+  "title": "TLS 1.3 SignatureAlgorithmsCert: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in TLS 1.3 SignatureAlgorithmsCert can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

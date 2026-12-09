@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "very hard",
   "summary": "Prove DTLS 1.3 sliding anti-replay window rejects any immediate replay of an accepted sequence number and rejects packets older than maxSeq - W.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

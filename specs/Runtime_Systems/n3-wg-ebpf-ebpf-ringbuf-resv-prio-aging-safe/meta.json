@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-prio-aging-safe",
+  "title": "eBPF RingBuf Reserve/Submit Pair: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF RingBuf Reserve/Submit Pair aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

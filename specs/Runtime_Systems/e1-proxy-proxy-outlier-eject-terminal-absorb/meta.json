@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-outlier-eject-terminal-absorb",
+  "title": "Outlier Detection Max-Ejection %: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Outlier Detection Max-Ejection % enters terminal state 10, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

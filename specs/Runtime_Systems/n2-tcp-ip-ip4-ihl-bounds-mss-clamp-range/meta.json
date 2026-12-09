@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ihl-bounds-mss-clamp-range",
+  "title": "IPv4 IHL >= 5 & TotalLen Bounds: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in IPv4 IHL >= 5 & TotalLen Bounds always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

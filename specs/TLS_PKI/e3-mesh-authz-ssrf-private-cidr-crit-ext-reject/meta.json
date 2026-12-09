@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-crit-ext-reject",
+  "title": "SSRF Private/Link-Local Egress Deny: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SSRF Private/Link-Local Egress Deny rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

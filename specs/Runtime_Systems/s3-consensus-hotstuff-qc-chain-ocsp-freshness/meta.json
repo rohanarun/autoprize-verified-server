@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hotstuff-qc-chain-ocsp-freshness",
+  "title": "HotStuff 3-Chain QC Safety: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that HotStuff 3-Chain QC Safety rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

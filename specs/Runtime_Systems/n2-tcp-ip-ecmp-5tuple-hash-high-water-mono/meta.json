@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-high-water-mono",
+  "title": "ECMP 5-Tuple Flow Affinity: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in ECMP 5-Tuple Flow Affinity never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

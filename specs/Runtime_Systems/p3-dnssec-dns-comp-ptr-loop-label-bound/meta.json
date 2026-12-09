@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-loop-label-bound",
+  "title": "DNS Compression Pointer Acyclicity: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Compression Pointer Acyclicity parser enforces every field length <= 64 and total length <= 512.",
+  "status": "open",
+  "solvers": []
+}

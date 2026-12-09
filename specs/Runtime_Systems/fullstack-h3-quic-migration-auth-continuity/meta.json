@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that QUIC connection migration updates `peerAddr` only after `PATH_RESPONSE` challenge validation and never alters the authenticated TLS/RBAC `principalId`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

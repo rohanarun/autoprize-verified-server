@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-2pc-unanimous",
+  "title": "Raft Joint-Consensus Intersection: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Joint-Consensus Intersection commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

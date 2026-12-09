@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove DTLS 1.3 exponential retransmit timer stays in [1000ms, 60000ms] and is monotonically non-decreasing.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

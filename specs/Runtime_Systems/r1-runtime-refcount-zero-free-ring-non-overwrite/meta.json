@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-ring-non-overwrite",
+  "title": "Atomic RefCount Zero-Drop Safety: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Atomic RefCount Zero-Drop Safety enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

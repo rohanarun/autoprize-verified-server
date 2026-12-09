@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-sem-permit-conserve",
+  "title": "eBPF Register umin/umax Tracking: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in eBPF Register umin/umax Tracking preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

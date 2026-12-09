@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-pipeline-fifo",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC Authenticated Data (AD) Bit never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

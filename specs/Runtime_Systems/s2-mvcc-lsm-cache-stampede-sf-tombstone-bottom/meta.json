@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-tombstone-bottom",
+  "title": "Singleflight Cache-Stampede Guard: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that Singleflight Cache-Stampede Guard preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

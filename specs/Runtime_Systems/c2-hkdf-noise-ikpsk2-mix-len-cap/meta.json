@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ikpsk2-mix-len-cap",
+  "title": "Noise IKpsk2 PSK MixKey: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that Noise IKpsk2 PSK MixKey rejects any HKDF-Expand output length exceeding 255 * 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

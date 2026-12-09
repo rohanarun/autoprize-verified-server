@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-auth-before-app",
+  "title": "Retry Budget <= 20% Cap: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Retry Budget <= 20% Cap cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-before-data-card-cap",
+  "title": "WAL-Before-Data Flush Rule: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL-Before-Data Flush Rule preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

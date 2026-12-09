@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-aud-iss-bind-clock-skew-bound",
+  "title": "JWT Audience & Issuer Exact Match: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by JWT Audience & Issuer Exact Match.",
+  "status": "open",
+  "solvers": []
+}

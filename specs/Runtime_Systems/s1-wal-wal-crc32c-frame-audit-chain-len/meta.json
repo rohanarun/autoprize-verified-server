@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-audit-chain-len",
+  "title": "WAL Torn-Write CRC32C Framing: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to WAL Torn-Write CRC32C Framing advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

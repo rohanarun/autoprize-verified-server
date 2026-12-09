@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-initial-aead-tag-trunc",
+  "title": "QUIC Initial Packet AEAD: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Initial Packet AEAD rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

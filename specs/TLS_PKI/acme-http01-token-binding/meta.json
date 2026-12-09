@@ -4,6 +4,9 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "HTTP-01 key authorization (token ++ '.' ++ thumbprint) uniquely binds a challenge response to a single account key thumbprint when tokens contain no dots.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

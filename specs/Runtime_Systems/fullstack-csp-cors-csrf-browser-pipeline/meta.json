@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that a browser-facing HTTP mutation pipeline enforcing CORS origin allowlist, matching CSRF double-submit token, and SameSite cookie policy blocks every cross-origin forged mutation.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

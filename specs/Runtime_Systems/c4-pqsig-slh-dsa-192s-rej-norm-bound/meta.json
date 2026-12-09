@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-192s-rej-norm-bound",
+  "title": "SLH-DSA-SHAKE-192s: Rejection Sampling Infinity-Norm Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that SLH-DSA-SHAKE-192s accepts a candidate signature vector only when its norm stays strictly below gamma - beta.",
+  "status": "open",
+  "solvers": []
+}

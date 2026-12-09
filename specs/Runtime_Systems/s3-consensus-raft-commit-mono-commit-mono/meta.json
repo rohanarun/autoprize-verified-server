@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-commit-mono",
+  "title": "Raft CommitIndex Monotonicity: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Raft CommitIndex Monotonicity commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-loop-bound-sem-permit-conserve",
+  "title": "eBPF Bounded Loop Termination: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in eBPF Bounded Loop Termination preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

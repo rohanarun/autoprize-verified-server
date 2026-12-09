@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-s3fifo-cap-lsm-newest-wins",
+  "title": "S3-FIFO Small+Main Queue Bound: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in S3-FIFO Small+Main Queue Bound selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-acme-ct-ocsp-e2e-smuggling-free",
+  "title": "ACME -> CT Quorum -> OCSP Staple: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of ACME -> CT Quorum -> OCSP Staple guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

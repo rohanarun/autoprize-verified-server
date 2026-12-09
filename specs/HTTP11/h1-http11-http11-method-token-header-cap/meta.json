@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-method-token-header-cap",
+  "title": "HTTP/1.1 Request Method Token: Header Count & Total Byte Budget Enforcement",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Request Method Token rejects headers exceeding count 16 or total bytes 64.",
+  "status": "open",
+  "solvers": []
+}

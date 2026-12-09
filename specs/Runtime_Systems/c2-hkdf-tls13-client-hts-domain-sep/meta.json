@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-client-hts-domain-sep",
+  "title": "TLS 1.3 Client Handshake Traffic Secret: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct TLS 1.3 Client Handshake Traffic Secret derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

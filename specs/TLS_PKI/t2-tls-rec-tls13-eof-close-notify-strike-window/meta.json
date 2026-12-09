@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-eof-close-notify-strike-window",
+  "title": "TLS 1.3 Truncation CloseNotify: 0-RTT Strike Register Replay Rejection Window",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Truncation CloseNotify rejects any ticket whose age falls outside [0, 1024].",
+  "status": "open",
+  "solvers": []
+}

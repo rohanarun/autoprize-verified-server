@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-lease-read-crdt-comm",
+  "title": "Raft Leader Lease Clock Bound: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft Leader Lease Clock Bound pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

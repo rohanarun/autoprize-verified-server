@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pto-backoff-drr-quantum",
+  "title": "QUIC PTO Exponential Backoff: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC PTO Exponential Backoff consumes at most deficit + 100 bytes.",
+  "status": "open",
+  "solvers": []
+}

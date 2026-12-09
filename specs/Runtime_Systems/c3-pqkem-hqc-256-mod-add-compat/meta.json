@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-256-mod-add-compat",
+  "title": "HQC-256 Code-Based KEM: NTT Pointwise Addition Modular Homomorphism",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that HQC-256 Code-Based KEM pointwise modular addition is invariant under prior coefficient reduction mod 257.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-credit-conserve",
+  "title": "Power-of-Two-Choices Queue Bound: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Power-of-Two-Choices Queue Bound preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-ack-delay-bound-cwnd-floor",
+  "title": "QUIC RFC 9002 ACK Delay Clamping: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC RFC 9002 ACK Delay Clamping never drops cwnd below minimum floor 25.",
+  "status": "open",
+  "solvers": []
+}

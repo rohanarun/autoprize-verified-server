@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-ring-non-overwrite",
+  "title": "eBPF Map Lookup Non-Null Dominance: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Map Lookup Non-Null Dominance enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

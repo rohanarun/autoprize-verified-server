@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-tai64n-mono-timer-slot-wrap",
+  "title": "WireGuard TAI64N Anti-Replay: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in WireGuard TAI64N Anti-Replay lands inside [0, 12).",
+  "status": "open",
+  "solvers": []
+}

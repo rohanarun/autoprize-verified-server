@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-server-hts-salt-entropy",
+  "title": "TLS 1.3 Server Handshake Traffic Secret: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in TLS 1.3 Server Handshake Traffic Secret always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

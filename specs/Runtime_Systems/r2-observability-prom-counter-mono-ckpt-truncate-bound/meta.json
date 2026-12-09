@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-counter-mono-ckpt-truncate-bound",
+  "title": "Prometheus Counter Non-Decreasing: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Prometheus Counter Non-Decreasing never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

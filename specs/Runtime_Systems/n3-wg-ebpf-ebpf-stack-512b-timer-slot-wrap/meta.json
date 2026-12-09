@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-timer-slot-wrap",
+  "title": "eBPF 512-Byte Stack Depth Bound: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in eBPF 512-Byte Stack Depth Bound lands inside [0, 512).",
+  "status": "open",
+  "solvers": []
+}

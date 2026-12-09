@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-init-window-delta-bucket-refill-cap",
+  "title": "HTTP/2 SETTINGS Initial Window Delta: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 SETTINGS Initial Window Delta never exceeds burst capacity 65535.",
+  "status": "open",
+  "solvers": []
+}

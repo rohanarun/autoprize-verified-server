@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-saga-comp-order-ocsp-freshness",
+  "title": "Saga Reverse Compensation Order: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Saga Reverse Compensation Order rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

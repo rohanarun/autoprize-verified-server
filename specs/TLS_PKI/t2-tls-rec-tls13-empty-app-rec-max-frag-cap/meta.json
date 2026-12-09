@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-empty-app-rec-max-frag-cap",
+  "title": "TLS 1.3 Zero-Length App Record: Record / Fragment Length Upper Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Zero-Length App Record fragmentation emits chunks strictly bounded by 1024 bytes.",
+  "status": "open",
+  "solvers": []
+}

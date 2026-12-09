@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-comp-zstd-frame-wal-before-data",
+  "title": "Compressed WAL Frame Integrity: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Compressed WAL Frame Integrity permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

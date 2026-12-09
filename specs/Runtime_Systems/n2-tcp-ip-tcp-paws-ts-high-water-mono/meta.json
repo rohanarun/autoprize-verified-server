@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-high-water-mono",
+  "title": "TCP PAWS Timestamp Wrap Guard: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in TCP PAWS Timestamp Wrap Guard never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

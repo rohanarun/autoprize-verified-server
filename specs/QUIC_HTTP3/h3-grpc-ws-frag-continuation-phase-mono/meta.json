@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-phase-mono",
+  "title": "WebSocket Fragmented Frame FSM: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in WebSocket Fragmented Frame FSM never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-goaway-shrink",
+  "title": "WebSocket Client-to-Server Masking: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in WebSocket Client-to-Server Masking can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

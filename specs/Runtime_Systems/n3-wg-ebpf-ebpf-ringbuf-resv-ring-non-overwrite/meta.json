@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-ring-non-overwrite",
+  "title": "eBPF RingBuf Reserve/Submit Pair: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF RingBuf Reserve/Submit Pair enqueue preserves head <= tail <= head + 4096.",
+  "status": "open",
+  "solvers": []
+}

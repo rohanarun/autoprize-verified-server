@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-sem-permit-conserve",
+  "title": "eBPF Map Lookup Non-Null Dominance: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in eBPF Map Lookup Non-Null Dominance preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

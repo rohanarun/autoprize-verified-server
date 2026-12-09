@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-alert-flood-strike-window",
+  "title": "Warning Alert Flood Cap: 0-RTT Strike Register Replay Rejection Window",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that Warning Alert Flood Cap rejects any ticket whose age falls outside [0, 64].",
+  "status": "open",
+  "solvers": []
+}

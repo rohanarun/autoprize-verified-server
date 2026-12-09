@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-rst-seq-inwin-mss-clamp-range",
+  "title": "TCP RFC 5961 In-Window RST Check: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP RFC 5961 In-Window RST Check always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-config-gen-mono-audit-chain-len",
+  "title": "Hot-Reload Config Generation Mono: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Hot-Reload Config Generation Mono advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

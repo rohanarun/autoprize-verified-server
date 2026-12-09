@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-before-data-lsn-strict-mono",
+  "title": "WAL-Before-Data Flush Rule: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in WAL-Before-Data Flush Rule strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

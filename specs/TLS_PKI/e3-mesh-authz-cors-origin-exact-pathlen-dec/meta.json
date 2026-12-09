@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-origin-exact-pathlen-dec",
+  "title": "CORS Exact Origin (No Wild+Creds): Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in CORS Exact Origin (No Wild+Creds) strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

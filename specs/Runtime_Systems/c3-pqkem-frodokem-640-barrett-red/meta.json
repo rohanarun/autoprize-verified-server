@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-640-barrett-red",
+  "title": "FrodoKEM-640-AES: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying FrodoKEM-640-AES Barrett reduction mod 32768.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-xmss-mt-stateful-ots-index-mono",
+  "title": "XMSS-MT Stateful Index Guard: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XMSS-MT Stateful Index Guard never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

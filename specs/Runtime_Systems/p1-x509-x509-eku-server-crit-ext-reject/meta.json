@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-eku-server-crit-ext-reject",
+  "title": "X.509 EKU id-kp-serverAuth: Unknown Critical Extension Rejection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 EKU id-kp-serverAuth rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

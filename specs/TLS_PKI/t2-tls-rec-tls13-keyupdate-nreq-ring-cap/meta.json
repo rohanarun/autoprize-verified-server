@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-keyupdate-nreq-ring-cap",
+  "title": "TLS 1.3 KeyUpdate NotRequested: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 KeyUpdate NotRequested ring-buffer enqueue preserves occupancy <= capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

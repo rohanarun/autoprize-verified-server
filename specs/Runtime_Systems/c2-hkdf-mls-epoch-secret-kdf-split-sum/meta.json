@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-kdf-split-sum",
+  "title": "MLS Epoch Secret Ratchet: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a MLS Epoch Secret Ratchet key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

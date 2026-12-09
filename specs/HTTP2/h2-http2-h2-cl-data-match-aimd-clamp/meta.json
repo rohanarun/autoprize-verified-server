@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-cl-data-match-aimd-clamp",
+  "title": "HTTP/2 Content-Length vs DATA Sum: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 Content-Length vs DATA Sum keep concurrency inside [1, 65535].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-retry-budget-cap",
+  "title": "Half-Open Single-Probe Concurrency: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Half-Open Single-Probe Concurrency denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

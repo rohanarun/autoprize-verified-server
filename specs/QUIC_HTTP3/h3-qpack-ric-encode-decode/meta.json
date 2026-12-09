@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "very hard",
   "summary": "QPACK's wire Required Insert Count encoding (ric % (2 * maxEntries) + 1) decodes back to ric uniquely when totalInserts - ric < maxEntries.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel"
+  ]
 }

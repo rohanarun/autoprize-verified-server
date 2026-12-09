@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-fatal-abort",
+  "title": "WebSocket Control Frame <= 125B: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of WebSocket Control Frame <= 125B immediately transitions to closed state 5.",
+  "status": "open",
+  "solvers": []
+}

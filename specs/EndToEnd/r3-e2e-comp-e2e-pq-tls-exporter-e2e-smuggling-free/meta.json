@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-pq-tls-exporter-e2e-smuggling-free",
+  "title": "Hybrid ML-KEM -> TLS -> Exporter: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of Hybrid ML-KEM -> TLS -> Exporter guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

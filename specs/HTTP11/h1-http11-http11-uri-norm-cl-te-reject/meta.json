@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-uri-norm-cl-te-reject",
+  "title": "HTTP/1.1 Dot-Segment Path Norm: Conflicting Framing Headers Rejection",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Dot-Segment Path Norm rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

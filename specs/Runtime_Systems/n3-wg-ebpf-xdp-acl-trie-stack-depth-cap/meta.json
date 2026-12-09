@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-acl-trie-stack-depth-cap",
+  "title": "XDP LPM ACL Drop-First Precedence: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP LPM ACL Drop-First Precedence stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

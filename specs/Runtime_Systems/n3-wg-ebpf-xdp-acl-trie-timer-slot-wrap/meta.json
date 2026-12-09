@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-acl-trie-timer-slot-wrap",
+  "title": "XDP LPM ACL Drop-First Precedence: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in XDP LPM ACL Drop-First Precedence lands inside [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

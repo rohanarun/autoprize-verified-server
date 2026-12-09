@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-ptr-strict-back",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

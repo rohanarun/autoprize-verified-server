@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-slab-align-disjoint",
+  "title": "eBPF Map Lookup Non-Null Dominance: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in eBPF Map Lookup Non-Null Dominance occupy strictly disjoint byte ranges of size 8.",
+  "status": "open",
+  "solvers": []
+}

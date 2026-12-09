@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-tls-alpn01-ocsp-freshness",
+  "title": "ACME TLS-ALPN-01 Self-Signed Ext: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that ACME TLS-ALPN-01 Self-Signed Ext rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

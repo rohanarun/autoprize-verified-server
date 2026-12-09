@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-pkt-bounds-dom",
+  "title": "WireGuard Cryptokey AllowedIPs: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Cryptokey AllowedIPs memory access at [off, off + 32) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

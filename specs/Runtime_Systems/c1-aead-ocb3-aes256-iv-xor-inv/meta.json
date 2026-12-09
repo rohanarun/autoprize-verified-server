@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-iv-xor-inv",
+  "title": "OCB3-AES-256: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the OCB3-AES-256 packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

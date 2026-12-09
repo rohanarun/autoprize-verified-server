@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-eku-client-cors-cred-no-wild",
+  "title": "X.509 EKU id-kp-clientAuth: CORS Wildcard-With-Credentials Rejection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 EKU id-kp-clientAuth forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

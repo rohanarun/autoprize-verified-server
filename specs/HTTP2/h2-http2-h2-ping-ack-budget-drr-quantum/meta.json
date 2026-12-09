@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-ping-ack-budget-drr-quantum",
+  "title": "HTTP/2 PING Flood Rate Budget: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 PING Flood Rate Budget consumes at most deficit + 4 bytes.",
+  "status": "open",
+  "solvers": []
+}

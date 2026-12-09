@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-lsn-strict-mono",
+  "title": "WAL 2PC Prepare-Before-Vote: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in WAL 2PC Prepare-Before-Vote strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

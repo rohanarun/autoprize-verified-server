@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-varint-range",
+  "title": "GCRA Theoretical Arrival Time: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that GCRA Theoretical Arrival Time 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

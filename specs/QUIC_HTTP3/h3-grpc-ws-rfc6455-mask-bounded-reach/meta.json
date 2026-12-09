@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-bounded-reach",
+  "title": "WebSocket Client-to-Server Masking: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in WebSocket Client-to-Server Masking always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

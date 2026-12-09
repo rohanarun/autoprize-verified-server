@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-ratchet-linear",
+  "title": "QUIC Header Protection Key: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the QUIC Header Protection Key traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hps-2048509-fo-implicit-rej",
+  "title": "NTRU-HPS-2048-509: Fujisaki-Okamoto Implicit Rejection Selection",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that NTRU-HPS-2048-509 decapsulation returns the re-encrypted shared secret iff ciphertext verification succeeds.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-tenant-ctx-bound-validity-inter",
+  "title": "Zero-Trust Tenant Context Binding: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in Zero-Trust Tenant Context Binding is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

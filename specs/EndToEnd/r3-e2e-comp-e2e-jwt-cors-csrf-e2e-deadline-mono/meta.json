@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-jwt-cors-csrf-e2e-deadline-mono",
+  "title": "JWT -> CORS -> CSRF Edge Gate: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across JWT -> CORS -> CSRF Edge Gate never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

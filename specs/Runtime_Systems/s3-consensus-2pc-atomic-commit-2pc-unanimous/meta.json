@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-2pc-unanimous",
+  "title": "Two-Phase Commit Atomicity: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Two-Phase Commit Atomicity commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

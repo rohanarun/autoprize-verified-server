@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-config-gen-mono-ckpt-truncate-bound",
+  "title": "Hot-Reload Config Generation Mono: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Hot-Reload Config Generation Mono never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

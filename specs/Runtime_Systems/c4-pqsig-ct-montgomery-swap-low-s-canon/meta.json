@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-montgomery-swap-low-s-canon",
+  "title": "Constant-Time Montgomery CSwap: Low-S Canonical Signature Non-Malleability",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that normalizing a high-S value in Constant-Time Montgomery CSwap maps it strictly into the lower half of the group order.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-tri-state-phase-mono",
+  "title": "Circuit Breaker Closed/Open/Half: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Circuit Breaker Closed/Open/Half never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

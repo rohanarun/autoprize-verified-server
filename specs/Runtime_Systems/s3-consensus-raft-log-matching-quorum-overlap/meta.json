@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-quorum-overlap",
+  "title": "Raft Log Matching Prefix Invariant: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Raft Log Matching Prefix Invariant overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

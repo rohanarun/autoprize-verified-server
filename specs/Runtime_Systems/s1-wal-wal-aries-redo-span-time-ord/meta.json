@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-span-time-ord",
+  "title": "ARIES Repeating-History Redo: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in ARIES Repeating-History Redo guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

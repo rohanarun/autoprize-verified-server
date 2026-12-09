@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-terminal-absorb",
+  "title": "Half-Open Single-Probe Concurrency: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Half-Open Single-Probe Concurrency enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

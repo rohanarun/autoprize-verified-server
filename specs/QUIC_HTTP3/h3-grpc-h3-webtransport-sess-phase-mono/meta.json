@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-phase-mono",
+  "title": "WebTransport Session Lifecycle: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in WebTransport Session Lifecycle never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

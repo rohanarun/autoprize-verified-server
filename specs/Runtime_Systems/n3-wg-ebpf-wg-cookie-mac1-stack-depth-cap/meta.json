@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac1-stack-depth-cap",
+  "title": "WireGuard MAC1 Load-Shedding: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard MAC1 Load-Shedding stack frame allocation never exceeds the 148-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

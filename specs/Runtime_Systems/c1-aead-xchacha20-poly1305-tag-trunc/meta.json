@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-xchacha20-poly1305-tag-trunc",
+  "title": "XChaCha20-Poly1305: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XChaCha20-Poly1305 rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

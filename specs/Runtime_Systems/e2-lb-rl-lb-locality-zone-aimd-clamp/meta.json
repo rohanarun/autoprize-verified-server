@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-aimd-clamp",
+  "title": "Zone-Aware Locality Failover: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Zone-Aware Locality Failover keep concurrency inside [1, 100].",
+  "status": "open",
+  "solvers": []
+}

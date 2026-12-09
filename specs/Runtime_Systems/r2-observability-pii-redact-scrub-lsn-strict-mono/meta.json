@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-lsn-strict-mono",
+  "title": "Structured Log PII Redaction: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Structured Log PII Redaction strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

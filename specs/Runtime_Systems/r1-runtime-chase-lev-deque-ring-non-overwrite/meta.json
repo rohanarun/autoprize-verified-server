@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-ring-non-overwrite",
+  "title": "Chase-Lev Work-Stealing Deque: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Chase-Lev Work-Stealing Deque enqueue preserves head <= tail <= head + 2048.",
+  "status": "open",
+  "solvers": []
+}

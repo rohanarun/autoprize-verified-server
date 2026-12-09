@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-preflight-age-tenant-bind-eq",
+  "title": "CORS Preflight Max-Age Clamp: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that CORS Preflight Max-Age Clamp blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

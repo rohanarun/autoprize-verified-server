@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-pseudo-header-ord-cwnd-floor",
+  "title": "HTTP/2 Pseudo-Header Ordering: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 Pseudo-Header Ordering never drops cwnd below minimum floor 4.",
+  "status": "open",
+  "solvers": []
+}

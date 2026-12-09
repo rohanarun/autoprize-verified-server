@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-arena-bump-bounds-stack-depth-cap",
+  "title": "Bump Arena Bounds & Alignment: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Bump Arena Bounds & Alignment stack frame allocation never exceeds the 65536-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

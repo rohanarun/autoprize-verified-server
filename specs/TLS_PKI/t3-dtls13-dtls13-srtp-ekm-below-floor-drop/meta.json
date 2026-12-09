@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-srtp-ekm-below-floor-drop",
+  "title": "DTLS-SRTP Keying Material Export: Below-Window Replay Packet Drop",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS-SRTP Keying Material Export rejects any sequence number strictly below highest - 128.",
+  "status": "open",
+  "solvers": []
+}

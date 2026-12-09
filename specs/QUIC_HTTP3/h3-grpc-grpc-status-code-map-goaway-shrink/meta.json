@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-goaway-shrink",
+  "title": "gRPC-over-HTTP/2 Status Mapping: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in gRPC-over-HTTP/2 Status Mapping can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

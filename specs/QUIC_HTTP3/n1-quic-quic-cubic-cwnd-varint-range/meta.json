@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cubic-cwnd-varint-range",
+  "title": "QUIC CUBIC Congestion Window: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC CUBIC Congestion Window 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

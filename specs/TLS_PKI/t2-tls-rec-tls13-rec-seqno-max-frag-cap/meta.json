@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rec-seqno-max-frag-cap",
+  "title": "TLS 1.3 64-Bit SeqNo Guard: Record / Fragment Length Upper Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 64-Bit SeqNo Guard fragmentation emits chunks strictly bounded by 65536 bytes.",
+  "status": "open",
+  "solvers": []
+}

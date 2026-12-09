@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-ww-conflict",
+  "title": "Singleflight Cache-Stampede Guard: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that Singleflight Cache-Stampede Guard aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

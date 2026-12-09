@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-sct-diversity",
+  "title": "Raft Current-Term Commit Rule: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Current-Term Commit Rule enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

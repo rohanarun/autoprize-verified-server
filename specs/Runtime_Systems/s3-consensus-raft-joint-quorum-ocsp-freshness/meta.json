@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-joint-quorum-ocsp-freshness",
+  "title": "Raft Joint-Consensus Intersection: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft Joint-Consensus Intersection rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

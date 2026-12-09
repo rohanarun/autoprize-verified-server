@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-mod-range",
+  "title": "Classic McEliece 348864: Modular Coefficient Canonical Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that reducing any Classic McEliece 348864 polynomial coefficient modulo q=4096 lands strictly in [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

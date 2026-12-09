@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-sector-align",
+  "title": "Trace-ID Consistent Sampling: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Trace-ID Consistent Sampling write size up to 100 bytes is both >= size and divisible by 100.",
+  "status": "open",
+  "solvers": []
+}

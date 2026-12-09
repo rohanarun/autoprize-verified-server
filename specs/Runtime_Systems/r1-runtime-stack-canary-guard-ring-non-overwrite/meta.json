@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-stack-canary-guard-ring-non-overwrite",
+  "title": "Async Task Stack Guard Bounds: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Async Task Stack Guard Bounds enqueue preserves head <= tail <= head + 65536.",
+  "status": "open",
+  "solvers": []
+}

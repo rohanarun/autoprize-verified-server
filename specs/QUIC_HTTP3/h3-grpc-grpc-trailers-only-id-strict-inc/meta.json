@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-id-strict-inc",
+  "title": "gRPC Trailers-Only Status Framing: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC Trailers-Only Status Framing preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

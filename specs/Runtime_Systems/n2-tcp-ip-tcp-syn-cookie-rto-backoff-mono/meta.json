@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-syn-cookie-rto-backoff-mono",
+  "title": "TCP Stateless SYN-Cookie Verify: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP Stateless SYN-Cookie Verify clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

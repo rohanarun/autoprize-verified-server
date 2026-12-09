@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-crdt-assoc",
+  "title": "G-Counter CRDT Join-Semilattice: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the G-Counter CRDT Join-Semilattice merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

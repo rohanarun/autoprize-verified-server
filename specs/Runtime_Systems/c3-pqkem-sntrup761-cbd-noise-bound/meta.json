@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-sntrup761-cbd-noise-bound",
+  "title": "Streamlined NTRU Prime 761: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 3 bounded error terms in Streamlined NTRU Prime 761 stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-256s-ct-eq-sound",
+  "title": "SLH-DSA-SHAKE-256s: Constant-Time Byte-Accumulator Equality Soundness",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-OR byte accumulation in SLH-DSA-SHAKE-256s returns 0 iff both values are identical.",
+  "status": "open",
+  "solvers": []
+}

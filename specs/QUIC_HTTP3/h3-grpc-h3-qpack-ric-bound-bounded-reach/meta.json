@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-bounded-reach",
+  "title": "QPACK Required Insert Count Bound: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 16 forward steps in QPACK Required Insert Count Bound always reach terminal phase 16.",
+  "status": "open",
+  "solvers": []
+}

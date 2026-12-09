@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-der-canonical-cors-cred-no-wild",
+  "title": "ASN.1 DER Canonical Length Check: CORS Wildcard-With-Credentials Rejection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that ASN.1 DER Canonical Length Check forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

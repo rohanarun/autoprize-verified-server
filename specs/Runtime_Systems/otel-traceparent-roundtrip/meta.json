@@ -4,6 +4,8 @@
   "area": "Observability / OpenTelemetry",
   "difficulty": "very hard",
   "summary": "Prove that bit-packing `(version, traceId, spanId, flags)` into a fixed-width tuple representation and decoding recovers the exact original W3C traceparent fields when each field is within range.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

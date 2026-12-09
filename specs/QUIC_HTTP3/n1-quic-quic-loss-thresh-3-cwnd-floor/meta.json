@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-loss-thresh-3-cwnd-floor",
+  "title": "QUIC 3-Packet Reordering Loss: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC 3-Packet Reordering Loss never drops cwnd below minimum floor 3.",
+  "status": "open",
+  "solvers": []
+}

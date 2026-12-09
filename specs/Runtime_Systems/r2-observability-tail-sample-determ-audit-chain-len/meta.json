@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-tail-sample-determ-audit-chain-len",
+  "title": "Trace-ID Consistent Sampling: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Trace-ID Consistent Sampling advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

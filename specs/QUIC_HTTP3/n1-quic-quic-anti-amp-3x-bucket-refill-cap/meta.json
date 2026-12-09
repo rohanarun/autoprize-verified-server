@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-bucket-refill-cap",
+  "title": "QUIC 3x Anti-Amplification Limit: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC 3x Anti-Amplification Limit never exceeds burst capacity 3600.",
+  "status": "open",
+  "solvers": []
+}

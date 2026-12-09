@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-window-overflow",
+  "title": "Weighted Fair Queuing Virtual Time: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Weighted Fair Queuing Virtual Time rejects any credit increment that would exceed cap 4096.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-phase-mono",
+  "title": "Proxy Longest-Prefix Route Match: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Proxy Longest-Prefix Route Match never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

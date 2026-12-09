@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "very hard",
   "summary": "Prove that an OAuth 2.0 authorization server implementing RFC 9700 refresh-token rotation immediately revokes the entire token family upon reuse of any previously rotated token, blocking all further refreshes.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

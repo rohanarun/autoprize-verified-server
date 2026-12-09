@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-frame-size-hpack-evict",
+  "title": "HTTP/2 SETTINGS_MAX_FRAME_SIZE: Dynamic Table Eviction Capacity Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into HTTP/2 SETTINGS_MAX_FRAME_SIZE after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

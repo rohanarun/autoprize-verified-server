@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-qname-len-label-bound",
+  "title": "DNS RFC 1035 QNAME Length <= 255: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS RFC 1035 QNAME Length <= 255 parser enforces every field length <= 255 and total length <= 512.",
+  "status": "open",
+  "solvers": []
+}

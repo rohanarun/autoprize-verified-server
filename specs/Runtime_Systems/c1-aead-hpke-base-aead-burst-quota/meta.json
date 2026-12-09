@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-hpke-base-aead-burst-quota",
+  "title": "HPKE Base Mode AEAD: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that HPKE Base Mode AEAD never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

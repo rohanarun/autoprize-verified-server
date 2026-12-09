@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-2048-salt-len-min",
+  "title": "RSA-PSS-2048 MGF1 Verification: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that RSA-PSS-2048 MGF1 Verification rejects signatures with salt length below 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

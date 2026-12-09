@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-sct-quorum-3-quorum-overlap",
+  "title": "CT 3-Log SCT Quorum Policy: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in CT 3-Log SCT Quorum Policy overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-auth-before-app",
+  "title": "WebSocket Client-to-Server Masking: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that WebSocket Client-to-Server Masking cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

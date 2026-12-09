@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-counter-mono-span-time-ord",
+  "title": "Prometheus Counter Non-Decreasing: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Prometheus Counter Non-Decreasing guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

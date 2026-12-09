@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-gcm-burst-quota",
+  "title": "AES-128-GCM: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-128-GCM never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

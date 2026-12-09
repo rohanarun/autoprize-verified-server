@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-pkt-bounds-dom",
+  "title": "Atomic RefCount Zero-Drop Safety: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Atomic RefCount Zero-Drop Safety memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

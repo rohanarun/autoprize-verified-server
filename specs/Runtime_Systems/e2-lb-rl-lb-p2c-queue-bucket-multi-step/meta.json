@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-bucket-multi-step",
+  "title": "Power-of-Two-Choices Queue Bound: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Power-of-Two-Choices Queue Bound preserve tokens <= 128.",
+  "status": "open",
+  "solvers": []
+}

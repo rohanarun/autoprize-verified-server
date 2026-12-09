@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-crash-rec-full-e2e-quorum-durability",
+  "title": "Crash -> WAL Redo -> Raft -> Serve: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in Crash -> WAL Redo -> Raft -> Serve with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-stack-depth-cap",
+  "title": "eBPF Map Lookup Non-Null Dominance: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Map Lookup Non-Null Dominance stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

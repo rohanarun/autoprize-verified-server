@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-acl-trie-pkt-bounds-dom",
+  "title": "XDP LPM ACL Drop-First Precedence: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP LPM ACL Drop-First Precedence memory access at [off, off + 32) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

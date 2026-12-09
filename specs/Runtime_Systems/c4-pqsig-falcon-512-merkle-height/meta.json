@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-falcon-512-merkle-height",
+  "title": "FN-DSA / Falcon-512: Merkle Auth Path Length Equals Tree Height",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that climbing a FN-DSA / Falcon-512 Merkle authentication path of length h reduces leaf index by 2^h.",
+  "status": "open",
+  "solvers": []
+}

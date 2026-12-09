@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-slo-error-budget-span-time-ord",
+  "title": "SLO Error-Budget Burn Rate: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in SLO Error-Budget Burn Rate guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

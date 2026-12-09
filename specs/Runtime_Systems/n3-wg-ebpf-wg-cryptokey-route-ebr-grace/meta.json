@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-ebr-grace",
+  "title": "WireGuard Cryptokey AllowedIPs: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Cryptokey AllowedIPs only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-prio-aging-safe",
+  "title": "Structured Concurrency Cancel: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Concurrency Cancel aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

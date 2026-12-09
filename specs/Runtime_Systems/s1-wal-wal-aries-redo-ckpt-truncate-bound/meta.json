@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-ckpt-truncate-bound",
+  "title": "ARIES Repeating-History Redo: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that ARIES Repeating-History Redo never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

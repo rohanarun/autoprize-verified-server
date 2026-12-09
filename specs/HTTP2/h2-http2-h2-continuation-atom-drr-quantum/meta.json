@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-continuation-atom-drr-quantum",
+  "title": "HTTP/2 CONTINUATION Block Atomicity: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 CONTINUATION Block Atomicity consumes at most deficit + 256 bytes.",
+  "status": "open",
+  "solvers": []
+}

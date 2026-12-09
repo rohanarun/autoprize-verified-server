@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-nat-rebinding-anti-amp-3x",
+  "title": "DTLS 1.3 NAT Rebinding CID Guard: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 NAT Rebinding CID Guard never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

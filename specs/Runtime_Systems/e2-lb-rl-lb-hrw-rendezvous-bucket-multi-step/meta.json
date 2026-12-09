@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-hrw-rendezvous-bucket-multi-step",
+  "title": "Rendezvous/HRW Weight Stability: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Rendezvous/HRW Weight Stability preserve tokens <= 256.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-crdt-comm",
+  "title": "CT Distinct-Operator Diversity: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the CT Distinct-Operator Diversity pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

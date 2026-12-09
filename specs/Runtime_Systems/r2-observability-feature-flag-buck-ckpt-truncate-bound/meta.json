@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-ckpt-truncate-bound",
+  "title": "Feature Flag Rollout Monotonicity: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Feature Flag Rollout Monotonicity never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

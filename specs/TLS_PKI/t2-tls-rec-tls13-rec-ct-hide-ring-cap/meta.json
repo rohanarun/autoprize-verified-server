@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rec-ct-hide-ring-cap",
+  "title": "TLS 1.3 ContentType Hiding: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 ContentType Hiding ring-buffer enqueue preserves occupancy <= capacity 16384.",
+  "status": "open",
+  "solvers": []
+}

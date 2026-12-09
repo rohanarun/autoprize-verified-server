@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-aad-bind",
+  "title": "KMS Envelope AEAD: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the KMS Envelope AEAD MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

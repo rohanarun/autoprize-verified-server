@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-websocket-tun-retry-budget-cap",
+  "title": "Proxy WebSocket Tunnel Upgrade: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Proxy WebSocket Tunnel Upgrade denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

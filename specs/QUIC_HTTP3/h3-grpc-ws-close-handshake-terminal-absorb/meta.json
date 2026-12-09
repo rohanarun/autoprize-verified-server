@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-terminal-absorb",
+  "title": "WebSocket Close-Frame Handshake: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once WebSocket Close-Frame Handshake enters terminal state 5, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

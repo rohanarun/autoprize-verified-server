@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-drr-quantum",
+  "title": "GCRA Theoretical Arrival Time: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in GCRA Theoretical Arrival Time consumes at most deficit + 100 bytes.",
+  "status": "open",
+  "solvers": []
+}

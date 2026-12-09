@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-prefix-len-frame",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DANE TLSA 2-0-1 TA Constraint frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

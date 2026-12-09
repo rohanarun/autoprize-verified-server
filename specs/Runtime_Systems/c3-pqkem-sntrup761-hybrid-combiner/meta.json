@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-sntrup761-hybrid-combiner",
+  "title": "Streamlined NTRU Prime 761: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the Streamlined NTRU Prime 761 hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

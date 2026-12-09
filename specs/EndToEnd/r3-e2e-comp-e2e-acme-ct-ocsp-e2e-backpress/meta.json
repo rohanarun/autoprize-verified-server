@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-acme-ct-ocsp-e2e-backpress",
+  "title": "ACME -> CT Quorum -> OCSP Staple: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of ACME -> CT Quorum -> OCSP Staple bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-cwnd-floor",
+  "title": "Power-of-Two-Choices Queue Bound: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Power-of-Two-Choices Queue Bound never drops cwnd below minimum floor 2.",
+  "status": "open",
+  "solvers": []
+}

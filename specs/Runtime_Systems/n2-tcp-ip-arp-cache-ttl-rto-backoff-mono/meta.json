@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-arp-cache-ttl-rto-backoff-mono",
+  "title": "ARP Neighbor Cache Expiry Bound: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that ARP Neighbor Cache Expiry Bound clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

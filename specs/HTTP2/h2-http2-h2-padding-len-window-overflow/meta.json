@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-padding-len-window-overflow",
+  "title": "HTTP/2 Frame Padding Bound Check: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 Frame Padding Bound Check rejects any credit increment that would exceed cap 255.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-2048-low-s-canon",
+  "title": "RSA-PSS-2048 MGF1 Verification: Low-S Canonical Signature Non-Malleability",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that normalizing a high-S value in RSA-PSS-2048 MGF1 Verification maps it strictly into the lower half of the group order.",
+  "status": "open",
+  "solvers": []
+}

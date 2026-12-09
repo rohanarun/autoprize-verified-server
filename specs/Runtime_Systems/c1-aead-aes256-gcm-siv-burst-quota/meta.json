@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes256-gcm-siv-burst-quota",
+  "title": "AES-256-GCM-SIV: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-256-GCM-SIV never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

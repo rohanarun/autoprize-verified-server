@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed448-goldilocks-rej-norm-bound",
+  "title": "Ed448 Goldilocks Verify: Rejection Sampling Infinity-Norm Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Ed448 Goldilocks Verify accepts a candidate signature vector only when its norm stays strictly below gamma - beta.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-barrett-red",
+  "title": "Classic McEliece 348864: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying Classic McEliece 348864 Barrett reduction mod 4096.",
+  "status": "open",
+  "solvers": []
+}

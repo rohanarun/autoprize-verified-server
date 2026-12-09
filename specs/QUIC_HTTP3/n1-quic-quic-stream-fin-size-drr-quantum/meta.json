@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stream-fin-size-drr-quantum",
+  "title": "QUIC Stream Final Size Invariant: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Stream Final Size Invariant consumes at most deficit + 1024 bytes.",
+  "status": "open",
+  "solvers": []
+}

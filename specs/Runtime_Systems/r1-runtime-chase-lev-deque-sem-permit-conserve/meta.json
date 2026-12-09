@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-sem-permit-conserve",
+  "title": "Chase-Lev Work-Stealing Deque: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Chase-Lev Work-Stealing Deque preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

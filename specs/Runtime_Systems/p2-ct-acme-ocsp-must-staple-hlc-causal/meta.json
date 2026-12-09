@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-hlc-causal",
+  "title": "TLS Feature Must-Staple Enforce: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in TLS Feature Must-Staple Enforce produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

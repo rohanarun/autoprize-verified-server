@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-sack-interval",
+  "title": "TCP SACK Scoreboard Interval Merge: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in TCP SACK Scoreboard Interval Merge contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

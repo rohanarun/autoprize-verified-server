@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-hrw-rendezvous-varint-range",
+  "title": "Rendezvous/HRW Weight Stability: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Rendezvous/HRW Weight Stability 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

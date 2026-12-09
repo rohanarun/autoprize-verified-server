@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-idle-reap-auth-before-app",
+  "title": "Idle Keep-Alive Pool Reaping: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Idle Keep-Alive Pool Reaping cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

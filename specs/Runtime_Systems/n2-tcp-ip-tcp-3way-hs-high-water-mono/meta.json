@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-3way-hs-high-water-mono",
+  "title": "TCP RFC 9293 3-Way Handshake FSM: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in TCP RFC 9293 3-Way Handshake FSM never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

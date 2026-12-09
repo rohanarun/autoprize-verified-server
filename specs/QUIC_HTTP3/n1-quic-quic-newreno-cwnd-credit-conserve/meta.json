@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-newreno-cwnd-credit-conserve",
+  "title": "QUIC NewReno Congestion Window: Flow-Control Credit Conservation Law",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in QUIC NewReno Congestion Window preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

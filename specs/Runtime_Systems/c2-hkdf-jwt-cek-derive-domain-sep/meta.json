@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-jwt-cek-derive-domain-sep",
+  "title": "JWE Content Encryption Key Derive: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct JWE Content Encryption Key Derive derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

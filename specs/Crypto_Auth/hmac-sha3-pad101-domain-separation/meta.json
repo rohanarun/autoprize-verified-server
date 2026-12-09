@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove SHA-3 (0x06) and SHAKE (0x1f) domain-separation pad bytes remain distinct in both multi-byte and single-byte pad10*1 cases.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

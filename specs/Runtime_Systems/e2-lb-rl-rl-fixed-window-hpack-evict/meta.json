@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-hpack-evict",
+  "title": "Fixed Window Counter Reset: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Fixed Window Counter Reset after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

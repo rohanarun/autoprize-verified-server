@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-tombstone-gc-tombstone-bottom",
+  "title": "LSM Tombstone Bottom-Level GC: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM Tombstone Bottom-Level GC preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

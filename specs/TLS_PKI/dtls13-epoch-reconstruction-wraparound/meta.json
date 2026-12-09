@@ -4,6 +4,9 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove that within a 4-epoch sliding window [cur - 3, cur], the full DTLS 1.3 epoch is uniquely determined by its low 2 bits.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

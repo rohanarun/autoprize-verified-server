@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-exporter-ekm-timeout-hier",
+  "title": "TLS 1.3 RFC 9266 Channel Binding: Downstream-to-Upstream Deadline Attenuation",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across TLS 1.3 RFC 9266 Channel Binding hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

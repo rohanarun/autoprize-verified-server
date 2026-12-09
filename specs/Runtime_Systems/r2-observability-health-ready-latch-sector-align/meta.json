@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-ready-latch-sector-align",
+  "title": "Readiness Probe Drain Latch: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Readiness Probe Drain Latch write size up to 1 bytes is both >= size and divisible by 1.",
+  "status": "open",
+  "solvers": []
+}

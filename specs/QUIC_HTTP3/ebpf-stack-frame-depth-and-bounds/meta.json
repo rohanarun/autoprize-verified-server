@@ -4,6 +4,9 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Verify that eBPF bpf-to-bpf call chains respecting the 8-frame depth cap and 512-byte frame size never exceed 4096 bytes of total stack.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

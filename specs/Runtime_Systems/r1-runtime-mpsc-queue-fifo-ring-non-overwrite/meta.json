@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-mpsc-queue-fifo-ring-non-overwrite",
+  "title": "MPSC Intrusive Queue Ordering: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that MPSC Intrusive Queue Ordering enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-2pc-unanimous",
+  "title": "OR-Set CRDT Add-Wins Semantics: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that OR-Set CRDT Add-Wins Semantics commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-tenant-ctx-bound-crit-ext-reject",
+  "title": "Zero-Trust Tenant Context Binding: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that Zero-Trust Tenant Context Binding rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

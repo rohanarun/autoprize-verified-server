@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-pkt-bounds-prio-aging-safe",
+  "title": "eBPF Packet data/data_end Guard: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Packet data/data_end Guard aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

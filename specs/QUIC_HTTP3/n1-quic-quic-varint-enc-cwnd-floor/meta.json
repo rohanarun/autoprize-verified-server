@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-varint-enc-cwnd-floor",
+  "title": "QUIC RFC 9000 VarInt Minimal Enc: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC RFC 9000 VarInt Minimal Enc never drops cwnd below minimum floor 64.",
+  "status": "open",
+  "solvers": []
+}

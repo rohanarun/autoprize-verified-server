@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-acl-trie-slab-align-disjoint",
+  "title": "XDP LPM ACL Drop-First Precedence: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in XDP LPM ACL Drop-First Precedence occupy strictly disjoint byte ranges of size 32.",
+  "status": "open",
+  "solvers": []
+}

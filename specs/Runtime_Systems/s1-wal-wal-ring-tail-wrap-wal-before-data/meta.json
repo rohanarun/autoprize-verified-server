@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-wal-before-data",
+  "title": "Circular WAL Tail-Wrap Safety: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Circular WAL Tail-Wrap Safety permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

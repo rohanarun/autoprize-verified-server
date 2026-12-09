@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-falcon-512-salt-len-min",
+  "title": "FN-DSA / Falcon-512: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that FN-DSA / Falcon-512 rejects signatures with salt length below 512 bytes.",
+  "status": "open",
+  "solvers": []
+}

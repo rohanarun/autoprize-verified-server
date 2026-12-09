@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-http01-token-crdt-comm",
+  "title": "ACME HTTP-01 KeyAuth Binding: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the ACME HTTP-01 KeyAuth Binding pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

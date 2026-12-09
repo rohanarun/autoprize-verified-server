@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-concurrency-aimd-bucket-refill-cap",
+  "title": "Adaptive AIMD Concurrency Limit: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Adaptive AIMD Concurrency Limit never exceeds burst capacity 512.",
+  "status": "open",
+  "solvers": []
+}

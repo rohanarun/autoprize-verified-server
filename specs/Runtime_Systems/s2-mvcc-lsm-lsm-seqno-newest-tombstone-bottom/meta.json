@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-seqno-newest-tombstone-bottom",
+  "title": "LSM Highest-SeqNo Lookup Wins: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM Highest-SeqNo Lookup Wins preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

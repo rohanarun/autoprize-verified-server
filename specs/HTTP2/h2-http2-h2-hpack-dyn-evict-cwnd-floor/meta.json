@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-dyn-evict-cwnd-floor",
+  "title": "HPACK Dynamic Table Eviction: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HPACK Dynamic Table Eviction never drops cwnd below minimum floor 32.",
+  "status": "open",
+  "solvers": []
+}

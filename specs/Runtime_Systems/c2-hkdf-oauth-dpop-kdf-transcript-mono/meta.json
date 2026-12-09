@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-transcript-mono",
+  "title": "OAuth2 DPoP Binding KDF: Transcript Hash Prefix Length Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that appending handshake messages to the OAuth2 DPoP Binding KDF transcript strictly increases byte length for non-empty frames.",
+  "status": "open",
+  "solvers": []
+}

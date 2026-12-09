@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-len-cap",
+  "title": "Noise Protocol Chaining Key Split: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that Noise Protocol Chaining Key Split rejects any HKDF-Expand output length exceeding 255 * 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

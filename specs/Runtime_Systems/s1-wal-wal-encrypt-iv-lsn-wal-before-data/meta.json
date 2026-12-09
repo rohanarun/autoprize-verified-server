@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-encrypt-iv-lsn-wal-before-data",
+  "title": "Encrypted WAL LSN-Derived IV: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Encrypted WAL LSN-Derived IV permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-timer-wheel-slot-slab-align-disjoint",
+  "title": "Hashed Timer Wheel Slot Bounds: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Hashed Timer Wheel Slot Bounds occupy strictly disjoint byte ranges of size 16.",
+  "status": "open",
+  "solvers": []
+}

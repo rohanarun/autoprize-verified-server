@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-shadow-iso-auth-before-app",
+  "title": "Shadow/Mirror Traffic Isolation: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Shadow/Mirror Traffic Isolation cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

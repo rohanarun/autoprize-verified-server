@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-chunk-total",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DoT RFC 7858 2-Byte Length Prefix chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

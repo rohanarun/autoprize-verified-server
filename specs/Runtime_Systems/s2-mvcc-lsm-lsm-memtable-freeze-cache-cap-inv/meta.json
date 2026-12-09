@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-memtable-freeze-cache-cap-inv",
+  "title": "LSM Immutable MemTable Ordering: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in LSM Immutable MemTable Ordering never exceeds capacity 512.",
+  "status": "open",
+  "solvers": []
+}

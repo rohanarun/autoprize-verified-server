@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-lease-read-commit-mono",
+  "title": "Raft Leader Lease Clock Bound: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Raft Leader Lease Clock Bound commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

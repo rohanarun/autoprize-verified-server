@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-ebr-grace",
+  "title": "eBPF RingBuf Reserve/Submit Pair: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF RingBuf Reserve/Submit Pair only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

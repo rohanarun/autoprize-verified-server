@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-terminal-absorb",
+  "title": "Proxy Longest-Prefix Route Match: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Proxy Longest-Prefix Route Match enters terminal state 16, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

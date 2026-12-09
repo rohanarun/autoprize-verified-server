@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-qname-len-prefix-len-frame",
+  "title": "DNS RFC 1035 QNAME Length <= 255: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNS RFC 1035 QNAME Length <= 255 frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

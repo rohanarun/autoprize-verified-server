@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-bailiwick-check-header-cap",
+  "title": "DNS Glue Bailiwick Contamination: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Glue Bailiwick Contamination rejects headers exceeding count 32 or total bytes 255.",
+  "status": "open",
+  "solvers": []
+}

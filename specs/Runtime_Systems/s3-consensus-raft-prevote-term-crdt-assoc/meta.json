@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-prevote-term-crdt-assoc",
+  "title": "Raft PreVote Term Stability: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft PreVote Term Stability merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

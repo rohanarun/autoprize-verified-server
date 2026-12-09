@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-replay-converge-sector-align",
+  "title": "Crash Replay Idempotent Convergence: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Crash Replay Idempotent Convergence write size up to 8 bytes is both >= size and divisible by 8.",
+  "status": "open",
+  "solvers": []
+}

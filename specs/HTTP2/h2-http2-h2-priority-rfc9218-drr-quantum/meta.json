@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-priority-rfc9218-drr-quantum",
+  "title": "HTTP/2 RFC 9218 Extensible Priority: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 RFC 9218 Extensible Priority consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

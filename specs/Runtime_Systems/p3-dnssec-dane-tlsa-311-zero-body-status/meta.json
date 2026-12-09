@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-zero-body-status",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

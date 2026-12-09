@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-leaf-link-singleflight-dedup",
+  "title": "B+-Tree Right-Sibling Link Order: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that B+-Tree Right-Sibling Link Order issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

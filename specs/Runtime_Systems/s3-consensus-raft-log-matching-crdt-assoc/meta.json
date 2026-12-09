@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-crdt-assoc",
+  "title": "Raft Log Matching Prefix Invariant: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Log Matching Prefix Invariant merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

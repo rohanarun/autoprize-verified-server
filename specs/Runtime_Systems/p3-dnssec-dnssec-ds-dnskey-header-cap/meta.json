@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-header-cap",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain rejects headers exceeding count 32 or total bytes 256.",
+  "status": "open",
+  "solvers": []
+}

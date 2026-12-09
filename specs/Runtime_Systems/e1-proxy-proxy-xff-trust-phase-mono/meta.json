@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-xff-trust-phase-mono",
+  "title": "X-Forwarded-For Trusted Hops: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in X-Forwarded-For Trusted Hops never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

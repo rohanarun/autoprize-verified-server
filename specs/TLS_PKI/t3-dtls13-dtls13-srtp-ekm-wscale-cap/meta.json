@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-srtp-ekm-wscale-cap",
+  "title": "DTLS-SRTP Keying Material Export: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS-SRTP Keying Material Export clamps shift factors to at most 128, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

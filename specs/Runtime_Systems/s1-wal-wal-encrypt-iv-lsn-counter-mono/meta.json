@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-encrypt-iv-lsn-counter-mono",
+  "title": "Encrypted WAL LSN-Derived IV: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Encrypted WAL LSN-Derived IV never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-memcmp-hint-weight",
+  "title": "Constant-Time Tag Compare: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Constant-Time Tag Compare rejects any signature whose hint vector Hamming weight exceeds omega=1.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-0rtt-strike-early-data-cap",
+  "title": "TLS 1.3 0-RTT Strike Register: MaxEarlyDataSize Cumulative Cap",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that cumulative early-data chunks in TLS 1.3 0-RTT Strike Register never exceed 4096.",
+  "status": "open",
+  "solvers": []
+}

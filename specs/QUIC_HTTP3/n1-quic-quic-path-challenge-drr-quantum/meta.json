@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-drr-quantum",
+  "title": "QUIC Path Migration Challenge/Resp: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Path Migration Challenge/Resp consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

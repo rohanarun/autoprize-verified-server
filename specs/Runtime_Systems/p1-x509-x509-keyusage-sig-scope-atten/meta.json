@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-keyusage-sig-scope-atten",
+  "title": "X.509 KeyUsage digitalSignature: Privilege / Scope Attenuation Monotonicity",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in X.509 KeyUsage digitalSignature never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

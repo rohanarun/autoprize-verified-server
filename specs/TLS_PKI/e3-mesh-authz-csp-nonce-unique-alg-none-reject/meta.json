@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csp-nonce-unique-alg-none-reject",
+  "title": "CSP Per-Response Nonce Uniqueness: Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CSP Per-Response Nonce Uniqueness rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

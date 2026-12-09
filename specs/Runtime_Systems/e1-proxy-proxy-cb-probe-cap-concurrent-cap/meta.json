@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-concurrent-cap",
+  "title": "Half-Open Single-Probe Concurrency: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Half-Open Single-Probe Concurrency admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-epoch-mono",
+  "title": "QUIC 1-RTT Packet AEAD: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating QUIC 1-RTT Packet AEAD record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

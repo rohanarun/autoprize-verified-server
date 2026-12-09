@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-drr-quantum",
+  "title": "QUIC Initial/HS/App PN Spaces: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Initial/HS/App PN Spaces consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

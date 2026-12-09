@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-header-cap",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC Authenticated Data (AD) Bit rejects headers exceeding count 16 or total bytes 64.",
+  "status": "open",
+  "solvers": []
+}

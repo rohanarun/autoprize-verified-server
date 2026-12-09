@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-bucket-refill-cap",
+  "title": "Fixed Window Counter Reset: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Fixed Window Counter Reset never exceeds burst capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

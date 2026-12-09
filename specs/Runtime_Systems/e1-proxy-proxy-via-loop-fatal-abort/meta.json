@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-fatal-abort",
+  "title": "Proxy Via-Header Loop Detection: Fatal Error Immediately Forces Closed State",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of Proxy Via-Header Loop Detection immediately transitions to closed state 8.",
+  "status": "open",
+  "solvers": []
+}

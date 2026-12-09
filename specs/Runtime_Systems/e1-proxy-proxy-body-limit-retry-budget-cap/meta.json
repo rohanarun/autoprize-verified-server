@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-body-limit-retry-budget-cap",
+  "title": "Request Body Size Enforcement: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Request Body Size Enforcement denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

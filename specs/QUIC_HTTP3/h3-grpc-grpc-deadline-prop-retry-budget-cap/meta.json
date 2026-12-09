@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-retry-budget-cap",
+  "title": "gRPC Deadline Propagation Monotonic: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Deadline Propagation Monotonic denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-direct-io-aln-audit-chain-len",
+  "title": "O_DIRECT 4KiB Sector Alignment: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to O_DIRECT 4KiB Sector Alignment advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

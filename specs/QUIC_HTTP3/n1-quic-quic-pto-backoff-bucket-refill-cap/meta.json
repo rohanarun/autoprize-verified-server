@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pto-backoff-bucket-refill-cap",
+  "title": "QUIC PTO Exponential Backoff: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC PTO Exponential Backoff never exceeds burst capacity 60000.",
+  "status": "open",
+  "solvers": []
+}

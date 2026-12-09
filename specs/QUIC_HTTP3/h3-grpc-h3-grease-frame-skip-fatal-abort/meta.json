@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-grease-frame-skip-fatal-abort",
+  "title": "HTTP/3 Reserved/GREASE Frame Skip: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of HTTP/3 Reserved/GREASE Frame Skip immediately transitions to closed state 8.",
+  "status": "open",
+  "solvers": []
+}

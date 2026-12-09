@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-quorum-overlap",
+  "title": "PBFT 3f+1 Byzantine Quorum: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 5 out of 7 nodes in PBFT 3f+1 Byzantine Quorum overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-rfc6455-mask-id-strict-inc",
+  "title": "WebSocket Client-to-Server Masking: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in WebSocket Client-to-Server Masking preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

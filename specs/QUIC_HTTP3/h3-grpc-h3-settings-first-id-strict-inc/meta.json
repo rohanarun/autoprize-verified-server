@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-id-strict-inc",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in HTTP/3 SETTINGS First-Frame Rule preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

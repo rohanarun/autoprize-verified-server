@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-lease-read-2pc-unanimous",
+  "title": "Raft Leader Lease Clock Bound: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Leader Lease Clock Bound commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

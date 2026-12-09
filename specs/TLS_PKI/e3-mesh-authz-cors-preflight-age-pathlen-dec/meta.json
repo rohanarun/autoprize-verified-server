@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-preflight-age-pathlen-dec",
+  "title": "CORS Preflight Max-Age Clamp: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in CORS Preflight Max-Age Clamp strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

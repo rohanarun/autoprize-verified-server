@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "Concatenating two AKI/SKI-linked subchains whose boundary certificate matches preserves full chain linkage.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

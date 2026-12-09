@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-span-time-ord",
+  "title": "W3C TraceContext traceparent Parse: Span / Event Start <= End Timestamp Ordering",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in W3C TraceContext traceparent Parse guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

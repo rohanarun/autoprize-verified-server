@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-futex-wait-wake-pkt-bounds-dom",
+  "title": "Futex Lost-Wakeup Freedom: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Futex Lost-Wakeup Freedom memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

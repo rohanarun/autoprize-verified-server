@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-cache-ttl-decay-header-cap",
+  "title": "DNS Resolver Cache TTL Decay: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Resolver Cache TTL Decay rejects headers exceeding count 300 or total bytes 86400.",
+  "status": "open",
+  "solvers": []
+}

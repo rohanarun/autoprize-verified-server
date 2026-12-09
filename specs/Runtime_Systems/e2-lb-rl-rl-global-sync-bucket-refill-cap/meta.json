@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-bucket-refill-cap",
+  "title": "Distributed Rate-Limit Delta Sync: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Distributed Rate-Limit Delta Sync never exceeds burst capacity 10000.",
+  "status": "open",
+  "solvers": []
+}

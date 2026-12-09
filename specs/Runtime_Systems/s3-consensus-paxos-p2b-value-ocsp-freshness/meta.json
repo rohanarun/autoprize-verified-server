@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-ocsp-freshness",
+  "title": "Paxos Phase-2b Value Safety: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Paxos Phase-2b Value Safety rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

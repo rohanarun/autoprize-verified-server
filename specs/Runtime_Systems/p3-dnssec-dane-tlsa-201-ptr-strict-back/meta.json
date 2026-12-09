@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-ptr-strict-back",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 2-0-1 TA Constraint pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

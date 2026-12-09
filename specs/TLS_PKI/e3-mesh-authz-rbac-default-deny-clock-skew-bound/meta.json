@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-rbac-default-deny-clock-skew-bound",
+  "title": "RBAC Default-Deny Enforcement: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by RBAC Default-Deny Enforcement.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-pathlen-validity-inter",
+  "title": "X.509 BasicConstraints PathLen: Certificate / Token Validity Window Intersection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in X.509 BasicConstraints PathLen is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-singleflight-dedup",
+  "title": "Cuckoo Filter Kickout Bound: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that Cuckoo Filter Kickout Bound issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

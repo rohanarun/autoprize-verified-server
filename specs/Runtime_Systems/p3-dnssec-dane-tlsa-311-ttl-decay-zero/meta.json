@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-ttl-decay-zero",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DANE TLSA 3-1-1 SPKI Match monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

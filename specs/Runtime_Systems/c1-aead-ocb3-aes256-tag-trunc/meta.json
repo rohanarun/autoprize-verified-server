@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-tag-trunc",
+  "title": "OCB3-AES-256: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that OCB3-AES-256 rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-mss-clamp-below-floor-drop",
+  "title": "TCP MSS Clamping Floor/Ceiling: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP MSS Clamping Floor/Ceiling rejects any sequence number strictly below highest - 1460.",
+  "status": "open",
+  "solvers": []
+}

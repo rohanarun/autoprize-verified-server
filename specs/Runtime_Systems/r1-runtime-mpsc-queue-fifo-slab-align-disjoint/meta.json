@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-mpsc-queue-fifo-slab-align-disjoint",
+  "title": "MPSC Intrusive Queue Ordering: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in MPSC Intrusive Queue Ordering occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

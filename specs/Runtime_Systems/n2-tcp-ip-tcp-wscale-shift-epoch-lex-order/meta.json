@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-epoch-lex-order",
+  "title": "TCP RFC 7323 Window Scale <= 14: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP RFC 7323 Window Scale <= 14 always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

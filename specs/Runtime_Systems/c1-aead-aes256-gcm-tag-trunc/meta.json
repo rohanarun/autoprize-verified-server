@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes256-gcm-tag-trunc",
+  "title": "AES-256-GCM: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-256-GCM rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

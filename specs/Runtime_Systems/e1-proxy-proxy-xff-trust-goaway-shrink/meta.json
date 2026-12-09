@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-xff-trust-goaway-shrink",
+  "title": "X-Forwarded-For Trusted Hops: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in X-Forwarded-For Trusted Hops can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-audit-chain-len",
+  "title": "ARIES Repeating-History Redo: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to ARIES Repeating-History Redo advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

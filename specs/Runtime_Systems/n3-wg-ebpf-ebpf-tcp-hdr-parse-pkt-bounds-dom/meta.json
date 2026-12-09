@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-tcp-hdr-parse-pkt-bounds-dom",
+  "title": "eBPF TCP Header Offset Bounds: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF TCP Header Offset Bounds memory access at [off, off + 54) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

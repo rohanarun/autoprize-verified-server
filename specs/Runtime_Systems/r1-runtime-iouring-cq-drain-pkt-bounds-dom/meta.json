@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-iouring-cq-drain-pkt-bounds-dom",
+  "title": "io_uring CQ Completion Accounting: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that io_uring CQ Completion Accounting memory access at [off, off + 64) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

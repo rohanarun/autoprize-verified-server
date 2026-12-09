@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csrf-double-submit-tenant-bind-eq",
+  "title": "CSRF Double-Submit Token Match: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that CSRF Double-Submit Token Match blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

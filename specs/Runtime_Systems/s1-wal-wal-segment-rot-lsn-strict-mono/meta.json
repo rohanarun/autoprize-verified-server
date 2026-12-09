@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-segment-rot-lsn-strict-mono",
+  "title": "WAL Segment Rotation Continuity: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in WAL Segment Rotation Continuity strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

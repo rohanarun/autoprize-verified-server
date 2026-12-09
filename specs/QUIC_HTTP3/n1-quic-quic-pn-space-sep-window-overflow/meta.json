@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-pn-space-sep-window-overflow",
+  "title": "QUIC Initial/HS/App PN Spaces: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Initial/HS/App PN Spaces rejects any credit increment that would exceed cap 1024.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-rst-seq-inwin-below-floor-drop",
+  "title": "TCP RFC 5961 In-Window RST Check: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP RFC 5961 In-Window RST Check rejects any sequence number strictly below highest - 65535.",
+  "status": "open",
+  "solvers": []
+}

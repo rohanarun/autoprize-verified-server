@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-prefix-len-frame",
+  "title": "DNSSEC NSEC3 Iteration Cap: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNSSEC NSEC3 Iteration Cap frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

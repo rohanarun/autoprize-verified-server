@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-crdt-assoc",
+  "title": "Raft Current-Term Commit Rule: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft Current-Term Commit Rule merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-ingress-tls-h2-e2e-idemp-retry",
+  "title": "Ingress -> TLS 1.3 -> HTTP/2 Chain: End-to-End Crash-Consistent Idempotent Retry",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that deduplicating by idempotency key in Ingress -> TLS 1.3 -> HTTP/2 Chain applies state mutation at most once across k retries.",
+  "status": "open",
+  "solvers": []
+}

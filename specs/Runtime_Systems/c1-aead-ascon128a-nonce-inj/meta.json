@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-nonce-inj",
+  "title": "Ascon-128a: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the Ascon-128a epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

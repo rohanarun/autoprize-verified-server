@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-rst-seq-inwin-wscale-cap",
+  "title": "TCP RFC 5961 In-Window RST Check: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP RFC 5961 In-Window RST Check clamps shift factors to at most 65535, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

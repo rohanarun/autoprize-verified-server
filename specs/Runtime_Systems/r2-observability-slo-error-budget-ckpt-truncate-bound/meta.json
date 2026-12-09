@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-slo-error-budget-ckpt-truncate-bound",
+  "title": "SLO Error-Budget Burn Rate: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that SLO Error-Budget Burn Rate never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

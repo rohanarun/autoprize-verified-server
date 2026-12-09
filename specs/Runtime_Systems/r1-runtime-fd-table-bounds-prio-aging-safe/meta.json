@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-fd-table-bounds-prio-aging-safe",
+  "title": "File Descriptor Table Bounds: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that File Descriptor Table Bounds aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

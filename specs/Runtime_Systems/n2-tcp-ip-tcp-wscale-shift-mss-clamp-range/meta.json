@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-mss-clamp-range",
+  "title": "TCP RFC 7323 Window Scale <= 14: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP RFC 7323 Window Scale <= 14 always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

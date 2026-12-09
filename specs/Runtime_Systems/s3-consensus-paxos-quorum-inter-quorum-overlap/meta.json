@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-quorum-overlap",
+  "title": "Single-Decree Paxos Quorum Overlap: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Single-Decree Paxos Quorum Overlap overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

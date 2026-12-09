@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-cache-ttl-decay-zero-body-status",
+  "title": "DNS Resolver Cache TTL Decay: Zero-Body Status Code Framing Rule",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Resolver Cache TTL Decay enforces bodyLen = 0 on 204/304/HEAD responses.",
+  "status": "open",
+  "solvers": []
+}

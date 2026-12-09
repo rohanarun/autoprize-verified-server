@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-high-water-mono",
+  "title": "TCP Fast Open Cookie Validation: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in TCP Fast Open Cookie Validation never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

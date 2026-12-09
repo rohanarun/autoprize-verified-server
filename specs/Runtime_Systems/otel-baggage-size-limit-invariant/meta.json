@@ -4,6 +4,8 @@
   "area": "Observability / OpenTelemetry",
   "difficulty": "hard",
   "summary": "Prove that a W3C Baggage builder inserting `(key, byteLen)` pairs only when `count < maxEntries` and `usedBytes + byteLen <= maxBytes` always preserves both limits and exact byte accounting.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-ww-conflict",
+  "title": "LSM L1+ SSTable Disjoint Ranges: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM L1+ SSTable Disjoint Ranges aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

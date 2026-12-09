@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-goaway-shrink",
+  "title": "gRPC Bidirectional Half-Close FSM: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in gRPC Bidirectional Half-Close FSM can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

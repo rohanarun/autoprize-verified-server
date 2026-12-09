@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-drr-quantum",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC MAX_STREAMS Bidi/Uni Cap consumes at most deficit + 4 bytes.",
+  "status": "open",
+  "solvers": []
+}

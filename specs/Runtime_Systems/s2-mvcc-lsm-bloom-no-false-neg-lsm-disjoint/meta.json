@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-bloom-no-false-neg-lsm-disjoint",
+  "title": "Bloom Filter Zero False-Negative: LSM SSTable Key-Range Disjointness",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted non-overlapping Bloom Filter Zero False-Negative SSTables [lo1, hi1] and [lo2, hi2] with hi1 < lo2 share no key.",
+  "status": "open",
+  "solvers": []
+}

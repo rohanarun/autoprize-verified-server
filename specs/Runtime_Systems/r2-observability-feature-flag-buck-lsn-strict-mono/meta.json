@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-lsn-strict-mono",
+  "title": "Feature Flag Rollout Monotonicity: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Feature Flag Rollout Monotonicity strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-replay-idemp",
+  "title": "ARIES CLR Undo Idempotence: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same ARIES CLR Undo Idempotence log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

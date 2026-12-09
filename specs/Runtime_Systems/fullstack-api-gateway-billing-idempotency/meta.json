@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that composing an idempotency-key store with a prepaid billing ledger charges each unique key at most once, preserves `balance + billed = initBalance`, and never bills a retried key twice.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

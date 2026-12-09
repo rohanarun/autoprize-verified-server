@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-merge-bal-cache-cap-inv",
+  "title": "B+-Tree Underflow Merge Balance: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in B+-Tree Underflow Merge Balance never exceeds capacity 256.",
+  "status": "open",
+  "solvers": []
+}

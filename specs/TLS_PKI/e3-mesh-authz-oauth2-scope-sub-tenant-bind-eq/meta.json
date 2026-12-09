@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-scope-sub-tenant-bind-eq",
+  "title": "OAuth2 Scope Attenuation Lattice: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that OAuth2 Scope Attenuation Lattice blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

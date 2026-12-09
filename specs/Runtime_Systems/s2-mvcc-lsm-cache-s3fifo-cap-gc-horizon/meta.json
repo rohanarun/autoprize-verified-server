@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-s3fifo-cap-gc-horizon",
+  "title": "S3-FIFO Small+Main Queue Bound: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that S3-FIFO Small+Main Queue Bound never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

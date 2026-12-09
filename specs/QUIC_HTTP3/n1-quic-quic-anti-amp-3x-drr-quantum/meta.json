@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-anti-amp-3x-drr-quantum",
+  "title": "QUIC 3x Anti-Amplification Limit: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC 3x Anti-Amplification Limit consumes at most deficit + 1200 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-fatal-abort",
+  "title": "QPACK Known Received Count Mono: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of QPACK Known Received Count Mono immediately transitions to closed state 16.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Observability / OpenTelemetry",
   "difficulty": "hard",
   "summary": "Prove that along any well-formed chain of parent-child spans where each child's `[start, end]` is contained in its parent's `[start, end]`, the leaf span is contained within the root span.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

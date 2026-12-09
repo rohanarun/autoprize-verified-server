@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-crdt-assoc",
+  "title": "Hybrid Logical Clock Monotonicity: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Hybrid Logical Clock Monotonicity merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

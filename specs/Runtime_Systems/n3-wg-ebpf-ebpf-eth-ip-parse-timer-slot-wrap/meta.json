@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-eth-ip-parse-timer-slot-wrap",
+  "title": "eBPF Eth+IPv4 Header Bounds: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in eBPF Eth+IPv4 Header Bounds lands inside [0, 1500).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-tag-trunc",
+  "title": "AEGIS-128L: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AEGIS-128L rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

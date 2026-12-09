@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ssh-chacha-aead-multi-key-iso",
+  "title": "SSH ChaCha20-Poly1305: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client SSH ChaCha20-Poly1305 directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

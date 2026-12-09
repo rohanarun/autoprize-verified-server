@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-hoplimit-shift-bound",
+  "title": "IPv6 Hop-Limit Decrement Safety: Window Shift Distance Non-Negative & Exact",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that advancing IPv6 Hop-Limit Decrement Safety to a new sequence number shifts the window by exactly seq - highest.",
+  "status": "open",
+  "solvers": []
+}

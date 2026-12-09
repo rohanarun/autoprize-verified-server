@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-seqno-newest-gc-horizon",
+  "title": "LSM Highest-SeqNo Lookup Wins: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Highest-SeqNo Lookup Wins never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

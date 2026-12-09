@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-l4-dnat-csum-pkt-bounds-dom",
+  "title": "XDP L4 DNAT Checksum Incremental: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP L4 DNAT Checksum Incremental memory access at [off, off + 40) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

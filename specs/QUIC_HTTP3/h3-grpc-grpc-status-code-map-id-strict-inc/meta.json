@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-id-strict-inc",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC-over-HTTP/2 Status Mapping preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

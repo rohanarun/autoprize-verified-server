@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-ebr-grace",
+  "title": "Hazard Pointer Safe Reclamation: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hazard Pointer Safe Reclamation only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

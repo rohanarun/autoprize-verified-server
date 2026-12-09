@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-retry-budget-cap",
+  "title": "QPACK Known Received Count Mono: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Known Received Count Mono denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

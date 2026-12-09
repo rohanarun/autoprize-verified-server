@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-below-floor-drop",
+  "title": "ICMP Unreachable Rate-Limit Cap: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that ICMP Unreachable Rate-Limit Cap rejects any sequence number strictly below highest - 100.",
+  "status": "open",
+  "solvers": []
+}

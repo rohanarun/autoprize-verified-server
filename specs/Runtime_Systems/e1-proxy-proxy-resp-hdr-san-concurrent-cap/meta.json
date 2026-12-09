@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-resp-hdr-san-concurrent-cap",
+  "title": "Response Header Injection Strip: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Response Header Injection Strip admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec-cover-label-bound",
+  "title": "DNSSEC NSEC Non-Existence Cover: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC NSEC Non-Existence Cover parser enforces every field length <= 64 and total length <= 256.",
+  "status": "open",
+  "solvers": []
+}

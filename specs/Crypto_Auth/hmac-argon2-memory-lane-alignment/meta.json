@@ -4,6 +4,10 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove Argon2 adjusted memory m' = 4 * p * (m / (4 * p)) is divisible by 4*p with at least 2 blocks per segment when m \u2265 8*p.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "saatvik-viniak",
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

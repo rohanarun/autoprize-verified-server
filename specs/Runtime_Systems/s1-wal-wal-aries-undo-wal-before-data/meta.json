@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-wal-before-data",
+  "title": "ARIES CLR Undo Idempotence: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that ARIES CLR Undo Idempotence permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

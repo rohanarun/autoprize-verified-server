@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that once TLS ALPN negotiates a protocol (`h2` or `http11`), locking the connection's HTTP parser to that protocol prevents cross-protocol framing downgrade across all subsequent frames.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

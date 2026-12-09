@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-drr-quantum",
+  "title": "Weighted Fair Queuing Virtual Time: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Weighted Fair Queuing Virtual Time consumes at most deficit + 64 bytes.",
+  "status": "open",
+  "solvers": []
+}

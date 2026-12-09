@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-group-commit-replay-idemp",
+  "title": "WAL Group-Commit Batch Ordering: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same WAL Group-Commit Batch Ordering log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

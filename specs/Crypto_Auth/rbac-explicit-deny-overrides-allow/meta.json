@@ -4,6 +4,8 @@
   "area": "RBAC & Auth",
   "difficulty": "hard",
   "summary": "Prove that in an IAM-style policy engine (`Allow` iff at least one `Allow` matches and zero `Deny` rules match), adding any matching `Deny` rule forces the decision to `false`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

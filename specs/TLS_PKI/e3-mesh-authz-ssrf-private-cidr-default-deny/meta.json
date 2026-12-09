@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-default-deny",
+  "title": "SSRF Private/Link-Local Egress Deny: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SSRF Private/Link-Local Egress Deny denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-origin-exact-tenant-bind-eq",
+  "title": "CORS Exact Origin (No Wild+Creds): Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that CORS Exact Origin (No Wild+Creds) blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

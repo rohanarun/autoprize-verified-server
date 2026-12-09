@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-spsc-ring-bounds-sem-permit-conserve",
+  "title": "SPSC Ring Buffer Non-Overwrite: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in SPSC Ring Buffer Non-Overwrite preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

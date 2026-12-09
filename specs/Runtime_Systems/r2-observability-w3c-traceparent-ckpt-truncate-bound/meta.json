@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-traceparent-ckpt-truncate-bound",
+  "title": "W3C TraceContext traceparent Parse: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that W3C TraceContext traceparent Parse never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

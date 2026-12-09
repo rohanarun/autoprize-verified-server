@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-timestamp-ord-ckpt-truncate-bound",
+  "title": "Span Start <= End Monotonicity: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Span Start <= End Monotonicity never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

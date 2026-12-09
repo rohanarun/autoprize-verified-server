@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-before-data-counter-mono",
+  "title": "WAL-Before-Data Flush Rule: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in WAL-Before-Data Flush Rule never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

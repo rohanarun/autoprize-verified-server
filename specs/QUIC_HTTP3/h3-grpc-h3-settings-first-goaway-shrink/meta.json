@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-goaway-shrink",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in HTTP/3 SETTINGS First-Frame Rule can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

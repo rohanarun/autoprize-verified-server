@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-term-mono",
+  "title": "DNS CAA issuewild Wildcard Guard: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the DNS CAA issuewild Wildcard Guard term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

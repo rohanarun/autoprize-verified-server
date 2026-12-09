@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-crdt-comm",
+  "title": "G-Counter CRDT Join-Semilattice: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the G-Counter CRDT Join-Semilattice pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-drain-to-zero",
+  "title": "Circular WAL Tail-Wrap Safety: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Circular WAL Tail-Wrap Safety reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

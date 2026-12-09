@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-ecn-cwr-below-floor-drop",
+  "title": "TCP ECN ECE/CWR Signaling FSM: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP ECN ECE/CWR Signaling FSM rejects any sequence number strictly below highest - 32.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-id-strict-inc",
+  "title": "Upstream Connection Pool Cap: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Upstream Connection Pool Cap preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-chunk-total",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DNS 0x20 Mixed-Case Anti-Spoof chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-san-ip-v4-alg-none-reject",
+  "title": "X.509 SAN IPv4 Exact Match: Null/None Algorithm Rejection Invariant",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that X.509 SAN IPv4 Exact Match rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

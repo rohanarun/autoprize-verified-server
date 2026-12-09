@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ntru-hps-2048509-mod-add-compat",
+  "title": "NTRU-HPS-2048-509: NTT Pointwise Addition Modular Homomorphism",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that NTRU-HPS-2048-509 pointwise modular addition is invariant under prior coefficient reduction mod 2048.",
+  "status": "open",
+  "solvers": []
+}

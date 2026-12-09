@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-uri-norm-header-cap",
+  "title": "HTTP/1.1 Dot-Segment Path Norm: Header Count & Total Byte Budget Enforcement",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Dot-Segment Path Norm rejects headers exceeding count 64 or total bytes 2048.",
+  "status": "open",
+  "solvers": []
+}

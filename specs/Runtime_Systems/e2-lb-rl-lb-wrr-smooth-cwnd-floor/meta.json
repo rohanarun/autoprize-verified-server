@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-wrr-smooth-cwnd-floor",
+  "title": "Smooth Weighted Round-Robin: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Smooth Weighted Round-Robin never drops cwnd below minimum floor 5.",
+  "status": "open",
+  "solvers": []
+}

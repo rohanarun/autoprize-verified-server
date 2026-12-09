@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-init-stack-depth-cap",
+  "title": "WireGuard Handshake Initiation: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Handshake Initiation stack frame allocation never exceeds the 148-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

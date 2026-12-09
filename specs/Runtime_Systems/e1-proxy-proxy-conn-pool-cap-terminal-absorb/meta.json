@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-terminal-absorb",
+  "title": "Upstream Connection Pool Cap: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Upstream Connection Pool Cap enters terminal state 16, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

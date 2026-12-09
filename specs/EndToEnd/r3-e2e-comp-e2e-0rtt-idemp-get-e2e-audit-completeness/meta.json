@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-0rtt-idemp-get-e2e-audit-completeness",
+  "title": "0-RTT Strike -> Idempotent GET: End-to-End Every Mutating Request Audited",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that executing a batch of k authorized mutations in 0-RTT Strike -> Idempotent GET appends k audit entries.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hedge-cap-terminal-absorb",
+  "title": "Hedged Request Fan-Out Cap: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Hedged Request Fan-Out Cap enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

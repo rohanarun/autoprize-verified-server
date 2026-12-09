@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-key-zeroize",
+  "title": "HPKE RFC 9180 Key Schedule: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting HPKE RFC 9180 Key Schedule clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

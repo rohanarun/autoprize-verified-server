@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ewma-latency-bucket-refill-cap",
+  "title": "Peak-EWMA Latency Selection: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Peak-EWMA Latency Selection never exceeds burst capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

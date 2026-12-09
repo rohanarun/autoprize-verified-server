@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-192s-hint-weight",
+  "title": "SLH-DSA-SHAKE-192s: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that SLH-DSA-SHAKE-192s rejects any signature whose hint vector Hamming weight exceeds omega=7.",
+  "status": "open",
+  "solvers": []
+}

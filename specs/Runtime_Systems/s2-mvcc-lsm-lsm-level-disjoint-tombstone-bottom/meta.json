@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-tombstone-bottom",
+  "title": "LSM L1+ SSTable Disjoint Ranges: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM L1+ SSTable Disjoint Ranges preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

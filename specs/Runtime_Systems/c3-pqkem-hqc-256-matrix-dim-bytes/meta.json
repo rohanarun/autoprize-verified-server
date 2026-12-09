@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-256-matrix-dim-bytes",
+  "title": "HQC-256 Code-Based KEM: Module-Lattice Matrix Dimension Byte Accounting",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that the HQC-256 Code-Based KEM rank-4 public matrix A has exact size 4 * 4 polynomials.",
+  "status": "open",
+  "solvers": []
+}

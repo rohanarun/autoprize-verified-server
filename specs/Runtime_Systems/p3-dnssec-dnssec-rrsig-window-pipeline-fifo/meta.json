@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-pipeline-fifo",
+  "title": "DNSSEC RRSIG Inception/Expiration: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

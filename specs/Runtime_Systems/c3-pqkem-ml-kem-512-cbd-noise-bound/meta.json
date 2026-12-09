@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ml-kem-512-cbd-noise-bound",
+  "title": "ML-KEM-512 (FIPS 203): Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 2 bounded error terms in ML-KEM-512 (FIPS 203) stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

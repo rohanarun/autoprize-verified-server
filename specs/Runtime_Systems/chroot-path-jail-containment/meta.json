@@ -6,6 +6,7 @@
   "summary": "Prove that resolving any untrusted relative path segments against a server root prefix (stripping '.' and popping on '..' without crossing root) always yields a path prefixed by baseDir.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

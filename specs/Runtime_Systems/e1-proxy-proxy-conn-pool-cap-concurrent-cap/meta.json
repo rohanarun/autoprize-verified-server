@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-concurrent-cap",
+  "title": "Upstream Connection Pool Cap: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Upstream Connection Pool Cap admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

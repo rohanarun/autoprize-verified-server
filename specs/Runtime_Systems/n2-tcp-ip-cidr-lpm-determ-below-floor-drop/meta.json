@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-below-floor-drop",
+  "title": "CIDR Longest-Prefix Match Order: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that CIDR Longest-Prefix Match Order rejects any sequence number strictly below highest - 32.",
+  "status": "open",
+  "solvers": []
+}

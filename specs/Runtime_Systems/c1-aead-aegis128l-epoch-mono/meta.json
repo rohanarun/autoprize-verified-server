@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-epoch-mono",
+  "title": "AEGIS-128L: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating AEGIS-128L record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

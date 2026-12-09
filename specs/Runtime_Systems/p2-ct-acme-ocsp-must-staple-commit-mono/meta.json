@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-commit-mono",
+  "title": "TLS Feature Must-Staple Enforce: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that TLS Feature Must-Staple Enforce commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

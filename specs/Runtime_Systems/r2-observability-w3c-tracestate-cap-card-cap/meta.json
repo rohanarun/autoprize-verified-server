@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-tracestate-cap-card-cap",
+  "title": "W3C tracestate 32-Member Cap: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that W3C tracestate 32-Member Cap preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

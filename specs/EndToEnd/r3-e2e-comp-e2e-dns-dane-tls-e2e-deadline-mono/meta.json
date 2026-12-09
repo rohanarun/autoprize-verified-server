@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-dns-dane-tls-e2e-deadline-mono",
+  "title": "DNSSEC -> DANE -> TLS Pinning: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across DNSSEC -> DANE -> TLS Pinning never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

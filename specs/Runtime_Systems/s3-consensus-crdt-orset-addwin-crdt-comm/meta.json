@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-crdt-comm",
+  "title": "OR-Set CRDT Add-Wins Semantics: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the OR-Set CRDT Add-Wins Semantics pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

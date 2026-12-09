@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-inherit-chain-slab-align-disjoint",
+  "title": "Priority Inheritance Inversion Fix: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Priority Inheritance Inversion Fix occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-websocket-tun-terminal-absorb",
+  "title": "Proxy WebSocket Tunnel Upgrade: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Proxy WebSocket Tunnel Upgrade enters terminal state 7, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-hoplimit-below-floor-drop",
+  "title": "IPv6 Hop-Limit Decrement Safety: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv6 Hop-Limit Decrement Safety rejects any sequence number strictly below highest - 255.",
+  "status": "open",
+  "solvers": []
+}

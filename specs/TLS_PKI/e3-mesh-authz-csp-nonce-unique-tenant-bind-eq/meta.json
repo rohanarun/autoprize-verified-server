@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csp-nonce-unique-tenant-bind-eq",
+  "title": "CSP Per-Response Nonce Uniqueness: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that CSP Per-Response Nonce Uniqueness blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

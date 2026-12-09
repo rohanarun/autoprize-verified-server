@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-drr-deficit-cwnd-floor",
+  "title": "Deficit Round-Robin Conservation: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Deficit Round-Robin Conservation never drops cwnd below minimum floor 256.",
+  "status": "open",
+  "solvers": []
+}

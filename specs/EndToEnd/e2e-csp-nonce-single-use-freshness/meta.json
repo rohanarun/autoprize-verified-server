@@ -4,6 +4,9 @@
   "area": "End-to-End Server Stack",
   "difficulty": "hard",
   "summary": "Prove that a server generating CSP `script-src 'nonce-...'` headers from a monotonic per-response counter never issues the same CSP nonce to two distinct HTTP responses.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

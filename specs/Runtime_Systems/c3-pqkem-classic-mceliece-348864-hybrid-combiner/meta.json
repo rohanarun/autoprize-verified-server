@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-hybrid-combiner",
+  "title": "Classic McEliece 348864: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the Classic McEliece 348864 hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

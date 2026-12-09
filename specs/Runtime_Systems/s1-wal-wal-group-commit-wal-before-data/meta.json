@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-group-commit-wal-before-data",
+  "title": "WAL Group-Commit Batch Ordering: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL Group-Commit Batch Ordering permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

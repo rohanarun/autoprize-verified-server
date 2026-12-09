@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-terminal-absorb",
+  "title": "gRPC Deadline Propagation Monotonic: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once gRPC Deadline Propagation Monotonic enters terminal state 10, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

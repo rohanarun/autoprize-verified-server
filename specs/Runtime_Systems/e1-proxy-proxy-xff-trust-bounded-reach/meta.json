@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-xff-trust-bounded-reach",
+  "title": "X-Forwarded-For Trusted Hops: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in X-Forwarded-For Trusted Hops always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

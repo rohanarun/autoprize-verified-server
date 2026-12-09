@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-aimd-clamp",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC MAX_STREAMS Bidi/Uni Cap keep concurrency inside [1, 128].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-timer-slot-wrap",
+  "title": "eBPF Map Lookup Non-Null Dominance: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in eBPF Map Lookup Non-Null Dominance lands inside [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

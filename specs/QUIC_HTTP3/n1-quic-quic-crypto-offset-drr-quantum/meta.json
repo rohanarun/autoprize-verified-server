@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-crypto-offset-drr-quantum",
+  "title": "QUIC CRYPTO Frame Reassembly: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC CRYPTO Frame Reassembly consumes at most deficit + 512 bytes.",
+  "status": "open",
+  "solvers": []
+}

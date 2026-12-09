@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-frag-overlap-below-floor-drop",
+  "title": "IPv4 RFC 1858 Fragment Overlap: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv4 RFC 1858 Fragment Overlap rejects any sequence number strictly below highest - 1500.",
+  "status": "open",
+  "solvers": []
+}

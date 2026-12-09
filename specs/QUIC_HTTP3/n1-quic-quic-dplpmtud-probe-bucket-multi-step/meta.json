@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-dplpmtud-probe-bucket-multi-step",
+  "title": "QUIC DPLPMTUD Probe Size Clamping: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC DPLPMTUD Probe Size Clamping preserve tokens <= 1500.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-goaway-shrink",
+  "title": "QPACK Known Received Count Mono: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in QPACK Known Received Count Mono can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

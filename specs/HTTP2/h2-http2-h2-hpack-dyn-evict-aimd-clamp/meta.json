@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-dyn-evict-aimd-clamp",
+  "title": "HPACK Dynamic Table Eviction: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HPACK Dynamic Table Eviction keep concurrency inside [1, 4096].",
+  "status": "open",
+  "solvers": []
+}

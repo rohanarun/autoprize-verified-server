@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-below-floor-drop",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP 4-Way FIN / TIME_WAIT FSM rejects any sequence number strictly below highest - 120.",
+  "status": "open",
+  "solvers": []
+}

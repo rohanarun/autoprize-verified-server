@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-quic-h3-grpc-e2e-reload-mono",
+  "title": "QUIC -> HTTP/3 -> gRPC Pipeline: Zero-Downtime Config & Key Reload Monotonicity",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that atomic generation swap in QUIC -> HTTP/3 -> gRPC Pipeline serves every request with either gen or gen+1, never an older epoch.",
+  "status": "open",
+  "solvers": []
+}

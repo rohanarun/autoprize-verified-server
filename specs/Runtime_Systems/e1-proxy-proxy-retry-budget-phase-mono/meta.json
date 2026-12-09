@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-phase-mono",
+  "title": "Retry Budget <= 20% Cap: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Retry Budget <= 20% Cap never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

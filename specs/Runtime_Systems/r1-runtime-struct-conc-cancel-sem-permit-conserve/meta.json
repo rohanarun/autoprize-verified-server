@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-sem-permit-conserve",
+  "title": "Structured Concurrency Cancel: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Structured Concurrency Cancel preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

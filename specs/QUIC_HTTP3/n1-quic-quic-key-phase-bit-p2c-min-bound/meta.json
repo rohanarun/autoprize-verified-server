@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-key-phase-bit-p2c-min-bound",
+  "title": "QUIC 1-RTT Key Phase Transition: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC 1-RTT Key Phase Transition always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

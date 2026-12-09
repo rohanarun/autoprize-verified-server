@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-term-mono",
+  "title": "Raft CommitIndex Monotonicity: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft CommitIndex Monotonicity term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

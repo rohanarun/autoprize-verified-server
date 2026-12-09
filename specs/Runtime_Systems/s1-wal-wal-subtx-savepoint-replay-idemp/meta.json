@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-subtx-savepoint-replay-idemp",
+  "title": "Savepoint Rollback LSN Bound: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Savepoint Rollback LSN Bound log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

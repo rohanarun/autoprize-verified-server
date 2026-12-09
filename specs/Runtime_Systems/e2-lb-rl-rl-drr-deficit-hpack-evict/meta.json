@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-drr-deficit-hpack-evict",
+  "title": "Deficit Round-Robin Conservation: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Deficit Round-Robin Conservation after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

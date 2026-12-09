@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ewma-latency-aimd-clamp",
+  "title": "Peak-EWMA Latency Selection: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Peak-EWMA Latency Selection keep concurrency inside [1, 1000].",
+  "status": "open",
+  "solvers": []
+}

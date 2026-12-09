@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-header-cap",
+  "title": "EDNS0 UDP Payload Size Clamping: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that EDNS0 UDP Payload Size Clamping rejects headers exceeding count 1232 or total bytes 4096.",
+  "status": "open",
+  "solvers": []
+}

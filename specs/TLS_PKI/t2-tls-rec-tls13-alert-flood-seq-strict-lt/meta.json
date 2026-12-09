@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-alert-flood-seq-strict-lt",
+  "title": "Warning Alert Flood Cap: Sequence Number Overflow Boundary Guard",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that Warning Alert Flood Cap halts before the sequence counter wraps around 64.",
+  "status": "open",
+  "solvers": []
+}

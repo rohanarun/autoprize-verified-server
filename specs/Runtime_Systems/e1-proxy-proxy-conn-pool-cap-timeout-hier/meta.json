@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-timeout-hier",
+  "title": "Upstream Connection Pool Cap: Downstream-to-Upstream Deadline Attenuation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across Upstream Connection Pool Cap hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

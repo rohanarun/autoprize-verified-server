@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-crdt-comm",
+  "title": "Two-Phase Commit Atomicity: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Two-Phase Commit Atomicity pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

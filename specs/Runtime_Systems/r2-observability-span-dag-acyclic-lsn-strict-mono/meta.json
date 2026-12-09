@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-dag-acyclic-lsn-strict-mono",
+  "title": "Distributed Span Parent DAG: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Distributed Span Parent DAG strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

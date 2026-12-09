@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-crit-ext-reject",
+  "title": "SPIFFE ID Trust-Domain Match: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE ID Trust-Domain Match rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

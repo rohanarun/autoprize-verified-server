@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-deoxys-ii-256-batch-seq-sum",
+  "title": "Deoxys-II-256: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive Deoxys-II-256 nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-2pc-unanimous",
+  "title": "Raft Leader Completeness Quorum: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Leader Completeness Quorum commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

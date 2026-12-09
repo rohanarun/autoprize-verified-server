@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-exporter-secret-kdf-split-sum",
+  "title": "TLS 1.3 Exporter Secret: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a TLS 1.3 Exporter Secret key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

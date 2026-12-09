@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-consistency-ocsp-freshness",
+  "title": "CT Merkle Tree Consistency Proof: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that CT Merkle Tree Consistency Proof rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

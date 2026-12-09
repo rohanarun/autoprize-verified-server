@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that composing L4 SYN-cookie validation with a bounded TLS handshake concurrency semaphore guarantees `activeHandshakes <= maxHandshakes` and zero unvalidated SYNs enter TLS.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-bailiwick-check-label-bound",
+  "title": "DNS Glue Bailiwick Contamination: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Glue Bailiwick Contamination parser enforces every field length <= 32 and total length <= 255.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-ebr-grace-period-pkt-bounds-dom",
+  "title": "Epoch-Based Reclamation Safety: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Epoch-Based Reclamation Safety memory access at [off, off + 3) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

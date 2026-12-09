@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-goaway-lastid-cwnd-floor",
+  "title": "HTTP/2 GOAWAY Last-Stream-ID Gate: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 GOAWAY Last-Stream-ID Gate never drops cwnd below minimum floor 1.",
+  "status": "open",
+  "solvers": []
+}

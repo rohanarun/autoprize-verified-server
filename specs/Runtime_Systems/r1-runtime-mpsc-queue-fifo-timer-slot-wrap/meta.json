@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-mpsc-queue-fifo-timer-slot-wrap",
+  "title": "MPSC Intrusive Queue Ordering: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in MPSC Intrusive Queue Ordering lands inside [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

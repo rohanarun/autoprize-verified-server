@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-timer-wheel-slot-stack-depth-cap",
+  "title": "Hashed Timer Wheel Slot Bounds: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hashed Timer Wheel Slot Bounds stack frame allocation never exceeds the 4096-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

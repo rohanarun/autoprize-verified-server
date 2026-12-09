@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-rto-backoff-epoch-lex-order",
+  "title": "DTLS 1.3 Exponential RTO Backoff: Epoch-Sequence Lexicographic Ordering",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in DTLS 1.3 Exponential RTO Backoff always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

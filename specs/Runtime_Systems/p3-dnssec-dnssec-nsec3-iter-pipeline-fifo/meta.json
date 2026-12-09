@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-pipeline-fifo",
+  "title": "DNSSEC NSEC3 Iteration Cap: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC NSEC3 Iteration Cap never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

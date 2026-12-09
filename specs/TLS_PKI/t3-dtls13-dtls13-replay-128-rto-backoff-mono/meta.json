@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-replay-128-rto-backoff-mono",
+  "title": "DTLS 1.3 128-Bit Replay Window: Exponential Backoff Monotonicity & Ceiling",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 128-Bit Replay Window clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

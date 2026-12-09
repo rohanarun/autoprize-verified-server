@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-label-bound",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DANE TLSA 2-0-1 TA Constraint parser enforces every field length <= 32 and total length <= 64.",
+  "status": "open",
+  "solvers": []
+}

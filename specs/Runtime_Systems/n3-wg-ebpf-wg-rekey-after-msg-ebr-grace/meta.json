@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-rekey-after-msg-ebr-grace",
+  "title": "WireGuard REKEY_AFTER_MESSAGES: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard REKEY_AFTER_MESSAGES only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

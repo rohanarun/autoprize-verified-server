@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-wscale-cap",
+  "title": "TCP SACK Scoreboard Interval Merge: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP SACK Scoreboard Interval Merge clamps shift factors to at most 64, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-leaf-link-cache-cap-inv",
+  "title": "B+-Tree Right-Sibling Link Order: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in B+-Tree Right-Sibling Link Order never exceeds capacity 256.",
+  "status": "open",
+  "solvers": []
+}

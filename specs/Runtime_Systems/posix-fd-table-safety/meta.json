@@ -6,6 +6,7 @@
   "summary": "Prove that a POSIX kernel file-descriptor table enforces RLIMIT_NOFILE bounds, rejects operations on closed descriptors, and preserves inode ownership across dup2/close.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

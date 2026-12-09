@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-anti-amp-3x",
+  "title": "TCP PAWS Timestamp Wrap Guard: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP PAWS Timestamp Wrap Guard never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

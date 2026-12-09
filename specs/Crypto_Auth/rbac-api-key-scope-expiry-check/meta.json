@@ -4,6 +4,8 @@
   "area": "RBAC & Auth",
   "difficulty": "hard",
   "summary": "Prove that an API key validator checking `!revoked && now < expiresAt && scopes.contains reqScope` never authorizes a revoked key, an expired key, or an out-of-scope request.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

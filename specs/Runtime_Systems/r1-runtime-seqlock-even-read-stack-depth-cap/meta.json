@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-seqlock-even-read-stack-depth-cap",
+  "title": "SeqLock Even-Version Read Check: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SeqLock Even-Version Read Check stack frame allocation never exceeds the 1024-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

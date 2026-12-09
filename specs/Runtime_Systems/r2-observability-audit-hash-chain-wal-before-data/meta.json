@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-audit-hash-chain-wal-before-data",
+  "title": "Tamper-Evident Audit Hash Chain: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Tamper-Evident Audit Hash Chain permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hlc-causality-hlc-causal",
+  "title": "Hybrid Logical Clock Monotonicity: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Hybrid Logical Clock Monotonicity produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

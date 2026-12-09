@@ -4,6 +4,8 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove that an ML-KEM CBD_eta sample constructed from two eta-bit lists lies in [-eta, eta].",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

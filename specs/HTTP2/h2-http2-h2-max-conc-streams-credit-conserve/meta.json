@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-conc-streams-credit-conserve",
+  "title": "HTTP/2 MAX_CONCURRENT_STREAMS: Flow-Control Credit Conservation Law",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in HTTP/2 MAX_CONCURRENT_STREAMS preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

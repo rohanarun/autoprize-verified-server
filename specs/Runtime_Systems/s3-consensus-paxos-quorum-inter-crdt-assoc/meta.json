@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-quorum-inter-crdt-assoc",
+  "title": "Single-Decree Paxos Quorum Overlap: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Single-Decree Paxos Quorum Overlap merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

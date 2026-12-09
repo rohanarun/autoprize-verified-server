@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-rekey-zero-down-e2e-smuggling-free",
+  "title": "Zero-Downtime Key & Config Reload: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of Zero-Downtime Key & Config Reload guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

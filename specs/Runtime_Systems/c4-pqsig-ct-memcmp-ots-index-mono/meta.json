@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-memcmp-ots-index-mono",
+  "title": "Constant-Time Tag Compare: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Constant-Time Tag Compare never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

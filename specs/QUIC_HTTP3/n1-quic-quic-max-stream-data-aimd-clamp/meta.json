@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-stream-data-aimd-clamp",
+  "title": "QUIC Per-Stream MAX_STREAM_DATA: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC Per-Stream MAX_STREAM_DATA keep concurrency inside [1, 32768].",
+  "status": "open",
+  "solvers": []
+}

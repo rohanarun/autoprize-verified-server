@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-stream-id-mono-cwnd-floor",
+  "title": "HTTP/2 Monotonic Odd/Even Stream IDs: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 Monotonic Odd/Even Stream IDs never drops cwnd below minimum floor 2.",
+  "status": "open",
+  "solvers": []
+}

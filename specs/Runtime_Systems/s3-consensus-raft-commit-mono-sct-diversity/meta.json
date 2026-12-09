@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-sct-diversity",
+  "title": "Raft CommitIndex Monotonicity: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft CommitIndex Monotonicity enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-uppercase-hdr-rej-drr-quantum",
+  "title": "HTTP/2 Uppercase Header Rejection: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 Uppercase Header Rejection consumes at most deficit + 1 bytes.",
+  "status": "open",
+  "solvers": []
+}

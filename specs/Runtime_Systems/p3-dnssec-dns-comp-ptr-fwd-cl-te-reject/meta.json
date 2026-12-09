@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-fwd-cl-te-reject",
+  "title": "DNS Forward Pointer Rejection: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Forward Pointer Rejection rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

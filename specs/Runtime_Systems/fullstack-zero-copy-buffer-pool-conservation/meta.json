@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that a zero-copy buffer pool transferring slabs across `free -> tls -> http -> write -> free` preserves exact slab conservation `free + tls + http + write = totalBuffers` with zero leaks.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

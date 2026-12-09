@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-srtp-ekm-mss-clamp-range",
+  "title": "DTLS-SRTP Keying Material Export: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in DTLS-SRTP Keying Material Export always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

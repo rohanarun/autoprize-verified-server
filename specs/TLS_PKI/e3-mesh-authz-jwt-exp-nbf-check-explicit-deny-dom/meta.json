@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-exp-nbf-check-explicit-deny-dom",
+  "title": "JWT exp/nbf Clock-Skew Window: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in JWT exp/nbf Clock-Skew Window always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-quorum-overlap",
+  "title": "Raft Leader Completeness Quorum: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Raft Leader Completeness Quorum overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

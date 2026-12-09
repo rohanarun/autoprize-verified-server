@@ -6,6 +6,7 @@
   "summary": "Prove that RFC 9000 \u00a716 variable-length integer encoding for values < 16384 (2-bit length prefix 00 for < 64, 01 for 64..16383) roundtrips identically through decoding.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

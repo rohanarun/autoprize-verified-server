@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-crypto-offset-hpack-evict",
+  "title": "QUIC CRYPTO Frame Reassembly: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC CRYPTO Frame Reassembly after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

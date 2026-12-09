@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-cidr-lpm-determ-high-water-mono",
+  "title": "CIDR Longest-Prefix Match Order: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in CIDR Longest-Prefix Match Order never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

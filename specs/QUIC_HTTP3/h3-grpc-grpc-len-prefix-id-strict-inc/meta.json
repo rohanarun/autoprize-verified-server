@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-id-strict-inc",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC 5-Byte Length-Prefixed Frame preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

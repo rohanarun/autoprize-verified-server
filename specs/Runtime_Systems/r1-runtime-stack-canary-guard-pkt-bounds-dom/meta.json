@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-stack-canary-guard-pkt-bounds-dom",
+  "title": "Async Task Stack Guard Bounds: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Async Task Stack Guard Bounds memory access at [off, off + 4096) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

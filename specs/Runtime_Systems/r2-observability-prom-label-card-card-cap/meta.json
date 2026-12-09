@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-label-card-card-cap",
+  "title": "Metric Label Cardinality Cap: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Metric Label Cardinality Cap preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

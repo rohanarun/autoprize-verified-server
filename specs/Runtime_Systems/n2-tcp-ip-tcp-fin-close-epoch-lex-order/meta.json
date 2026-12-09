@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-epoch-lex-order",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP 4-Way FIN / TIME_WAIT FSM always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

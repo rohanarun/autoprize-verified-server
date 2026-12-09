@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-mss-clamp-range",
+  "title": "TCP PAWS Timestamp Wrap Guard: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP PAWS Timestamp Wrap Guard always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-client-ats-binder-pos",
+  "title": "TLS 1.3 Client Application Traffic Secret: PSK Binder Offset Strictly Inside ClientHello",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that the TLS 1.3 Client Application Traffic Secret PSK binder prefix length is strictly smaller than the full ClientHello length.",
+  "status": "open",
+  "solvers": []
+}

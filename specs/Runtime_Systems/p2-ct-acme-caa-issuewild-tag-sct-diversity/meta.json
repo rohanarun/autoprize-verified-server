@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-sct-diversity",
+  "title": "DNS CAA issuewild Wildcard Guard: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that DNS CAA issuewild Wildcard Guard enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

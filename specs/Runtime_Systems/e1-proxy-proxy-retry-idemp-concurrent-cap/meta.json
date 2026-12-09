@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-concurrent-cap",
+  "title": "Idempotent-Only Method Retry Gate: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Idempotent-Only Method Retry Gate admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

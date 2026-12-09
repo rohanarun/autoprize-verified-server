@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "very hard",
   "summary": "Excluded subtrees accumulate disjunctively down a CA chain and cannot be overridden, while permitted subtrees intersect monotonically.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

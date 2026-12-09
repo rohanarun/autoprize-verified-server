@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-init-window-delta-aimd-clamp",
+  "title": "HTTP/2 SETTINGS Initial Window Delta: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 SETTINGS Initial Window Delta keep concurrency inside [1, 65535].",
+  "status": "open",
+  "solvers": []
+}

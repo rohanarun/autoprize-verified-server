@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-drain-to-zero",
+  "title": "Structured Log PII Redaction: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Structured Log PII Redaction reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

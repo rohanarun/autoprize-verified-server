@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-priority-rfc9218-bucket-multi-step",
+  "title": "HTTP/2 RFC 9218 Extensible Priority: Multi-Step Token Bucket Invariant Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in HTTP/2 RFC 9218 Extensible Priority preserve tokens <= 8.",
+  "status": "open",
+  "solvers": []
+}

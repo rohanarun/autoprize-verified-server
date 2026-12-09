@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-saga-comp-order-commit-mono",
+  "title": "Saga Reverse Compensation Order: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Saga Reverse Compensation Order commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

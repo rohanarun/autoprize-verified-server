@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-retry-budget-cap",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/3 SETTINGS First-Frame Rule denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

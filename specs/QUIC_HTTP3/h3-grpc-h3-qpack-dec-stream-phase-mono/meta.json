@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-phase-mono",
+  "title": "QPACK Decoder Unidirectional Stream: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in QPACK Decoder Unidirectional Stream never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

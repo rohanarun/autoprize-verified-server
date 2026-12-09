@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-timestamp-ord-lsn-strict-mono",
+  "title": "Span Start <= End Monotonicity: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Span Start <= End Monotonicity strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

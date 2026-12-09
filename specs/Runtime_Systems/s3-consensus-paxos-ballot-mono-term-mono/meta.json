@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-ballot-mono-term-mono",
+  "title": "Multi-Paxos Ballot Monotonicity: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Multi-Paxos Ballot Monotonicity term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

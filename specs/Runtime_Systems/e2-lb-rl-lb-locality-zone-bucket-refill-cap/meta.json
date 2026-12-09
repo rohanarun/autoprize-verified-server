@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-bucket-refill-cap",
+  "title": "Zone-Aware Locality Failover: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Zone-Aware Locality Failover never exceeds burst capacity 100.",
+  "status": "open",
+  "solvers": []
+}

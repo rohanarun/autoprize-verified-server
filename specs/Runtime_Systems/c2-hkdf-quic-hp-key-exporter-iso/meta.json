@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-exporter-iso",
+  "title": "QUIC Header Protection Key: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC Header Protection Key exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

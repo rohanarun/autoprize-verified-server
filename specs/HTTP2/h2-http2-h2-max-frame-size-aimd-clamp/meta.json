@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-frame-size-aimd-clamp",
+  "title": "HTTP/2 SETTINGS_MAX_FRAME_SIZE: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 SETTINGS_MAX_FRAME_SIZE keep concurrency inside [1, 16384].",
+  "status": "open",
+  "solvers": []
+}

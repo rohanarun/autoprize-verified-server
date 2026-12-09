@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-drain-zero-loss-e2e-reload-mono",
+  "title": "Readiness -> GOAWAY -> WAL Fsync: Zero-Downtime Config & Key Reload Monotonicity",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that atomic generation swap in Readiness -> GOAWAY -> WAL Fsync serves every request with either gen or gen+1, never an older epoch.",
+  "status": "open",
+  "solvers": []
+}

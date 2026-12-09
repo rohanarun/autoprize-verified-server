@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-obs-fold-ttl-decay-zero",
+  "title": "HTTP/1.1 Obsolete Line-Fold Reject: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in HTTP/1.1 Obsolete Line-Fold Reject monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

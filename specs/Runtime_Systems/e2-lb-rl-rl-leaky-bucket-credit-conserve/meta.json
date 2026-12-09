@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-credit-conserve",
+  "title": "Leaky Bucket Queue Drain Bound: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Leaky Bucket Queue Drain Bound preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

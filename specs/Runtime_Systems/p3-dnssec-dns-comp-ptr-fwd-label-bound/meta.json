@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-fwd-label-bound",
+  "title": "DNS Forward Pointer Rejection: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Forward Pointer Rejection parser enforces every field length <= 64 and total length <= 512.",
+  "status": "open",
+  "solvers": []
+}

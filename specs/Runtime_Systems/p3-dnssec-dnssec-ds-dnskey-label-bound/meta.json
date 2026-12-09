@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-label-bound",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain parser enforces every field length <= 32 and total length <= 256.",
+  "status": "open",
+  "solvers": []
+}

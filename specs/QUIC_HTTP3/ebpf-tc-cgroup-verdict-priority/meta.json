@@ -4,6 +4,9 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "hard",
   "summary": "Prove that the eBPF cgroup/XDP multi-program verdict combiner is associative, idempotent, and guarantees Drop overrides all other verdicts.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-slab-align-disjoint",
+  "title": "Slab Allocator Alignment/Disjoint: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Slab Allocator Alignment/Disjoint occupy strictly disjoint byte ranges of size 64.",
+  "status": "open",
+  "solvers": []
+}

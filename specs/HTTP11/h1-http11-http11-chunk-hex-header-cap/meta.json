@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-chunk-hex-header-cap",
+  "title": "HTTP/1.1 Chunk Size Hex Parser: Header Count & Total Byte Budget Enforcement",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Chunk Size Hex Parser rejects headers exceeding count 32 or total bytes 65536.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-trace-prop-full-e2e-quorum-durability",
+  "title": "W3C Trace -> Proxy -> gRPC -> DB: End-to-End Write Quorum + Read Quorum Linearizability",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that writing to W replicas and reading from R replicas in W3C Trace -> Proxy -> gRPC -> DB with W + R > N guarantees overlap.",
+  "status": "open",
+  "solvers": []
+}

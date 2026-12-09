@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-ocsp-freshness",
+  "title": "OCSP Request-Response Nonce Bind: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that OCSP Request-Response Nonce Bind rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-crdt-comm",
+  "title": "TLS Feature Must-Staple Enforce: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the TLS Feature Must-Staple Enforce pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-bucket-refill-cap",
+  "title": "HPACK Huffman EOS Padding Check: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HPACK Huffman EOS Padding Check never exceeds burst capacity 256.",
+  "status": "open",
+  "solvers": []
+}

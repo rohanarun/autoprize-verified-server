@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-canary-split-auth-before-app",
+  "title": "Canary Weight Sum == 100%: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Canary Weight Sum == 100% cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-ring-non-overwrite",
+  "title": "WireGuard 2048-Bit Counter Window: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window enqueue preserves head <= tail <= head + 2048.",
+  "status": "open",
+  "solvers": []
+}

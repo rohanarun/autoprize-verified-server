@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-window-overflow-window-overflow",
+  "title": "HTTP/2 2^31-1 Window Overflow: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 2^31-1 Window Overflow rejects any credit increment that would exceed cap 2147483647.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-mvcc-vis-mono",
+  "title": "Cuckoo Filter Kickout Bound: MVCC Snapshot Visibility Monotonicity",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that a version visible at snapshot ts1 in Cuckoo Filter Kickout Bound remains visible at any later snapshot ts2 before deletion.",
+  "status": "open",
+  "solvers": []
+}

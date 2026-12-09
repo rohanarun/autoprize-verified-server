@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-hlc-causal",
+  "title": "Raft InstallSnapshot Term/Index: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft InstallSnapshot Term/Index produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

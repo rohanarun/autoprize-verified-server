@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-ready-latch-lsn-strict-mono",
+  "title": "Readiness Probe Drain Latch: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Readiness Probe Drain Latch strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

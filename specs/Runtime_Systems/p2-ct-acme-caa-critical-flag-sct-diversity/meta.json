@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-critical-flag-sct-diversity",
+  "title": "DNS CAA Unknown Critical Reject: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that DNS CAA Unknown Critical Reject enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

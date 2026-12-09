@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-nat-port-alloc-rto-backoff-mono",
+  "title": "NAT Ephemeral Port Disjointness: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that NAT Ephemeral Port Disjointness clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

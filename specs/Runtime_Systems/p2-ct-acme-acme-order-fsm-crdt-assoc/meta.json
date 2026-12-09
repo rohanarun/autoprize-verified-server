@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-crdt-assoc",
+  "title": "ACME Order Pending->Valid FSM: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that the ACME Order Pending->Valid FSM merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

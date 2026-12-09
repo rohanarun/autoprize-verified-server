@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-crdt-comm",
+  "title": "Raft Log Matching Prefix Invariant: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft Log Matching Prefix Invariant pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

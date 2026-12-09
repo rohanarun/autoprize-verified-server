@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-crash-rec-full-e2e-drain-durability",
+  "title": "Crash -> WAL Redo -> Raft -> Serve: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in Crash -> WAL Redo -> Raft -> Serve leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

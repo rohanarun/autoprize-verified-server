@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-svid-rotate-tenant-bind-eq",
+  "title": "SPIFFE X509-SVID Rotation Overlap: Zero-Trust Tenant Context Exact Equality",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that SPIFFE X509-SVID Rotation Overlap blocks cross-tenant resource access whenever caller != owner.",
+  "status": "open",
+  "solvers": []
+}

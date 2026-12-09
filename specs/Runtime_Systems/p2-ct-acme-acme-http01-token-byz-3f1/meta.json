@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-http01-token-byz-3f1",
+  "title": "ACME HTTP-01 KeyAuth Binding: Byzantine 3f+1 Quorum Double-Honest Overlap",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that in ACME HTTP-01 KeyAuth Binding, any two quorums of size 2f+1 among 3f+1 replicas intersect in at least f+1 nodes (at least 1 honest).",
+  "status": "open",
+  "solvers": []
+}

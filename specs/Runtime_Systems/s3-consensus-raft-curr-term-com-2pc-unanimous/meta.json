@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-2pc-unanimous",
+  "title": "Raft Current-Term Commit Rule: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft Current-Term Commit Rule commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

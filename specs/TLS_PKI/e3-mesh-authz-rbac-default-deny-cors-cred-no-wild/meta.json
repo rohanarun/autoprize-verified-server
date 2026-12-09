@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-rbac-default-deny-cors-cred-no-wild",
+  "title": "RBAC Default-Deny Enforcement: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that RBAC Default-Deny Enforcement forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

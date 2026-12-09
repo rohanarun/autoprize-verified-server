@@ -6,6 +6,7 @@
   "summary": "Prove that QUIC ACK-range processing maintains monotonically increasing largestAcked, only acknowledges genuinely sent packet numbers, and never retransmits acknowledged packets.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

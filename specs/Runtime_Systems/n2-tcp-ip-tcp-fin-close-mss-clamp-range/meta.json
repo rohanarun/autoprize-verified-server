@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-fin-close-mss-clamp-range",
+  "title": "TCP 4-Way FIN / TIME_WAIT FSM: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP 4-Way FIN / TIME_WAIT FSM always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

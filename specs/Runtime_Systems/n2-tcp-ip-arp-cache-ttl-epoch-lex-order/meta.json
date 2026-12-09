@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-arp-cache-ttl-epoch-lex-order",
+  "title": "ARP Neighbor Cache Expiry Bound: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in ARP Neighbor Cache Expiry Bound always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

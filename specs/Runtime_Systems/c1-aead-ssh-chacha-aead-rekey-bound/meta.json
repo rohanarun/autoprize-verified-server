@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ssh-chacha-aead-rekey-bound",
+  "title": "SSH ChaCha20-Poly1305: Strict Rekey Threshold Before Nonce Exhaustion",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that SSH ChaCha20-Poly1305 enforces key rotation strictly before sequence overflow.",
+  "status": "open",
+  "solvers": []
+}

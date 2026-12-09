@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-ckpt-truncate-bound",
+  "title": "Structured Log PII Redaction: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Log PII Redaction never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

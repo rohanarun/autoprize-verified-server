@@ -4,6 +4,8 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "If leader 2's lease begins at least drift ticks after leader 1's lease expires, their uncertainty-adjusted active intervals are disjoint.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "saatvik-viniak"
+  ]
 }

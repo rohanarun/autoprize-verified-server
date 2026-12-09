@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ikpsk2-mix-domain-sep",
+  "title": "Noise IKpsk2 PSK MixKey: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct Noise IKpsk2 PSK MixKey derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

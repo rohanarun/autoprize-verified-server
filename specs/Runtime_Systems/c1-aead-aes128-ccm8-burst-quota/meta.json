@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm8-burst-quota",
+  "title": "AES-128-CCM-8: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AES-128-CCM-8 never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

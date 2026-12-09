@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-batch-verif-all",
+  "title": "Ed25519 Cofactor-Free Verify: Batch Verification Soundness Over Non-Empty List",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that if every signature in a Ed25519 Cofactor-Free Verify batch passes verification, appending another valid signature preserves batch validity.",
+  "status": "open",
+  "solvers": []
+}

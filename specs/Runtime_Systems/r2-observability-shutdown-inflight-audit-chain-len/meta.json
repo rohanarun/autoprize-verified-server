@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-inflight-audit-chain-len",
+  "title": "Graceful Shutdown In-Flight -> 0: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Graceful Shutdown In-Flight -> 0 advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

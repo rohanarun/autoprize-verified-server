@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-ringbuf-resv-slab-align-disjoint",
+  "title": "eBPF RingBuf Reserve/Submit Pair: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in eBPF RingBuf Reserve/Submit Pair occupy strictly disjoint byte ranges of size 64.",
+  "status": "open",
+  "solvers": []
+}

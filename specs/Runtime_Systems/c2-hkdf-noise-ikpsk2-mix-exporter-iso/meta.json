@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ikpsk2-mix-exporter-iso",
+  "title": "Noise IKpsk2 PSK MixKey: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that Noise IKpsk2 PSK MixKey exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

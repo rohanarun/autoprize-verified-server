@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-commit-mono",
+  "title": "CRLite Filter Cascade Soundness: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that CRLite Filter Cascade Soundness commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

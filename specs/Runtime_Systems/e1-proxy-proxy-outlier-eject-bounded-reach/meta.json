@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-outlier-eject-bounded-reach",
+  "title": "Outlier Detection Max-Ejection %: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in Outlier Detection Max-Ejection % always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

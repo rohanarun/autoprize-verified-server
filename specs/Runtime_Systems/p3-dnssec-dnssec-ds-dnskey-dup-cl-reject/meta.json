@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-dup-cl-reject",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

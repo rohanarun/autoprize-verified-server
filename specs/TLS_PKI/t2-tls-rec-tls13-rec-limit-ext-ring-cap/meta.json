@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rec-limit-ext-ring-cap",
+  "title": "TLS 1.3 RecordSizeLimit Extension: Zero-Copy Record Ring Buffer Non-Overflow",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 RecordSizeLimit Extension ring-buffer enqueue preserves occupancy <= capacity 4096.",
+  "status": "open",
+  "solvers": []
+}

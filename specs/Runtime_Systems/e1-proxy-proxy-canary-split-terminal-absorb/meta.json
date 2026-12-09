@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-canary-split-terminal-absorb",
+  "title": "Canary Weight Sum == 100%: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Canary Weight Sum == 100% enters terminal state 10, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

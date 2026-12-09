@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ssh-chacha-aead-batch-seq-sum",
+  "title": "SSH ChaCha20-Poly1305: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive SSH ChaCha20-Poly1305 nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

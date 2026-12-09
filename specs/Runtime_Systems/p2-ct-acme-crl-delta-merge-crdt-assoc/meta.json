@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-crdt-assoc",
+  "title": "Delta CRL Base-Number Merge: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that the Delta CRL Base-Number Merge merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

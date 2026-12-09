@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-origin-exact-explicit-deny-dom",
+  "title": "CORS Exact Origin (No Wild+Creds): Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in CORS Exact Origin (No Wild+Creds) always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-lru-cap-lsm-newest-wins",
+  "title": "LRU Cache Capacity Conservation: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in LRU Cache Capacity Conservation selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

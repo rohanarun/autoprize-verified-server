@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-192-mod-range",
+  "title": "HQC-192 Code-Based KEM: Modular Coefficient Canonical Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that reducing any HQC-192 Code-Based KEM polynomial coefficient modulo q=257 lands strictly in [0, 257).",
+  "status": "open",
+  "solvers": []
+}

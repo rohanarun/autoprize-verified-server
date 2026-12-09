@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-hpke-base-aead-tag-trunc",
+  "title": "HPKE Base Mode AEAD: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that HPKE Base Mode AEAD rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

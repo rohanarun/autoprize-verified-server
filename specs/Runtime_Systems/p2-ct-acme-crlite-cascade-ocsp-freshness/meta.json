@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-ocsp-freshness",
+  "title": "CRLite Filter Cascade Soundness: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that CRLite Filter Cascade Soundness rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

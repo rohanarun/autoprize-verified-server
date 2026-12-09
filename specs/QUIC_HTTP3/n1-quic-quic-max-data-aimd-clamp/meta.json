@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-data-aimd-clamp",
+  "title": "QUIC Connection MAX_DATA Credit: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC Connection MAX_DATA Credit keep concurrency inside [1, 65536].",
+  "status": "open",
+  "solvers": []
+}

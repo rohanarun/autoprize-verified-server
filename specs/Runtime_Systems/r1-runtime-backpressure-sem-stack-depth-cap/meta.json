@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-backpressure-sem-stack-depth-cap",
+  "title": "Bounded Semaphore Permit Conserv: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Bounded Semaphore Permit Conserv stack frame allocation never exceeds the 512-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

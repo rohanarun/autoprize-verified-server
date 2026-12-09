@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-montgomery-swap-ots-index-mono",
+  "title": "Constant-Time Montgomery CSwap: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Constant-Time Montgomery CSwap never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

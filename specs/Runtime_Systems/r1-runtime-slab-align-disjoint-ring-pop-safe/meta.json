@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-slab-align-disjoint-ring-pop-safe",
+  "title": "Slab Allocator Alignment/Disjoint: Ring Buffer Consumer Non-Underflow",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Slab Allocator Alignment/Disjoint dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

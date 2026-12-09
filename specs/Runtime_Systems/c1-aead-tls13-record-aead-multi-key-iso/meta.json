@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-tls13-record-aead-multi-key-iso",
+  "title": "TLS 1.3 Record AEAD: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client TLS 1.3 Record AEAD directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

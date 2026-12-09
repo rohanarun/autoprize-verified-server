@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-header-cap",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DANE TLSA 3-1-1 SPKI Match rejects headers exceeding count 32 or total bytes 64.",
+  "status": "open",
+  "solvers": []
+}

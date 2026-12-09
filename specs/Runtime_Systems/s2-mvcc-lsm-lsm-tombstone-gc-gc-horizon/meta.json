@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-tombstone-gc-gc-horizon",
+  "title": "LSM Tombstone Bottom-Level GC: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Tombstone Bottom-Level GC never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

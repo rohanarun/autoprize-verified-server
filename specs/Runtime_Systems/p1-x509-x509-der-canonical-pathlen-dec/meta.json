@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-der-canonical-pathlen-dec",
+  "title": "ASN.1 DER Canonical Length Check: Certificate Chain Path-Length Decrement Bound",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in ASN.1 DER Canonical Length Check strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

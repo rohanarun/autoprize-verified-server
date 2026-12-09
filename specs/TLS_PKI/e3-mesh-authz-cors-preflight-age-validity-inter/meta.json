@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-preflight-age-validity-inter",
+  "title": "CORS Preflight Max-Age Clamp: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in CORS Preflight Max-Age Clamp is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

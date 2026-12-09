@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-tls-alpn01-quorum-overlap",
+  "title": "ACME TLS-ALPN-01 Self-Signed Ext: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 3 nodes in ACME TLS-ALPN-01 Self-Signed Ext overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-prevote-term-hlc-causal",
+  "title": "Raft PreVote Term Stability: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft PreVote Term Stability produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

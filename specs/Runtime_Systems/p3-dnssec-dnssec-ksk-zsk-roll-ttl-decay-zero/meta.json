@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-ttl-decay-zero",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNSSEC KSK/ZSK Double-Sign Roll monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

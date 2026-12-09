@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-inflight-replay-idemp",
+  "title": "Graceful Shutdown In-Flight -> 0: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Graceful Shutdown In-Flight -> 0 log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-tc-tcp-fallback-pipeline-fifo",
+  "title": "DNS Truncation TC->TCP Fallback: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Truncation TC->TCP Fallback never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

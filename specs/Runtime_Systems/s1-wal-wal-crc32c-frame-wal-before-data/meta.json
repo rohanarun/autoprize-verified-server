@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-wal-before-data",
+  "title": "WAL Torn-Write CRC32C Framing: WAL-Before-Data Flush Invariant",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL Torn-Write CRC32C Framing permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

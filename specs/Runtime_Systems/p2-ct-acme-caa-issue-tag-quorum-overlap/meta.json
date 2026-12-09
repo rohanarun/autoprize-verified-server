@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-quorum-overlap",
+  "title": "DNS CAA issue Tag Enforcement: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 4 nodes in DNS CAA issue Tag Enforcement overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

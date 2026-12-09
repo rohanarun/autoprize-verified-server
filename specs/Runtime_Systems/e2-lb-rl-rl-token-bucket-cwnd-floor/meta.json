@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-token-bucket-cwnd-floor",
+  "title": "Token Bucket Burst & Refill Cap: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Token Bucket Burst & Refill Cap never drops cwnd below minimum floor 50.",
+  "status": "open",
+  "solvers": []
+}

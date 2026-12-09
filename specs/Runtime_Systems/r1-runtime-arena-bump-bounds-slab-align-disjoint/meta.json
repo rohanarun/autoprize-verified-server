@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-arena-bump-bounds-slab-align-disjoint",
+  "title": "Bump Arena Bounds & Alignment: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Bump Arena Bounds & Alignment occupy strictly disjoint byte ranges of size 16.",
+  "status": "open",
+  "solvers": []
+}

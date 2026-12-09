@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-noise-init-ebr-grace",
+  "title": "WireGuard Handshake Initiation: Epoch-Based Reclamation Safe Free Horizon",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Handshake Initiation only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

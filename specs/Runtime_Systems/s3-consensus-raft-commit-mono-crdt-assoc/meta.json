@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-commit-mono-crdt-assoc",
+  "title": "Raft CommitIndex Monotonicity: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft CommitIndex Monotonicity merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

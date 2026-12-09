@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-action-valid-timer-slot-wrap",
+  "title": "XDP Verdict Pass/Drop/Tx/Redirect: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in XDP Verdict Pass/Drop/Tx/Redirect lands inside [0, 1500).",
+  "status": "open",
+  "solvers": []
+}

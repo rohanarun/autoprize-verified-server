@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-pathlen-dec",
+  "title": "SPIFFE ID Trust-Domain Match: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in SPIFFE ID Trust-Domain Match strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

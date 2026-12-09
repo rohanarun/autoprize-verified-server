@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-slab-align-disjoint",
+  "title": "WireGuard 2048-Bit Counter Window: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in WireGuard 2048-Bit Counter Window occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

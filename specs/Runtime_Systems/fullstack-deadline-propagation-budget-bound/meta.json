@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that propagating a request deadline across `Ingress -> Proxy -> Backend -> DB` via `nextBudget = min(curBudget - elapsed, hopCap)` never increases remaining budget and never exceeds any hop's local cap.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

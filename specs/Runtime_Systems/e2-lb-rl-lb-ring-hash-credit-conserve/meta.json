@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-credit-conserve",
+  "title": "Consistent Ring Hash Monotonicity: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Consistent Ring Hash Monotonicity preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

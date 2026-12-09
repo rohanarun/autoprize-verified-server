@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-state-csrf-explicit-deny-dom",
+  "title": "OAuth2 State Nonce Anti-CSRF: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in OAuth2 State Nonce Anti-CSRF always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

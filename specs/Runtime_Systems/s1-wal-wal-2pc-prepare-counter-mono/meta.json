@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-counter-mono",
+  "title": "WAL 2PC Prepare-Before-Vote: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in WAL 2PC Prepare-Before-Vote never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

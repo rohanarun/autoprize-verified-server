@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-idemp-bounded-reach",
+  "title": "Idempotent-Only Method Retry Gate: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in Idempotent-Only Method Retry Gate always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

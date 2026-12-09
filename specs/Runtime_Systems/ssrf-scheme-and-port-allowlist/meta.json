@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "hard",
   "summary": "Verify that restricting outbound fetches to HTTP/80 and HTTPS/443 blocks file, gopher, dict schemes and internal service ports like Redis 6379 and SSH 22.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

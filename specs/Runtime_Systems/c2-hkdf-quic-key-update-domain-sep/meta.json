@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-domain-sep",
+  "title": "QUIC Key Phase Update Derivation: HKDF Label Domain Separation Injectivity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that distinct QUIC Key Phase Update Derivation derivation labels cannot collide in the HKDF-Expand-Label tag.",
+  "status": "open",
+  "solvers": []
+}

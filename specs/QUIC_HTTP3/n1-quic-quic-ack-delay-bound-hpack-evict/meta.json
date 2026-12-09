@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-ack-delay-bound-hpack-evict",
+  "title": "QUIC RFC 9002 ACK Delay Clamping: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC RFC 9002 ACK Delay Clamping after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-conn-pool-cap-phase-mono",
+  "title": "Upstream Connection Pool Cap: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Upstream Connection Pool Cap never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

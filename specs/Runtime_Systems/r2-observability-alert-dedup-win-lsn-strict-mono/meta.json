@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-alert-dedup-win-lsn-strict-mono",
+  "title": "Alertmanager Dedup Window Bound: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Alertmanager Dedup Window Bound strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

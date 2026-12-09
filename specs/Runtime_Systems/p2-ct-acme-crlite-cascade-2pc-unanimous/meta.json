@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-2pc-unanimous",
+  "title": "CRLite Filter Cascade Soundness: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CRLite Filter Cascade Soundness commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

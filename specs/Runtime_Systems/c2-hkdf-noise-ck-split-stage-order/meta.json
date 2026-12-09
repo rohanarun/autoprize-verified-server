@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-stage-order",
+  "title": "Noise Protocol Chaining Key Split: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that Noise Protocol Chaining Key Split only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

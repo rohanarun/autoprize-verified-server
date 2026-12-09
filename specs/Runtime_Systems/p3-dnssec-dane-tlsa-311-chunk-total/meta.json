@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-311-chunk-total",
+  "title": "DANE TLSA 3-1-1 SPKI Match: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DANE TLSA 3-1-1 SPKI Match chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

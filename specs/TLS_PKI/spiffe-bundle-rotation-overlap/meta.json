@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "hard",
   "summary": "During CA rotation from kOld to kNew, publishing the union bundle [kNew, kOld] verifies both legacy and newly minted SVIDs before retiring kOld.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

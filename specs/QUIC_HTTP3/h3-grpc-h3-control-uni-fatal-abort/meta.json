@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-control-uni-fatal-abort",
+  "title": "HTTP/3 Single Control Stream: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of HTTP/3 Single Control Stream immediately transitions to closed state 6.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-hpack-evict",
+  "title": "QUIC Path Migration Challenge/Resp: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC Path Migration Challenge/Resp after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

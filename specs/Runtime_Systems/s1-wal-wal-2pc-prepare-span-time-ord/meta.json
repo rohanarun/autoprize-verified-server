@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-span-time-ord",
+  "title": "WAL 2PC Prepare-Before-Vote: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in WAL 2PC Prepare-Before-Vote guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

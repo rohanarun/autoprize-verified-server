@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-concurrent-cap",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Compressed-Flag Bit 0/1 Check admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "very hard",
   "summary": "Prove that under atomic blue/green config reloads, every in-flight request pins its starting config generation (<= activeGen), completes on that exact generation, and never observes a future generation.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

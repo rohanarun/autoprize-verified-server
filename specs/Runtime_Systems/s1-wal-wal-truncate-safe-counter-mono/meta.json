@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-counter-mono",
+  "title": "WAL Truncation Safety Horizon: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in WAL Truncation Safety Horizon never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

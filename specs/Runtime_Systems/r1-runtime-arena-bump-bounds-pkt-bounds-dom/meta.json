@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-arena-bump-bounds-pkt-bounds-dom",
+  "title": "Bump Arena Bounds & Alignment: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Bump Arena Bounds & Alignment memory access at [off, off + 16) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

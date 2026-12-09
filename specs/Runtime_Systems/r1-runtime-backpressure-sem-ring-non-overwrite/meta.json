@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-backpressure-sem-ring-non-overwrite",
+  "title": "Bounded Semaphore Permit Conserv: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Bounded Semaphore Permit Conserv enqueue preserves head <= tail <= head + 512.",
+  "status": "open",
+  "solvers": []
+}

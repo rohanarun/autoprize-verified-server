@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-hlc-causal",
+  "title": "OR-Set CRDT Add-Wins Semantics: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in OR-Set CRDT Add-Wins Semantics produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

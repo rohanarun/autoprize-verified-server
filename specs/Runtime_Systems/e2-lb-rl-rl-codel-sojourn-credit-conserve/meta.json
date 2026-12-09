@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-codel-sojourn-credit-conserve",
+  "title": "CoDel Queue Sojourn Target Drop: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in CoDel Queue Sojourn Target Drop preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

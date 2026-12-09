@@ -4,6 +4,9 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "hard",
   "summary": "Prove an AEAD packet format with 16-byte tag expands plaintext by exactly 16 bytes, rejects packets shorter than 16 bytes, and round-trips cleanly.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

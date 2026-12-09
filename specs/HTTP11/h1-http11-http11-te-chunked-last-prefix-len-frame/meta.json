@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-te-chunked-last-prefix-len-frame",
+  "title": "HTTP/1.1 Chunked Must Be Final TE: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed HTTP/1.1 Chunked Must Be Final TE frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

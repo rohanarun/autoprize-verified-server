@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-card-cap",
+  "title": "ARIES Repeating-History Redo: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that ARIES Repeating-History Redo preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

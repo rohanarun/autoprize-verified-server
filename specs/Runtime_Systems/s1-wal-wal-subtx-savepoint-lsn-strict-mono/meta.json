@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-subtx-savepoint-lsn-strict-mono",
+  "title": "Savepoint Rollback LSN Bound: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Savepoint Rollback LSN Bound strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

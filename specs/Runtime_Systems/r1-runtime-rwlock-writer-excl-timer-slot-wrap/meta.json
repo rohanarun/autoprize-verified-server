@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-rwlock-writer-excl-timer-slot-wrap",
+  "title": "RWLock Writer Mutual Exclusion: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in RWLock Writer Mutual Exclusion lands inside [0, 64).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-terminal-absorb",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once RFC 9110 Hop-by-Hop Header Strip enters terminal state 10, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

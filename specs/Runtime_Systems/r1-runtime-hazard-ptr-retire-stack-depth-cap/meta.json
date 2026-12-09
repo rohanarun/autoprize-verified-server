@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-stack-depth-cap",
+  "title": "Hazard Pointer Safe Reclamation: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hazard Pointer Safe Reclamation stack frame allocation never exceeds the 128-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

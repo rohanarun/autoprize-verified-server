@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-0rtt-idemp-get-e2e-drain-durability",
+  "title": "0-RTT Strike -> Idempotent GET: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in 0-RTT Strike -> Idempotent GET leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-prio-aging-safe",
+  "title": "Chase-Lev Work-Stealing Deque: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Chase-Lev Work-Stealing Deque aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

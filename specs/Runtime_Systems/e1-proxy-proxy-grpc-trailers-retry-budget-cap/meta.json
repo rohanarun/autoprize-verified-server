@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-grpc-trailers-retry-budget-cap",
+  "title": "Proxy gRPC Trailer Preservation: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Proxy gRPC Trailer Preservation denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-rx-offload-strike-window",
+  "title": "kTLS RX Offload Key Sync: 0-RTT Strike Register Replay Rejection Window",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that kTLS RX Offload Key Sync rejects any ticket whose age falls outside [0, 16384].",
+  "status": "open",
+  "solvers": []
+}

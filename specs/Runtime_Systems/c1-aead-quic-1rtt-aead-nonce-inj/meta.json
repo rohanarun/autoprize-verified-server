@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-nonce-inj",
+  "title": "QUIC 1-RTT Packet AEAD: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the QUIC 1-RTT Packet AEAD epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

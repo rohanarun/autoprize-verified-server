@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-prefix-trie-auth-before-app",
+  "title": "Proxy Longest-Prefix Route Match: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Proxy Longest-Prefix Route Match cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

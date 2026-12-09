@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-map-null-chk-pkt-bounds-dom",
+  "title": "eBPF Map Lookup Non-Null Dominance: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Map Lookup Non-Null Dominance memory access at [off, off + 8) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

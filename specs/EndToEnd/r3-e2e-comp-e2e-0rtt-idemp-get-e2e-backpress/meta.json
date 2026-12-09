@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-0rtt-idemp-get-e2e-backpress",
+  "title": "0-RTT Strike -> Idempotent GET: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of 0-RTT Strike -> Idempotent GET bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-varint-range",
+  "title": "Distributed Rate-Limit Delta Sync: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Distributed Rate-Limit Delta Sync 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

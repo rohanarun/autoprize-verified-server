@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-fatal-abort",
+  "title": "WebSocket Fragmented Frame FSM: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of WebSocket Fragmented Frame FSM immediately transitions to closed state 7.",
+  "status": "open",
+  "solvers": []
+}

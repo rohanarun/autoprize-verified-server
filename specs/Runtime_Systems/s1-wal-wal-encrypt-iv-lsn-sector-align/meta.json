@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-encrypt-iv-lsn-sector-align",
+  "title": "Encrypted WAL LSN-Derived IV: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Encrypted WAL LSN-Derived IV write size up to 16 bytes is both >= size and divisible by 16.",
+  "status": "open",
+  "solvers": []
+}

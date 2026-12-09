@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-wrr-smooth-hpack-evict",
+  "title": "Smooth Weighted Round-Robin: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Smooth Weighted Round-Robin after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

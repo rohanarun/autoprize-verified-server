@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "very hard",
   "summary": "Encoding non-empty chunks with length prefixes and a 0-length terminator and decoding recovers the exact concatenated payload.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "daniel"
+  ]
 }

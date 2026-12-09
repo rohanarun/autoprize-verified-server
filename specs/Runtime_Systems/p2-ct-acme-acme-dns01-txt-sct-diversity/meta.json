@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-sct-diversity",
+  "title": "ACME DNS-01 TXT Digest Binding: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME DNS-01 TXT Digest Binding enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

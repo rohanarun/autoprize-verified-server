@@ -4,6 +4,8 @@
   "area": "Reverse Proxy, Load Balancing, Service Mesh & Edge Security",
   "difficulty": "very hard",
   "summary": "Prove that RFC 9449 DPoP verification rejects stolen access tokens presented with a mismatched key thumbprint, wrong HTTP method/URI, or replayed JTI.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

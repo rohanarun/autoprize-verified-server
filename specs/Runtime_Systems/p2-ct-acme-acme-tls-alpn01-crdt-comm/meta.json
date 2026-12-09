@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-tls-alpn01-crdt-comm",
+  "title": "ACME TLS-ALPN-01 Self-Signed Ext: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the ACME TLS-ALPN-01 Self-Signed Ext pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

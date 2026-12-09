@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-quorum-overlap",
+  "title": "Paxos Phase-2b Value Safety: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Paxos Phase-2b Value Safety overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-prefix-len-frame",
+  "title": "DoQ RFC 9250 Per-Query Stream: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DoQ RFC 9250 Per-Query Stream frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

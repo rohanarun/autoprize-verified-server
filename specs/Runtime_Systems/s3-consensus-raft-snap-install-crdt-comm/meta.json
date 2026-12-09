@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-crdt-comm",
+  "title": "Raft InstallSnapshot Term/Index: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft InstallSnapshot Term/Index pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

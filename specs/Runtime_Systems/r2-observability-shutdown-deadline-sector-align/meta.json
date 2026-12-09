@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-deadline-sector-align",
+  "title": "Shutdown Hard-Deadline Bound: Direct-IO Sector Alignment Divisibility",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Shutdown Hard-Deadline Bound write size up to 100 bytes is both >= size and divisible by 100.",
+  "status": "open",
+  "solvers": []
+}

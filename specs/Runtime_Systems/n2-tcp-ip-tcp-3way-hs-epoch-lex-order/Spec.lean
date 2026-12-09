@@ -1,0 +1,9 @@
+namespace Autoprize
+
+def PTcp3wayHs7OrderKey (epoch seq : Nat) : Nat := epoch * (65) + seq
+
+def Statement : Prop :=
+  ∀ e1 e2 s1 s2 : Nat, e1 < e2 → s1 ≤ 64 →
+    PTcp3wayHs7OrderKey e1 s1 < PTcp3wayHs7OrderKey e2 s2
+
+end Autoprize

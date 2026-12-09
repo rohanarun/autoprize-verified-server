@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-truncate-safe-card-cap",
+  "title": "WAL Truncation Safety Horizon: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL Truncation Safety Horizon preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

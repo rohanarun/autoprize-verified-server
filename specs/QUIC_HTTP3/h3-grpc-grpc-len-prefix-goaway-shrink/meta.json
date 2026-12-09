@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-goaway-shrink",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in gRPC 5-Byte Length-Prefixed Frame can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

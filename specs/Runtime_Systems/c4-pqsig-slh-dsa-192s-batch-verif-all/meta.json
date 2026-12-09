@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-192s-batch-verif-all",
+  "title": "SLH-DSA-SHAKE-192s: Batch Verification Soundness Over Non-Empty List",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that if every signature in a SLH-DSA-SHAKE-192s batch passes verification, appending another valid signature preserves batch validity.",
+  "status": "open",
+  "solvers": []
+}

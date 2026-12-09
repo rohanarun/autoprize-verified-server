@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-key-update-kdf-split-sum",
+  "title": "QUIC Key Phase Update Derivation: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a QUIC Key Phase Update Derivation key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

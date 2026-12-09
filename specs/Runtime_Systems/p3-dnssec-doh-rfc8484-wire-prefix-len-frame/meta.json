@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doh-rfc8484-wire-prefix-len-frame",
+  "title": "DoH RFC 8484 Wire Format Framing: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DoH RFC 8484 Wire Format Framing frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

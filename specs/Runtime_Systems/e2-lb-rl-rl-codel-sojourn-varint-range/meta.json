@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-codel-sojourn-varint-range",
+  "title": "CoDel Queue Sojourn Target Drop: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that CoDel Queue Sojourn Target Drop 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

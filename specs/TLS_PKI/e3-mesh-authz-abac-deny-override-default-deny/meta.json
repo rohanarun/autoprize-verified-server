@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-default-deny",
+  "title": "ABAC Explicit-Deny Precedence: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that ABAC Explicit-Deny Precedence denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

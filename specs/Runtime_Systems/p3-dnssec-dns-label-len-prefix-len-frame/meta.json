@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-label-len-prefix-len-frame",
+  "title": "DNS RFC 1035 Label Length <= 63: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNS RFC 1035 Label Length <= 63 frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

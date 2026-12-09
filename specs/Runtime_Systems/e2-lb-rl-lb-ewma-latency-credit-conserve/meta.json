@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ewma-latency-credit-conserve",
+  "title": "Peak-EWMA Latency Selection: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Peak-EWMA Latency Selection preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-s3fifo-cap-btree-split-sum",
+  "title": "S3-FIFO Small+Main Queue Bound: B+-Tree Node Split Key Conservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that splitting a full S3-FIFO Small+Main Queue Bound node of 2*m keys produces two half-full nodes whose keys sum to 2*m.",
+  "status": "open",
+  "solvers": []
+}

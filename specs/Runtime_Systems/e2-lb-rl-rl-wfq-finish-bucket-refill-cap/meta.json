@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-bucket-refill-cap",
+  "title": "Weighted Fair Queuing Virtual Time: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Weighted Fair Queuing Virtual Time never exceeds burst capacity 4096.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-vis-pred-cache-cap-inv",
+  "title": "MVCC Snapshot Visibility Predicate: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in MVCC Snapshot Visibility Predicate never exceeds capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

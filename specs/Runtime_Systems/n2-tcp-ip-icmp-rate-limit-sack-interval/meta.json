@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-sack-interval",
+  "title": "ICMP Unreachable Rate-Limit Cap: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in ICMP Unreachable Rate-Limit Cap contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

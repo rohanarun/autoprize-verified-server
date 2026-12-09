@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-chunk-total",
+  "title": "DNSSEC NSEC3 Iteration Cap: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DNSSEC NSEC3 Iteration Cap chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

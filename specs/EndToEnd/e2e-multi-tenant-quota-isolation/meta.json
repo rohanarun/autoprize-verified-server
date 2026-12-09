@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "very hard",
   "summary": "Prove that a multi-tenant API gateway enforces `active(t) <= quota(t)` for every tenant `t` and that admitting or completing a request for tenant `t1` never modifies `active(t2)` for any `t2 != t1`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

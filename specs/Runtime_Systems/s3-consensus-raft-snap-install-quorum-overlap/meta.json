@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-quorum-overlap",
+  "title": "Raft InstallSnapshot Term/Index: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in Raft InstallSnapshot Term/Index overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

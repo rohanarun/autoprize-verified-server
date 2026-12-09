@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stream-fin-size-bucket-refill-cap",
+  "title": "QUIC Stream Final Size Invariant: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC Stream Final Size Invariant never exceeds burst capacity 65536.",
+  "status": "open",
+  "solvers": []
+}

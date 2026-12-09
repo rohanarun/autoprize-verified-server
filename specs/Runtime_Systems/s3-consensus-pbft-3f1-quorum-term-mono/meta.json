@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-term-mono",
+  "title": "PBFT 3f+1 Byzantine Quorum: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the PBFT 3f+1 Byzantine Quorum term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

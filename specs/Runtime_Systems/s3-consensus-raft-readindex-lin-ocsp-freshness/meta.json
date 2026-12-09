@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-ocsp-freshness",
+  "title": "Raft ReadIndex Linearizability: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft ReadIndex Linearizability rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

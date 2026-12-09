@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-sector-align",
+  "title": "Replication Slot WAL Retention: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Replication Slot WAL Retention write size up to 16 bytes is both >= size and divisible by 16.",
+  "status": "open",
+  "solvers": []
+}

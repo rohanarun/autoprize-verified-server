@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-action-valid-sem-permit-conserve",
+  "title": "XDP Verdict Pass/Drop/Tx/Redirect: Bounded Semaphore Permit Conservation",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in XDP Verdict Pass/Drop/Tx/Redirect preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

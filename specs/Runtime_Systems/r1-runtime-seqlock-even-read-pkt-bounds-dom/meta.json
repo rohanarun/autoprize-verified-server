@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-seqlock-even-read-pkt-bounds-dom",
+  "title": "SeqLock Even-Version Read Check: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that SeqLock Even-Version Read Check memory access at [off, off + 2) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

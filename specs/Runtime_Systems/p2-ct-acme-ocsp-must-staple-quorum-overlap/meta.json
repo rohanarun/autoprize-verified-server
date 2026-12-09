@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-must-staple-quorum-overlap",
+  "title": "TLS Feature Must-Staple Enforce: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 3 nodes in TLS Feature Must-Staple Enforce overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

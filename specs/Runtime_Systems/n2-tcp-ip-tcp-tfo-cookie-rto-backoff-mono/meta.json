@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-rto-backoff-mono",
+  "title": "TCP Fast Open Cookie Validation: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP Fast Open Cookie Validation clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

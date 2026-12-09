@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac2-timer-slot-wrap",
+  "title": "WireGuard MAC2 Cookie DoS Gate: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in WireGuard MAC2 Cookie DoS Gate lands inside [0, 148).",
+  "status": "open",
+  "solvers": []
+}

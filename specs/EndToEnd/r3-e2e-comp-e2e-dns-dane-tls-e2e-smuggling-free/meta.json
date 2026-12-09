@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-dns-dane-tls-e2e-smuggling-free",
+  "title": "DNSSEC -> DANE -> TLS Pinning: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of DNSSEC -> DANE -> TLS Pinning guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

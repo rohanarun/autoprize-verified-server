@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-locality-zone-credit-conserve",
+  "title": "Zone-Aware Locality Failover: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Zone-Aware Locality Failover preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

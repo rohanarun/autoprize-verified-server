@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-iv-xor-inv",
+  "title": "DTLS 1.3 Epoch AEAD: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the DTLS 1.3 Epoch AEAD packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

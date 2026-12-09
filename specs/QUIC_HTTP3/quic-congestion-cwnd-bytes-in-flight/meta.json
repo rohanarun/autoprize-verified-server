@@ -4,6 +4,8 @@
   "area": "HTTP/3 / QUIC",
   "difficulty": "very hard",
   "summary": "Prove that a QUIC NewReno congestion controller keeps `minCwnd <= cwnd`, tracks exact `bytesInFlight` equal to the sum of unacked packet sizes, and never sends when `bytesInFlight + sz > cwnd`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

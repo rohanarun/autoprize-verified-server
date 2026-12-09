@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-quorum-overlap",
+  "title": "CRLite Filter Cascade Soundness: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 6 nodes in CRLite Filter Cascade Soundness overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

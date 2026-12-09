@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-ocsp-freshness",
+  "title": "Raft InstallSnapshot Term/Index: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft InstallSnapshot Term/Index rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

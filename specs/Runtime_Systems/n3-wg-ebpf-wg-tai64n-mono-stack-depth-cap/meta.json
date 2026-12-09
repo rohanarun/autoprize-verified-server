@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-tai64n-mono-stack-depth-cap",
+  "title": "WireGuard TAI64N Anti-Replay: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard TAI64N Anti-Replay stack frame allocation never exceeds the 12-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

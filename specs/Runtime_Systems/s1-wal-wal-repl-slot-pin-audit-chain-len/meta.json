@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-audit-chain-len",
+  "title": "Replication Slot WAL Retention: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Replication Slot WAL Retention advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

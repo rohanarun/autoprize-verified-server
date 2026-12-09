@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-phase-mono",
+  "title": "Proxy Via-Header Loop Detection: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Proxy Via-Header Loop Detection never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

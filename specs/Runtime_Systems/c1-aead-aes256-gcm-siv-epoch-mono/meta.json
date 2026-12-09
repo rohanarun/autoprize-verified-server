@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes256-gcm-siv-epoch-mono",
+  "title": "AES-256-GCM-SIV: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating AES-256-GCM-SIV record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

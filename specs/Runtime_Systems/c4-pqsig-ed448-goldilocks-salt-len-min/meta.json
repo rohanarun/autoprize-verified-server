@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed448-goldilocks-salt-len-min",
+  "title": "Ed448 Goldilocks Verify: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Ed448 Goldilocks Verify rejects signatures with salt length below 57 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ssi-rw-cycle-lsm-newest-wins",
+  "title": "SSI rw-Antidependency Cycle Guard: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in SSI rw-Antidependency Cycle Guard selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

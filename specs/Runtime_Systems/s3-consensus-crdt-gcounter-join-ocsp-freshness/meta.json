@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-gcounter-join-ocsp-freshness",
+  "title": "G-Counter CRDT Join-Semilattice: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that G-Counter CRDT Join-Semilattice rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

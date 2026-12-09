@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-retry-budget-cap",
+  "title": "WebSocket Close-Frame Handshake: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebSocket Close-Frame Handshake denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

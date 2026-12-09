@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-commit-mono",
+  "title": "ACME Replay-Nonce Single-Use: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that ACME Replay-Nonce Single-Use commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

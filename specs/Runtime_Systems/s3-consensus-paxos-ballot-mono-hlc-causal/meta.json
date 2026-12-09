@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-ballot-mono-hlc-causal",
+  "title": "Multi-Paxos Ballot Monotonicity: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Multi-Paxos Ballot Monotonicity produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

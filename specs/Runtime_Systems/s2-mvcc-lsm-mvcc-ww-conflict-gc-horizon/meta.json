@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ww-conflict-gc-horizon",
+  "title": "MVCC First-Committer-Wins Guard: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that MVCC First-Committer-Wins Guard never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-path-traversal-jail-crit-ext-reject",
+  "title": "URL Path Chroot Traversal Immunity: Unknown Critical Extension Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that URL Path Chroot Traversal Immunity rejects any artifact containing an unrecognized critical extension.",
+  "status": "open",
+  "solvers": []
+}

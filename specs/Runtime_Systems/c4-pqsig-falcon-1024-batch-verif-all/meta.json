@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-falcon-1024-batch-verif-all",
+  "title": "FN-DSA / Falcon-1024: Batch Verification Soundness Over Non-Empty List",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that if every signature in a FN-DSA / Falcon-1024 batch passes verification, appending another valid signature preserves batch validity.",
+  "status": "open",
+  "solvers": []
+}

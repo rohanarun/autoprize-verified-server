@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that composing TLS 1.3 KeyUpdate epochs with HTTP/2 stream flow-control windows preserves monotonic epoch numbers, non-negative remaining window, and exact sent-byte accounting.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

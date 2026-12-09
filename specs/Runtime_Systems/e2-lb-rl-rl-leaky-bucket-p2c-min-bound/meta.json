@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-leaky-bucket-p2c-min-bound",
+  "title": "Leaky Bucket Queue Drain Bound: Power-of-Two-Choices Load Selection Optimality",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Leaky Bucket Queue Drain Bound always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

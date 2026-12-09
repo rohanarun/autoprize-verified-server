@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-pkt-bounds-pkt-bounds-dom",
+  "title": "eBPF Packet data/data_end Guard: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Packet data/data_end Guard memory access at [off, off + 14) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

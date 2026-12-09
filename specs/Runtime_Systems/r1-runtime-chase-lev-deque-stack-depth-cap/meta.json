@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-chase-lev-deque-stack-depth-cap",
+  "title": "Chase-Lev Work-Stealing Deque: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Chase-Lev Work-Stealing Deque stack frame allocation never exceeds the 2048-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

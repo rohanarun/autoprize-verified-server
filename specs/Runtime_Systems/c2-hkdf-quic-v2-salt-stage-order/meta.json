@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-v2-salt-stage-order",
+  "title": "QUIC v2 Initial Salt Derivation: Key Schedule Stage Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC v2 Initial Salt Derivation only advances forward through early -> handshake -> master stages.",
+  "status": "open",
+  "solvers": []
+}

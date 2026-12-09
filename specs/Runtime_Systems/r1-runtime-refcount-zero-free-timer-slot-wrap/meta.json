@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-timer-slot-wrap",
+  "title": "Atomic RefCount Zero-Drop Safety: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Atomic RefCount Zero-Drop Safety lands inside [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

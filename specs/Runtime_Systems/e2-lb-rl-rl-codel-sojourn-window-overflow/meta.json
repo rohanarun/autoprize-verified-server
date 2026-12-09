@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-codel-sojourn-window-overflow",
+  "title": "CoDel Queue Sojourn Target Drop: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that CoDel Queue Sojourn Target Drop rejects any credit increment that would exceed cap 100.",
+  "status": "open",
+  "solvers": []
+}

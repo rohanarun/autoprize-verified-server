@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-label-len-ttl-decay-zero",
+  "title": "DNS RFC 1035 Label Length <= 63: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNS RFC 1035 Label Length <= 63 monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-cwnd-floor",
+  "title": "GCRA Theoretical Arrival Time: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in GCRA Theoretical Arrival Time never drops cwnd below minimum floor 100.",
+  "status": "open",
+  "solvers": []
+}

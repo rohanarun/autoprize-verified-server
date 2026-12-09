@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-dplpmtud-probe-bucket-refill-cap",
+  "title": "QUIC DPLPMTUD Probe Size Clamping: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC DPLPMTUD Probe Size Clamping never exceeds burst capacity 1500.",
+  "status": "open",
+  "solvers": []
+}

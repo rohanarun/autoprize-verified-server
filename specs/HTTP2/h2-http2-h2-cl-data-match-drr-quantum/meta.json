@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-cl-data-match-drr-quantum",
+  "title": "HTTP/2 Content-Length vs DATA Sum: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 Content-Length vs DATA Sum consumes at most deficit + 1024 bytes.",
+  "status": "open",
+  "solvers": []
+}

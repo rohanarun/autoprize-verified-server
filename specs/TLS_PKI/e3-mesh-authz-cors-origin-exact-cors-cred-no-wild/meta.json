@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-origin-exact-cors-cred-no-wild",
+  "title": "CORS Exact Origin (No Wild+Creds): CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CORS Exact Origin (No Wild+Creds) forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

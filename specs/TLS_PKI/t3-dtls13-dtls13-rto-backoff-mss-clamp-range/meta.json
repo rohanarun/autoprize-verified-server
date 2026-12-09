@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-rto-backoff-mss-clamp-range",
+  "title": "DTLS 1.3 Exponential RTO Backoff: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in DTLS 1.3 Exponential RTO Backoff always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

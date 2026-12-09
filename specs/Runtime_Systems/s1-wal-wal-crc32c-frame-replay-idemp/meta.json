@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-replay-idemp",
+  "title": "WAL Torn-Write CRC32C Framing: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same WAL Torn-Write CRC32C Framing log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

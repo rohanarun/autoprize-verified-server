@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-saga-comp-order-hlc-causal",
+  "title": "Saga Reverse Compensation Order: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Saga Reverse Compensation Order produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

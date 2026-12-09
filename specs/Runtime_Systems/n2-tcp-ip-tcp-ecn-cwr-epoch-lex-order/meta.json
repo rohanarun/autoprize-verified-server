@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-ecn-cwr-epoch-lex-order",
+  "title": "TCP ECN ECE/CWR Signaling FSM: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in TCP ECN ECE/CWR Signaling FSM always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

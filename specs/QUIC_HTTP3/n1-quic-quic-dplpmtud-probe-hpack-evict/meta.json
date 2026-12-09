@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-dplpmtud-probe-hpack-evict",
+  "title": "QUIC DPLPMTUD Probe Size Clamping: Dynamic Table Eviction Capacity Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into QUIC DPLPMTUD Probe Size Clamping after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

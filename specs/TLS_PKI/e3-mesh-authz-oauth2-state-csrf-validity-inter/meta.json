@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-state-csrf-validity-inter",
+  "title": "OAuth2 State Nonce Anti-CSRF: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in OAuth2 State Nonce Anti-CSRF is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-fixed-window-bucket-multi-step",
+  "title": "Fixed Window Counter Reset: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Fixed Window Counter Reset preserve tokens <= 1000.",
+  "status": "open",
+  "solvers": []
+}

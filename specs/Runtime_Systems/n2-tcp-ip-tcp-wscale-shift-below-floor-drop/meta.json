@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-wscale-shift-below-floor-drop",
+  "title": "TCP RFC 7323 Window Scale <= 14: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP RFC 7323 Window Scale <= 14 rejects any sequence number strictly below highest - 14.",
+  "status": "open",
+  "solvers": []
+}

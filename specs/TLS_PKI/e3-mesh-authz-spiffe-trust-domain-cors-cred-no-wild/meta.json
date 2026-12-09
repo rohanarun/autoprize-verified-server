@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-cors-cred-no-wild",
+  "title": "SPIFFE ID Trust-Domain Match: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that SPIFFE ID Trust-Domain Match forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

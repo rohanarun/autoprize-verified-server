@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-tag-trunc",
+  "title": "DTLS 1.3 Epoch AEAD: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Epoch AEAD rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

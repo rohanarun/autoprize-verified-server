@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-nonce-replay-hlc-causal",
+  "title": "ACME Replay-Nonce Single-Use: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in ACME Replay-Nonce Single-Use produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

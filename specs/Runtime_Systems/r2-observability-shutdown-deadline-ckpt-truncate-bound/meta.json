@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-shutdown-deadline-ckpt-truncate-bound",
+  "title": "Shutdown Hard-Deadline Bound: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Shutdown Hard-Deadline Bound never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

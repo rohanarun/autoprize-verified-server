@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-loop-header-cap",
+  "title": "DNS Compression Pointer Acyclicity: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNS Compression Pointer Acyclicity rejects headers exceeding count 64 or total bytes 512.",
+  "status": "open",
+  "solvers": []
+}

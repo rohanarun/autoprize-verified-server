@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-auth-before-app",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that gRPC 5-Byte Length-Prefixed Frame cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

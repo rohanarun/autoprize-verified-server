@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stream-fin-size-p2c-min-bound",
+  "title": "QUIC Stream Final Size Invariant: Power-of-Two-Choices Load Selection Optimality",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Stream Final Size Invariant always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

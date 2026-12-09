@@ -4,6 +4,8 @@
   "area": "TLS 1.3 & DTLS 1.3 Deep Protocol",
   "difficulty": "hard",
   "summary": "Prove ALPN negotiation selects at most one non-empty protocol belonging to both client and server preference lists.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "saatvik-viniak"
+  ]
 }

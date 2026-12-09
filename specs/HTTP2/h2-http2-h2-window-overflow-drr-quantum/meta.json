@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-window-overflow-drr-quantum",
+  "title": "HTTP/2 2^31-1 Window Overflow: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HTTP/2 2^31-1 Window Overflow consumes at most deficit + 65535 bytes.",
+  "status": "open",
+  "solvers": []
+}

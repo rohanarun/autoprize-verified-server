@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-key-zeroize",
+  "title": "OAuth2 DPoP Binding KDF: Previous-Epoch Secret Zeroization on Ratchet",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that ratcheting OAuth2 DPoP Binding KDF clears the old secret slot while advancing the generation.",
+  "status": "open",
+  "solvers": []
+}

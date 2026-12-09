@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-window-overflow",
+  "title": "GCRA Theoretical Arrival Time: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that GCRA Theoretical Arrival Time rejects any credit increment that would exceed cap 10000.",
+  "status": "open",
+  "solvers": []
+}

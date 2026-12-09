@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-exporter-iso",
+  "title": "MLS Epoch Secret Ratchet: Exporter Context Length & Domain Isolation",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that MLS Epoch Secret Ratchet exporter keys with distinct context tags never alias.",
+  "status": "open",
+  "solvers": []
+}

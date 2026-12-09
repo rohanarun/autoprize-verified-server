@@ -6,6 +6,7 @@
   "summary": "Prove that a Kafka-style replicated log partition keeps committed offsets immutable, strictly sequential, and never allows consumer commits past the high-watermark.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

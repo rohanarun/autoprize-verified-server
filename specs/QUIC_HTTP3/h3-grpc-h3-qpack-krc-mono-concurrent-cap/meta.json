@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-concurrent-cap",
+  "title": "QPACK Known Received Count Mono: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that QPACK Known Received Count Mono admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

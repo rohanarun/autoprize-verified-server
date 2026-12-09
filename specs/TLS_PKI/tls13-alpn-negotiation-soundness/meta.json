@@ -6,6 +6,7 @@
   "summary": "Prove that ALPN server selection always chooses a protocol supported by both peers, chooses none iff the lists are disjoint, and picks the highest-priority server protocol.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

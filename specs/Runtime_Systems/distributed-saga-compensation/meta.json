@@ -6,6 +6,7 @@
   "summary": "Prove that a distributed Saga orchestrator rolling back after a step failure executes compensations in exact LIFO reverse order until zero uncompensated steps remain.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

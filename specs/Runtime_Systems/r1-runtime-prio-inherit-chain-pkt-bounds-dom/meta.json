@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-inherit-chain-pkt-bounds-dom",
+  "title": "Priority Inheritance Inversion Fix: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Inheritance Inversion Fix memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

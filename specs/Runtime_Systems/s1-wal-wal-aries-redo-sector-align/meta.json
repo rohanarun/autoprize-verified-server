@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-sector-align",
+  "title": "ARIES Repeating-History Redo: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a ARIES Repeating-History Redo write size up to 8 bytes is both >= size and divisible by 8.",
+  "status": "open",
+  "solvers": []
+}

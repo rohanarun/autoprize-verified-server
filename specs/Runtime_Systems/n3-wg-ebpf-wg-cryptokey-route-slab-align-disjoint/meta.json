@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-slab-align-disjoint",
+  "title": "WireGuard Cryptokey AllowedIPs: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in WireGuard Cryptokey AllowedIPs occupy strictly disjoint byte ranges of size 32.",
+  "status": "open",
+  "solvers": []
+}

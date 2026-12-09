@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-tombstone-gc-singleflight-dedup",
+  "title": "LSM Tombstone Bottom-Level GC: Singleflight Stampede Coalescing Bound",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that LSM Tombstone Bottom-Level GC issues at most 1 backend fetch regardless of k >= 1 concurrent waiters.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-id-strict-inc",
+  "title": "gRPC Bidirectional Half-Close FSM: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC Bidirectional Half-Close FSM preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

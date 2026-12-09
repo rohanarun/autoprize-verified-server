@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-slo-error-budget-counter-mono",
+  "title": "SLO Error-Budget Burn Rate: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in SLO Error-Budget Burn Rate never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-sth-monotonic-sct-diversity",
+  "title": "CT Signed Tree Head Monotonicity: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Signed Tree Head Monotonicity enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-audit-chain-len",
+  "title": "Circular WAL Tail-Wrap Safety: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Circular WAL Tail-Wrap Safety advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

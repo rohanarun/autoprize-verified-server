@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-term-mono",
+  "title": "DNS CAA issue Tag Enforcement: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the DNS CAA issue Tag Enforcement term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-key-order-lsm-newest-wins",
+  "title": "B+-Tree Sorted Key Invariant: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in B+-Tree Sorted Key Invariant selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

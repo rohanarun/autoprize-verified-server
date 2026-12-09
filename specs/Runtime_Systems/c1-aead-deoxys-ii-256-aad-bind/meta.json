@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-deoxys-ii-256-aad-bind",
+  "title": "Deoxys-II-256: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the Deoxys-II-256 MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

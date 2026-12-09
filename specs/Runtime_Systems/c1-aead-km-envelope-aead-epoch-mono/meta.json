@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-epoch-mono",
+  "title": "KMS Envelope AEAD: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating KMS Envelope AEAD record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-eth-ip-parse-pkt-bounds-dom",
+  "title": "eBPF Eth+IPv4 Header Bounds: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Eth+IPv4 Header Bounds memory access at [off, off + 34) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

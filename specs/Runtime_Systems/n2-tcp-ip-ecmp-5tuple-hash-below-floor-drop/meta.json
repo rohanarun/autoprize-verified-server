@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-below-floor-drop",
+  "title": "ECMP 5-Tuple Flow Affinity: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that ECMP 5-Tuple Flow Affinity rejects any sequence number strictly below highest - 64.",
+  "status": "open",
+  "solvers": []
+}

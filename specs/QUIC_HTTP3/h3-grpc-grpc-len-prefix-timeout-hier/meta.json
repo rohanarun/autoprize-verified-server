@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-timeout-hier",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Downstream-to-Upstream Deadline Attenuation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across gRPC 5-Byte Length-Prefixed Frame hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

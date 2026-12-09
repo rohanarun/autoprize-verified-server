@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-rekey-after-msg-stack-depth-cap",
+  "title": "WireGuard REKEY_AFTER_MESSAGES: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard REKEY_AFTER_MESSAGES stack frame allocation never exceeds the 65536-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

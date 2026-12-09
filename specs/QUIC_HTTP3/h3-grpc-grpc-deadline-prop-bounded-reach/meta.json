@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-bounded-reach",
+  "title": "gRPC Deadline Propagation Monotonic: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in gRPC Deadline Propagation Monotonic always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

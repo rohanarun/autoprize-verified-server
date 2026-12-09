@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-hpke-key-schedule-ratchet-linear",
+  "title": "HPKE RFC 9180 Key Schedule: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the HPKE RFC 9180 Key Schedule traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

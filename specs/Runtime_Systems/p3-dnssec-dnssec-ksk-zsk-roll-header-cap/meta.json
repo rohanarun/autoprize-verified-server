@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ksk-zsk-roll-header-cap",
+  "title": "DNSSEC KSK/ZSK Double-Sign Roll: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC KSK/ZSK Double-Sign Roll rejects headers exceeding count 32 or total bytes 128.",
+  "status": "open",
+  "solvers": []
+}

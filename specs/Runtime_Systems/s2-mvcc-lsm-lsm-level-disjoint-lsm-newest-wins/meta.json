@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-level-disjoint-lsm-newest-wins",
+  "title": "LSM L1+ SSTable Disjoint Ranges: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in LSM L1+ SSTable Disjoint Ranges selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

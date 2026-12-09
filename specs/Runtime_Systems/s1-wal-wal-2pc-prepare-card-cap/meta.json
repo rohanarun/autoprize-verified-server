@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-card-cap",
+  "title": "WAL 2PC Prepare-Before-Vote: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that WAL 2PC Prepare-Before-Vote preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

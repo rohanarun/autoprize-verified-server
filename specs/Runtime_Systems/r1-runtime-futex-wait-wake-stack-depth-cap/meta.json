@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-futex-wait-wake-stack-depth-cap",
+  "title": "Futex Lost-Wakeup Freedom: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Futex Lost-Wakeup Freedom stack frame allocation never exceeds the 256-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

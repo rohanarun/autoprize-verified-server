@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fsync-barrier-audit-chain-len",
+  "title": "fsync Durability Barrier Ordering: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to fsync Durability Barrier Ordering advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

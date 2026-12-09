@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-ssi-rw-cycle-mvcc-vis-mono",
+  "title": "SSI rw-Antidependency Cycle Guard: MVCC Snapshot Visibility Monotonicity",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that a version visible at snapshot ts1 in SSI rw-Antidependency Cycle Guard remains visible at any later snapshot ts2 before deletion.",
+  "status": "open",
+  "solvers": []
+}

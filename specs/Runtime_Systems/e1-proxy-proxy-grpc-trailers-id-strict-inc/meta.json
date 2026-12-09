@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-grpc-trailers-id-strict-inc",
+  "title": "Proxy gRPC Trailer Preservation: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Proxy gRPC Trailer Preservation preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

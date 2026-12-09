@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-byz-3f1",
+  "title": "ACME Order Pending->Valid FSM: Byzantine 3f+1 Quorum Double-Honest Overlap",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that in ACME Order Pending->Valid FSM, any two quorums of size 2f+1 among 3f+1 replicas intersect in at least f+1 nodes (at least 1 honest).",
+  "status": "open",
+  "solvers": []
+}

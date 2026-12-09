@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-wrr-smooth-bucket-refill-cap",
+  "title": "Smooth Weighted Round-Robin: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Smooth Weighted Round-Robin never exceeds burst capacity 100.",
+  "status": "open",
+  "solvers": []
+}

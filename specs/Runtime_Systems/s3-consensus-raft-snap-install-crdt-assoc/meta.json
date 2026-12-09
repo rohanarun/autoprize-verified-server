@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-crdt-assoc",
+  "title": "Raft InstallSnapshot Term/Index: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft InstallSnapshot Term/Index merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-ocsp-freshness",
+  "title": "Raft Log Matching Prefix Invariant: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft Log Matching Prefix Invariant rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

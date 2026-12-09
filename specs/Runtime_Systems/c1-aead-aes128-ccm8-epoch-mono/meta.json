@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aes128-ccm8-epoch-mono",
+  "title": "AES-128-CCM-8: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating AES-128-CCM-8 record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-crdt-assoc",
+  "title": "ACME DNS-01 TXT Digest Binding: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that the ACME DNS-01 TXT Digest Binding merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

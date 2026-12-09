@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-drain-zero-loss-e2e-deadline-mono",
+  "title": "Readiness -> GOAWAY -> WAL Fsync: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across Readiness -> GOAWAY -> WAL Fsync never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

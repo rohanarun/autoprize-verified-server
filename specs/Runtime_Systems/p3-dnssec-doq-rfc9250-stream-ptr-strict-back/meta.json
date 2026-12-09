@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-ptr-strict-back",
+  "title": "DoQ RFC 9250 Per-Query Stream: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoQ RFC 9250 Per-Query Stream pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

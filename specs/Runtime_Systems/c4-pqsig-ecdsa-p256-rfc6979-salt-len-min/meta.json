@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p256-rfc6979-salt-len-min",
+  "title": "ECDSA P-256 Deterministic Nonce: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that ECDSA P-256 Deterministic Nonce rejects signatures with salt length below 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

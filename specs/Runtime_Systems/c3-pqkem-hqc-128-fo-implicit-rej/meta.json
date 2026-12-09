@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-128-fo-implicit-rej",
+  "title": "HQC-128 Code-Based KEM: Fujisaki-Okamoto Implicit Rejection Selection",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that HQC-128 Code-Based KEM decapsulation returns the re-encrypted shared secret iff ciphertext verification succeeds.",
+  "status": "open",
+  "solvers": []
+}

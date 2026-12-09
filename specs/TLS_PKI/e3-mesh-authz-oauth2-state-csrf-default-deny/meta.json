@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-state-csrf-default-deny",
+  "title": "OAuth2 State Nonce Anti-CSRF: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 State Nonce Anti-CSRF denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

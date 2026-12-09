@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-encrypt-iv-lsn-span-time-ord",
+  "title": "Encrypted WAL LSN-Derived IV: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Encrypted WAL LSN-Derived IV guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

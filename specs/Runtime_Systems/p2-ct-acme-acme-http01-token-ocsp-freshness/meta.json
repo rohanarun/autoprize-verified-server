@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-http01-token-ocsp-freshness",
+  "title": "ACME HTTP-01 KeyAuth Binding: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that ACME HTTP-01 KeyAuth Binding rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-keyupdate-req-alert-flood-cap",
+  "title": "TLS 1.3 KeyUpdate Request: Warning Alert Counter Hard Termination",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3 KeyUpdate Request aborts once consecutive warning alerts reach 1.",
+  "status": "open",
+  "solvers": []
+}

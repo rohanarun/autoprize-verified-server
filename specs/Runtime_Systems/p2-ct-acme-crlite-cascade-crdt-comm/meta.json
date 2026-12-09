@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-crdt-comm",
+  "title": "CRLite Filter Cascade Soundness: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the CRLite Filter Cascade Soundness pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-nonce-inj",
+  "title": "WireGuard Transport AEAD: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the WireGuard Transport AEAD epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

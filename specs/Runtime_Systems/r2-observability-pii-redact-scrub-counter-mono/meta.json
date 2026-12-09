@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-counter-mono",
+  "title": "Structured Log PII Redaction: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in Structured Log PII Redaction never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

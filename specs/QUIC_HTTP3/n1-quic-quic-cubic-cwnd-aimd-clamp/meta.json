@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cubic-cwnd-aimd-clamp",
+  "title": "QUIC CUBIC Congestion Window: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC CUBIC Congestion Window keep concurrency inside [1, 131072].",
+  "status": "open",
+  "solvers": []
+}

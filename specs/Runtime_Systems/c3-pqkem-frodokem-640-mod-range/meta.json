@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-640-mod-range",
+  "title": "FrodoKEM-640-AES: Modular Coefficient Canonical Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that reducing any FrodoKEM-640-AES polynomial coefficient modulo q=32768 lands strictly in [0, 32768).",
+  "status": "open",
+  "solvers": []
+}

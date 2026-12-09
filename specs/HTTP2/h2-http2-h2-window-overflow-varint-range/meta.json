@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-window-overflow-varint-range",
+  "title": "HTTP/2 2^31-1 Window Overflow: Variable-Length Integer Tier Range Partition",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/2 2^31-1 Window Overflow 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

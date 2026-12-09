@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-arena-bump-bounds-sem-permit-conserve",
+  "title": "Bump Arena Bounds & Alignment: Bounded Semaphore Permit Conservation",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that acquire/release in Bump Arena Bounds & Alignment preserves available + inUse = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-goaway-shrink",
+  "title": "Retry Budget <= 20% Cap: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in Retry Budget <= 20% Cap can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

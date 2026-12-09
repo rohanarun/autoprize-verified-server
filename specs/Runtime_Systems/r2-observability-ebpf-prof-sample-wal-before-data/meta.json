@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-ebpf-prof-sample-wal-before-data",
+  "title": "Continuous Profiler Sample Budget: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Continuous Profiler Sample Budget permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

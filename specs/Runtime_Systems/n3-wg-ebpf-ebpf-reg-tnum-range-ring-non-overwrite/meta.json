@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-ring-non-overwrite",
+  "title": "eBPF Register umin/umax Tracking: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Register umin/umax Tracking enqueue preserves head <= tail <= head + 4096.",
+  "status": "open",
+  "solvers": []
+}

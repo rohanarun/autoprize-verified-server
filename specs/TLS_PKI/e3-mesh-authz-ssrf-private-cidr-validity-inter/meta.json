@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-validity-inter",
+  "title": "SSRF Private/Link-Local Egress Deny: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in SSRF Private/Link-Local Egress Deny is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

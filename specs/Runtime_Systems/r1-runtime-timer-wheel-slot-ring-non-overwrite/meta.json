@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-timer-wheel-slot-ring-non-overwrite",
+  "title": "Hashed Timer Wheel Slot Bounds: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hashed Timer Wheel Slot Bounds enqueue preserves head <= tail <= head + 4096.",
+  "status": "open",
+  "solvers": []
+}

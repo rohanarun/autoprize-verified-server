@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-phase-mono",
+  "title": "WebSocket Control Frame <= 125B: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in WebSocket Control Frame <= 125B never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

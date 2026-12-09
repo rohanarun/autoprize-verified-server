@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-drr-deficit-credit-conserve",
+  "title": "Deficit Round-Robin Conservation: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Deficit Round-Robin Conservation preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

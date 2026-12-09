@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-sct-diversity",
+  "title": "Paxos Phase-2b Value Safety: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Paxos Phase-2b Value Safety enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

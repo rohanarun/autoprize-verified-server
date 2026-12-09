@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-initial-aead-epoch-mono",
+  "title": "QUIC Initial Packet AEAD: Monotonic Epoch Progression Across Multi-Step Rekey",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that iterating QUIC Initial Packet AEAD record encryption never decreases the key epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-drain-zero-loss-e2e-drain-durability",
+  "title": "Readiness -> GOAWAY -> WAL Fsync: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in Readiness -> GOAWAY -> WAL Fsync leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

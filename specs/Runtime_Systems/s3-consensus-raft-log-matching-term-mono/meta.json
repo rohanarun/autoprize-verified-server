@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-term-mono",
+  "title": "Raft Log Matching Prefix Invariant: Monotonic Term / Epoch Advancement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Raft Log Matching Prefix Invariant term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

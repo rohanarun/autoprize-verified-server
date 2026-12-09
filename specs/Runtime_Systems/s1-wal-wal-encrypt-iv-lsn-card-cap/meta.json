@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-encrypt-iv-lsn-card-cap",
+  "title": "Encrypted WAL LSN-Derived IV: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that Encrypted WAL LSN-Derived IV preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

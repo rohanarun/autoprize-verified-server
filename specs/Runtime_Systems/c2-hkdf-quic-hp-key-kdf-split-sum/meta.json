@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-quic-hp-key-kdf-split-sum",
+  "title": "QUIC Header Protection Key: Key-Block Partition Conservation (Key + IV + HP)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that slicing a QUIC Header Protection Key key block into encryption key, IV, and header-protection key never overruns the derived material.",
+  "status": "open",
+  "solvers": []
+}

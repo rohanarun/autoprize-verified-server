@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stateless-reset-window-overflow",
+  "title": "QUIC Stateless Reset Token Guard: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC Stateless Reset Token Guard rejects any credit increment that would exceed cap 64.",
+  "status": "open",
+  "solvers": []
+}

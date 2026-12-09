@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-log-matching-commit-mono",
+  "title": "Raft Log Matching Prefix Invariant: Commit Index / Tree Head Monotonicity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove by induction that Raft Log Matching Prefix Invariant commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

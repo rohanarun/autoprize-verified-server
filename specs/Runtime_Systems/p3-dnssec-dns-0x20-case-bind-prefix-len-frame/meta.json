@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-prefix-len-frame",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNS 0x20 Mixed-Case Anti-Spoof frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

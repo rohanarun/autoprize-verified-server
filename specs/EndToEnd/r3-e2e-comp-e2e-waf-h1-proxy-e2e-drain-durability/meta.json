@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-waf-h1-proxy-e2e-drain-durability",
+  "title": "Edge WAF -> HTTP/1.1 -> Proxy: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in Edge WAF -> HTTP/1.1 -> Proxy leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

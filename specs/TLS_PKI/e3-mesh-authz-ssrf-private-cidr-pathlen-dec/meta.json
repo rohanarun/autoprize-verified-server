@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-ssrf-private-cidr-pathlen-dec",
+  "title": "SSRF Private/Link-Local Egress Deny: Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in SSRF Private/Link-Local Egress Deny strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

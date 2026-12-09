@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-stream-data-bucket-refill-cap",
+  "title": "QUIC Per-Stream MAX_STREAM_DATA: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC Per-Stream MAX_STREAM_DATA never exceeds burst capacity 32768.",
+  "status": "open",
+  "solvers": []
+}

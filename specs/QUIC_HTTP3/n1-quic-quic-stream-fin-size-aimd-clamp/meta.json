@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stream-fin-size-aimd-clamp",
+  "title": "QUIC Stream Final Size Invariant: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC Stream Final Size Invariant keep concurrency inside [1, 65536].",
+  "status": "open",
+  "solvers": []
+}

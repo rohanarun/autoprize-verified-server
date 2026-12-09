@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cryptokey-route-stack-depth-cap",
+  "title": "WireGuard Cryptokey AllowedIPs: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Cryptokey AllowedIPs stack frame allocation never exceeds the 256-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

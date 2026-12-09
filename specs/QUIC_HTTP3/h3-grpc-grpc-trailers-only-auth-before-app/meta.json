@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-auth-before-app",
+  "title": "gRPC Trailers-Only Status Framing: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that gRPC Trailers-Only Status Framing cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

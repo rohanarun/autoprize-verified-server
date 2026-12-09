@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-exporter-secret-ratchet-linear",
+  "title": "TLS 1.3 Exporter Secret: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the TLS 1.3 Exporter Secret traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

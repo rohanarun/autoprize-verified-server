@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-mvcc-vis-mono",
+  "title": "MVCC Read-Your-Own-Writes Rule: MVCC Snapshot Visibility Monotonicity",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that a version visible at snapshot ts1 in MVCC Read-Your-Own-Writes Rule remains visible at any later snapshot ts2 before deletion.",
+  "status": "open",
+  "solvers": []
+}

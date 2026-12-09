@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-bailiwick-check-cl-te-reject",
+  "title": "DNS Glue Bailiwick Contamination: Conflicting Framing Headers Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Glue Bailiwick Contamination rejects any message carrying both Content-Length and Transfer-Encoding.",
+  "status": "open",
+  "solvers": []
+}

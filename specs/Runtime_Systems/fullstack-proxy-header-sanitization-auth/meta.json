@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that an edge proxy stripping all client-supplied headers in `reservedIds` and prepending the verified `(authHeaderId, verifiedUid)` guarantees the backend always reads `verifiedUid` regardless of client-spoofed headers.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

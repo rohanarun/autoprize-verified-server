@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-montgomery-swap-hint-weight",
+  "title": "Constant-Time Montgomery CSwap: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Constant-Time Montgomery CSwap rejects any signature whose hint vector Hamming weight exceeds omega=2.",
+  "status": "open",
+  "solvers": []
+}

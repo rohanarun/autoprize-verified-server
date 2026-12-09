@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-path-traversal-jail-cors-cred-no-wild",
+  "title": "URL Path Chroot Traversal Immunity: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that URL Path Chroot Traversal Immunity forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

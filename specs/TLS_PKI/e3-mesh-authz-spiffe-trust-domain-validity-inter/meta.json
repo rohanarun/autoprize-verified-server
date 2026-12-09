@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-spiffe-trust-domain-validity-inter",
+  "title": "SPIFFE ID Trust-Domain Match: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in SPIFFE ID Trust-Domain Match is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

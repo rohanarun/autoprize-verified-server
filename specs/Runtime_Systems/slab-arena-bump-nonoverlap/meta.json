@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "very hard",
   "summary": "Sequential bump allocations from a contiguous arena produce pairwise disjoint intervals all strictly within [0, capacity).",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-priority-shed-varint-range",
+  "title": "Priority Load-Shedding Threshold: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Priority Load-Shedding Threshold 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

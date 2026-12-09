@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-terminal-absorb",
+  "title": "Upstream <= Downstream Timeout: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Upstream <= Downstream Timeout enters terminal state 12, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

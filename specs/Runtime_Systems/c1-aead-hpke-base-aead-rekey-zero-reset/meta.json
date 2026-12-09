@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-hpke-base-aead-rekey-zero-reset",
+  "title": "HPKE Base Mode AEAD: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that HPKE Base Mode AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

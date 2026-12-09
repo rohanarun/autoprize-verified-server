@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-ingress-tls-h2-e2e-smuggling-free",
+  "title": "Ingress -> TLS 1.3 -> HTTP/2 Chain: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of Ingress -> TLS 1.3 -> HTTP/2 Chain guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed25519-zip215-ct-select-spec",
+  "title": "Ed25519 Cofactor-Free Verify: Constant-Time Branchless Conditional Select",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Ed25519 Cofactor-Free Verify branchless selection returns x when mask=1 and y when mask=0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-ttl-dec-safe",
+  "title": "ICMP Unreachable Rate-Limit Cap: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in ICMP Unreachable Rate-Limit Cap strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

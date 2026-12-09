@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-comp-zstd-frame-lsn-strict-mono",
+  "title": "Compressed WAL Frame Integrity: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Compressed WAL Frame Integrity strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

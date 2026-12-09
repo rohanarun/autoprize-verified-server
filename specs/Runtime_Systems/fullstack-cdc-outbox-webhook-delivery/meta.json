@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that composing a transactional outbox (`commitAndEnqueue`) with a restartable webhook dispatcher (`dispatchOne`, `dispatcherRestart`) preserves `outboxPending + delivered = totalCommitted` across arbitrary restarts.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-xff-trust-retry-budget-cap",
+  "title": "X-Forwarded-For Trusted Hops: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that X-Forwarded-For Trusted Hops denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

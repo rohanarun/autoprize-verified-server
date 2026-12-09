@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-multi-key-iso",
+  "title": "AEGIS-128L: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client AEGIS-128L directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

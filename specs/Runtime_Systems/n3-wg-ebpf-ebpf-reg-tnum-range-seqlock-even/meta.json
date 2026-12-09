@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-reg-tnum-range-seqlock-even",
+  "title": "eBPF Register umin/umax Tracking: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that eBPF Register umin/umax Tracking writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

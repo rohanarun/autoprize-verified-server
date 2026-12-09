@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-key-phase-bit-bucket-multi-step",
+  "title": "QUIC 1-RTT Key Phase Transition: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC 1-RTT Key Phase Transition preserve tokens <= 32.",
+  "status": "open",
+  "solvers": []
+}

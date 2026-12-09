@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-cookie-mac2-slab-align-disjoint",
+  "title": "WireGuard MAC2 Cookie DoS Gate: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in WireGuard MAC2 Cookie DoS Gate occupy strictly disjoint byte ranges of size 16.",
+  "status": "open",
+  "solvers": []
+}

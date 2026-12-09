@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-hrw-rendezvous-bucket-refill-cap",
+  "title": "Rendezvous/HRW Weight Stability: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Rendezvous/HRW Weight Stability never exceeds burst capacity 256.",
+  "status": "open",
+  "solvers": []
+}

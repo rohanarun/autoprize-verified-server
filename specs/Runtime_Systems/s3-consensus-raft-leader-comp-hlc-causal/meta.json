@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-hlc-causal",
+  "title": "Raft Leader Completeness Quorum: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft Leader Completeness Quorum produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

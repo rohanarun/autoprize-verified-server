@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-ballot-mono-crdt-assoc",
+  "title": "Multi-Paxos Ballot Monotonicity: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Multi-Paxos Ballot Monotonicity merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

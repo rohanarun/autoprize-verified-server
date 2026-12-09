@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-global-sync-cwnd-floor",
+  "title": "Distributed Rate-Limit Delta Sync: Congestion Window Minimum Floor Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in Distributed Rate-Limit Delta Sync never drops cwnd below minimum floor 250.",
+  "status": "open",
+  "solvers": []
+}

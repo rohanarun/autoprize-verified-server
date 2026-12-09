@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-quorum-overlap",
+  "title": "DNS CAA issuewild Wildcard Guard: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 4 nodes in DNS CAA issuewild Wildcard Guard overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

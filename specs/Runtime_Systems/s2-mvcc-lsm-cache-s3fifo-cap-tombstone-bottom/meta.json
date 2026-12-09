@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-s3fifo-cap-tombstone-bottom",
+  "title": "S3-FIFO Small+Main Queue Bound: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that S3-FIFO Small+Main Queue Bound preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

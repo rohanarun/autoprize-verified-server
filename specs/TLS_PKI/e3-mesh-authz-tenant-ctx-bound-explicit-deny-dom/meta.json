@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-tenant-ctx-bound-explicit-deny-dom",
+  "title": "Zero-Trust Tenant Context Binding: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in Zero-Trust Tenant Context Binding always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

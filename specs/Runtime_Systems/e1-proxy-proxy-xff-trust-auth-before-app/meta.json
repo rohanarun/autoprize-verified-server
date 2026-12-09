@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-xff-trust-auth-before-app",
+  "title": "X-Forwarded-For Trusted Hops: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that X-Forwarded-For Trusted Hops cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

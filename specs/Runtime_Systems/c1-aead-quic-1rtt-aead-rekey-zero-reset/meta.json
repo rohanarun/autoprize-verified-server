@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-quic-1rtt-aead-rekey-zero-reset",
+  "title": "QUIC 1-RTT Packet AEAD: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC 1-RTT Packet AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-synproxy-chk-seqlock-even",
+  "title": "XDP SYN-Proxy Cookie Verification: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that XDP SYN-Proxy Cookie Verification writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

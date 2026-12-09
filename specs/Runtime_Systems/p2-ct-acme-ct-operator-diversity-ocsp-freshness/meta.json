@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-ocsp-freshness",
+  "title": "CT Distinct-Operator Diversity: OCSP / Revocation Freshness Window Soundness",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that CT Distinct-Operator Diversity rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

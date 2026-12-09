@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-drain-503-retry-budget-cap",
+  "title": "Graceful Drain Reject New Conn: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Graceful Drain Reject New Conn denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

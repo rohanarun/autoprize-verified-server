@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-crash-rec-full-e2e-tenant-iso",
+  "title": "Crash -> WAL Redo -> Raft -> Serve: End-to-End Multi-Layer Tenant Isolation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant ID across ingress, proxy, cache, and storage in Crash -> WAL Redo -> Raft -> Serve prevents cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

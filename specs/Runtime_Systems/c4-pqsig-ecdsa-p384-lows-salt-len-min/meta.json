@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-salt-len-min",
+  "title": "ECDSA P-384 Low-S Canonical: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that ECDSA P-384 Low-S Canonical rejects signatures with salt length below 48 bytes.",
+  "status": "open",
+  "solvers": []
+}

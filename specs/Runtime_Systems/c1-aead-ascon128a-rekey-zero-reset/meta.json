@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-rekey-zero-reset",
+  "title": "Ascon-128a: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that Ascon-128a total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

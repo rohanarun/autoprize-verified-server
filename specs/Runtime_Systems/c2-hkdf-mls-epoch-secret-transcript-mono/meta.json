@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-mls-epoch-secret-transcript-mono",
+  "title": "MLS Epoch Secret Ratchet: Transcript Hash Prefix Length Monotonicity",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove that appending handshake messages to the MLS Epoch Secret Ratchet transcript strictly increases byte length for non-empty frames.",
+  "status": "open",
+  "solvers": []
+}

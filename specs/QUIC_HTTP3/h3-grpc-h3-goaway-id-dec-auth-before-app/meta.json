@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-goaway-id-dec-auth-before-app",
+  "title": "HTTP/3 GOAWAY Non-Increasing ID: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/3 GOAWAY Non-Increasing ID cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

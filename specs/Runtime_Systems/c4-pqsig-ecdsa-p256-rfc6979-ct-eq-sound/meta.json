@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p256-rfc6979-ct-eq-sound",
+  "title": "ECDSA P-256 Deterministic Nonce: Constant-Time Byte-Accumulator Equality Soundness",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-OR byte accumulation in ECDSA P-256 Deterministic Nonce returns 0 iff both values are identical.",
+  "status": "open",
+  "solvers": []
+}

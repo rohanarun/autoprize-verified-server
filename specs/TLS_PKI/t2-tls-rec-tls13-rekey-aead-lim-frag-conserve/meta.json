@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rekey-aead-lim-frag-conserve",
+  "title": "AEAD Confidentiality Limit Rekey: Fragmentation Byte Conservation",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that splitting a AEAD Confidentiality Limit Rekey payload into head chunk and tail preserves total byte count.",
+  "status": "open",
+  "solvers": []
+}

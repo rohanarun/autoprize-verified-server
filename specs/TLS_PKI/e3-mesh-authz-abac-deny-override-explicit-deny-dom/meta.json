@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-explicit-deny-dom",
+  "title": "ABAC Explicit-Deny Precedence: Explicit-Deny Dominance Over Allow",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that an explicit deny in ABAC Explicit-Deny Precedence always overrides any allow rule.",
+  "status": "open",
+  "solvers": []
+}

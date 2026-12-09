@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-192s-merkle-height",
+  "title": "SLH-DSA-SHAKE-192s: Merkle Auth Path Length Equals Tree Height",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that climbing a SLH-DSA-SHAKE-192s Merkle authentication path of length h reduces leaf index by 2^h.",
+  "status": "open",
+  "solvers": []
+}

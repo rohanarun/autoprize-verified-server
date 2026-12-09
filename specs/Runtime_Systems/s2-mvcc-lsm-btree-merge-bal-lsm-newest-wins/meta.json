@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-btree-merge-bal-lsm-newest-wins",
+  "title": "B+-Tree Underflow Merge Balance: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in B+-Tree Underflow Merge Balance selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

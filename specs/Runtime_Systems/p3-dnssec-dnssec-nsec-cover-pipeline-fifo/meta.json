@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec-cover-pipeline-fifo",
+  "title": "DNSSEC NSEC Non-Existence Cover: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC NSEC Non-Existence Cover never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

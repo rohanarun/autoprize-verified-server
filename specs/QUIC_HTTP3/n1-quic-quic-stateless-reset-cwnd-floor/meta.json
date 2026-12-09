@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stateless-reset-cwnd-floor",
+  "title": "QUIC Stateless Reset Token Guard: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC Stateless Reset Token Guard never drops cwnd below minimum floor 16.",
+  "status": "open",
+  "solvers": []
+}

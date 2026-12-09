@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-lms-hss-ots-ots-index-mono",
+  "title": "LMS/HSS One-Time Key Guard: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that LMS/HSS One-Time Key Guard never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

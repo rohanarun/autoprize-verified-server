@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-streams-bucket-refill-cap",
+  "title": "QUIC MAX_STREAMS Bidi/Uni Cap: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC MAX_STREAMS Bidi/Uni Cap never exceeds burst capacity 128.",
+  "status": "open",
+  "solvers": []
+}

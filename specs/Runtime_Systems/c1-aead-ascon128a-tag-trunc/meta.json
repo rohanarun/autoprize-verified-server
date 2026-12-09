@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ascon128a-tag-trunc",
+  "title": "Ascon-128a: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that Ascon-128a rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

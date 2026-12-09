@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-976-mod-range",
+  "title": "FrodoKEM-976-SHAKE: Modular Coefficient Canonical Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that reducing any FrodoKEM-976-SHAKE polynomial coefficient modulo q=65536 lands strictly in [0, 65536).",
+  "status": "open",
+  "solvers": []
+}

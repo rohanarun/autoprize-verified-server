@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-quorum-overlap",
+  "title": "OCSP Request-Response Nonce Bind: Strict Majority Quorum Intersection",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 2 out of 4 nodes in OCSP Request-Response Nonce Bind overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

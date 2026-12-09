@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-counter-mono",
+  "title": "ARIES Repeating-History Redo: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in ARIES Repeating-History Redo never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

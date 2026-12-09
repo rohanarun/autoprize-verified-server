@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-cors-preflight-age-default-deny",
+  "title": "CORS Preflight Max-Age Clamp: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CORS Preflight Max-Age Clamp denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

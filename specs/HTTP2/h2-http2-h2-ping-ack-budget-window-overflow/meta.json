@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-ping-ack-budget-window-overflow",
+  "title": "HTTP/2 PING Flood Rate Budget: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 PING Flood Rate Budget rejects any credit increment that would exceed cap 64.",
+  "status": "open",
+  "solvers": []
+}

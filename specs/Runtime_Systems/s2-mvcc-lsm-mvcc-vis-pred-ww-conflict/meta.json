@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-vis-pred-ww-conflict",
+  "title": "MVCC Snapshot Visibility Predicate: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that MVCC Snapshot Visibility Predicate aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-canary-split-bounded-reach",
+  "title": "Canary Weight Sum == 100%: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 10 forward steps in Canary Weight Sum == 100% always reach terminal phase 10.",
+  "status": "open",
+  "solvers": []
+}

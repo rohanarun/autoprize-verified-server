@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis256-iv-xor-inv",
+  "title": "AEGIS-256: Nonce Mask Involution Under Static IV",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XOR-masking the AEGIS-256 packet sequence number with the static IV is an involution.",
+  "status": "open",
+  "solvers": []
+}

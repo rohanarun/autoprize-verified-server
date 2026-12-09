@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-alert-dedup-win-audit-chain-len",
+  "title": "Alertmanager Dedup Window Bound: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Alertmanager Dedup Window Bound advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

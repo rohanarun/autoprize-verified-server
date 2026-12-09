@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-aud-iss-bind-cors-cred-no-wild",
+  "title": "JWT Audience & Issuer Exact Match: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that JWT Audience & Issuer Exact Match forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

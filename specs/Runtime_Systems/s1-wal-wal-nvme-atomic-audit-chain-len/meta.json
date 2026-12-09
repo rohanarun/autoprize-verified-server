@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-audit-chain-len",
+  "title": "NVMe Atomic Write Boundary Guard: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to NVMe Atomic Write Boundary Guard advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

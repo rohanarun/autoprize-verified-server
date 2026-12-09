@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-phase-mono",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in gRPC 5-Byte Length-Prefixed Frame never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-hlc-causal",
+  "title": "Raft ReadIndex Linearizability: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in Raft ReadIndex Linearizability produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

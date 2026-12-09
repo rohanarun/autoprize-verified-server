@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-lease-read-ocsp-freshness",
+  "title": "Raft Leader Lease Clock Bound: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft Leader Lease Clock Bound rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crlite-cascade-sct-diversity",
+  "title": "CRLite Filter Cascade Soundness: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CRLite Filter Cascade Soundness enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

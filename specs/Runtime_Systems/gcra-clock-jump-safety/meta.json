@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "hard",
   "summary": "Prove that when wall-clock time jumps ahead past `tat` (`tat <= now`), GCRA always admits the arrival, resets `tat' = now + T`, and preserves `now <= tat'`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

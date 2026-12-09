@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-jwt-cors-csrf-e2e-tenant-iso",
+  "title": "JWT -> CORS -> CSRF Edge Gate: End-to-End Multi-Layer Tenant Isolation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant ID across ingress, proxy, cache, and storage in JWT -> CORS -> CSRF Edge Gate prevents cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

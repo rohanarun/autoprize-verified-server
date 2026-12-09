@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-tai64n-mono-pkt-bounds-dom",
+  "title": "WireGuard TAI64N Anti-Replay: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard TAI64N Anti-Replay memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

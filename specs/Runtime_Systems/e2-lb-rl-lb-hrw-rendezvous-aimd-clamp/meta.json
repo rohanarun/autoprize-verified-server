@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-hrw-rendezvous-aimd-clamp",
+  "title": "Rendezvous/HRW Weight Stability: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Rendezvous/HRW Weight Stability keep concurrency inside [1, 256].",
+  "status": "open",
+  "solvers": []
+}

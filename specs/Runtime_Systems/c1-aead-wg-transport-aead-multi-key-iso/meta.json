@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-multi-key-iso",
+  "title": "WireGuard Transport AEAD: Cross-Direction Key & Nonce Pair Disjointness",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that client-to-server and server-to-client WireGuard Transport AEAD directions never collide in (dir, epoch, seq).",
+  "status": "open",
+  "solvers": []
+}

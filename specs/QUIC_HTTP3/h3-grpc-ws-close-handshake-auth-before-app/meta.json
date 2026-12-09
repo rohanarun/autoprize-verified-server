@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-auth-before-app",
+  "title": "WebSocket Close-Frame Handshake: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that WebSocket Close-Frame Handshake cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

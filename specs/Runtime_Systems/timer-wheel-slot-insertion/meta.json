@@ -4,6 +4,8 @@
   "area": "Async Server Runtime, Memory Safety, Concurrency & Scheduling",
   "difficulty": "hard",
   "summary": "Inserting a timer with delay d at tick now into a W-slot wheel places it in slot (now + d) % W, matching the cursor after d ticks.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "Thijs-Missiaen"
+  ]
 }

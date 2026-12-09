@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-stack-depth-cap",
+  "title": "WireGuard 2048-Bit Counter Window: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window stack frame allocation never exceeds the 2048-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-tag-trunc",
+  "title": "WireGuard Transport AEAD: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard Transport AEAD rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

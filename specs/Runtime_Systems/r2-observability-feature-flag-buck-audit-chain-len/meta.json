@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-audit-chain-len",
+  "title": "Feature Flag Rollout Monotonicity: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Feature Flag Rollout Monotonicity advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

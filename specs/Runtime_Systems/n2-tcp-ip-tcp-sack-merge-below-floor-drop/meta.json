@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-sack-merge-below-floor-drop",
+  "title": "TCP SACK Scoreboard Interval Merge: Below-Window Replay Packet Drop",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that TCP SACK Scoreboard Interval Merge rejects any sequence number strictly below highest - 64.",
+  "status": "open",
+  "solvers": []
+}

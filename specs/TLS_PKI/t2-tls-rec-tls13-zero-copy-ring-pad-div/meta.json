@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-zero-copy-ring-pad-div",
+  "title": "TLS Record Ring Buffer Framing: Padded Record Length Exact Divisibility",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS Record Ring Buffer Framing padded record length is always an exact multiple of 128.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "hard",
   "summary": "Prove that whenever GCRA admits a request at time `now`, the updated Theoretical Arrival Time satisfies `now + T <= tat' <= now + tau + T`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

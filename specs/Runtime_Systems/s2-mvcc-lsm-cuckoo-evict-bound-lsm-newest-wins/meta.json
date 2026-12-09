@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-lsm-newest-wins",
+  "title": "Cuckoo Filter Kickout Bound: LSM Highest-SeqNo Version Dominance",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that merging two versions of the same key in Cuckoo Filter Kickout Bound selects the strictly newer sequence number.",
+  "status": "open",
+  "solvers": []
+}

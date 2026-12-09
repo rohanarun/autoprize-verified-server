@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rekey-aead-lim-strike-window",
+  "title": "AEAD Confidentiality Limit Rekey: 0-RTT Strike Register Replay Rejection Window",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that AEAD Confidentiality Limit Rekey rejects any ticket whose age falls outside [0, 32768].",
+  "status": "open",
+  "solvers": []
+}

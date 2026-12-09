@@ -4,6 +4,8 @@
   "area": "Observability / Prometheus",
   "difficulty": "hard",
   "summary": "Prove that a Prometheus counter updated by non-negative increments is monotonically non-decreasing and equals `init + sum deltas`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna"
+  ]
 }

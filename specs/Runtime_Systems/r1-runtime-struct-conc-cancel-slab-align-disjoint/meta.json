@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-slab-align-disjoint",
+  "title": "Structured Concurrency Cancel: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Structured Concurrency Cancel occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-w3c-tracestate-cap-ckpt-truncate-bound",
+  "title": "W3C tracestate 32-Member Cap: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that W3C tracestate 32-Member Cap never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

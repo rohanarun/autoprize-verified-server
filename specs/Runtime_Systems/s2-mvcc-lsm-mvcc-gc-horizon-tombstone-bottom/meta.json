@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-gc-horizon-tombstone-bottom",
+  "title": "MVCC Vacuum Safe Horizon Bound: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC Vacuum Safe Horizon Bound preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-rbac-default-deny-scope-atten",
+  "title": "RBAC Default-Deny Enforcement: Privilege / Scope Attenuation Monotonicity",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in RBAC Default-Deny Enforcement never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

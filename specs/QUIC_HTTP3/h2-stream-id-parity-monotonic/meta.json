@@ -4,6 +4,9 @@
   "area": "HTTP/1.1, HTTP/2 & HTTP/3 Wire Parsers & gRPC",
   "difficulty": "hard",
   "summary": "Client-initiated HTTP/2 stream IDs are strictly increasing odd numbers and server-initiated stream IDs are strictly increasing positive even numbers, so their sets are disjoint.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "tcb_dna",
+    "daniel"
+  ]
 }

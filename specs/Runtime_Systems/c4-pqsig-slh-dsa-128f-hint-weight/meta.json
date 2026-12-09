@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-slh-dsa-128f-hint-weight",
+  "title": "SLH-DSA-SHA2-128f (FIPS 205): Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that SLH-DSA-SHA2-128f (FIPS 205) rejects any signature whose hint vector Hamming weight exceeds omega=22.",
+  "status": "open",
+  "solvers": []
+}

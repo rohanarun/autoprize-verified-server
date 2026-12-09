@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-secp256r1-mlkem768-barrett-red",
+  "title": "P-256+ML-KEM-768 Hybrid: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying P-256+ML-KEM-768 Hybrid Barrett reduction mod 3329.",
+  "status": "open",
+  "solvers": []
+}

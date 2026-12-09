@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-tenant-quota-bucket-multi-step",
+  "title": "Multi-Tenant Fair Quota Isolation: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Multi-Tenant Fair Quota Isolation preserve tokens <= 1000.",
+  "status": "open",
+  "solvers": []
+}

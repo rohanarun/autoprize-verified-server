@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-drr-deficit-varint-range",
+  "title": "Deficit Round-Robin Conservation: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Deficit Round-Robin Conservation 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

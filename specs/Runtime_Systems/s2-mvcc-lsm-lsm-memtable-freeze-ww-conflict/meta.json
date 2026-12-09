@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-memtable-freeze-ww-conflict",
+  "title": "LSM Immutable MemTable Ordering: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Immutable MemTable Ordering aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

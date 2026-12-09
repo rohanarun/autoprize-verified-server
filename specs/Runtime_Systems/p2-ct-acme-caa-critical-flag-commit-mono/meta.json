@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-critical-flag-commit-mono",
+  "title": "DNS CAA Unknown Critical Reject: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that DNS CAA Unknown Critical Reject commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

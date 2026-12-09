@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-csrf-double-submit-cors-cred-no-wild",
+  "title": "CSRF Double-Submit Token Match: CORS Wildcard-With-Credentials Rejection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that CSRF Double-Submit Token Match forbids wildcard origin when credentials are enabled.",
+  "status": "open",
+  "solvers": []
+}

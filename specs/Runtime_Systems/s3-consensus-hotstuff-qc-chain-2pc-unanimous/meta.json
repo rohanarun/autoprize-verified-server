@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hotstuff-qc-chain-2pc-unanimous",
+  "title": "HotStuff 3-Chain QC Safety: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that HotStuff 3-Chain QC Safety commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

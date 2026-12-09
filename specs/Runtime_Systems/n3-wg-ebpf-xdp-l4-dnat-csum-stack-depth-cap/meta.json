@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-l4-dnat-csum-stack-depth-cap",
+  "title": "XDP L4 DNAT Checksum Incremental: Verifier Stack / Call-Frame Depth Bound",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP L4 DNAT Checksum Incremental stack frame allocation never exceeds the 1500-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

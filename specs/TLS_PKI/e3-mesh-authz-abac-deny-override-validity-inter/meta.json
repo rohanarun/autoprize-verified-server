@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-validity-inter",
+  "title": "ABAC Explicit-Deny Precedence: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in ABAC Explicit-Deny Precedence is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

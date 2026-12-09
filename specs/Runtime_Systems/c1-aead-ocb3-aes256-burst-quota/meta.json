@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-burst-quota",
+  "title": "OCB3-AES-256: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that OCB3-AES-256 never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

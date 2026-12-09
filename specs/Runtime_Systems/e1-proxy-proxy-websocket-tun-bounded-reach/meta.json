@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-websocket-tun-bounded-reach",
+  "title": "Proxy WebSocket Tunnel Upgrade: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 7 forward steps in Proxy WebSocket Tunnel Upgrade always reach terminal phase 7.",
+  "status": "open",
+  "solvers": []
+}

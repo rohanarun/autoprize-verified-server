@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-stack-512b-slab-align-disjoint",
+  "title": "eBPF 512-Byte Stack Depth Bound: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in eBPF 512-Byte Stack Depth Bound occupy strictly disjoint byte ranges of size 8.",
+  "status": "open",
+  "solvers": []
+}

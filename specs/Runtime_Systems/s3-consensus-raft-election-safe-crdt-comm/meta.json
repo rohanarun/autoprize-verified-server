@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-election-safe-crdt-comm",
+  "title": "Raft Election Safety (<=1/Term): CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Raft Election Safety (<=1/Term) pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

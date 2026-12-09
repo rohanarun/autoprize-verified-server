@@ -4,6 +4,9 @@
   "area": "Rate Limiting / GCRA",
   "difficulty": "very hard",
   "summary": "Prove that after admitting `k` requests starting from `tat0`, GCRA's final TAT satisfies `tat0 + k * T <= tatFinal`, bounding sustained throughput over any interval.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel",
+    "chikchikchak"
+  ]
 }

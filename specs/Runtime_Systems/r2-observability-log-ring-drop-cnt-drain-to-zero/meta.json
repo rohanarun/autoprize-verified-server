@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-drain-to-zero",
+  "title": "Async Log Ring Drop Accounting: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Async Log Ring Drop Accounting reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-dtls13-epoch-aead-rekey-bound",
+  "title": "DTLS 1.3 Epoch AEAD: Strict Rekey Threshold Before Nonce Exhaustion",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that DTLS 1.3 Epoch AEAD enforces key rotation strictly before sequence overflow.",
+  "status": "open",
+  "solvers": []
+}

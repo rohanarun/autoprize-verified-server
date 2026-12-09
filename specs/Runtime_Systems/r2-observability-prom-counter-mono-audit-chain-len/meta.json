@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-prom-counter-mono-audit-chain-len",
+  "title": "Prometheus Counter Non-Decreasing: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Prometheus Counter Non-Decreasing advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

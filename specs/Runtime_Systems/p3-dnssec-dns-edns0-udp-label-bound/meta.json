@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-edns0-udp-label-bound",
+  "title": "EDNS0 UDP Payload Size Clamping: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that EDNS0 UDP Payload Size Clamping parser enforces every field length <= 1232 and total length <= 4096.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-sct-diversity",
+  "title": "Raft ReadIndex Linearizability: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft ReadIndex Linearizability enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

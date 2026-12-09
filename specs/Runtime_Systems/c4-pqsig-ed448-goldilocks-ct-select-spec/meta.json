@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ed448-goldilocks-ct-select-spec",
+  "title": "Ed448 Goldilocks Verify: Constant-Time Branchless Conditional Select",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that Ed448 Goldilocks Verify branchless selection returns x when mask=1 and y when mask=0.",
+  "status": "open",
+  "solvers": []
+}

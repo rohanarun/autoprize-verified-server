@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-comp-zstd-frame-audit-chain-len",
+  "title": "Compressed WAL Frame Integrity: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Compressed WAL Frame Integrity advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

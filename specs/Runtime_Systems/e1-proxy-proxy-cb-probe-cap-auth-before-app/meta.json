@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-probe-cap-auth-before-app",
+  "title": "Half-Open Single-Probe Concurrency: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Half-Open Single-Probe Concurrency cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

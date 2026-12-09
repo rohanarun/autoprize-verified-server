@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-replay-converge-lsn-strict-mono",
+  "title": "Crash Replay Idempotent Convergence: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Crash Replay Idempotent Convergence strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

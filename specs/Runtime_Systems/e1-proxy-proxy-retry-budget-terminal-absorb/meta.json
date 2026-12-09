@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-retry-budget-terminal-absorb",
+  "title": "Retry Budget <= 20% Cap: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Retry Budget <= 20% Cap enters terminal state 10, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

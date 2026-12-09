@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-conn-window-bucket-refill-cap",
+  "title": "HTTP/2 Connection Flow Window: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HTTP/2 Connection Flow Window never exceeds burst capacity 65535.",
+  "status": "open",
+  "solvers": []
+}

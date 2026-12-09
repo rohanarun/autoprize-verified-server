@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-out-of-order-wscale-cap",
+  "title": "DTLS 1.3 Out-of-Order Reassembly: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 Out-of-Order Reassembly clamps shift factors to at most 64, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

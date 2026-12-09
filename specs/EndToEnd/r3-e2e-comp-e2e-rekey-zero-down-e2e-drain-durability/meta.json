@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-rekey-zero-down-e2e-drain-durability",
+  "title": "Zero-Downtime Key & Config Reload: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in Zero-Downtime Key & Config Reload leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

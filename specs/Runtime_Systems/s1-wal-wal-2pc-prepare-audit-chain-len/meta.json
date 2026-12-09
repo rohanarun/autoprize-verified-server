@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-2pc-prepare-audit-chain-len",
+  "title": "WAL 2PC Prepare-Before-Vote: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to WAL 2PC Prepare-Before-Vote advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

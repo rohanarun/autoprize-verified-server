@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-crl-delta-merge-term-mono",
+  "title": "Delta CRL Base-Number Merge: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the Delta CRL Base-Number Merge term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-inclusion-2pc-unanimous",
+  "title": "CT Merkle Audit Path Inclusion: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Merkle Audit Path Inclusion commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

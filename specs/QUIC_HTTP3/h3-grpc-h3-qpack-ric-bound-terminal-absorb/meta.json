@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-terminal-absorb",
+  "title": "QPACK Required Insert Count Bound: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once QPACK Required Insert Count Bound enters terminal state 16, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

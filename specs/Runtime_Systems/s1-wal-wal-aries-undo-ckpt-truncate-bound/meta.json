@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-ckpt-truncate-bound",
+  "title": "ARIES CLR Undo Idempotence: Checkpoint Truncation Safety Horizon",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that ARIES CLR Undo Idempotence never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

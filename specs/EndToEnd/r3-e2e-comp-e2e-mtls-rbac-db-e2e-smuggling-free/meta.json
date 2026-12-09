@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-mtls-rbac-db-e2e-smuggling-free",
+  "title": "mTLS -> SPIFFE -> RBAC -> MVCC: End-to-End Ingress-to-Backend Framing Equivalence",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that canonicalizing framing at the edge of mTLS -> SPIFFE -> RBAC -> MVCC guarantees ingress length = backend length.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that an HTTP/1.1 connection pool never returns a connection to Idle while unread response bytes remain or after a framing/protocol error.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

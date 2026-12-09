@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ml-kem-768-matrix-dim-bytes",
+  "title": "ML-KEM-768 (FIPS 203): Module-Lattice Matrix Dimension Byte Accounting",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that the ML-KEM-768 (FIPS 203) rank-3 public matrix A has exact size 3 * 3 polynomials.",
+  "status": "open",
+  "solvers": []
+}

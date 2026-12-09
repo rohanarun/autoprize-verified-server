@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-sector-align",
+  "title": "Circular WAL Tail-Wrap Safety: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a Circular WAL Tail-Wrap Safety write size up to 64 bytes is both >= size and divisible by 64.",
+  "status": "open",
+  "solvers": []
+}

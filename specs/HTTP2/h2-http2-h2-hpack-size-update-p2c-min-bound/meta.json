@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-size-update-p2c-min-bound",
+  "title": "HPACK Dynamic Table Size Update: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HPACK Dynamic Table Size Update always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

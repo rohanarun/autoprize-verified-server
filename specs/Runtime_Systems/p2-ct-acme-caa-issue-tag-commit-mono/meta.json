@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issue-tag-commit-mono",
+  "title": "DNS CAA issue Tag Enforcement: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that DNS CAA issue Tag Enforcement commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-card-cap",
+  "title": "Async Log Ring Drop Accounting: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Async Log Ring Drop Accounting preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

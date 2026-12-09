@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-ping-ack-budget-cwnd-floor",
+  "title": "HTTP/2 PING Flood Rate Budget: Congestion Window Minimum Floor Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in HTTP/2 PING Flood Rate Budget never drops cwnd below minimum floor 4.",
+  "status": "open",
+  "solvers": []
+}

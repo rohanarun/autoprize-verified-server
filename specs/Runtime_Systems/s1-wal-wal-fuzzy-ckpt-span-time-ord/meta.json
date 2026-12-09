@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-fuzzy-ckpt-span-time-ord",
+  "title": "Fuzzy Checkpoint RecLSN Bound: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Fuzzy Checkpoint RecLSN Bound guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

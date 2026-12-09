@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-sct-diversity",
+  "title": "OCSP Request-Response Nonce Bind: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that OCSP Request-Response Nonce Bind enforces at least 2 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

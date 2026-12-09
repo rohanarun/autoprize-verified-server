@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ewma-latency-varint-range",
+  "title": "Peak-EWMA Latency Selection: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Peak-EWMA Latency Selection 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

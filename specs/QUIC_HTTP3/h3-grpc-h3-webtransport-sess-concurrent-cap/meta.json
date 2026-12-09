@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-concurrent-cap",
+  "title": "WebTransport Session Lifecycle: Active Stream / Probe Concurrency Cap",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebTransport Session Lifecycle admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

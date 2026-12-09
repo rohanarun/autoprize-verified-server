@@ -4,6 +4,8 @@
   "area": "HTTP/3 / QUIC",
   "difficulty": "hard",
   "summary": "Prove that a QUIC endpoint keeping peer-issued reset tokens disjoint from self-issued tokens never triggers a stateless-reset loop and only closes on a matching peer token.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

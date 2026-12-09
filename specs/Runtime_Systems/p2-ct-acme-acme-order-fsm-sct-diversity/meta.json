@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-order-fsm-sct-diversity",
+  "title": "ACME Order Pending->Valid FSM: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that ACME Order Pending->Valid FSM enforces at least 3 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

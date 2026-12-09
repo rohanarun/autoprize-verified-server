@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-retry-budget-cap",
+  "title": "gRPC Bidirectional Half-Close FSM: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Bidirectional Half-Close FSM denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

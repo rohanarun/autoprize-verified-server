@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "very hard",
   "summary": "AIA issuer traversal with visited-set loop detection terminates within fuel steps and never repeats a certificate ID in the returned chain.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

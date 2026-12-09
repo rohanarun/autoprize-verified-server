@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-tfo-cookie-mss-clamp-range",
+  "title": "TCP Fast Open Cookie Validation: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP Fast Open Cookie Validation always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

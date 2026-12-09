@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-der-bool-alg-none-reject",
+  "title": "ASN.1 DER Boolean 0x00/0xFF Check: Null/None Algorithm Rejection Invariant",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "hard",
+  "summary": "Prove that ASN.1 DER Boolean 0x00/0xFF Check rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

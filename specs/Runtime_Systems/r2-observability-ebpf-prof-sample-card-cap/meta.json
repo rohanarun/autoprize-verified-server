@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-ebpf-prof-sample-card-cap",
+  "title": "Continuous Profiler Sample Budget: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Continuous Profiler Sample Budget preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

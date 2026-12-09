@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-xmss-mt-stateful-salt-len-min",
+  "title": "XMSS-MT Stateful Index Guard: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that XMSS-MT Stateful Index Guard rejects signatures with salt length below 12 bytes.",
+  "status": "open",
+  "solvers": []
+}

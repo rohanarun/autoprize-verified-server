@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-dec-stream-auth-before-app",
+  "title": "QPACK Decoder Unidirectional Stream: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that QPACK Decoder Unidirectional Stream cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

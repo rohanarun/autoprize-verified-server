@@ -6,6 +6,7 @@
   "summary": "Prove that an HTTP cache enforcing RFC 5861 serves cached responses only within `[0, maxAge + swr]`, triggers background revalidation iff `maxAge < age <= maxAge + swr`, and always misses past `maxAge + swr`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

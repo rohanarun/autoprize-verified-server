@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-ptr-strict-back",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Compression Pointer Strict Backward Acyclicity",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC Authenticated Data (AD) Bit pointer jumps strictly decrease the packet offset, guaranteeing termination.",
+  "status": "open",
+  "solvers": []
+}

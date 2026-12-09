@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-least-req-varint-range",
+  "title": "Least-Requests Active Counter: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Least-Requests Active Counter 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

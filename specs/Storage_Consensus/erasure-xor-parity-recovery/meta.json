@@ -4,6 +4,10 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "XORing the parity block with all remaining data blocks exactly recovers any single erased data block.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "Thijs-Missiaen",
+    "daniel"
+  ]
 }

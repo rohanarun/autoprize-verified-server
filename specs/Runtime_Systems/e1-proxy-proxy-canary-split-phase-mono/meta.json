@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-canary-split-phase-mono",
+  "title": "Canary Weight Sum == 100%: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Canary Weight Sum == 100% never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

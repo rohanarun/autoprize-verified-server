@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-ml-kem-1024-barrett-red",
+  "title": "ML-KEM-1024 (FIPS 203): Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying ML-KEM-1024 (FIPS 203) Barrett reduction mod 3329.",
+  "status": "open",
+  "solvers": []
+}

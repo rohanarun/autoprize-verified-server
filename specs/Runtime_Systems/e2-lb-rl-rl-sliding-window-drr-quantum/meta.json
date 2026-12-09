@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-drr-quantum",
+  "title": "Sliding Window Log Accuracy: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Sliding Window Log Accuracy consumes at most deficit + 60 bytes.",
+  "status": "open",
+  "solvers": []
+}

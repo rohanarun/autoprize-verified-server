@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-undo-card-cap",
+  "title": "ARIES CLR Undo Idempotence: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that ARIES CLR Undo Idempotence preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

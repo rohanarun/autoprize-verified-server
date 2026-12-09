@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-ingress-tls-h2-e2e-reload-mono",
+  "title": "Ingress -> TLS 1.3 -> HTTP/2 Chain: Zero-Downtime Config & Key Reload Monotonicity",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that atomic generation swap in Ingress -> TLS 1.3 -> HTTP/2 Chain serves every request with either gen or gen+1, never an older epoch.",
+  "status": "open",
+  "solvers": []
+}

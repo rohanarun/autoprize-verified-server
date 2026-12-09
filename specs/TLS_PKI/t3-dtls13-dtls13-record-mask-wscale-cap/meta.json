@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-record-mask-wscale-cap",
+  "title": "DTLS 1.3 Record Number Encryption: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 Record Number Encryption clamps shift factors to at most 128, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

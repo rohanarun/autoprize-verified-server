@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ck-split-ratchet-linear",
+  "title": "Noise Protocol Chaining Key Split: Multi-Step Key Ratchet Generation Exactness",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that n applications of the Noise Protocol Chaining Key Split traffic-secret ratchet advance generation by exactly n.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-rrsig-window-label-bound",
+  "title": "DNSSEC RRSIG Inception/Expiration: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC RRSIG Inception/Expiration parser enforces every field length <= 3600 and total length <= 86400.",
+  "status": "open",
+  "solvers": []
+}

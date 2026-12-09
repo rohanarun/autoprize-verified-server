@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-aging-pos-pkt-bounds-dom",
+  "title": "Priority Scheduler Aging (0<maxP): Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Scheduler Aging (0<maxP) memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

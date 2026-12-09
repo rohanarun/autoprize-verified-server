@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-ebpf-pkt-bounds-ring-non-overwrite",
+  "title": "eBPF Packet data/data_end Guard: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF Packet data/data_end Guard enqueue preserves head <= tail <= head + 1500.",
+  "status": "open",
+  "solvers": []
+}

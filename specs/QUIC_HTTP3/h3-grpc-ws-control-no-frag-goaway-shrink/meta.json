@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-goaway-shrink",
+  "title": "WebSocket Control Frame <= 125B: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in WebSocket Control Frame <= 125B can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

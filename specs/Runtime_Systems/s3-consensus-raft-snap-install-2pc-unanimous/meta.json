@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-snap-install-2pc-unanimous",
+  "title": "Raft InstallSnapshot Term/Index: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft InstallSnapshot Term/Index commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

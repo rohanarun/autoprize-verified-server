@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-gc-horizon-gc-horizon",
+  "title": "MVCC Vacuum Safe Horizon Bound: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that MVCC Vacuum Safe Horizon Bound never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

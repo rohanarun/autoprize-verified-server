@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-chacha20-poly1305-rekey-zero-reset",
+  "title": "ChaCha20-Poly1305: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that ChaCha20-Poly1305 total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

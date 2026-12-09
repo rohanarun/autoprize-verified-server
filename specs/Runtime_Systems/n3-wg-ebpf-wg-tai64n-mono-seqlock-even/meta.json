@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-tai64n-mono-seqlock-even",
+  "title": "WireGuard TAI64N Anti-Replay: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that WireGuard TAI64N Anti-Replay writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

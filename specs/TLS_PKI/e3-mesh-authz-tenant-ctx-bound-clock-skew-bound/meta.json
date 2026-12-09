@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-tenant-ctx-bound-clock-skew-bound",
+  "title": "Zero-Trust Tenant Context Binding: Token nbf/exp Clock-Skew Window Soundness",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that an expired token beyond skew 1 is always rejected by Zero-Trust Tenant Context Binding.",
+  "status": "open",
+  "solvers": []
+}

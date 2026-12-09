@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-curr-term-com-byz-3f1",
+  "title": "Raft Current-Term Commit Rule: Byzantine 3f+1 Quorum Double-Honest Overlap",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that in Raft Current-Term Commit Rule, any two quorums of size 2f+1 among 3f+1 replicas intersect in at least f+1 nodes (at least 1 honest).",
+  "status": "open",
+  "solvers": []
+}

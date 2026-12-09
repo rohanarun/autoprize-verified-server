@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-table-select-salt-len-min",
+  "title": "Constant-Time S-Box Select: Signature Salt Length Minimum Entropy Guard",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Constant-Time S-Box Select rejects signatures with salt length below 4 bytes.",
+  "status": "open",
+  "solvers": []
+}

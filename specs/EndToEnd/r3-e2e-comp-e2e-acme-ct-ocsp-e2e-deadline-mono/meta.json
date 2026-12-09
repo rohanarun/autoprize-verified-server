@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-acme-ct-ocsp-e2e-deadline-mono",
+  "title": "ACME -> CT Quorum -> OCSP Staple: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across ACME -> CT Quorum -> OCSP Staple never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

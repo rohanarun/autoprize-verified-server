@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-frame-size-p2c-min-bound",
+  "title": "HTTP/2 SETTINGS_MAX_FRAME_SIZE: Power-of-Two-Choices Load Selection Optimality",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 SETTINGS_MAX_FRAME_SIZE always picks the lesser-loaded of two sampled backends.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-len-prefix-terminal-absorb",
+  "title": "gRPC 5-Byte Length-Prefixed Frame: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once gRPC 5-Byte Length-Prefixed Frame enters terminal state 8, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

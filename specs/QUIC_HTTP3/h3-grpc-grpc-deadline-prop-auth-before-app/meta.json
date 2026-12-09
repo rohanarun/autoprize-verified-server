@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-deadline-prop-auth-before-app",
+  "title": "gRPC Deadline Propagation Monotonic: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that gRPC Deadline Propagation Monotonic cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

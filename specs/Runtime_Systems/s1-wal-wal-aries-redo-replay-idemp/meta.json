@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-replay-idemp",
+  "title": "ARIES Repeating-History Redo: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same ARIES Repeating-History Redo log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

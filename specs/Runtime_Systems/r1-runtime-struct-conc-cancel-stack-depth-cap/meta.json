@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-stack-depth-cap",
+  "title": "Structured Concurrency Cancel: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Concurrency Cancel stack frame allocation never exceeds the 256-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-hpack-evict",
+  "title": "HPACK Huffman EOS Padding Check: Dynamic Table Eviction Capacity Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into HPACK Huffman EOS Padding Check after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

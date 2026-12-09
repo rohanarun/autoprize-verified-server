@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-trailers-only-timeout-hier",
+  "title": "gRPC Trailers-Only Status Framing: Downstream-to-Upstream Deadline Attenuation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across gRPC Trailers-Only Status Framing hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-live-budget-wal-before-data",
+  "title": "Liveness Probe Failure Threshold: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Liveness Probe Failure Threshold permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

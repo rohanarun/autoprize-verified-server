@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-chunk-total",
+  "title": "DoQ RFC 9250 Per-Query Stream: Chunked Body Cumulative Byte Conservation",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that decoding a list of DoQ RFC 9250 Per-Query Stream chunks sums to exact payload length.",
+  "status": "open",
+  "solvers": []
+}

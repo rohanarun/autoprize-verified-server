@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-counter-mono",
+  "title": "NVMe Atomic Write Boundary Guard: Monotonic Counter / Histogram Cumulative Bound",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that adding non-negative deltas in NVMe Atomic Write Boundary Guard never decreases the counter.",
+  "status": "open",
+  "solvers": []
+}

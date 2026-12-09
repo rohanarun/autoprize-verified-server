@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-2pc-unanimous",
+  "title": "Raft ReadIndex Linearizability: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that Raft ReadIndex Linearizability commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

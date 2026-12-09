@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-alg-none-rej-validity-inter",
+  "title": "JWT alg=none Rejection Invariant: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in JWT alg=none Rejection Invariant is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

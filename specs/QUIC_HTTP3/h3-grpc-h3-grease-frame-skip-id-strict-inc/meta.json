@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-grease-frame-skip-id-strict-inc",
+  "title": "HTTP/3 Reserved/GREASE Frame Skip: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in HTTP/3 Reserved/GREASE Frame Skip preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

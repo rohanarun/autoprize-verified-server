@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-readindex-lin-crdt-assoc",
+  "title": "Raft ReadIndex Linearizability: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Raft ReadIndex Linearizability merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

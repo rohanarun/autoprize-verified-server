@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ad-bit-prefix-len-frame",
+  "title": "DNSSEC Authenticated Data (AD) Bit: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNSSEC Authenticated Data (AD) Bit frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

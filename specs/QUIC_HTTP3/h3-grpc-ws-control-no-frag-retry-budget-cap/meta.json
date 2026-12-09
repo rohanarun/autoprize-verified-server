@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-retry-budget-cap",
+  "title": "WebSocket Control Frame <= 125B: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that WebSocket Control Frame <= 125B denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

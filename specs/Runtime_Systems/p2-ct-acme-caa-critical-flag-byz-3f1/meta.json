@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-critical-flag-byz-3f1",
+  "title": "DNS CAA Unknown Critical Reject: Byzantine 3f+1 Quorum Double-Honest Overlap",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that in DNS CAA Unknown Critical Reject, any two quorums of size 2f+1 among 3f+1 replicas intersect in at least f+1 nodes (at least 1 honest).",
+  "status": "open",
+  "solvers": []
+}

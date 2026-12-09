@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-dag-acyclic-ckpt-truncate-bound",
+  "title": "Distributed Span Parent DAG: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Distributed Span Parent DAG never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

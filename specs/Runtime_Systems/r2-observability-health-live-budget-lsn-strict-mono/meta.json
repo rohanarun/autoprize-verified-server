@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-health-live-budget-lsn-strict-mono",
+  "title": "Liveness Probe Failure Threshold: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in Liveness Probe Failure Threshold strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

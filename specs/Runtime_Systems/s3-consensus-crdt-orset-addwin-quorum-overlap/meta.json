@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-crdt-orset-addwin-quorum-overlap",
+  "title": "OR-Set CRDT Add-Wins Semantics: Strict Majority Quorum Intersection",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that any two quorums of size >= 3 out of 5 nodes in OR-Set CRDT Add-Wins Semantics overlap (when 2*q > n).",
+  "status": "open",
+  "solvers": []
+}

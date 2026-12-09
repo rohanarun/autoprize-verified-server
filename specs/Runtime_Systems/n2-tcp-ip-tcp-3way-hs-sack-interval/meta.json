@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-3way-hs-sack-interval",
+  "title": "TCP RFC 9293 3-Way Handshake FSM: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in TCP RFC 9293 3-Way Handshake FSM contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

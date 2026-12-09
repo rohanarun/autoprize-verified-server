@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-settings-first-phase-mono",
+  "title": "HTTP/3 SETTINGS First-Frame Rule: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in HTTP/3 SETTINGS First-Frame Rule never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

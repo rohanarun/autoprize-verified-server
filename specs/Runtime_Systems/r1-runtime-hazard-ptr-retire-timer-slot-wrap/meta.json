@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-timer-slot-wrap",
+  "title": "Hazard Pointer Safe Reclamation: Hashed Timer Wheel Modulo Slot Bounds",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that scheduling any deadline tick in Hazard Pointer Safe Reclamation lands inside [0, 128).",
+  "status": "open",
+  "solvers": []
+}

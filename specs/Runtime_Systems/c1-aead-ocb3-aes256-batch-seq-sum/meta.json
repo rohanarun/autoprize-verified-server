@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-ocb3-aes256-batch-seq-sum",
+  "title": "OCB3-AES-256: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive OCB3-AES-256 nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

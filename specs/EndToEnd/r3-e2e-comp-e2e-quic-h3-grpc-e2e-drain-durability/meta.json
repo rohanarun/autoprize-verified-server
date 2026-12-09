@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-quic-h3-grpc-e2e-drain-durability",
+  "title": "QUIC -> HTTP/3 -> gRPC Pipeline: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in QUIC -> HTTP/3 -> gRPC Pipeline leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

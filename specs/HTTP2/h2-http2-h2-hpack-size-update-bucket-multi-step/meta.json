@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-size-update-bucket-multi-step",
+  "title": "HPACK Dynamic Table Size Update: Multi-Step Token Bucket Invariant Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in HPACK Dynamic Table Size Update preserve tokens <= 4096.",
+  "status": "open",
+  "solvers": []
+}

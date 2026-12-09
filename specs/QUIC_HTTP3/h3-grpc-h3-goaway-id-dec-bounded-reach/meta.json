@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-goaway-id-dec-bounded-reach",
+  "title": "HTTP/3 GOAWAY Non-Increasing ID: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 12 forward steps in HTTP/3 GOAWAY Non-Increasing ID always reach terminal phase 12.",
+  "status": "open",
+  "solvers": []
+}

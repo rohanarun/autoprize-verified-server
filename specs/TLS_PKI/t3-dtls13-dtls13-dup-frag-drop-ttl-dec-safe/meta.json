@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-dup-frag-drop-ttl-dec-safe",
+  "title": "DTLS 1.3 Duplicate Fragment Drop: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in DTLS 1.3 Duplicate Fragment Drop strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

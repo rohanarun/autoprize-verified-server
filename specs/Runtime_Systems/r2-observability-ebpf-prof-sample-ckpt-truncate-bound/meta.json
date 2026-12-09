@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-ebpf-prof-sample-ckpt-truncate-bound",
+  "title": "Continuous Profiler Sample Budget: Checkpoint Truncation Safety Horizon",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Continuous Profiler Sample Budget never truncates WAL segments at or beyond min(recLSN, slotLSN).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-span-timestamp-ord-wal-before-data",
+  "title": "Span Start <= End Monotonicity: WAL-Before-Data Flush Invariant",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Span Start <= End Monotonicity permits flushing a data page only when flushedLsn >= pageLsn.",
+  "status": "open",
+  "solvers": []
+}

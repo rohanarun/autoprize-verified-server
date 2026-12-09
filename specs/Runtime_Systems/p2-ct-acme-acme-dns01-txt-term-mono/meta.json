@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-acme-dns01-txt-term-mono",
+  "title": "ACME DNS-01 TXT Digest Binding: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the ACME DNS-01 TXT Digest Binding term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

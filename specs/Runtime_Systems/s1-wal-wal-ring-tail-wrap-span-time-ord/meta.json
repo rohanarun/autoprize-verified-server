@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-ring-tail-wrap-span-time-ord",
+  "title": "Circular WAL Tail-Wrap Safety: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in Circular WAL Tail-Wrap Safety guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

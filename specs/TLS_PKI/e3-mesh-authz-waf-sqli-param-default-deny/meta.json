@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-waf-sqli-param-default-deny",
+  "title": "Parameterized Query Binding Guard: Default-Deny Policy Baseline",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that Parameterized Query Binding Guard denies access whenever no explicit allow rule matches.",
+  "status": "open",
+  "solvers": []
+}

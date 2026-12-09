@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-replay-2048-seqlock-even",
+  "title": "WireGuard 2048-Bit Counter Window: SeqLock Even-Version Consistent Read Gate",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that WireGuard 2048-Bit Counter Window writer enter/exit increments version by 2, returning to an even number.",
+  "status": "open",
+  "solvers": []
+}

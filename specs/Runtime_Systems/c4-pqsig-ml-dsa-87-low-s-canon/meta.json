@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ml-dsa-87-low-s-canon",
+  "title": "ML-DSA-87 (FIPS 204): Low-S Canonical Signature Non-Malleability",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that normalizing a high-S value in ML-DSA-87 (FIPS 204) maps it strictly into the lower half of the group order.",
+  "status": "open",
+  "solvers": []
+}

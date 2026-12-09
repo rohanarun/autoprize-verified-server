@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ct-table-select-hint-weight",
+  "title": "Constant-Time S-Box Select: Signature Hint Weight Upper Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "very hard",
+  "summary": "Prove that Constant-Time S-Box Select rejects any signature whose hint vector Hamming weight exceeds omega=4.",
+  "status": "open",
+  "solvers": []
+}

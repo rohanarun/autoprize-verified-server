@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-retry-budget-cap",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Compressed-Flag Bit 0/1 Check denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

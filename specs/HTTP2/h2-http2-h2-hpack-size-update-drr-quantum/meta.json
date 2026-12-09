@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-size-update-drr-quantum",
+  "title": "HPACK Dynamic Table Size Update: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in HPACK Dynamic Table Size Update consumes at most deficit + 64 bytes.",
+  "status": "open",
+  "solvers": []
+}

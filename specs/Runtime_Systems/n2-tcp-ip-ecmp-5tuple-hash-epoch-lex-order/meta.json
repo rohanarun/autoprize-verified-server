@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ecmp-5tuple-hash-epoch-lex-order",
+  "title": "ECMP 5-Tuple Flow Affinity: Epoch-Sequence Lexicographic Ordering",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in ECMP 5-Tuple Flow Affinity always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cuckoo-evict-bound-gc-horizon",
+  "title": "Cuckoo Filter Kickout Bound: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that Cuckoo Filter Kickout Bound never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

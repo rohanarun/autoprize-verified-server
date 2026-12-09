@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-nonce-bind-hlc-causal",
+  "title": "OCSP Request-Response Nonce Bind: Hybrid Logical Clock Strict Causal Advance",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that receiving a remote timestamp in OCSP Request-Response Nonce Bind produces a strictly greater HLC value.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-ext-hdr-chain-mss-clamp-range",
+  "title": "IPv6 Extension Header Chain Bound: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in IPv6 Extension Header Chain Bound always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

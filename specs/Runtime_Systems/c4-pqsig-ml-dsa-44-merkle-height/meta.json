@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ml-dsa-44-merkle-height",
+  "title": "ML-DSA-44 (FIPS 204): Merkle Auth Path Length Equals Tree Height",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that climbing a ML-DSA-44 (FIPS 204) Merkle authentication path of length h reduces leaf index by 2^h.",
+  "status": "open",
+  "solvers": []
+}

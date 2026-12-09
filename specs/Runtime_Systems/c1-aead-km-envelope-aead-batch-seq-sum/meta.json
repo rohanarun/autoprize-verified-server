@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-km-envelope-aead-batch-seq-sum",
+  "title": "KMS Envelope AEAD: Batch Nonce Reservation Disjoint Interval",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that reserving two consecutive KMS Envelope AEAD nonce ranges produces strictly disjoint counter sets.",
+  "status": "open",
+  "solvers": []
+}

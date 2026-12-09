@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-replay-256-wscale-cap",
+  "title": "DTLS 1.3 256-Bit Replay Window: Window-Scale / Shift Parameter Upper Bound",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "very hard",
+  "summary": "Prove that DTLS 1.3 256-Bit Replay Window clamps shift factors to at most 256, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-bounded-reach",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 8 forward steps in gRPC-over-HTTP/2 Status Mapping always reach terminal phase 8.",
+  "status": "open",
+  "solvers": []
+}

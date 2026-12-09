@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-synproxy-chk-pkt-bounds-dom",
+  "title": "XDP SYN-Proxy Cookie Verification: Packet Access Dominated by Bounds Check",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP SYN-Proxy Cookie Verification memory access at [off, off + 54) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

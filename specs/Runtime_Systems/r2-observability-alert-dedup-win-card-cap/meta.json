@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-alert-dedup-win-card-cap",
+  "title": "Alertmanager Dedup Window Bound: Bounded Cardinality / Ring Drop Accounting",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that Alertmanager Dedup Window Bound preserves accepted + dropped = total across every event.",
+  "status": "open",
+  "solvers": []
+}

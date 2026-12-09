@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-trailer-allow-pipeline-fifo",
+  "title": "HTTP/1.1 Forbidden Trailer Strip: Pipelined Request-Response FIFO Count Balance",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/1.1 Forbidden Trailer Strip never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-syn-cookie-mss-clamp-range",
+  "title": "TCP Stateless SYN-Cookie Verify: MSS / PMTU Floor-Ceiling Clamping Invariant",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping a peer-advertised size in TCP Stateless SYN-Cookie Verify always lands in [floor, ceil].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-bbr-pacing-window-overflow",
+  "title": "QUIC BBR Pacing Gain Conservation: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC BBR Pacing Gain Conservation rejects any credit increment that would exceed cap 65536.",
+  "status": "open",
+  "solvers": []
+}

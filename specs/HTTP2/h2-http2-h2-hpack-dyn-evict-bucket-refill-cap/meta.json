@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-dyn-evict-bucket-refill-cap",
+  "title": "HPACK Dynamic Table Eviction: Token Bucket Refill Burst Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that refilling HPACK Dynamic Table Eviction never exceeds burst capacity 4096.",
+  "status": "open",
+  "solvers": []
+}

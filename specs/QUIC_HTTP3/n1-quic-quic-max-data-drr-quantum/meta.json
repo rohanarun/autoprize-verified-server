@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-max-data-drr-quantum",
+  "title": "QUIC Connection MAX_DATA Credit: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Connection MAX_DATA Credit consumes at most deficit + 4096 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-oauth2-scope-sub-alg-none-reject",
+  "title": "OAuth2 Scope Attenuation Lattice: Null/None Algorithm Rejection Invariant",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that OAuth2 Scope Attenuation Lattice rejects algorithm ID 0 (alg=none) regardless of signature presence.",
+  "status": "open",
+  "solvers": []
+}

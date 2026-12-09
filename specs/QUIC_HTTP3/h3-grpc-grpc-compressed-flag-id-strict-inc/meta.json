@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-id-strict-inc",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Stream / Session Identifier Strict Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in gRPC Compressed-Flag Bit 0/1 Check preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

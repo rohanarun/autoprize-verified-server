@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-doublewrite-buf-replay-idemp",
+  "title": "Doublewrite Buffer Torn-Page Fix: Crash Replay / Idempotent Convergence",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Doublewrite Buffer Torn-Page Fix log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

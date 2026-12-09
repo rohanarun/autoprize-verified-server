@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-mtls-clientauth-bounded-reach",
+  "title": "TLS 1.3 Mutual TLS ClientAuth: Bounded Completion Within Max Protocol Flights",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 9 forward steps in TLS 1.3 Mutual TLS ClientAuth always reach terminal phase 9.",
+  "status": "open",
+  "solvers": []
+}

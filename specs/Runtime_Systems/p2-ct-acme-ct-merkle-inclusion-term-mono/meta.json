@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-inclusion-term-mono",
+  "title": "CT Merkle Audit Path Inclusion: Monotonic Term / Epoch Advancement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that updating the CT Merkle Audit Path Inclusion term on a higher RPC term never decreases the local term.",
+  "status": "open",
+  "solvers": []
+}

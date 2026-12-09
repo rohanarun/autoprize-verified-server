@@ -4,6 +4,8 @@
   "area": "Observability / Logging",
   "difficulty": "very hard",
   "summary": "Prove that a recursive JSON-like structured-log scrubber eliminates every raw leaf value under any sensitive key at any nesting depth.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

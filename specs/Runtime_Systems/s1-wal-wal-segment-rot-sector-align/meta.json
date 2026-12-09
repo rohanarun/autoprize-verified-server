@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-segment-rot-sector-align",
+  "title": "WAL Segment Rotation Continuity: Direct-IO Sector Alignment Divisibility",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that aligning a WAL Segment Rotation Continuity write size up to 64 bytes is both >= size and divisible by 64.",
+  "status": "open",
+  "solvers": []
+}

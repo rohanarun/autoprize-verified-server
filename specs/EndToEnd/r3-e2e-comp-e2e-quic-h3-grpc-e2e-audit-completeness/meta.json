@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-quic-h3-grpc-e2e-audit-completeness",
+  "title": "QUIC -> HTTP/3 -> gRPC Pipeline: End-to-End Every Mutating Request Audited",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that executing a batch of k authorized mutations in QUIC -> HTTP/3 -> gRPC Pipeline appends k audit entries.",
+  "status": "open",
+  "solvers": []
+}

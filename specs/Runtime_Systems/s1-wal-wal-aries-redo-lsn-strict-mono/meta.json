@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-aries-redo-lsn-strict-mono",
+  "title": "ARIES Repeating-History Redo: WAL LSN / Generation Strict Monotonicity",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in ARIES Repeating-History Redo strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

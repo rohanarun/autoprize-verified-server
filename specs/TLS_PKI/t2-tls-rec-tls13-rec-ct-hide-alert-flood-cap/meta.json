@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-rec-ct-hide-alert-flood-cap",
+  "title": "TLS 1.3 ContentType Hiding: Warning Alert Counter Hard Termination",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "very hard",
+  "summary": "Prove that TLS 1.3 ContentType Hiding aborts once consecutive warning alerts reach 1.",
+  "status": "open",
+  "solvers": []
+}

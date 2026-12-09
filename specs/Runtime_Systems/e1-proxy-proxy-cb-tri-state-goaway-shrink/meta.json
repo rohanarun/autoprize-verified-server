@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-cb-tri-state-goaway-shrink",
+  "title": "Circuit Breaker Closed/Open/Half: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in Circuit Breaker Closed/Open/Half can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

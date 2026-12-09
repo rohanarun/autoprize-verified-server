@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dane-tlsa-201-pipeline-fifo",
+  "title": "DANE TLSA 2-0-1 TA Constraint: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DANE TLSA 2-0-1 TA Constraint never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

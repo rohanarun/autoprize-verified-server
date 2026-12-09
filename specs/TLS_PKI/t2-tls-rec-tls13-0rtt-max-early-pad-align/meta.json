@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-0rtt-max-early-pad-align",
+  "title": "TLS 1.3 MaxEarlyDataSize Cap: InnerPlaintext Padding Alignment Bound",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that padding a TLS 1.3 MaxEarlyDataSize Cap record to a multiple of 128 bytes stays within [len, len + 128).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-maglev-perm-credit-conserve",
+  "title": "Maglev Lookup Table Coverage: Flow-Control Credit Conservation Law",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in Maglev Lookup Table Coverage preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

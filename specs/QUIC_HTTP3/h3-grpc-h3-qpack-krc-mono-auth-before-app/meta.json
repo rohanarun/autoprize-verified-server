@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-krc-mono-auth-before-app",
+  "title": "QPACK Known Received Count Mono: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that QPACK Known Received Count Mono cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

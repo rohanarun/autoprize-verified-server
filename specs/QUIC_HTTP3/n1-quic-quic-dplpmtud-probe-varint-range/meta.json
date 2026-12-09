@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-dplpmtud-probe-varint-range",
+  "title": "QUIC DPLPMTUD Probe Size Clamping: Variable-Length Integer Tier Range Partition",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that QUIC DPLPMTUD Probe Size Clamping 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

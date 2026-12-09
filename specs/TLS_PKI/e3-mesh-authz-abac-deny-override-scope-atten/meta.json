@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-abac-deny-override-scope-atten",
+  "title": "ABAC Explicit-Deny Precedence: Privilege / Scope Attenuation Monotonicity",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in ABAC Explicit-Deny Precedence never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

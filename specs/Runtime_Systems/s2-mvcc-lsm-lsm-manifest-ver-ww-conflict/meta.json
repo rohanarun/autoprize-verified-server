@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-manifest-ver-ww-conflict",
+  "title": "LSM Manifest Atomic Version Edit: First-Committer-Wins Write-Write Exclusion",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that LSM Manifest Atomic Version Edit aborts a concurrent transaction whenever a newer version committed after its snapshot.",
+  "status": "open",
+  "solvers": []
+}

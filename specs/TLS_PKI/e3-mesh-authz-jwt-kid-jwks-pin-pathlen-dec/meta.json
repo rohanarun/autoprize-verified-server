@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-kid-jwks-pin-pathlen-dec",
+  "title": "JWT kid JWKS Pinning (No Path): Certificate Chain Path-Length Decrement Bound",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "hard",
+  "summary": "Prove that traversing an intermediate CA in JWT kid JWKS Pinning (No Path) strictly decreases remaining pathLen.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-tombstone-gc-bloom-no-fn",
+  "title": "LSM Tombstone Bottom-Level GC: Bloom Filter Zero False-Negative Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that after inserting a key's bitmask into LSM Tombstone Bottom-Level GC, querying that key always returns true.",
+  "status": "open",
+  "solvers": []
+}

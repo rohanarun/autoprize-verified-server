@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-wg-transport-aead-aad-bind",
+  "title": "WireGuard Transport AEAD: Associated-Data & Ciphertext Tag Separation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that modifying AAD length or epoch domain changes the WireGuard Transport AEAD MAC transcript tag input.",
+  "status": "open",
+  "solvers": []
+}

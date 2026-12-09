@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-via-loop-retry-budget-cap",
+  "title": "Proxy Via-Header Loop Detection: Retry Budget Fraction Conservation",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that Proxy Via-Header Loop Detection denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

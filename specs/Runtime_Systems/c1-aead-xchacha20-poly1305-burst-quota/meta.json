@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-xchacha20-poly1305-burst-quota",
+  "title": "XChaCha20-Poly1305: Per-Key Encrypted Byte Budget Conservation",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that XChaCha20-Poly1305 never exceeds its confidential byte quota across a batch of records.",
+  "status": "open",
+  "solvers": []
+}

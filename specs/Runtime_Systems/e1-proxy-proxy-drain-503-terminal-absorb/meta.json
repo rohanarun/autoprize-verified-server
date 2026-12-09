@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-drain-503-terminal-absorb",
+  "title": "Graceful Drain Reject New Conn: Terminal / Closed State Absorbing Invariant",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Graceful Drain Reject New Conn enters terminal state 6, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

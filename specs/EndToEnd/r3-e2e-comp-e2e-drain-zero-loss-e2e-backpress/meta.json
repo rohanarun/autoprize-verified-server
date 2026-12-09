@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-drain-zero-loss-e2e-backpress",
+  "title": "Readiness -> GOAWAY -> WAL Fsync: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of Readiness -> GOAWAY -> WAL Fsync bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

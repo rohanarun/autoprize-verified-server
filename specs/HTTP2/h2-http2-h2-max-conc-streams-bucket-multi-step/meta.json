@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-max-conc-streams-bucket-multi-step",
+  "title": "HTTP/2 MAX_CONCURRENT_STREAMS: Multi-Step Token Bucket Invariant Preservation",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in HTTP/2 MAX_CONCURRENT_STREAMS preserve tokens <= 100.",
+  "status": "open",
+  "solvers": []
+}

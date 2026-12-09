@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-paxos-p2b-value-crdt-comm",
+  "title": "Paxos Phase-2b Value Safety: CRDT Join-Semilattice Commutativity",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that the Paxos Phase-2b Value Safety pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

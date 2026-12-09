@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-oauth-dpop-kdf-binder-pos",
+  "title": "OAuth2 DPoP Binding KDF: PSK Binder Offset Strictly Inside ClientHello",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that the OAuth2 DPoP Binding KDF PSK binder prefix length is strictly smaller than the full ClientHello length.",
+  "status": "open",
+  "solvers": []
+}

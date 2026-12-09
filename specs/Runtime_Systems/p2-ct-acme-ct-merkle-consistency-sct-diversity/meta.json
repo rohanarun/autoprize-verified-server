@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-consistency-sct-diversity",
+  "title": "CT Merkle Tree Consistency Proof: Quorum Distinct-Operator Diversity Floor",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that CT Merkle Tree Consistency Proof enforces at least 4 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

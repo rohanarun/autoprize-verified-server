@@ -4,6 +4,8 @@
   "area": "Cryptography & Post-Quantum Primitives",
   "difficulty": "very hard",
   "summary": "Prove that an SIV construction with an injective S2V PRF produces distinct synthetic IVs for distinct (AAD, plaintext) pairs and rejects any AAD tampering.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

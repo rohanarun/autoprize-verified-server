@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-crypto-offset-window-overflow",
+  "title": "QUIC CRYPTO Frame Reassembly: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC CRYPTO Frame Reassembly rejects any credit increment that would exceed cap 16384.",
+  "status": "open",
+  "solvers": []
+}

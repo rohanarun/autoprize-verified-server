@@ -4,6 +4,8 @@
   "area": "X.509 PKI, ACME, DNSSEC & Trust Stores",
   "difficulty": "very hard",
   "summary": "Merging an applicable delta CRL with a base CRL allows removeFromCRL to unrevoke only certificateHold entries while preserving permanent revocations.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-doq-rfc9250-stream-dup-cl-reject",
+  "title": "DoQ RFC 9250 Per-Query Stream: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DoQ RFC 9250 Per-Query Stream accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

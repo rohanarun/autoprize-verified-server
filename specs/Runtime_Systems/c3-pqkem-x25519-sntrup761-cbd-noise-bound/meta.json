@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-x25519-sntrup761-cbd-noise-bound",
+  "title": "X25519+sntrup761 SSH Hybrid: Centered Binomial Error Bound Preservation",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that summing 3 bounded error terms in X25519+sntrup761 SSH Hybrid stays within the decapsulation noise margin.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-gc-horizon",
+  "title": "Singleflight Cache-Stampede Guard: Vacuum / GC Safe Horizon Preservation",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove that Singleflight Cache-Stampede Guard never reclaims a tuple version still needed by any active snapshot.",
+  "status": "open",
+  "solvers": []
+}

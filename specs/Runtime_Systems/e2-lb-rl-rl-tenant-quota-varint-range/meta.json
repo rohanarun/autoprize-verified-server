@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-tenant-quota-varint-range",
+  "title": "Multi-Tenant Fair Quota Isolation: Variable-Length Integer Tier Range Partition",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that Multi-Tenant Fair Quota Isolation 1/2/4-byte encoding tiers partition non-negative integers monotonically.",
+  "status": "open",
+  "solvers": []
+}

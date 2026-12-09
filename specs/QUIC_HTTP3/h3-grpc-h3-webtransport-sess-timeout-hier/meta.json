@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-timeout-hier",
+  "title": "WebTransport Session Lifecycle: Downstream-to-Upstream Deadline Attenuation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across WebTransport Session Lifecycle hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

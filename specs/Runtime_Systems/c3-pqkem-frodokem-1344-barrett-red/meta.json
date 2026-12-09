@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-frodokem-1344-barrett-red",
+  "title": "FrodoKEM-1344-SHAKE: Barrett Reduction Quotient-Remainder Identity",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove the exact division-remainder identity underlying FrodoKEM-1344-SHAKE Barrett reduction mod 65536.",
+  "status": "open",
+  "solvers": []
+}

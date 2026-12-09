@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-sliding-window-bucket-refill-cap",
+  "title": "Sliding Window Log Accuracy: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling Sliding Window Log Accuracy never exceeds burst capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

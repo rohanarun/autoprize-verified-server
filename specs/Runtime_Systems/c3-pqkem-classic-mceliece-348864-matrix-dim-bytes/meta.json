@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-classic-mceliece-348864-matrix-dim-bytes",
+  "title": "Classic McEliece 348864: Module-Lattice Matrix Dimension Byte Accounting",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that the Classic McEliece 348864 rank-4 public matrix A has exact size 4 * 4 polynomials.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-shadow-iso-bounded-reach",
+  "title": "Shadow/Mirror Traffic Isolation: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 6 forward steps in Shadow/Mirror Traffic Isolation always reach terminal phase 6.",
+  "status": "open",
+  "solvers": []
+}

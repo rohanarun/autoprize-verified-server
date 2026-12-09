@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-fwd-ttl-decay-zero",
+  "title": "DNS Forward Pointer Rejection: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNS Forward Pointer Rejection monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

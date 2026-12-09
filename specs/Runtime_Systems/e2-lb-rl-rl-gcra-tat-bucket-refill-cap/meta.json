@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-gcra-tat-bucket-refill-cap",
+  "title": "GCRA Theoretical Arrival Time: Token Bucket Refill Burst Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that refilling GCRA Theoretical Arrival Time never exceeds burst capacity 10000.",
+  "status": "open",
+  "solvers": []
+}

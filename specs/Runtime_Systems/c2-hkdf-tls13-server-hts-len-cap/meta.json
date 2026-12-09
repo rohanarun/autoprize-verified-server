@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-tls13-server-hts-len-cap",
+  "title": "TLS 1.3 Server Handshake Traffic Secret: HKDF-Expand Output Length Bound (<= 255 * HashLen)",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Server Handshake Traffic Secret rejects any HKDF-Expand output length exceeding 255 * 32 bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip6-ext-hdr-chain-rto-backoff-mono",
+  "title": "IPv6 Extension Header Chain Bound: Exponential Backoff Monotonicity & Ceiling",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that IPv6 Extension Header Chain Bound clamped exponential backoff never decreases and never exceeds cap.",
+  "status": "open",
+  "solvers": []
+}

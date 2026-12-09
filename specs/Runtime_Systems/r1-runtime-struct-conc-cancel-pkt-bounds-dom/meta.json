@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-struct-conc-cancel-pkt-bounds-dom",
+  "title": "Structured Concurrency Cancel: Packet Access Dominated by Bounds Check",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Structured Concurrency Cancel memory access at [off, off + 1) is strictly within [0, pktEnd).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-feature-flag-buck-drain-to-zero",
+  "title": "Feature Flag Rollout Monotonicity: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Feature Flag Rollout Monotonicity reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

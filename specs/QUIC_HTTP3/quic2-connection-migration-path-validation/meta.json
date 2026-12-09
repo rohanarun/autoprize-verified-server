@@ -4,6 +4,8 @@
   "area": "QUIC, TCP, IP, WireGuard & eBPF Kernel Networking",
   "difficulty": "very hard",
   "summary": "Prove that an unvalidated QUIC migration path strictly respects the 3x anti-amplification byte cap until a matching PATH_RESPONSE validates the path.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

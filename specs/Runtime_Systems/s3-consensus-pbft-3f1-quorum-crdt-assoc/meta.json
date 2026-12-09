@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-pbft-3f1-quorum-crdt-assoc",
+  "title": "PBFT 3f+1 Byzantine Quorum: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the PBFT 3f+1 Byzantine Quorum merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

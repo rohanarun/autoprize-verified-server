@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-shadow-iso-id-strict-inc",
+  "title": "Shadow/Mirror Traffic Isolation: Stream / Session Identifier Strict Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that allocating consecutive IDs in Shadow/Mirror Traffic Isolation preserves strict ordering and parity.",
+  "status": "open",
+  "solvers": []
+}

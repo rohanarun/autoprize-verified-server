@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ocsp-staple-fresh-2pc-unanimous",
+  "title": "OCSP Stapling Freshness Window: Two-Phase Commit Unanimous Vote Requirement",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove that OCSP Stapling Freshness Window commits only when zero participants vote abort.",
+  "status": "open",
+  "solvers": []
+}

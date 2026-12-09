@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that an SLO burn-rate alert firing when `total >= minSample` and `errors * sloDenom > total * maxErrNum` never fires below `minSample` and never fires when `errors = 0`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

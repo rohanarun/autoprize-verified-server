@@ -6,6 +6,7 @@
   "summary": "Prove that merging HTTP/1.1 chunked trailer fields through a forbidden-header filter never introduces framing or authentication headers (Host, Content-Length, Transfer-Encoding, Authorization) into the merged request.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

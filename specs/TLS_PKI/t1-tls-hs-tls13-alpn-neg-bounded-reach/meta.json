@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-alpn-neg-bounded-reach",
+  "title": "TLS 1.3 ALPN Negotiation: Bounded Completion Within Max Protocol Flights",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 5 forward steps in TLS 1.3 ALPN Negotiation always reach terminal phase 5.",
+  "status": "open",
+  "solvers": []
+}

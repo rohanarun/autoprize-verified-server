@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-tls13-record-aead-nonce-inj",
+  "title": "TLS 1.3 Record AEAD: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the TLS 1.3 Record AEAD epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

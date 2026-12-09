@@ -4,6 +4,8 @@
   "area": "Full-Stack Compositional",
   "difficulty": "very hard",
   "summary": "Prove that executing DB mutations and audit-log appends inside a single atomic commit step preserves `auditLog.length = committedMutations` and ensures aborted transactions append zero audit records.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

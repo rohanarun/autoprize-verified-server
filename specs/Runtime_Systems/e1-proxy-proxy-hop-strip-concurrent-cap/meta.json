@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-hop-strip-concurrent-cap",
+  "title": "RFC 9110 Hop-by-Hop Header Strip: Active Stream / Probe Concurrency Cap",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove that RFC 9110 Hop-by-Hop Header Strip admission control maintains active <= maxActive across open/close events.",
+  "status": "open",
+  "solvers": []
+}

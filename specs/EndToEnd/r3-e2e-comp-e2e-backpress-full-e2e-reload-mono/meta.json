@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-backpress-full-e2e-reload-mono",
+  "title": "HTTP/2 Window -> Sem -> io_uring: Zero-Downtime Config & Key Reload Monotonicity",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that atomic generation swap in HTTP/2 Window -> Sem -> io_uring serves every request with either gen or gen+1, never an older epoch.",
+  "status": "open",
+  "solvers": []
+}

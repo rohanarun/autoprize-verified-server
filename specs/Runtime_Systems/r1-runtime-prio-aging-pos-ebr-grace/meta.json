@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-prio-aging-pos-ebr-grace",
+  "title": "Priority Scheduler Aging (0<maxP): Epoch-Based Reclamation Safe Free Horizon",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Scheduler Aging (0<maxP) only reclaims objects retired strictly before the minimum active reader epoch.",
+  "status": "open",
+  "solvers": []
+}

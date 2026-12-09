@@ -4,6 +4,8 @@
   "area": "End-to-End Server Stack",
   "difficulty": "very hard",
   "summary": "Prove that an H2-to-H1 reverse proxy rejecting any HTTP/2 header containing CR (13), LF (10), or NUL (0) guarantees every translated HTTP/1.1 header list is strictly injection-free.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-hotstuff-qc-chain-sct-diversity",
+  "title": "HotStuff 3-Chain QC Safety: Quorum Distinct-Operator Diversity Floor",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that HotStuff 3-Chain QC Safety enforces at least 5 distinct log operators before accepting.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-timeout-hier",
+  "title": "WebSocket Close-Frame Handshake: Downstream-to-Upstream Deadline Attenuation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across WebSocket Close-Frame Handshake hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

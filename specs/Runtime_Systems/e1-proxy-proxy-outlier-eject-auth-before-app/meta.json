@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-outlier-eject-auth-before-app",
+  "title": "Outlier Detection Max-Ejection %: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Outlier Detection Max-Ejection % cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

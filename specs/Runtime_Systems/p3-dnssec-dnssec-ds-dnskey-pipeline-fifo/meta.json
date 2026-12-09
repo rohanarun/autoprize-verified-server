@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-pipeline-fifo",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Pipelined Request-Response FIFO Count Balance",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC DS-to-DNSKEY Digest Chain never emits more responses than received requests.",
+  "status": "open",
+  "solvers": []
+}

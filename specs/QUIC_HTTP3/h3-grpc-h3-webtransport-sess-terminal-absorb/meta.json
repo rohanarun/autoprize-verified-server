@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-webtransport-sess-terminal-absorb",
+  "title": "WebTransport Session Lifecycle: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once WebTransport Session Lifecycle enters terminal state 7, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

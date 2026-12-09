@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-lsm-cache-sf-e2e-drain-durability",
+  "title": "Singleflight -> LRU -> LSM Read: Graceful Drain + WAL Fsync Zero-Loss Composition",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that completing drain and flushing WAL in Singleflight -> LRU -> LSM Read leaves zero un-persisted committed requests.",
+  "status": "open",
+  "solvers": []
+}

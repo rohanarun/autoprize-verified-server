@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-control-uni-retry-budget-cap",
+  "title": "HTTP/3 Single Control Stream: Retry Budget Fraction Conservation",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP/3 Single Control Stream denies retries whenever retries * 5 >= requests (20% cap).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-mtls-clientauth-auth-before-app",
+  "title": "TLS 1.3 Mutual TLS ClientAuth: Authentication Precedes Application Data",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove that TLS 1.3 Mutual TLS ClientAuth cannot accept application data before reaching authenticated phase 5.",
+  "status": "open",
+  "solvers": []
+}

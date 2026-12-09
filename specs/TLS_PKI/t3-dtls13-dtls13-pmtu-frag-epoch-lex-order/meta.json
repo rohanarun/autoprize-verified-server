@@ -1,0 +1,9 @@
+{
+  "slug": "t3-dtls13-dtls13-pmtu-frag-epoch-lex-order",
+  "title": "DTLS 1.3 PMTU Handshake Fragment: Epoch-Sequence Lexicographic Ordering",
+  "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
+  "difficulty": "hard",
+  "summary": "Prove that a higher epoch in DTLS 1.3 PMTU Handshake Fragment always outranks any sequence number in an earlier epoch.",
+  "status": "open",
+  "solvers": []
+}

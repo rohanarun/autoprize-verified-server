@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-terminal-absorb",
+  "title": "gRPC Bidirectional Half-Close FSM: Terminal / Closed State Absorbing Invariant",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once gRPC Bidirectional Half-Close FSM enters terminal state 7, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

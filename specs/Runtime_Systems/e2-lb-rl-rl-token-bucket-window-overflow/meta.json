@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-token-bucket-window-overflow",
+  "title": "Token Bucket Burst & Refill Cap: Window Update Upper-Bound Overflow Guard",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that Token Bucket Burst & Refill Cap rejects any credit increment that would exceed cap 1000.",
+  "status": "open",
+  "solvers": []
+}

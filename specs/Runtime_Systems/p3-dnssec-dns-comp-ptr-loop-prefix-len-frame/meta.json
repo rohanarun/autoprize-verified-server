@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-loop-prefix-len-frame",
+  "title": "DNS Compression Pointer Acyclicity: Length-Prefixed Wire Frame Slice Bounds",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a length-prefixed DNS Compression Pointer Acyclicity frame from a buffer never reads past buffer end.",
+  "status": "open",
+  "solvers": []
+}

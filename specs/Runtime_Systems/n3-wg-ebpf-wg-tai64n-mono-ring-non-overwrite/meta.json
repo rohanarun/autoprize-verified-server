@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-tai64n-mono-ring-non-overwrite",
+  "title": "WireGuard TAI64N Anti-Replay: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard TAI64N Anti-Replay enqueue preserves head <= tail <= head + 12.",
+  "status": "open",
+  "solvers": []
+}

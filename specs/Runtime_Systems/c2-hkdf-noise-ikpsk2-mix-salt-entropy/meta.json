@@ -1,0 +1,9 @@
+{
+  "slug": "c2-hkdf-noise-ikpsk2-mix-salt-entropy",
+  "title": "Noise IKpsk2 PSK MixKey: Salt Length Alignment With Hash Digest Size",
+  "area": "HKDF, Key Schedules & Transcript Binding",
+  "difficulty": "hard",
+  "summary": "Prove that zero-padding a short salt in Noise IKpsk2 PSK MixKey always yields a 32-byte salt.",
+  "status": "open",
+  "solvers": []
+}

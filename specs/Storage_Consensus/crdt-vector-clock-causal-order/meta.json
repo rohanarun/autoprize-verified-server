@@ -4,6 +4,10 @@
   "area": "Storage Engine, WAL, MVCC, B-Tree, LSM & Distributed Consensus",
   "difficulty": "hard",
   "summary": "Pointwise-max merge of two vector clocks is the least upper bound in the causal partial order.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "saatvik-viniak",
+    "daniel"
+  ]
 }

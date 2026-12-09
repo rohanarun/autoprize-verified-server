@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-bounded-reach",
+  "title": "Upstream <= Downstream Timeout: Bounded Completion Within Max Protocol Flights",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 12 forward steps in Upstream <= Downstream Timeout always reach terminal phase 12.",
+  "status": "open",
+  "solvers": []
+}

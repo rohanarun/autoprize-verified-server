@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dot-rfc7858-len-header-cap",
+  "title": "DoT RFC 7858 2-Byte Length Prefix: Header Count & Total Byte Budget Enforcement",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "very hard",
+  "summary": "Prove that DoT RFC 7858 2-Byte Length Prefix rejects headers exceeding count 512 or total bytes 65535.",
+  "status": "open",
+  "solvers": []
+}

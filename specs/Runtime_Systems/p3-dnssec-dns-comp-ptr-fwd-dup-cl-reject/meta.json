@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-comp-ptr-fwd-dup-cl-reject",
+  "title": "DNS Forward Pointer Rejection: Duplicate Conflicting Content-Length Rejection",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS Forward Pointer Rejection accepts two Content-Length headers iff their parsed values match.",
+  "status": "open",
+  "solvers": []
+}

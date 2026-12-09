@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-operator-diversity-commit-mono",
+  "title": "CT Distinct-Operator Diversity: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that CT Distinct-Operator Diversity commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

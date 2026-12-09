@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-slo-error-budget-lsn-strict-mono",
+  "title": "SLO Error-Budget Burn Rate: WAL LSN / Generation Strict Monotonicity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "hard",
+  "summary": "Prove that appending a non-empty record in SLO Error-Budget Burn Rate strictly increases the LSN.",
+  "status": "open",
+  "solvers": []
+}

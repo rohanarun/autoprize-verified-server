@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ttl-dec-ttl-dec-safe",
+  "title": "IPv4 TTL Decrement & Zero-Drop: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in IPv4 TTL Decrement & Zero-Drop strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

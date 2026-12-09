@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-nvme-atomic-drain-to-zero",
+  "title": "NVMe Atomic Write Boundary Guard: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in NVMe Atomic Write Boundary Guard reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-hqc-256-hybrid-combiner",
+  "title": "HQC-256 Code-Based KEM: Hybrid Classical+PQ Combiner Non-Degeneracy",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "very hard",
+  "summary": "Prove that the HQC-256 Code-Based KEM hybrid combiner preserves both classical and post-quantum secret contributions.",
+  "status": "open",
+  "solvers": []
+}

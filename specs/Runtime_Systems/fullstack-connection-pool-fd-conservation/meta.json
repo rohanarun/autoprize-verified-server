@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that a server managing a fixed-size DB connection pool (`poolSize`) and bounded client sockets (`maxClients`) preserves `activeDb + idleDb = poolSize` and `activeClients + activeDb <= maxClients + poolSize`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-rekey-zero-reset",
+  "title": "AEGIS-128L: Epoch Advance Resets Counter & Preserves Total Messages",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "very hard",
+  "summary": "Prove that AEGIS-128L total-message accounting is preserved across any sequence of N encryptions with rekeying.",
+  "status": "open",
+  "solvers": []
+}

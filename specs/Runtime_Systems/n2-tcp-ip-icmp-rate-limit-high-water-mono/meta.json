@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-icmp-rate-limit-high-water-mono",
+  "title": "ICMP Unreachable Rate-Limit Cap: High-Water Mark Monotonicity",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that accepting any packet in ICMP Unreachable Rate-Limit Cap never decreases the sliding-window high-water mark.",
+  "status": "open",
+  "solvers": []
+}

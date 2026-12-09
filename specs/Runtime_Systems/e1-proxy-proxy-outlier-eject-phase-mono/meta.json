@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-outlier-eject-phase-mono",
+  "title": "Outlier Detection Max-Ejection %: Handshake / Protocol Phase Monotonicity",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in Outlier Detection Max-Ejection % never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-varint-enc-aimd-clamp",
+  "title": "QUIC RFC 9000 VarInt Minimal Enc: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in QUIC RFC 9000 VarInt Minimal Enc keep concurrency inside [1, 16384].",
+  "status": "open",
+  "solvers": []
+}

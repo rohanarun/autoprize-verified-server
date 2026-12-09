@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis256-tag-trunc",
+  "title": "AEGIS-256: Authentication Tag Length Lower Bound",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that AEGIS-256 rejects any ciphertext shorter than its 16-byte authentication tag.",
+  "status": "open",
+  "solvers": []
+}

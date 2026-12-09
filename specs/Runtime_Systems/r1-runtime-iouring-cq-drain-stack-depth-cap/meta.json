@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-iouring-cq-drain-stack-depth-cap",
+  "title": "io_uring CQ Completion Accounting: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that io_uring CQ Completion Accounting stack frame allocation never exceeds the 4096-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

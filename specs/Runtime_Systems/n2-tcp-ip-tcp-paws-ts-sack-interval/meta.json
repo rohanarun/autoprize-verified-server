@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-sack-interval",
+  "title": "TCP PAWS Timestamp Wrap Guard: SACK / ACK Interval Merge Containment",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "hard",
+  "summary": "Prove that coalescing two overlapping intervals in TCP PAWS Timestamp Wrap Guard contains every point of both intervals.",
+  "status": "open",
+  "solvers": []
+}

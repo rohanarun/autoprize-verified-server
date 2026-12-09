@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-aegis128l-nonce-inj",
+  "title": "AEGIS-128L: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the AEGIS-128L epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

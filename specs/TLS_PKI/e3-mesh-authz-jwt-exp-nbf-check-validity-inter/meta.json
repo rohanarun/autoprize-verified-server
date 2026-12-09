@@ -1,0 +1,9 @@
+{
+  "slug": "e3-mesh-authz-jwt-exp-nbf-check-validity-inter",
+  "title": "JWT exp/nbf Clock-Skew Window: Certificate / Token Validity Window Intersection",
+  "area": "mTLS Service Mesh, Zero-Trust AuthZ, OAuth2/JWT & Edge WAF",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in JWT exp/nbf Clock-Skew Window is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

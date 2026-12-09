@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-cb-retry-idemp-e2e-backpress",
+  "title": "CircuitBreaker -> Retry -> WAL: End-to-End Backpressure Memory Ceiling",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "hard",
+  "summary": "Prove that bounding queue depth at each stage of CircuitBreaker -> Retry -> WAL bounds total in-flight memory.",
+  "status": "open",
+  "solvers": []
+}

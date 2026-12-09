@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-mtls-rbac-db-e2e-audit-completeness",
+  "title": "mTLS -> SPIFFE -> RBAC -> MVCC: End-to-End Every Mutating Request Audited",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that executing a batch of k authorized mutations in mTLS -> SPIFFE -> RBAC -> MVCC appends k audit entries.",
+  "status": "open",
+  "solvers": []
+}

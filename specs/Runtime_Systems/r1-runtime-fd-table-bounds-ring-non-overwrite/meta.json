@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-fd-table-bounds-ring-non-overwrite",
+  "title": "File Descriptor Table Bounds: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that File Descriptor Table Bounds enqueue preserves head <= tail <= head + 1024.",
+  "status": "open",
+  "solvers": []
+}

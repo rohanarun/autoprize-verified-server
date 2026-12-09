@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-blocked-cap-fatal-abort",
+  "title": "QPACK Max Blocked Streams Cap: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of QPACK Max Blocked Streams Cap immediately transitions to closed state 10.",
+  "status": "open",
+  "solvers": []
+}

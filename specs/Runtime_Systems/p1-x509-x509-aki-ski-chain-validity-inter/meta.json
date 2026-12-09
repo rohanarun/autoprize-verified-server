@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-aki-ski-chain-validity-inter",
+  "title": "X.509 AKI/SKI Chaining Invariant: Certificate / Token Validity Window Intersection",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting two validity intervals in X.509 AKI/SKI Chaining Invariant is contained in both parent intervals.",
+  "status": "open",
+  "solvers": []
+}

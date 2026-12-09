@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dns-0x20-case-bind-label-bound",
+  "title": "DNS 0x20 Mixed-Case Anti-Spoof: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNS 0x20 Mixed-Case Anti-Spoof parser enforces every field length <= 63 and total length <= 255.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-cache-stampede-sf-cache-cap-inv",
+  "title": "Singleflight Cache-Stampede Guard: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in Singleflight Cache-Stampede Guard never exceeds capacity 256.",
+  "status": "open",
+  "solvers": []
+}

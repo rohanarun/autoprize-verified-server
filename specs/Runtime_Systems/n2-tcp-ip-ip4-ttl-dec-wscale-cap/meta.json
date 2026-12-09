@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-ip4-ttl-dec-wscale-cap",
+  "title": "IPv4 TTL Decrement & Zero-Drop: Window-Scale / Shift Parameter Upper Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that IPv4 TTL Decrement & Zero-Drop clamps shift factors to at most 255, preventing 32-bit shift UB.",
+  "status": "open",
+  "solvers": []
+}

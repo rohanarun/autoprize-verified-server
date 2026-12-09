@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-stateless-reset-drr-quantum",
+  "title": "QUIC Stateless Reset Token Guard: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in QUIC Stateless Reset Token Guard consumes at most deficit + 16 bytes.",
+  "status": "open",
+  "solvers": []
+}

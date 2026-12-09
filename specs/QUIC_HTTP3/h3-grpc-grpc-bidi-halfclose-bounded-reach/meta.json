@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-bounded-reach",
+  "title": "gRPC Bidirectional Half-Close FSM: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 7 forward steps in gRPC Bidirectional Half-Close FSM always reach terminal phase 7.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-repl-slot-pin-drain-to-zero",
+  "title": "Replication Slot WAL Retention: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Replication Slot WAL Retention reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

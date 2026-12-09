@@ -1,0 +1,9 @@
+{
+  "slug": "c1-aead-chacha20-poly1305-nonce-inj",
+  "title": "ChaCha20-Poly1305: Nonce Uniqueness Under Counter Increment",
+  "area": "AEAD, Nonce Management & Key Rotation",
+  "difficulty": "hard",
+  "summary": "Prove that distinct sequence counters within the ChaCha20-Poly1305 epoch produce distinct nonces.",
+  "status": "open",
+  "solvers": []
+}

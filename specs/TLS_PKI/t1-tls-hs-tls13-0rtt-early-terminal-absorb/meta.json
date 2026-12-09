@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-0rtt-early-terminal-absorb",
+  "title": "TLS 1.3 0-RTT Early Data: Terminal / Closed State Absorbing Invariant",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once TLS 1.3 0-RTT Early Data enters terminal state 8, no further transition can leave it.",
+  "status": "open",
+  "solvers": []
+}

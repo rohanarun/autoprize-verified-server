@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-ecdsa-p384-lows-rej-norm-bound",
+  "title": "ECDSA P-384 Low-S Canonical: Rejection Sampling Infinity-Norm Bound",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that ECDSA P-384 Low-S Canonical accepts a candidate signature vector only when its norm stays strictly below gamma - beta.",
+  "status": "open",
+  "solvers": []
+}

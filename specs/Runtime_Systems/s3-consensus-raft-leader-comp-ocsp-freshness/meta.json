@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-raft-leader-comp-ocsp-freshness",
+  "title": "Raft Leader Completeness Quorum: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Raft Leader Completeness Quorum rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p1-x509-x509-der-int-min-scope-atten",
+  "title": "ASN.1 DER Minimal Integer Encoding: Privilege / Scope Attenuation Monotonicity",
+  "area": "X.509 Certificate Chain Validation & Name Constraints",
+  "difficulty": "very hard",
+  "summary": "Prove that intersecting delegated scopes in ASN.1 DER Minimal Integer Encoding never escalates permissions (bitmask subset).",
+  "status": "open",
+  "solvers": []
+}

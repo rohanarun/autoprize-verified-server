@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-status-code-map-auth-before-app",
+  "title": "gRPC-over-HTTP/2 Status Mapping: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that gRPC-over-HTTP/2 Status Mapping cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

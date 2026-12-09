@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-caa-issuewild-tag-commit-mono",
+  "title": "DNS CAA issuewild Wildcard Guard: Commit Index / Tree Head Monotonicity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "hard",
+  "summary": "Prove by induction that DNS CAA issuewild Wildcard Guard commit index is non-decreasing across any sequence of updates.",
+  "status": "open",
+  "solvers": []
+}

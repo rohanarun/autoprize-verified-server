@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-bucket-multi-step",
+  "title": "QUIC Path Migration Challenge/Resp: Multi-Step Token Bucket Invariant Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in QUIC Path Migration Challenge/Resp preserve tokens <= 16.",
+  "status": "open",
+  "solvers": []
+}

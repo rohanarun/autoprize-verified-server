@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-falcon-1024-ct-cswap-inv",
+  "title": "FN-DSA / Falcon-1024: Constant-Time Conditional Swap Involution",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that applying FN-DSA / Falcon-1024 conditional swap twice with the same secret bit restores (a, b).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "t2-tls-rec-tls13-ktls-tx-offload-seq-strict-lt",
+  "title": "kTLS TX Offload SeqNo Sync: Sequence Number Overflow Boundary Guard",
+  "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
+  "difficulty": "hard",
+  "summary": "Prove that kTLS TX Offload SeqNo Sync halts before the sequence counter wraps around 16384.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-lsm-manifest-ver-cache-cap-inv",
+  "title": "LSM Manifest Atomic Version Edit: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in LSM Manifest Atomic Version Edit never exceeds capacity 1024.",
+  "status": "open",
+  "solvers": []
+}

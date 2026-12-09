@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-ack-delay-bound-bucket-refill-cap",
+  "title": "QUIC RFC 9002 ACK Delay Clamping: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC RFC 9002 ACK Delay Clamping never exceeds burst capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

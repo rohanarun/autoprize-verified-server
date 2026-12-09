@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-goaway-shrink",
+  "title": "QPACK Required Insert Count Bound: GOAWAY Last-ID Non-Increasing Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that repeated GOAWAY frames in QPACK Required Insert Count Bound can only decrease or maintain the advertised last ID.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-wfq-finish-aimd-clamp",
+  "title": "Weighted Fair Queuing Virtual Time: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Weighted Fair Queuing Virtual Time keep concurrency inside [1, 4096].",
+  "status": "open",
+  "solvers": []
+}

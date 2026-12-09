@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-lsn-mono-drain-to-zero",
+  "title": "WAL LSN Strict Monotonicity: Graceful Shutdown In-Flight Request Drain",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in WAL LSN Strict Monotonicity reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

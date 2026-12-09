@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-aimd-clamp",
+  "title": "Power-of-Two-Choices Queue Bound: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in Power-of-Two-Choices Queue Bound keep concurrency inside [1, 128].",
+  "status": "open",
+  "solvers": []
+}

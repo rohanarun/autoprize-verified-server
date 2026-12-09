@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-204-304-nobody-label-bound",
+  "title": "HTTP/1.1 204/304 Zero-Body Rule: Wire Label / Field Length Upper Bound",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 204/304 Zero-Body Rule parser enforces every field length <= 64 and total length <= 4096.",
+  "status": "open",
+  "solvers": []
+}

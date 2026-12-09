@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-log-ring-drop-cnt-replay-idemp",
+  "title": "Async Log Ring Drop Accounting: Crash Replay / Idempotent Convergence",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that replaying the same Async Log Ring Drop Accounting log prefix twice yields the identical recovered LSN.",
+  "status": "open",
+  "solvers": []
+}

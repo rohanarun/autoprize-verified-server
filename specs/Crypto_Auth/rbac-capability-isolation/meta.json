@@ -6,6 +6,7 @@
   "summary": "Prove that a multi-tenant server's capability delegation & RBAC engine enforces strict cross-tenant isolation, monotone permission attenuation, and immediate revocation across arbitrary delegation chains.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

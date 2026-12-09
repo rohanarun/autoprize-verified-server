@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-lsm-cache-sf-e2e-audit-completeness",
+  "title": "Singleflight -> LRU -> LSM Read: End-to-End Every Mutating Request Audited",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that executing a batch of k authorized mutations in Singleflight -> LRU -> LSM Read appends k audit entries.",
+  "status": "open",
+  "solvers": []
+}

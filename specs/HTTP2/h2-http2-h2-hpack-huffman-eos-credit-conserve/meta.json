@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-hpack-huffman-eos-credit-conserve",
+  "title": "HPACK Huffman EOS Padding Check: Flow-Control Credit Conservation Law",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that consuming credit in HPACK Huffman EOS Padding Check preserves sent + remaining = limit.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-ring-hash-bucket-multi-step",
+  "title": "Consistent Ring Hash Monotonicity: Multi-Step Token Bucket Invariant Preservation",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that arbitrary sequences of refills and spends in Consistent Ring Hash Monotonicity preserve tokens <= 1024.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-slab-align-disjoint",
+  "title": "Atomic RefCount Zero-Drop Safety: Slab / Arena Allocation Non-Overlap & Alignment",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "very hard",
+  "summary": "Prove that two distinct slot indices in Atomic RefCount Zero-Drop Safety occupy strictly disjoint byte ranges of size 1.",
+  "status": "open",
+  "solvers": []
+}

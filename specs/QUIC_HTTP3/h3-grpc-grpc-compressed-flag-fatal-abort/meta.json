@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-compressed-flag-fatal-abort",
+  "title": "gRPC Compressed-Flag Bit 0/1 Check: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC Compressed-Flag Bit 0/1 Check immediately transitions to closed state 6.",
+  "status": "open",
+  "solvers": []
+}

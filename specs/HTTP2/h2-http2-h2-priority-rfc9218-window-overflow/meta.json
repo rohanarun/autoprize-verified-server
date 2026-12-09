@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-priority-rfc9218-window-overflow",
+  "title": "HTTP/2 RFC 9218 Extensible Priority: Window Update Upper-Bound Overflow Guard",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/2 RFC 9218 Extensible Priority rejects any credit increment that would exceed cap 8.",
+  "status": "open",
+  "solvers": []
+}

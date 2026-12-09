@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-saga-comp-order-crdt-assoc",
+  "title": "Saga Reverse Compensation Order: CRDT Join-Semilattice Associativity & Idempotence",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "hard",
+  "summary": "Prove that the Saga Reverse Compensation Order merge operator is both associative and idempotent.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-nsec3-iter-label-bound",
+  "title": "DNSSEC NSEC3 Iteration Cap: Wire Label / Field Length Upper Bound",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC NSEC3 Iteration Cap parser enforces every field length <= 50 and total length <= 150.",
+  "status": "open",
+  "solvers": []
+}

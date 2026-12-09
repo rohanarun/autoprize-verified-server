@@ -4,6 +4,9 @@
   "area": "Full-Stack Compositional",
   "difficulty": "hard",
   "summary": "Prove that concatenating redacted HTTP headers, redacted request fields, and redacted error fields into a single exported log event guarantees zero unredacted sensitive fields in the exported payload.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent",
+    "daniel"
+  ]
 }

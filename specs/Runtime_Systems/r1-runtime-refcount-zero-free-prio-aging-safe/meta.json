@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-refcount-zero-free-prio-aging-safe",
+  "title": "Atomic RefCount Zero-Drop Safety: Priority Scheduler Aging Safety (0 < maxPrio)",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Atomic RefCount Zero-Drop Safety aging increments waiting tasks up to maxPrio and never exceeds maxPrio (with 0 < maxPrio).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-xdp-synproxy-chk-ring-pop-safe",
+  "title": "XDP SYN-Proxy Cookie Verification: Ring Buffer Consumer Non-Underflow",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that XDP SYN-Proxy Cookie Verification dequeue never advances head past tail.",
+  "status": "open",
+  "solvers": []
+}

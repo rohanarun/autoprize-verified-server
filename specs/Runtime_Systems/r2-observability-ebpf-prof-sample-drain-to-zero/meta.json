@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-ebpf-prof-sample-drain-to-zero",
+  "title": "Continuous Profiler Sample Budget: Graceful Shutdown In-Flight Request Drain",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that completing n in-flight requests in Continuous Profiler Sample Budget reduces the active count to 0.",
+  "status": "open",
+  "solvers": []
+}

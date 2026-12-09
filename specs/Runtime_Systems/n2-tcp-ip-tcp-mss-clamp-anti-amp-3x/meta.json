@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-mss-clamp-anti-amp-3x",
+  "title": "TCP MSS Clamping Floor/Ceiling: Unverified-Peer 3x Anti-Amplification Bound",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TCP MSS Clamping Floor/Ceiling never transmits more than 3 * recvBytes before peer address validation.",
+  "status": "open",
+  "solvers": []
+}

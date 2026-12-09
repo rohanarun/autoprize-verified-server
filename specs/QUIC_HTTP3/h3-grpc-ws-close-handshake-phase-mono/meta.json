@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-close-handshake-phase-mono",
+  "title": "WebSocket Close-Frame Handshake: Handshake / Protocol Phase Monotonicity",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that valid transitions in WebSocket Close-Frame Handshake never regress to an earlier phase.",
+  "status": "open",
+  "solvers": []
+}

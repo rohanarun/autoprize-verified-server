@@ -1,0 +1,9 @@
+{
+  "slug": "r2-observability-pii-redact-scrub-audit-chain-len",
+  "title": "Structured Log PII Redaction: Tamper-Evident Audit Chain Index Continuity",
+  "area": "Observability, Tracing, Metrics & Graceful Shutdown",
+  "difficulty": "very hard",
+  "summary": "Prove that appending k audit records to Structured Log PII Redaction advances sequence length by exactly k.",
+  "status": "open",
+  "solvers": []
+}

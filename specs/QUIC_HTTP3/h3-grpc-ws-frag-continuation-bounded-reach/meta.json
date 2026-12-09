@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-frag-continuation-bounded-reach",
+  "title": "WebSocket Fragmented Frame FSM: Bounded Completion Within Max Protocol Flights",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that 7 forward steps in WebSocket Fragmented Frame FSM always reach terminal phase 7.",
+  "status": "open",
+  "solvers": []
+}

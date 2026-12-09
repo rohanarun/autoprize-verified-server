@@ -1,0 +1,9 @@
+{
+  "slug": "p2-ct-acme-ct-merkle-inclusion-crdt-comm",
+  "title": "CT Merkle Audit Path Inclusion: CRDT Join-Semilattice Commutativity",
+  "area": "Revocation, Certificate Transparency & ACME",
+  "difficulty": "very hard",
+  "summary": "Prove that the CT Merkle Audit Path Inclusion pointwise max merge operator is commutative.",
+  "status": "open",
+  "solvers": []
+}

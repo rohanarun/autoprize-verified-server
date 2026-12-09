@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cubic-cwnd-window-overflow",
+  "title": "QUIC CUBIC Congestion Window: Window Update Upper-Bound Overflow Guard",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that QUIC CUBIC Congestion Window rejects any credit increment that would exceed cap 131072.",
+  "status": "open",
+  "solvers": []
+}

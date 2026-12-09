@@ -1,0 +1,9 @@
+{
+  "slug": "n3-wg-ebpf-wg-rekey-after-msg-ring-non-overwrite",
+  "title": "WireGuard REKEY_AFTER_MESSAGES: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "WireGuard Noise_IKpsk2, XDP & eBPF Verifier Safety",
+  "difficulty": "hard",
+  "summary": "Prove that WireGuard REKEY_AFTER_MESSAGES enqueue preserves head <= tail <= head + 65536.",
+  "status": "open",
+  "solvers": []
+}

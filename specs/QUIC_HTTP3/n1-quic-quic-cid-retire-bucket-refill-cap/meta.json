@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-cid-retire-bucket-refill-cap",
+  "title": "QUIC Active CID Limit & Retire: Token Bucket Refill Burst Ceiling",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "hard",
+  "summary": "Prove that refilling QUIC Active CID Limit & Retire never exceeds burst capacity 8.",
+  "status": "open",
+  "solvers": []
+}

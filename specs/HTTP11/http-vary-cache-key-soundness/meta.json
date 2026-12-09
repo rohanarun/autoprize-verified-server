@@ -6,6 +6,7 @@
   "summary": "Prove that projecting request headers onto the Vary field list produces distinct cache keys whenever two requests differ on any Vary-nominated header.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

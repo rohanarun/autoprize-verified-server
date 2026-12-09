@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-continuation-atom-aimd-clamp",
+  "title": "HTTP/2 CONTINUATION Block Atomicity: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 CONTINUATION Block Atomicity keep concurrency inside [1, 16384].",
+  "status": "open",
+  "solvers": []
+}

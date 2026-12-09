@@ -1,0 +1,9 @@
+{
+  "slug": "r3-e2e-comp-e2e-pq-tls-exporter-e2e-deadline-mono",
+  "title": "Hybrid ML-KEM -> TLS -> Exporter: End-to-End Compositional Deadline Conservation",
+  "area": "End-to-End Compositional Server Verification",
+  "difficulty": "very hard",
+  "summary": "Prove that subtracting per-hop latency across Hybrid ML-KEM -> TLS -> Exporter never exceeds the caller's original SLA deadline.",
+  "status": "open",
+  "solvers": []
+}

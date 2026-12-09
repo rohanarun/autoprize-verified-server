@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-h3-qpack-ric-bound-auth-before-app",
+  "title": "QPACK Required Insert Count Bound: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that QPACK Required Insert Count Bound cannot accept application data before reaching authenticated phase 4.",
+  "status": "open",
+  "solvers": []
+}

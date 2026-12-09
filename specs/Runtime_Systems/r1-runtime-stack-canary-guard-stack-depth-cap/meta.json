@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-stack-canary-guard-stack-depth-cap",
+  "title": "Async Task Stack Guard Bounds: Verifier Stack / Call-Frame Depth Bound",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Async Task Stack Guard Bounds stack frame allocation never exceeds the 65536-byte stack limit.",
+  "status": "open",
+  "solvers": []
+}

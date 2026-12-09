@@ -1,0 +1,9 @@
+{
+  "slug": "s1-wal-wal-crc32c-frame-span-time-ord",
+  "title": "WAL Torn-Write CRC32C Framing: Span / Event Start <= End Timestamp Ordering",
+  "area": "Write-Ahead Logging, Crash Recovery & Checkpointing",
+  "difficulty": "very hard",
+  "summary": "Prove that clamping span end time in WAL Torn-Write CRC32C Framing guarantees start <= end and non-negative duration.",
+  "status": "open",
+  "solvers": []
+}

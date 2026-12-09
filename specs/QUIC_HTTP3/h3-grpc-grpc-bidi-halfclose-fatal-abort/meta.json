@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-grpc-bidi-halfclose-fatal-abort",
+  "title": "gRPC Bidirectional Half-Close FSM: Fatal Error Immediately Forces Closed State",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that raising a fatal error at any phase of gRPC Bidirectional Half-Close FSM immediately transitions to closed state 7.",
+  "status": "open",
+  "solvers": []
+}

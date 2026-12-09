@@ -1,0 +1,9 @@
+{
+  "slug": "s3-consensus-2pc-atomic-commit-ocsp-freshness",
+  "title": "Two-Phase Commit Atomicity: OCSP / Revocation Freshness Window Soundness",
+  "area": "Raft, Paxos, Distributed Transactions & Replication",
+  "difficulty": "very hard",
+  "summary": "Prove that Two-Phase Commit Atomicity rejects any response whose nextUpdate has elapsed.",
+  "status": "open",
+  "solvers": []
+}

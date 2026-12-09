@@ -1,0 +1,9 @@
+{
+  "slug": "h3-grpc-ws-control-no-frag-auth-before-app",
+  "title": "WebSocket Control Frame <= 125B: Authentication Precedes Application Data",
+  "area": "HTTP/3, QPACK, WebSockets & gRPC Framing",
+  "difficulty": "hard",
+  "summary": "Prove that WebSocket Control Frame <= 125B cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

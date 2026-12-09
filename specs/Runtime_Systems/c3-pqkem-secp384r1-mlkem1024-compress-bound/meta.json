@@ -1,0 +1,9 @@
+{
+  "slug": "c3-pqkem-secp384r1-mlkem1024-compress-bound",
+  "title": "P-384+ML-KEM-1024 Hybrid: Ciphertext Compression Bit-Width Range",
+  "area": "Post-Quantum KEM & Hybrid Key Exchange",
+  "difficulty": "hard",
+  "summary": "Prove that P-384+ML-KEM-1024 Hybrid d-bit coefficient compression produces values strictly below 2^d.",
+  "status": "open",
+  "solvers": []
+}

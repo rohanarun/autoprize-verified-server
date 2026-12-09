@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-rl-concurrency-aimd-drr-quantum",
+  "title": "Adaptive AIMD Concurrency Limit: Deficit Round-Robin Quantum Fairness Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that a DRR round in Adaptive AIMD Concurrency Limit consumes at most deficit + 16 bytes.",
+  "status": "open",
+  "solvers": []
+}

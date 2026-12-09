@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-cache-cap-inv",
+  "title": "MVCC Read-Your-Own-Writes Rule: Cache Eviction Capacity Invariant",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "hard",
+  "summary": "Prove by induction that a sequence of inserts/evicts in MVCC Read-Your-Own-Writes Rule never exceeds capacity 1000.",
+  "status": "open",
+  "solvers": []
+}

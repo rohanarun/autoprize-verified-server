@@ -1,0 +1,9 @@
+{
+  "slug": "h2-http2-h2-goaway-lastid-aimd-clamp",
+  "title": "HTTP/2 GOAWAY Last-Stream-ID Gate: AIMD Concurrency Limit Floor & Ceiling",
+  "area": "HTTP/2 Multiplexing, Flow Control & HPACK",
+  "difficulty": "very hard",
+  "summary": "Prove that additive increase and multiplicative decrease in HTTP/2 GOAWAY Last-Stream-ID Gate keep concurrency inside [1, 1024].",
+  "status": "open",
+  "solvers": []
+}

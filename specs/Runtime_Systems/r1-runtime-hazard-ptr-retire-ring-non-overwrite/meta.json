@@ -1,0 +1,9 @@
+{
+  "slug": "r1-runtime-hazard-ptr-retire-ring-non-overwrite",
+  "title": "Hazard Pointer Safe Reclamation: Ring Buffer Producer-Consumer Non-Overwrite",
+  "area": "Async Runtime, Lock-Free Queues, Arenas & Work-Stealing",
+  "difficulty": "hard",
+  "summary": "Prove that Hazard Pointer Safe Reclamation enqueue preserves head <= tail <= head + 128.",
+  "status": "open",
+  "solvers": []
+}

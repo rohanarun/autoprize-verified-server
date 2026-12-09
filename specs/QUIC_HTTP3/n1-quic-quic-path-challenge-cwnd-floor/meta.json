@@ -1,0 +1,9 @@
+{
+  "slug": "n1-quic-quic-path-challenge-cwnd-floor",
+  "title": "QUIC Path Migration Challenge/Resp: Congestion Window Minimum Floor Preservation",
+  "area": "QUIC Transport, Streams, Loss Recovery & Congestion Control",
+  "difficulty": "very hard",
+  "summary": "Prove that multiplicative decrease in QUIC Path Migration Challenge/Resp never drops cwnd below minimum floor 1.",
+  "status": "open",
+  "solvers": []
+}

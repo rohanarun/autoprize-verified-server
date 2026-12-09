@@ -1,0 +1,9 @@
+{
+  "slug": "p3-dnssec-dnssec-ds-dnskey-ttl-decay-zero",
+  "title": "DNSSEC DS-to-DNSKEY Digest Chain: Cache Entry TTL Decay Monotonicity to Zero",
+  "area": "DNS Wire Protocol, DNSSEC & Encrypted DNS (DoH/DoT/DoQ)",
+  "difficulty": "hard",
+  "summary": "Prove that advancing wall-clock time in DNSSEC DS-to-DNSKEY Digest Chain monotonically decays remaining TTL to 0.",
+  "status": "open",
+  "solvers": []
+}

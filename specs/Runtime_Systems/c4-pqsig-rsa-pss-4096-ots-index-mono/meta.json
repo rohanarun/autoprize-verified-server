@@ -1,0 +1,9 @@
+{
+  "slug": "c4-pqsig-rsa-pss-4096-ots-index-mono",
+  "title": "RSA-PSS-4096 Salt Length Check: Stateful OTS Index Single-Use Monotonicity",
+  "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
+  "difficulty": "hard",
+  "summary": "Prove that RSA-PSS-4096 Salt Length Check never reuses a one-time signature leaf index across consecutive signings.",
+  "status": "open",
+  "solvers": []
+}

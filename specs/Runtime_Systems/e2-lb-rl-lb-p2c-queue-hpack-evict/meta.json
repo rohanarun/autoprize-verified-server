@@ -1,0 +1,9 @@
+{
+  "slug": "e2-lb-rl-lb-p2c-queue-hpack-evict",
+  "title": "Power-of-Two-Choices Queue Bound: Dynamic Table Eviction Capacity Bound",
+  "area": "Load Balancing, Consistent Hashing & Rate Limiting",
+  "difficulty": "hard",
+  "summary": "Prove that inserting an entry into Power-of-Two-Choices Queue Bound after eviction maintains size <= maxTableSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "h1-http11-http11-header-cap-label-bound",
+  "title": "HTTP/1.1 Max Header Count/Bytes: Wire Label / Field Length Upper Bound",
+  "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 Max Header Count/Bytes parser enforces every field length <= 100 and total length <= 8192.",
+  "status": "open",
+  "solvers": []
+}

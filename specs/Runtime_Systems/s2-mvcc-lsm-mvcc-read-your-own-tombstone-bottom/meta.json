@@ -1,0 +1,9 @@
+{
+  "slug": "s2-mvcc-lsm-mvcc-read-your-own-tombstone-bottom",
+  "title": "MVCC Read-Your-Own-Writes Rule: LSM Tombstone Drop Only At Bottom Level",
+  "area": "MVCC, Snapshot Isolation, B+-Tree & LSM Compaction",
+  "difficulty": "very hard",
+  "summary": "Prove that MVCC Read-Your-Own-Writes Rule preserves tombstones at every non-bottom compaction level.",
+  "status": "open",
+  "solvers": []
+}

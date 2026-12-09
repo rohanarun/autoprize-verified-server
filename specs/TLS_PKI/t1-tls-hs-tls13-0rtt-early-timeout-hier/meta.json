@@ -1,0 +1,9 @@
+{
+  "slug": "t1-tls-hs-tls13-0rtt-early-timeout-hier",
+  "title": "TLS 1.3 0-RTT Early Data: Downstream-to-Upstream Deadline Attenuation",
+  "area": "TLS 1.3 Handshake State Machine & Extensions",
+  "difficulty": "very hard",
+  "summary": "Prove that propagating deadlines across TLS 1.3 0-RTT Early Data hops never extends the remaining budget.",
+  "status": "open",
+  "solvers": []
+}

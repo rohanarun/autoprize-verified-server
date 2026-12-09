@@ -4,6 +4,8 @@
   "area": "Rate Limiting & Quotas",
   "difficulty": "very hard",
   "summary": "Prove that a rate limiter allowing temporary token borrowing up to `maxDebt` always keeps `debt <= maxDebt` and conserves net balance `credits + borrowed - debt - repaid`.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

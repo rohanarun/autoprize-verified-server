@@ -1,0 +1,9 @@
+{
+  "slug": "e1-proxy-proxy-timeout-hier-auth-before-app",
+  "title": "Upstream <= Downstream Timeout: Authentication Precedes Application Data",
+  "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
+  "difficulty": "hard",
+  "summary": "Prove that Upstream <= Downstream Timeout cannot accept application data before reaching authenticated phase 3.",
+  "status": "open",
+  "solvers": []
+}

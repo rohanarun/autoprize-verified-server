@@ -1,0 +1,9 @@
+{
+  "slug": "n2-tcp-ip-tcp-paws-ts-ttl-dec-safe",
+  "title": "TCP PAWS Timestamp Wrap Guard: TTL / Hop-Limit Strict Decrement & Expiry",
+  "area": "TCP State Machine, Congestion & IP/Routing Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that forwarding a packet in TCP PAWS Timestamp Wrap Guard strictly decreases its remaining hop count and drops at 0.",
+  "status": "open",
+  "solvers": []
+}

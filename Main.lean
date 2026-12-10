@@ -66,13 +66,18 @@ def main (args : List String) : IO Unit := do
           match walEntry with
           | some (kBytes, vBytes) =>
             let log ← logRef.get
-            let log' := appendWalRecord log kBytes vBytes
-            IO.FS.writeBinFile walPath log'
-            fsyncPath walPath.toString
-            logRef.set log'
-            storeRef.set store'
-          | none => pure ()
-          tcpWrite cfd (serializeResponse resp)
+            match appendWalBounded log kBytes vBytes with
+            | some log' =>
+              IO.FS.writeBinFile walPath log'
+              fsyncPath walPath.toString
+              logRef.set log'
+              storeRef.set store'
+              tcpWrite cfd (serializeResponse resp)
+            | none =>
+              let fullResp : HttpResponse := { status := 507, reason := "Insufficient Storage", body := "rejected: 512 KB demo WAL cap reached\n" }
+              tcpWrite cfd (serializeResponse fullResp)
+          | none =>
+            tcpWrite cfd (serializeResponse resp)
     catch _ =>
       pure ()
     tcpClose cfd

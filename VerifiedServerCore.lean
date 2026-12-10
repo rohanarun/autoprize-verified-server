@@ -53,9 +53,17 @@ def decodeWalRecordAt (b : ByteArray) (off : Nat) : Option (ByteArray × ByteArr
     else none
   else none
 
+def maxWalBytes : Nat := 524288
+def maxBodyBytes : Nat := 4096
+def maxKeyBytes : Nat := 128
+
 def appendWalRecord (log key val : ByteArray) : ByteArray :=
   let recBytes := encodeWalRecord key val
   ByteArray.mk (log.data ++ recBytes.data)
+
+def appendWalBounded (log key val : ByteArray) : Option ByteArray :=
+  let next := appendWalRecord log key val
+  if next.size ≤ maxWalBytes then some next else none
 
 theorem encodeWalRecord_size (key val : ByteArray) :
     (encodeWalRecord key val).size = 4 + key.size + val.size := by
@@ -72,6 +80,15 @@ theorem wal_append_strict_monotonic (log key val : ByteArray) :
   have hrec := encodeWalRecord_size key val
   simp only [ByteArray.size, Array.size_append] at *
   omega
+
+theorem appendWalBounded_cap (log key val log' : ByteArray)
+    (h : appendWalBounded log key val = some log') :
+    log'.size ≤ maxWalBytes := by
+  unfold appendWalBounded at h
+  dsimp only at h
+  split at h
+  · cases h; assumption
+  · cases h
 
 -- ============================================================================
 -- 2. Executable Key-Value Store (Read-Your-Own-Writes & Key Isolation)
@@ -327,13 +344,18 @@ def handleHttpRequest (store : KVStore) (req : HttpRequest) :
       let key := (req.path.drop 4).toString
       if key.isEmpty then
         ({ status := 400, reason := "Bad Request", body := "missing key\n" }, store, none)
+      else if key.toUTF8.size > maxKeyBytes then
+        ({ status := 400, reason := "Bad Request", body := "rejected: key exceeds 128 bytes\n" }, store, none)
       else if req.method == "GET" then
         match kvGet store key with
         | some v => ({ status := 200, reason := "OK", body := v ++ "\n" }, store, none)
         | none => ({ status := 404, reason := "Not Found", body := "not found\n" }, store, none)
       else if req.method == "PUT" || req.method == "POST" then
-        let store' := kvPut store key req.body
-        ({ status := 200, reason := "OK", body := "stored " ++ key ++ "\n" }, store', some (key.toUTF8, req.body.toUTF8))
+        if req.body.toUTF8.size > maxBodyBytes then
+          ({ status := 413, reason := "Payload Too Large", body := "rejected: body exceeds 4096 bytes\n" }, store, none)
+        else
+          let store' := kvPut store key req.body
+          ({ status := 200, reason := "OK", body := "stored " ++ key ++ "\n" }, store', some (key.toUTF8, req.body.toUTF8))
       else
         ({ status := 405, reason := "Method Not Allowed", body := "method not allowed\n" }, store, none)
     else

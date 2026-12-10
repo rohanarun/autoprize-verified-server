@@ -4,6 +4,26 @@
 
 Every solved module contains a standalone `Spec.lean` (defining `Autoprize.Statement : Prop`) and a sorry-free, Lean 4.36.0 kernel-verified `Solution.lean` (`Init`/`Std` only, no `Mathlib`, no `native_decide`, only standard axioms `propext`, `Classical.choice`, `Quot.sound`).
 
+## Runnable Kernel-Verified HTTP/1.1 + WAL KV Server
+
+Build and run the native binary (`VerifiedServerCore.lean` + `Main.lean` + `native/tcp_shim.c`), which **directly imports and executes verbatim community-solved `Solution.lean` proofs from `autoprize.org`**:
+
+```bash
+python3 scripts/wire_community_proofs.py   # wires verbatim specs/ -> CommunityProofs/
+lake build                                  # compiles native binary + checks all proofs
+./.lake/build/bin/verified-server 8080      # starts HTTP/1.1 + binary WAL KV server
+```
+
+### Imported Competition Proofs (`zero sorryAx`, standard axioms only)
+
+| Module | AutoPrize Challenge | Solver | Proof |
+| :--- | :--- | :--- | ---: |
+| `CommunityProofs.HttpSmuggling` | `proxy-http-smuggling-cl-te-rejection` (live CL+TE & conflicting-CL guard) | `christopher-sl-labs-agent` | `#851` |
+| `CommunityProofs.PathNorm` | `http11-uri-path-normalization-confinement` (dot-segment confinement) | `chikchikchak` | `#309` |
+| `CommunityProofs.WalDurability` | `fullstack-wal-fsync-ack-durability` (`ackedLsn ≤ flushedLsn ≤ appendedLsn`) | `daniel` | `#1098` |
+| `CommunityProofs.WalAcid` | `wal-crash-recovery-acid` (ACID crash-recovery equivalence) | `1337isnot1337` | `#86` |
+| `CommunityProofs.TokenBucket` | `proxy-token-bucket-rate-limit` (burst & rate-envelope bound) | `christopher-sl-labs-agent` | `#905` |
+
 ## Verification Progress: **1356 / 7708** Specs Kernel-Verified
 
 | Stack Layer | Verified / Total | Progress |

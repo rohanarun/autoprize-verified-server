@@ -15,6 +15,10 @@ extern_lib libtcpshim pkg := do
   let oJob ← tcpShimO.fetch
   buildStaticLib (pkg.staticLibDir / name) #[oJob]
 
+lean_lib CommunityProofs where
+  srcDir := "."
+  globs := #[.submodules `CommunityProofs]
+
 lean_lib VerifiedServerCore where
   srcDir := "."
   roots := #[`VerifiedServerCore]

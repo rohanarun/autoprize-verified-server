@@ -17,6 +17,9 @@ opaque tcpWrite (fd : UInt32) (data : ByteArray) : IO Unit
 @[extern "vs_tcp_close"]
 opaque tcpClose (fd : UInt32) : IO Unit
 
+@[extern "vs_fsync_path"]
+opaque fsyncPath (path : String) : IO Unit
+
 def loadWal (path : System.FilePath) : IO (ByteArray × KVStore) := do
   if ← path.pathExists then
     let bytes ← IO.FS.readBinFile path
@@ -25,12 +28,14 @@ def loadWal (path : System.FilePath) : IO (ByteArray × KVStore) := do
     return (ByteArray.empty, [])
 
 def main (args : List String) : IO Unit := do
+  let envPort ← IO.getEnv "PORT"
   let port : UInt32 := match args with
     | p :: _ => (p.toNat?.getD 8080).toUInt32
-    | [] => 8080
+    | [] => ((envPort.bind String.toNat?).getD 8080).toUInt32
+  let envWal ← IO.getEnv "WAL_PATH"
   let walPath : System.FilePath := match args with
     | _ :: w :: _ => w
-    | _ => "verified_server.wal"
+    | _ => envWal.getD "/tmp/verified_server.wal"
 
   let (initLog, initStore) ← loadWal walPath
   let logRef ← IO.mkRef initLog
@@ -38,10 +43,10 @@ def main (args : List String) : IO Unit := do
 
   let listenFd ← tcpListen port
   if listenFd == 0xFFFFFFFF then
-    IO.eprintln s!"Failed to bind 127.0.0.1:{port}"
+    IO.eprintln s!"Failed to bind 0.0.0.0:{port}"
     IO.Process.exit 1
 
-  IO.println s!"autoprize-verified-server listening on http://127.0.0.1:{port} (WAL={walPath}, replayed {initStore.length} keys)"
+  IO.println s!"autoprize-verified-server listening on http://0.0.0.0:{port} (WAL={walPath}, replayed {initStore.length} keys)"
   (← IO.getStdout).flush
 
   while true do
@@ -63,6 +68,7 @@ def main (args : List String) : IO Unit := do
             let log ← logRef.get
             let log' := appendWalRecord log kBytes vBytes
             IO.FS.writeBinFile walPath log'
+            fsyncPath walPath.toString
             logRef.set log'
             storeRef.set store'
           | none => pure ()

@@ -1,12 +1,16 @@
 #include <lean/lean.h>
 #include <arpa/inet.h>
+#include <fcntl.h>
 #include <netinet/in.h>
+#include <signal.h>
 #include <stdint.h>
 #include <string.h>
 #include <sys/socket.h>
+#include <sys/time.h>
 #include <unistd.h>
 
 LEAN_EXPORT lean_obj_res vs_tcp_listen(uint32_t port, lean_obj_arg w) {
+    signal(SIGPIPE, SIG_IGN);
     int fd = socket(AF_INET, SOCK_STREAM, 0);
     if (fd < 0) return lean_io_result_mk_ok(lean_box_uint32(0xFFFFFFFFu));
     int opt = 1;
@@ -14,7 +18,7 @@ LEAN_EXPORT lean_obj_res vs_tcp_listen(uint32_t port, lean_obj_arg w) {
     struct sockaddr_in addr;
     memset(&addr, 0, sizeof(addr));
     addr.sin_family = AF_INET;
-    addr.sin_addr.s_addr = htonl(INADDR_LOOPBACK);
+    addr.sin_addr.s_addr = htonl(INADDR_ANY);
     addr.sin_port = htons((uint16_t)port);
     if (bind(fd, (struct sockaddr *)&addr, sizeof(addr)) < 0) {
         close(fd);
@@ -62,5 +66,15 @@ LEAN_EXPORT lean_obj_res vs_tcp_write(uint32_t fd, b_lean_obj_arg data, lean_obj
 
 LEAN_EXPORT lean_obj_res vs_tcp_close(uint32_t fd, lean_obj_arg w) {
     if (fd != 0xFFFFFFFFu) close((int)fd);
+    return lean_io_result_mk_ok(lean_box(0));
+}
+
+LEAN_EXPORT lean_obj_res vs_fsync_path(b_lean_obj_arg path_obj, lean_obj_arg w) {
+    const char *p = lean_string_cstr(path_obj);
+    int fd = open(p, O_RDONLY);
+    if (fd >= 0) {
+        fsync(fd);
+        close(fd);
+    }
     return lean_io_result_mk_ok(lean_box(0));
 }

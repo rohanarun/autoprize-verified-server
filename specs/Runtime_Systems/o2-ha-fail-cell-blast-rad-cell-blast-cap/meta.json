@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-cell-blast-rad-cell-blast-cap",
+  "title": "Cell-Based Architecture Blast Radius: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Cell-Based Architecture Blast Radius leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

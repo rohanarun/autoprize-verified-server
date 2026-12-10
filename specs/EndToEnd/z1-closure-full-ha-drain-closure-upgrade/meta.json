@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ha-drain-closure-upgrade",
+  "title": "PDB -> Readiness -> GOAWAY -> Fsync: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in PDB -> Readiness -> GOAWAY -> Fsync preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

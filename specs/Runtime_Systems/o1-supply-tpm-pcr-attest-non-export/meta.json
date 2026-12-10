@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-non-export",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TPM 2.0 PCR Measured-Boot Attestation blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

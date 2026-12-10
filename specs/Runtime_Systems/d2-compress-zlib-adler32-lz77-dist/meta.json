@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-lz77-dist",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zlib RFC 1950 CMF/FLG Checksum Mod 31 rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

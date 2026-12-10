@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-non-export-audit-before-dec",
+  "title": "HSM Private-Key Non-Exportable Flag: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that HSM Private-Key Non-Exportable Flag returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

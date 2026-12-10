@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-dns-punycode-canonical-inj",
+  "title": "IDNA / Punycode Label Length <= 63: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in IDNA / Punycode Label Length <= 63 uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

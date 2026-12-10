@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-depth-cap",
+  "title": "JSON Duplicate Key Deterministic Reject: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that JSON Duplicate Key Deterministic Reject rejects nested structures deeper than 128.",
+  "status": "open",
+  "solvers": []
+}

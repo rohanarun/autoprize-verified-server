@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-batch-size-cap-hwm-le-leo",
+  "title": "Producer Batch Byte-Size Ceiling: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Producer Batch Byte-Size Ceiling never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

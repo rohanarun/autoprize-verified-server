@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-fwd-sim-star",
+  "title": "Protocol State-Machine Bisimulation: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Protocol State-Machine Bisimulation refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

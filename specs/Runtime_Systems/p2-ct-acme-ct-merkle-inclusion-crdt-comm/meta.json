@@ -4,6 +4,8 @@
   "area": "Revocation, Certificate Transparency & ACME",
   "difficulty": "very hard",
   "summary": "Prove that the CT Merkle Audit Path Inclusion pointwise max merge operator is commutative.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

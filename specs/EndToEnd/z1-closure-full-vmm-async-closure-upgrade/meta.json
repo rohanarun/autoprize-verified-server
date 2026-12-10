@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-upgrade",
+  "title": "GuardPage -> Arena -> io_uring -> Task: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in GuardPage -> Arena -> io_uring -> Task preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

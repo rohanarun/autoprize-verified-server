@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "very hard",
   "summary": "Prove that appending handshake messages to the QUIC v2 Initial Salt Derivation transcript strictly increases byte length for non-empty frames.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

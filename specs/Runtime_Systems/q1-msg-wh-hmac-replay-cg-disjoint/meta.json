@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-cg-disjoint",
+  "title": "Webhook HMAC Timestamp Replay Window: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Webhook HMAC Timestamp Replay Window assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

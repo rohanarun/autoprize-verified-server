@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-quota-blocks-page-align",
+  "title": "Filesystem Per-Tenant Block Quota: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 65536 bytes in Filesystem Per-Tenant Block Quota is >= addr and divisible by 65536.",
+  "status": "open",
+  "solvers": []
+}

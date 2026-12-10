@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-dlq-cap",
+  "title": "Schema Registry Backward Compatibility: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Schema Registry Backward Compatibility routes a failing message to DLQ once attempts reach 64.",
+  "status": "open",
+  "solvers": []
+}

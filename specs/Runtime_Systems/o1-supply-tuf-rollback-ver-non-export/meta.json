@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-non-export",
+  "title": "TUF Monotonic Version Anti-Rollback: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

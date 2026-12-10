@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-ring-mask",
+  "title": "Power-of-Two Ring Index Mask Bounds: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Power-of-Two Ring Index Mask Bounds produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

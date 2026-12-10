@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-sec",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that DNSSEC -> CT -> X.509 -> mTLS Closure permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

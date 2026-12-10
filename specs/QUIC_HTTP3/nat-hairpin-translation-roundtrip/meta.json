@@ -6,6 +6,7 @@
   "summary": "Prove that outbound hairpin SNAT+DNAT followed by reverse-path untranslation recovers the exact original client-to-VIP endpoint tuple.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

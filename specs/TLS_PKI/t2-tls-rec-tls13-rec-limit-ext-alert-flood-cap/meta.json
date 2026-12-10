@@ -4,6 +4,8 @@
   "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
   "difficulty": "very hard",
   "summary": "Prove that TLS 1.3 RecordSizeLimit Extension aborts once consecutive warning alerts reach 64.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

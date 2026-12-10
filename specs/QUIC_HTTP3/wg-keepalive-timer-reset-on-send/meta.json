@@ -6,6 +6,7 @@
   "summary": "Verify that WireGuard PersistentKeepalive resets idleTicks on data send or keepalive emission, keeping idleTicks bounded by the keepalive interval.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

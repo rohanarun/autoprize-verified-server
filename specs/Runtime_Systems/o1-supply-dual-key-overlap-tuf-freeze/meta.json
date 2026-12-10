@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-dual-key-overlap-tuf-freeze",
+  "title": "Zero-Downtime Dual-Key Verify Overlap: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Zero-Downtime Dual-Key Verify Overlap rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

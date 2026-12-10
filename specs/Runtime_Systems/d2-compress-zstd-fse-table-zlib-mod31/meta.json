@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-zlib-mod31",
+  "title": "zstd FSE Accuracy Log Bound: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid zstd FSE Accuracy Log Bound CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

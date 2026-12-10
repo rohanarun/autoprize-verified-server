@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-chaos-fault-safe-region-drain",
+  "title": "Chaos Fault-Injection Safety Invariant: Region Evacuation In-Flight Drain To Zero",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that draining n active connections in Chaos Fault-Injection Safety Invariant reaches 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-cell-blast-cap",
+  "title": "Fencing Token Strict Monotonicity: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Fencing Token Strict Monotonicity leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

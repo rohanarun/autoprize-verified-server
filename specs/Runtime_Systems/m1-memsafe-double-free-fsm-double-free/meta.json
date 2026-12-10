@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-double-free",
+  "title": "Allocator Live->Freed Double-Free Guard: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Allocator Live->Freed Double-Free Guard is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-wx-mutual-excl",
+  "title": "POSIX Atomic rename+fsync Durability: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that POSIX Atomic rename+fsync Durability never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

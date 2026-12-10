@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-outbox-atomic-batch-byte-cap",
+  "title": "Transactional Outbox Atomic Publish: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Transactional Outbox Atomic Publish batch never exceeds maxBatchBytes 1024.",
+  "status": "open",
+  "solvers": []
+}

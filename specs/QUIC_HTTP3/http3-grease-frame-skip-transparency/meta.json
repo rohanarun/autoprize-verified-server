@@ -6,6 +6,7 @@
   "summary": "Prove that filtering out RFC 9114 \u00a77.2.8 GREASE frame types (`ftype >= 33 \u2227 (ftype - 33) % 31 = 0`) is idempotent, preserves all standard HTTP/3 frames (0, 1, 4, 7), and leaves zero GREASE frames in the output.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

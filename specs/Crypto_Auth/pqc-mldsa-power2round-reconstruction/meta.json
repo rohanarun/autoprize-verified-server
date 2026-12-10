@@ -6,6 +6,7 @@
   "summary": "Prove FIPS 204 Power2Round splits any residue r into (r1, r0) with r1 * 2^13 + r0 = r and -2^12 < r0 \u2264 2^12.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

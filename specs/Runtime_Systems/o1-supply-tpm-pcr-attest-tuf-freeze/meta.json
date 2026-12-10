@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-tuf-freeze",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TPM 2.0 PCR Measured-Boot Attestation rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

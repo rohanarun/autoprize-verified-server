@@ -6,6 +6,7 @@
   "summary": "Once a thread pool enters shuttingDown mode, no new tasks enter and total pending work (queued + inFlight) never increases.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

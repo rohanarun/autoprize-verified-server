@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-cap-attenuate",
+  "title": "Irreversible setuid/setgid Drop: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Irreversible setuid/setgid Drop can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-slice-bounds-slice-in-bounds",
+  "title": "Spatial Slice Index [0, len) Safety: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Spatial Slice Index [0, len) Safety at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

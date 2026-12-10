@@ -6,6 +6,7 @@
   "summary": "Prove that a leaky-bucket traffic shaper never overflows `capacity` and preserves exact packet conservation `admitted = queued + drained` across all arrivals and drain ticks.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

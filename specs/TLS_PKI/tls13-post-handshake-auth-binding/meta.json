@@ -6,6 +6,7 @@
   "summary": "Prove that TLS 1.3 post-handshake client authentication consumes each unique certificate_request_context at most once, preventing replay of post-handshake Certificate messages.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

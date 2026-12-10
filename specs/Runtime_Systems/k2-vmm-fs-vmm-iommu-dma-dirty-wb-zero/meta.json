@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-dirty-wb-zero",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in IOMMU DMA Buffer Bounds Isolation reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

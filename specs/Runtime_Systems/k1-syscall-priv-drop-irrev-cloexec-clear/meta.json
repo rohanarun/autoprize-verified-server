@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-cloexec-clear",
+  "title": "Irreversible setuid/setgid Drop: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in Irreversible setuid/setgid Drop leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

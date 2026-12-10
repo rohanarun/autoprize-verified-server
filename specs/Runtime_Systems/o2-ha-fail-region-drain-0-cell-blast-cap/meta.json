@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-cell-blast-cap",
+  "title": "Region Evacuation In-Flight Drain -> 0: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Region Evacuation In-Flight Drain -> 0 leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

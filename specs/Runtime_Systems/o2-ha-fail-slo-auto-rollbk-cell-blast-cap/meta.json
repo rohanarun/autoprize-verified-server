@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-slo-auto-rollbk-cell-blast-cap",
+  "title": "SLO Error-Budget Auto-Rollback Trigger: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in SLO Error-Budget Auto-Rollback Trigger leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

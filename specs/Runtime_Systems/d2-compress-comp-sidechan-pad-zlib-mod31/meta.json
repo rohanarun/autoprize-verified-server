@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-zlib-mod31",
+  "title": "BREACH/CRIME Secret Compression Guard: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid BREACH/CRIME Secret Compression Guard CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

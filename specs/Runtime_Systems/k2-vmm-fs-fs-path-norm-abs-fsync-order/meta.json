@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-fsync-order",
+  "title": "Canonical Realpath Prefix Containment: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Canonical Realpath Prefix Containment publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

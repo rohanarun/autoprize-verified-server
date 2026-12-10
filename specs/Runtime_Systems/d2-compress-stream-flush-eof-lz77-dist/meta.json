@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-lz77-dist",
+  "title": "Streaming Codec Flush Completeness: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Streaming Codec Flush Completeness rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

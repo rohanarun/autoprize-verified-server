@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-mmap-disjoint-quota-conserve",
+  "title": "mmap Virtual Address Disjointness: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that mmap Virtual Address Disjointness block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

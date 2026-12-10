@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-varint-max10",
+  "title": "JSON Duplicate Key Deterministic Reject: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Duplicate Key Deterministic Reject terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

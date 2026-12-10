@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-double-free",
+  "title": "Generational Index Use-After-Free Guard: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Generational Index Use-After-Free Guard is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-bomb-ratio",
+  "title": "LZ4 Literal/Match Offset Bounds: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that LZ4 Literal/Match Offset Bounds aborts whenever decompressed bytes exceed 65536 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

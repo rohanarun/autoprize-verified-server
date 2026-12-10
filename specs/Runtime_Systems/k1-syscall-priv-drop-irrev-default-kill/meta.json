@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-default-kill",
+  "title": "Irreversible setuid/setgid Drop: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Irreversible setuid/setgid Drop denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-server-all-closure-tenant",
+  "title": "Complete 12-Layer Verified Server: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of Complete 12-Layer Verified Server guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-cg-disjoint",
+  "title": "Scheduled Job Idempotent Slot Lock: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Scheduled Job Idempotent Slot Lock assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

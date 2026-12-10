@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-mem-bounds-crash-rec-sim",
+  "title": "WASM Linear Memory Page Bounds Check: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in WASM Linear Memory Page Bounds Check equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

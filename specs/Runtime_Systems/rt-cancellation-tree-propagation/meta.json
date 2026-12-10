@@ -6,6 +6,7 @@
   "summary": "Propagating cancellation recursively down a structured concurrency task tree leaves every node in the tree cancelled.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-step-ffi-layout",
+  "title": "Forward Simulation Single-Step Commute: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Forward Simulation Single-Step Commute do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

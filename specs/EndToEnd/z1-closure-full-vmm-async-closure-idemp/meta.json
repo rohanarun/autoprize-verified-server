@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-idemp",
+  "title": "GuardPage -> Arena -> io_uring -> Task: End-to-End Multi-Retry Exactly-Once Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove by induction that k >= 1 retries through GuardPage -> Arena -> io_uring -> Task mutate durable storage exactly once.",
+  "status": "open",
+  "solvers": []
+}

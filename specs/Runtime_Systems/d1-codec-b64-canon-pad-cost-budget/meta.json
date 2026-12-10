@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-b64-canon-pad-cost-budget",
+  "title": "Base64 / Base64URL Canonical Padding: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in Base64 / Base64URL Canonical Padding stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

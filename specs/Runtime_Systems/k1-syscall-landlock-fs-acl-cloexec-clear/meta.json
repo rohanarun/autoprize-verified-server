@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-cloexec-clear",
+  "title": "Landlock LSM Path-Rights Lattice: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in Landlock LSM Path-Rights Lattice leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

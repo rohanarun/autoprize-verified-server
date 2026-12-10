@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-webhook-sec-closure-sec",
+  "title": "HMAC -> ReplayWin -> SSRF -> Retry: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that HMAC -> ReplayWin -> SSRF -> Retry permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

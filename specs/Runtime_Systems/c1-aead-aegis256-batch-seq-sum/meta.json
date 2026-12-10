@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "very hard",
   "summary": "Prove that reserving two consecutive AEGIS-256 nonce ranges produces strictly disjoint counter sets.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

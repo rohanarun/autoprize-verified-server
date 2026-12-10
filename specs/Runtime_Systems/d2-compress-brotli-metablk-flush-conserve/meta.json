@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-flush-conserve",
+  "title": "Brotli Meta-Block Length Conservation: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in Brotli Meta-Block Length Conservation preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

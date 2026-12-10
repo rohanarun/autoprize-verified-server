@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-frame-exact",
+  "title": "zstd Dictionary ID Exact Pinning: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd Dictionary ID Exact Pinning accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

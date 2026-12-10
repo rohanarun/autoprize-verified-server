@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-audit-before-dec",
+  "title": "OCI Container Image Cosign Verify: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that OCI Container Image Cosign Verify returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

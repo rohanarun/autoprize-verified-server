@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-b64-canon-pad-canonical-inj",
+  "title": "Base64 / Base64URL Canonical Padding: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in Base64 / Base64URL Canonical Padding uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

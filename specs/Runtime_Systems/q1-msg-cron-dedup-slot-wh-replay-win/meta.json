@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-wh-replay-win",
+  "title": "Scheduled Job Idempotent Slot Lock: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Scheduled Job Idempotent Slot Lock rejects any webhook older than 1024 seconds.",
+  "status": "open",
+  "solvers": []
+}

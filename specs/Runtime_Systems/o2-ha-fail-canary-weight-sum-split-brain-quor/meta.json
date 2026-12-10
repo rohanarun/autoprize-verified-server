@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-canary-weight-sum-split-brain-quor",
+  "title": "Blue/Green Canary Weight Conservation: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of Blue/Green Canary Weight Conservation cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

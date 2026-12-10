@@ -6,6 +6,7 @@
   "summary": "Prove that Nginx's Smooth Weighted Round-Robin load-balancing step preserves the exact zero-sum invariant `sum currentWeight = 0` across all backends on every request dispatch.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

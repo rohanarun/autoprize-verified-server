@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-rpo-bound",
+  "title": "Region Evacuation In-Flight Drain -> 0: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Region Evacuation In-Flight Drain -> 0 enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-offset-mono",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to In-Sync Replica (ISR) Ack Quorum advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

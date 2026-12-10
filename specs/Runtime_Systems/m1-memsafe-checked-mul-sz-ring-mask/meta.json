@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-ring-mask",
+  "title": "Allocation Size Checked Multiplication: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Allocation Size Checked Multiplication produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

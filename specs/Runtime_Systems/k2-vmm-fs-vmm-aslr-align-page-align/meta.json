@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-page-align",
+  "title": "ASLR Page-Aligned Base Offset: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 4096 bytes in ASLR Page-Aligned Base Offset is >= addr and divisible by 4096.",
+  "status": "open",
+  "solvers": []
+}

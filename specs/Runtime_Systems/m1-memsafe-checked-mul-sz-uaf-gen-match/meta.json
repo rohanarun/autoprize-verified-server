@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-uaf-gen-match",
+  "title": "Allocation Size Checked Multiplication: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Allocation Size Checked Multiplication invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

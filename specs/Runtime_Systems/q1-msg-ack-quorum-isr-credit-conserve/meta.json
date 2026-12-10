@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-credit-conserve",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in In-Sync Replica (ISR) Ack Quorum conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

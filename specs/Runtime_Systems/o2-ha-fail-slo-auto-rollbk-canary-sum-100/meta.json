@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-slo-auto-rollbk-canary-sum-100",
+  "title": "SLO Error-Budget Auto-Rollback Trigger: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in SLO Error-Budget Auto-Rollback Trigger preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

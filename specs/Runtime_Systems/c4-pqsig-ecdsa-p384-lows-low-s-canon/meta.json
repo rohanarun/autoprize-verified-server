@@ -4,6 +4,8 @@
   "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
   "difficulty": "very hard",
   "summary": "Prove that normalizing a high-S value in ECDSA P-384 Low-S Canonical maps it strictly into the lower half of the group order.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -6,6 +6,7 @@
   "summary": "An SPSC ring buffer with monotonic head and tail counters maintains head <= tail and tail - head <= capacity across push and pop.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

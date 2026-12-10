@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-fd-refcnt-symlink-eloop",
+  "title": "Open File Description Refcount: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Open File Description Refcount caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

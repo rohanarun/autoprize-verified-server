@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-eos-dedup",
+  "title": "Per-Key Partition FIFO Order Guarantee: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Per-Key Partition FIFO Order Guarantee never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

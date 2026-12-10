@@ -6,6 +6,7 @@
   "summary": "Prove ML-DSA infinity-norm rejection check guarantees every coefficient lies strictly within (-B, B) and is monotone in the bound B.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

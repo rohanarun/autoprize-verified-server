@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-codec-rt",
+  "title": "Exact Pre-Computed Serialized Length: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Exact Pre-Computed Serialized Length recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

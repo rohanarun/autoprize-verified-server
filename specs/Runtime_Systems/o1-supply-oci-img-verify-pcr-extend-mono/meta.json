@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-pcr-extend-mono",
+  "title": "OCI Container Image Cosign Verify: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the OCI Container Image Cosign Verify measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

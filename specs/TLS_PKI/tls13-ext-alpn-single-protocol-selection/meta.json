@@ -6,6 +6,7 @@
   "summary": "Prove ALPN negotiation selects at most one non-empty protocol belonging to both client and server preference lists.",
   "status": "solved",
   "solvers": [
-    "saatvik-viniak"
+    "saatvik-viniak",
+    "daniel"
   ]
 }

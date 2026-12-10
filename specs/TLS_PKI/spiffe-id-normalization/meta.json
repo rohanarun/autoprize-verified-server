@@ -6,6 +6,7 @@
   "summary": "Valid SPIFFE IDs forbid empty, '.', and '..' path segments and roundtrip uniquely through slash-delimited serialization.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

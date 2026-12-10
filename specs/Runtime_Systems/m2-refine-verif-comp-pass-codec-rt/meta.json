@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-codec-rt",
+  "title": "IR Optimization Semantics Preservation: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in IR Optimization Semantics Preservation recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

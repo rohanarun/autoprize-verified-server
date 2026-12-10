@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-canonical-inj",
+  "title": "JSON Duplicate Key Deterministic Reject: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in JSON Duplicate Key Deterministic Reject uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

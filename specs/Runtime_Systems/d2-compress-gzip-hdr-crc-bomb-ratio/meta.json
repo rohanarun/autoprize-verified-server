@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-bomb-ratio",
+  "title": "gzip Header + CRC32 + ISIZE Match: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that gzip Header + CRC32 + ISIZE Match aborts whenever decompressed bytes exceed 65536 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

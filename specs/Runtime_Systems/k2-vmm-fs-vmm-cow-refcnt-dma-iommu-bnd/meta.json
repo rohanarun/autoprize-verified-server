@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-dma-iommu-bnd",
+  "title": "Copy-on-Write Page Refcount Safety: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in Copy-on-Write Page Refcount Safety stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

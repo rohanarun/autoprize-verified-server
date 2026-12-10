@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-dual-key-overlap",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in TPM 2.0 PCR Measured-Boot Attestation, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

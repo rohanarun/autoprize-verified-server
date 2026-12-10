@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-depth-cap",
+  "title": "CBOR Indefinite-Length Break Match: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that CBOR Indefinite-Length Break Match rejects nested structures deeper than 64.",
+  "status": "open",
+  "solvers": []
+}

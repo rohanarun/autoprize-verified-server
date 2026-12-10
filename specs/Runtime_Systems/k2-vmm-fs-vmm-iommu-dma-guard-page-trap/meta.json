@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-guard-page-trap",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in IOMMU DMA Buffer Bounds Isolation is trapped.",
+  "status": "open",
+  "solvers": []
+}

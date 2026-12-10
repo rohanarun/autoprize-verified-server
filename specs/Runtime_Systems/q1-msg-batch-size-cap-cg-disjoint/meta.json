@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-batch-size-cap-cg-disjoint",
+  "title": "Producer Batch Byte-Size Ceiling: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Producer Batch Byte-Size Ceiling assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

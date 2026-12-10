@@ -6,6 +6,7 @@
   "summary": "Prove that Karn's algorithm never contaminates SRTT with retransmitted RTT samples and keeps exponential RTO backoff capped at maxRto.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

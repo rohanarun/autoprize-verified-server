@@ -6,6 +6,7 @@
   "summary": "Across refill (capped at capacity) and consume (guarded by k <= tokens) transitions, tokens always remains <= capacity.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

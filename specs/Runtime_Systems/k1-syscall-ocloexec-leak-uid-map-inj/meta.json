@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-uid-map-inj",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in O_CLOEXEC Exec FD Non-Leakage is injective on [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

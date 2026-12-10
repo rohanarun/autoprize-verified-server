@@ -6,6 +6,7 @@
   "summary": "Prove that a TLS 1.3 server accepting 0-RTT early-data records strictly enforces the ticket's max_early_data_size cap across arbitrary record sequences.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

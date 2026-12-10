@@ -6,6 +6,7 @@
   "summary": "Prove that when WireGuard handshake queue load reaches loadThreshold, no expensive DH handshake is admitted without a valid mac2 cookie.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

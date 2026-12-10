@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-seccomp-allowlist-uid-map-inj",
+  "title": "seccomp-bpf Default-Kill Allowlist: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in seccomp-bpf Default-Kill Allowlist is injective on [0, 64).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-lock-order-dag-cas-aba-mono",
+  "title": "Strict Lock-Order Rank Deadlock Freedom: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Strict Lock-Order Rank Deadlock Freedom strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

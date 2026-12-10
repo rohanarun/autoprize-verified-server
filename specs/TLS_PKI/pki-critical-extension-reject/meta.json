@@ -6,6 +6,7 @@
   "summary": "A verifier rejects any certificate with an unsupported critical extension while ignoring unsupported non-critical extensions.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

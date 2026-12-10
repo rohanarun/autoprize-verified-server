@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-zero-on-drop",
+  "title": "Option-Guarded Non-Null Dereference: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Option-Guarded Non-Null Dereference produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

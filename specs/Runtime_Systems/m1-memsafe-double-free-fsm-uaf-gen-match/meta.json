@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-uaf-gen-match",
+  "title": "Allocator Live->Freed Double-Free Guard: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Allocator Live->Freed Double-Free Guard invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

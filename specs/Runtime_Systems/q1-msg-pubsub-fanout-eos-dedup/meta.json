@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-eos-dedup",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Pub/Sub Subscriber Fan-Out Accounting never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

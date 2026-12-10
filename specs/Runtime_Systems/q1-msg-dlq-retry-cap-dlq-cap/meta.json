@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-dlq-cap",
+  "title": "Dead-Letter Queue Max-Retry Routing: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Dead-Letter Queue Max-Retry Routing routes a failing message to DLQ once attempts reach 5.",
+  "status": "open",
+  "solvers": []
+}

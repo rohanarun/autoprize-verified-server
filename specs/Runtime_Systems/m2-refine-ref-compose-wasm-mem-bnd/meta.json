@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-wasm-mem-bnd",
+  "title": "Vertical Refinement Transitivity: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Vertical Refinement Transitivity stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

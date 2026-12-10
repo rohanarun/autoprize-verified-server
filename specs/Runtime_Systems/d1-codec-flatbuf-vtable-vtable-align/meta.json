@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-flatbuf-vtable-vtable-align",
+  "title": "FlatBuffers VTable Offset Bounds: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in FlatBuffers VTable Offset Bounds stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

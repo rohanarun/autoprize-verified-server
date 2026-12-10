@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-cgroup-hard-cap",
+  "title": "User Namespace UID/GID Mapping: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that User Namespace UID/GID Mapping admission rejects any allocation pushing usage past 65536.",
+  "status": "open",
+  "solvers": []
+}

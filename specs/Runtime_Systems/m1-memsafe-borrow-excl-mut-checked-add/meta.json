@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-checked-add",
+  "title": "Exclusive Mutable Borrow Disjointness: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Exclusive Mutable Borrow Disjointness checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

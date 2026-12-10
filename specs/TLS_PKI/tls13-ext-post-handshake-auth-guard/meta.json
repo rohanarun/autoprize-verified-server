@@ -6,6 +6,7 @@
   "summary": "Prove a TLS 1.3 server never sends a post-handshake CertificateRequest unless the client offered post_handshake_auth in ClientHello.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

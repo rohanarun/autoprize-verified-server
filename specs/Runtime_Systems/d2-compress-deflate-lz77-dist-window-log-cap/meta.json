@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-lz77-dist-window-log-cap",
+  "title": "DEFLATE LZ77 Back-Ref <= 32768: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 32768 in DEFLATE LZ77 Back-Ref <= 32768 bounds ring-buffer size by 2^32768.",
+  "status": "open",
+  "solvers": []
+}

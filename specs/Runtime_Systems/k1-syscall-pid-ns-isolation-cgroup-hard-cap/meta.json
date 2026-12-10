@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-cgroup-hard-cap",
+  "title": "PID Namespace Containment: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that PID Namespace Containment admission rejects any allocation pushing usage past 1024.",
+  "status": "open",
+  "solvers": []
+}

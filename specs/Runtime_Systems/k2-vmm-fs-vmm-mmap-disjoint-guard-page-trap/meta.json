@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-mmap-disjoint-guard-page-trap",
+  "title": "mmap Virtual Address Disjointness: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in mmap Virtual Address Disjointness is trapped.",
+  "status": "open",
+  "solvers": []
+}

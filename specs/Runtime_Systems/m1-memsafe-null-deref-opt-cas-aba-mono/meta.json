@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-cas-aba-mono",
+  "title": "Option-Guarded Non-Null Dereference: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Option-Guarded Non-Null Dereference strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

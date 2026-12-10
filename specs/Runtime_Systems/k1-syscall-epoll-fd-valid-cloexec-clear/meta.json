@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-cloexec-clear",
+  "title": "epoll_ctl FD Table Bounds Check: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in epoll_ctl FD Table Bounds Check leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

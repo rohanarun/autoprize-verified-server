@@ -6,6 +6,7 @@
   "summary": "Prove that locality-weighted priority failover routes 100% to the highest-priority (lowest index) tier with positive healthy capacity.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

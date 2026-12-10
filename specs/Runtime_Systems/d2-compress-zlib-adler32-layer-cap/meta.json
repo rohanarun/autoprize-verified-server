@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-layer-cap",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zlib RFC 1950 CMF/FLG Checksum Mod 31 rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

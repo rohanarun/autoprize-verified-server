@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-mime-boundary-slice-in-buf",
+  "title": "MIME Multipart Boundary Isolation: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in MIME Multipart Boundary Isolation never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

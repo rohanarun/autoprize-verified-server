@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-cert-auto-renew-tuf-freeze",
+  "title": "Auto-Renewal Before Expiry Threshold: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Auto-Renewal Before Expiry Threshold rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

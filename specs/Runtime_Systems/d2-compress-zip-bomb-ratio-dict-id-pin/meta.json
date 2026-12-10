@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-bomb-ratio-dict-id-pin",
+  "title": "Decompression Expansion-Ratio Ceiling: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Decompression Expansion-Ratio Ceiling refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

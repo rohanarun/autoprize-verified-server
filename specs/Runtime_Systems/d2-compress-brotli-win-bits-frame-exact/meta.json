@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-frame-exact",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Ring-Buffer Window <= 24-bit accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

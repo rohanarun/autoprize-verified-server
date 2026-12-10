@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-fwd-sim-star",
+  "title": "Exact Pre-Computed Serialized Length: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Exact Pre-Computed Serialized Length refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

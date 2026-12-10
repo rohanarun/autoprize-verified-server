@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "very hard",
   "summary": "Prove that QUIC 1-RTT Packet AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-guard-page-guard-page-trap",
+  "title": "Stack Guard-Page Unmapped Trap: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in Stack Guard-Page Unmapped Trap is trapped.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "In a seqlock, the sequence counter is odd if and only if a writer is currently active, and even when quiescent.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

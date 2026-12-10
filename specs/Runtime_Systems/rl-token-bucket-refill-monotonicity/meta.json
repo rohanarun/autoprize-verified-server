@@ -6,6 +6,7 @@
   "summary": "Prove that under a sequence of pure refill amounts, token bucket level is monotonically non-decreasing, capped at `cap`, and equals `min cap (init + sum refills)`.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

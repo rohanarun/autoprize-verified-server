@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-hugepage-aln-guard-page-trap",
+  "title": "2MiB HugePage Alignment Invariant: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 2097152) in 2MiB HugePage Alignment Invariant is trapped.",
+  "status": "open",
+  "solvers": []
+}

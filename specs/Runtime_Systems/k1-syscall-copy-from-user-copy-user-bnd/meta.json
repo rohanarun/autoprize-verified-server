@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-from-user-copy-user-bnd",
+  "title": "Kernel copy_from_user Bounds Check: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Kernel copy_from_user Bounds Check copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

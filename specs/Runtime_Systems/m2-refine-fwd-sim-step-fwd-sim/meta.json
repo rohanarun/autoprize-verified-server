@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-step-fwd-sim",
+  "title": "Forward Simulation Single-Step Commute: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Forward Simulation Single-Step Commute commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

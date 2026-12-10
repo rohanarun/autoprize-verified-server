@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-wh-replay-win",
+  "title": "Dead-Letter Queue Max-Retry Routing: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Dead-Letter Queue Max-Retry Routing rejects any webhook older than 5 seconds.",
+  "status": "open",
+  "solvers": []
+}

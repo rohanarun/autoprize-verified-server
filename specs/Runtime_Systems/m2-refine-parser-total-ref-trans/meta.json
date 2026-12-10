@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-parser-total-ref-trans",
+  "title": "Total Terminating Parser Refinement: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Total Terminating Parser Refinement preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

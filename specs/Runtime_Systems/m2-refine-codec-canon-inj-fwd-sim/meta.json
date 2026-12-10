@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-canon-inj-fwd-sim",
+  "title": "Canonical Encoder Injectivity: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Canonical Encoder Injectivity commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

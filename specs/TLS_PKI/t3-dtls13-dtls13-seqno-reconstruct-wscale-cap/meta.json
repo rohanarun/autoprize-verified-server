@@ -4,6 +4,8 @@
   "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
   "difficulty": "very hard",
   "summary": "Prove that DTLS 1.3 48-Bit SeqNo Decode clamps shift factors to at most 256, preventing 32-bit shift UB.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

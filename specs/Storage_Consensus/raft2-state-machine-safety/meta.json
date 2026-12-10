@@ -6,6 +6,7 @@
   "summary": "If two servers' applied command logs are both prefixes of a common committed log, they apply identical commands at every shared index.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

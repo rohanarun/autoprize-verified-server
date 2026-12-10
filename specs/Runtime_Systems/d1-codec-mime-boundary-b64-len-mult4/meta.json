@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-mime-boundary-b64-len-mult4",
+  "title": "MIME Multipart Boundary Isolation: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in MIME Multipart Boundary Isolation produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

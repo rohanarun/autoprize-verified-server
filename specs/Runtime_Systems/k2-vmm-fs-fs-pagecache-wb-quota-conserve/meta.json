@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-pagecache-wb-quota-conserve",
+  "title": "Page Cache Dirty-Bit Writeback Order: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Page Cache Dirty-Bit Writeback Order block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

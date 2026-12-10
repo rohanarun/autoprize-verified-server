@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-backoff-cap",
+  "title": "Priority Queue Anti-Starvation Aging: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Queue Anti-Starvation Aging retry delay never shrinks and never exceeds cap 16.",
+  "status": "open",
+  "solvers": []
+}

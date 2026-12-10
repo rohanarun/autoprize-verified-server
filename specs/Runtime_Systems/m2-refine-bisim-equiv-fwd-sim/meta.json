@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-fwd-sim",
+  "title": "Protocol State-Machine Bisimulation: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Protocol State-Machine Bisimulation commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-codec-rt",
+  "title": "Vertical Refinement Transitivity: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Vertical Refinement Transitivity recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

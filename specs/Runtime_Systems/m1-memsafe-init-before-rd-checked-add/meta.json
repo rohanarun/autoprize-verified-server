@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-checked-add",
+  "title": "Definite Initialization Before Read: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Definite Initialization Before Read checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

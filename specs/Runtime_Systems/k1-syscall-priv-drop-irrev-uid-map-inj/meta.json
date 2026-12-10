@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-uid-map-inj",
+  "title": "Irreversible setuid/setgid Drop: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Irreversible setuid/setgid Drop is injective on [0, 1000).",
+  "status": "open",
+  "solvers": []
+}

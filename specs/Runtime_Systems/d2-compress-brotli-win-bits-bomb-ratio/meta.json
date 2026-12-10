@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-bomb-ratio",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Brotli Ring-Buffer Window <= 24-bit aborts whenever decompressed bytes exceed 24 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

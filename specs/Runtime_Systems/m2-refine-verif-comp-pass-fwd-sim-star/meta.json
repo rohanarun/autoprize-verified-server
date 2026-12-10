@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-fwd-sim-star",
+  "title": "IR Optimization Semantics Preservation: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in IR Optimization Semantics Preservation refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

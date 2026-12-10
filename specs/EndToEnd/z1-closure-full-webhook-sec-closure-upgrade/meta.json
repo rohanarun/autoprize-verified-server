@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-webhook-sec-closure-upgrade",
+  "title": "HMAC -> ReplayWin -> SSRF -> Retry: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in HMAC -> ReplayWin -> SSRF -> Retry preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

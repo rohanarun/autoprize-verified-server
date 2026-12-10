@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-canon-inj-codec-rt",
+  "title": "Canonical Encoder Injectivity: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Canonical Encoder Injectivity recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-dual-quorum",
+  "title": "OCI Container Image Cosign Verify: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that OCI Container Image Cosign Verify approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

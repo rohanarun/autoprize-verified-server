@@ -6,6 +6,7 @@
   "summary": "Prove the FIPS 203 ML-KEM ciphertext byte-size formula yields 768, 1088, and 1568 bytes and strictly increases with security level.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

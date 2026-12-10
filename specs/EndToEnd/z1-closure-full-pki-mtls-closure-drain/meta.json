@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-drain",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the DNSSEC -> CT -> X.509 -> mTLS Closure shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

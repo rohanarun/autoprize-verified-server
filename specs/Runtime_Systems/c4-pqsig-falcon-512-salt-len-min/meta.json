@@ -4,6 +4,8 @@
   "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
   "difficulty": "very hard",
   "summary": "Prove that FN-DSA / Falcon-512 rejects signatures with salt length below 512 bytes.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

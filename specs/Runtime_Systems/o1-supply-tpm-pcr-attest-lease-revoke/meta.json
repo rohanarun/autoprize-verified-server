@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-lease-revoke",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in TPM 2.0 PCR Measured-Boot Attestation is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

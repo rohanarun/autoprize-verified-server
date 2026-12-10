@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-backoff-cap",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that At-Least-Once + Dedup = Exactly-Once retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

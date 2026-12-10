@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-bomb-ratio",
+  "title": "Streaming Output-Buffer Hard Ceiling: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Streaming Output-Buffer Hard Ceiling aborts whenever decompressed bytes exceed 65536 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

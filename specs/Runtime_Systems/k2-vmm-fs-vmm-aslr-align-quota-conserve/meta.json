@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-quota-conserve",
+  "title": "ASLR Page-Aligned Base Offset: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ASLR Page-Aligned Base Offset block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-obs-audit-closure-refine",
+  "title": "Trace -> Metrics -> PII -> AuditChain: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in Trace -> Metrics -> PII -> AuditChain preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

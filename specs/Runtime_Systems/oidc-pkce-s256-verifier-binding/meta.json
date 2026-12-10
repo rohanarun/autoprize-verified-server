@@ -6,6 +6,7 @@
   "summary": "Prove that under a collision-resistant hash H, a PKCE authorization code bound to H(origVerifier) can only be redeemed by origVerifier and at most once.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

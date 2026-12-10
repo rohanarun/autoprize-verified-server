@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-backoff-cap",
+  "title": "Webhook Exponential Backoff Ceiling: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Webhook Exponential Backoff Ceiling retry delay never shrinks and never exceeds cap 3600.",
+  "status": "open",
+  "solvers": []
+}

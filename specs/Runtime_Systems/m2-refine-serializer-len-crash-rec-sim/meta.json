@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-crash-rec-sim",
+  "title": "Exact Pre-Computed Serialized Length: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Exact Pre-Computed Serialized Length equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

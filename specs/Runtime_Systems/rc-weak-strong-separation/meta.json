@@ -6,6 +6,7 @@
   "summary": "In an Arc/Rc with strong and weak counts, payloadAlive iff strong > 0, and controlBlockAlive iff strong > 0 or weak > 0.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

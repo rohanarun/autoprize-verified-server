@@ -6,6 +6,7 @@
   "summary": "A Bloom filter built by setting all hash bit positions for each inserted key never reports a false negative.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

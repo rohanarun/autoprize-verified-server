@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sec-env-redact-pcr-extend-mono",
+  "title": "Secrets Non-Exposure In Error/Env Logs: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the Secrets Non-Exposure In Error/Env Logs measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

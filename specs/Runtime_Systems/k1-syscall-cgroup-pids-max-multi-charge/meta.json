@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-multi-charge",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in cgroup v2 pids.max Fork-Bomb Cap preserves usage <= 512.",
+  "status": "open",
+  "solvers": []
+}

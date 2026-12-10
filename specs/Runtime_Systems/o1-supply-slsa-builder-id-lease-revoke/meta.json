@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-lease-revoke",
+  "title": "SLSA Provenance Builder-ID Binding: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in SLSA Provenance Builder-ID Binding is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

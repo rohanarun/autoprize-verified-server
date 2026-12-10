@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-fuel-term-determ-exec",
+  "title": "WASM Instruction Fuel Termination: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that WASM Instruction Fuel Termination transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-dict-id-pin",
+  "title": "gzip Concatenated Member Count Cap: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gzip Concatenated Member Count Cap refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Post-Quantum KEM & Hybrid Key Exchange",
   "difficulty": "very hard",
   "summary": "Prove that HQC-128 Code-Based KEM ciphertext concatenation preserves total length across u and v components.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

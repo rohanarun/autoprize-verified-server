@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-abi-layout-determ-exec",
+  "title": "C/Rust FFI Struct Offset & Size Match: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that C/Rust FFI Struct Offset & Size Match transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

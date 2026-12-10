@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-ns-disjoint",
+  "title": "PID Namespace Containment: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct PID Namespace Containment namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

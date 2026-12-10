@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-parser-total-crash-rec-sim",
+  "title": "Total Terminating Parser Refinement: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Total Terminating Parser Refinement equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-audit",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: End-to-End Complete Auditability Over Request Streams",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that processing any request stream in HTTP/1.1 -> Proxy -> HTTP/2 Framing records >= 1 audit entry per accepted mutation.",
+  "status": "open",
+  "solvers": []
+}

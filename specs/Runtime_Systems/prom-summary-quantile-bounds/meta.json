@@ -6,6 +6,7 @@
   "summary": "Prove that a streaming metric summary tracking `(count, sum, minVal, maxVal)` over any non-empty observation sequence satisfies `count * minVal <= sum <= count * maxVal`.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

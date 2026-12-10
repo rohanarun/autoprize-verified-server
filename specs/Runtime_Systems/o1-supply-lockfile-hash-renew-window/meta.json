@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-renew-window",
+  "title": "Dependency Lockfile Hash Integrity: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 1 before expiry 256 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

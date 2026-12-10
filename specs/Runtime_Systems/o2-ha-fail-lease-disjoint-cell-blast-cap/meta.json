@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-cell-blast-cap",
+  "title": "Leader Lease Non-Overlap Exclusion: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Leader Lease Non-Overlap Exclusion leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

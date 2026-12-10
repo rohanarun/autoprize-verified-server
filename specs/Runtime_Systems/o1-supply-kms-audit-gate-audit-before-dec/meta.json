@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-audit-before-dec",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that KMS Audit-Log-Before-Decrypt Gate returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

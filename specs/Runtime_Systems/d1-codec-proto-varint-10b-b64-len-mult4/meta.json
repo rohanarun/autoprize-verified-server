@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-varint-10b-b64-len-mult4",
+  "title": "Protobuf Varint <= 10-Byte Bound: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in Protobuf Varint <= 10-Byte Bound produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

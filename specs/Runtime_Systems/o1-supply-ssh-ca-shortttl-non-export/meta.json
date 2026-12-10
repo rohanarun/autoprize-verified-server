@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-ssh-ca-shortttl-non-export",
+  "title": "Short-Lived SSH CA Cert Expiry Cap: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Short-Lived SSH CA Cert Expiry Cap blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

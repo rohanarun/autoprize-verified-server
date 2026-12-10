@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-offset-mono",
+  "title": "Consumer Group Partition Disjointness: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Consumer Group Partition Disjointness advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

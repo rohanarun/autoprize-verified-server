@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-cert-auto-renew-tuf-rollback",
+  "title": "Auto-Renewal Before Expiry Threshold: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Auto-Renewal Before Expiry Threshold rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

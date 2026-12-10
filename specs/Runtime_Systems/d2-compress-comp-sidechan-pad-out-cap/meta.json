@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-out-cap",
+  "title": "BREACH/CRIME Secret Compression Guard: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in BREACH/CRIME Secret Compression Guard never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-cas-aba-mono",
+  "title": "Allocation Size Checked Multiplication: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Allocation Size Checked Multiplication strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

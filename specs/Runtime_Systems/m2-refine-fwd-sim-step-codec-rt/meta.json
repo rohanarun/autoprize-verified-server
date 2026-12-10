@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-step-codec-rt",
+  "title": "Forward Simulation Single-Step Commute: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Forward Simulation Single-Step Commute recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-grpc-comp-max-flush-conserve",
+  "title": "gRPC Max Receive Message After Decomp: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in gRPC Max Receive Message After Decomp preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

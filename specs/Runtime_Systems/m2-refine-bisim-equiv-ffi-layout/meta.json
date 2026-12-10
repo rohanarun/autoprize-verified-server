@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-ffi-layout",
+  "title": "Protocol State-Machine Bisimulation: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Protocol State-Machine Bisimulation do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

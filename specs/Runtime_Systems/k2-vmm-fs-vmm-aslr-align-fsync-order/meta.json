@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-fsync-order",
+  "title": "ASLR Page-Aligned Base Offset: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that ASLR Page-Aligned Base Offset publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

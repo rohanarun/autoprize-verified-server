@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-drain",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the HTTP/1.1 -> Proxy -> HTTP/2 Framing shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

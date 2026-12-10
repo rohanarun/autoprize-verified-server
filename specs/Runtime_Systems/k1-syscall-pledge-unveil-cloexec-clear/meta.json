@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-cloexec-clear",
+  "title": "OpenBSD pledge/unveil Attenuation: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in OpenBSD pledge/unveil Attenuation leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

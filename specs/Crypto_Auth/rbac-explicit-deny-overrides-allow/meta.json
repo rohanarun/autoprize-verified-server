@@ -6,6 +6,7 @@
   "summary": "Prove that in an IAM-style policy engine (`Allow` iff at least one `Allow` matches and zero `Deny` rules match), adding any matching `Deny` rule forces the decision to `false`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

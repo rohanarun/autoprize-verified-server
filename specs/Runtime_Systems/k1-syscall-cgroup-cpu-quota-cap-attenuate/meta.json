@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-cpu-quota-cap-attenuate",
+  "title": "cgroup v2 cpu.max Bandwidth Cap: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in cgroup v2 cpu.max Bandwidth Cap can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

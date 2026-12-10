@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-quota-conserve",
+  "title": "ELOOP Symlink Traversal Depth Cap: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ELOOP Symlink Traversal Depth Cap block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

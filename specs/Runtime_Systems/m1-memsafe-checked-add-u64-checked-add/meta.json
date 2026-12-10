@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-add-u64-checked-add",
+  "title": "Overflow-Free Checked Addition Guard: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Overflow-Free Checked Addition Guard checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

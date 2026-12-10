@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-tuf-freeze",
+  "title": "Dependency Lockfile Hash Integrity: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dependency Lockfile Hash Integrity rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

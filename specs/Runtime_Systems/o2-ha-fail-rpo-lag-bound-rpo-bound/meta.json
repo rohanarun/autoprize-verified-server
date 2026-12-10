@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rpo-lag-bound-rpo-bound",
+  "title": "Cross-Region Replication RPO Ceiling: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Cross-Region Replication RPO Ceiling enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-zero-on-drop",
+  "title": "Exception/Panic Invariant Restoration: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Exception/Panic Invariant Restoration produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

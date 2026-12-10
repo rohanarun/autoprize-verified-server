@@ -4,6 +4,8 @@
   "area": "Post-Quantum KEM & Hybrid Key Exchange",
   "difficulty": "very hard",
   "summary": "Prove the exact division-remainder identity underlying HPKE Hybrid KEM Combiner Barrett reduction mod 3329.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

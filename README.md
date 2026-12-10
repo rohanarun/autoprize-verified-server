@@ -4,19 +4,19 @@
 
 Every solved module contains a standalone `Spec.lean` (defining `Autoprize.Statement : Prop`) and a sorry-free, Lean 4.36.0 kernel-verified `Solution.lean` (`Init`/`Std` only, no `Mathlib`, no `native_decide`, only standard axioms `propext`, `Classical.choice`, `Quot.sound`).
 
-## Verification Progress: **708 / 5708** Specs Kernel-Verified
+## Verification Progress: **1356 / 7708** Specs Kernel-Verified
 
 | Stack Layer | Verified / Total | Progress |
 | :--- | ---: | ---: |
 | `Crypto_Auth` | **81** / 81 | 100.0% |
 | `Edge_Networking` | **30** / 30 | 100.0% |
-| `EndToEnd` | **20** / 220 | 9.1% |
-| `HTTP11` | **22** / 222 | 9.9% |
+| `EndToEnd` | **20** / 420 | 4.8% |
+| `HTTP11` | **25** / 222 | 11.3% |
 | `HTTP2` | **17** / 217 | 7.8% |
 | `QUIC_HTTP3` | **123** / 523 | 23.5% |
-| `Runtime_Systems` | **226** / 3426 | 6.6% |
+| `Runtime_Systems` | **720** / 5226 | 13.8% |
 | `Storage_Consensus` | **61** / 61 | 100.0% |
-| `TLS_PKI` | **128** / 928 | 13.8% |
+| `TLS_PKI` | **279** / 928 | 30.1% |
 
 ## Independently Verify All Proofs Locally
 

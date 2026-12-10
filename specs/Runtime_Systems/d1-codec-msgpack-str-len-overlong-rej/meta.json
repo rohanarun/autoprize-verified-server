@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-msgpack-str-len-overlong-rej",
+  "title": "MessagePack String/Bin Slice Bounds: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that MessagePack String/Bin Slice Bounds accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

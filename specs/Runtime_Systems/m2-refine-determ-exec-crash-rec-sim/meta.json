@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-crash-rec-sim",
+  "title": "Deterministic State-Machine Confluence: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Deterministic State-Machine Confluence equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

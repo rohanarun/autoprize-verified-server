@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-wasm-mem-bnd",
+  "title": "Exact Pre-Computed Serialized Length: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Exact Pre-Computed Serialized Length stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

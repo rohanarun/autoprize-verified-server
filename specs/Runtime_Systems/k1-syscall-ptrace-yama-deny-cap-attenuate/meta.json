@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-cap-attenuate",
+  "title": "Yama ptrace Scope Non-Attachment: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Yama ptrace Scope Non-Attachment can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

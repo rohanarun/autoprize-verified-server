@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-fwd-sim",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Multi-Step Trace Inclusion Impl <= Spec commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

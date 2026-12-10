@@ -6,6 +6,7 @@
   "summary": "Partitioning scheduled timers at currentTick fires every timer with deadline <= currentTick and retains every timer with deadline > currentTick.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

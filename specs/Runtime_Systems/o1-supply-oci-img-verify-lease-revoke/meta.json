@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-lease-revoke",
+  "title": "OCI Container Image Cosign Verify: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in OCI Container Image Cosign Verify is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

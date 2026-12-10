@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-cap-attenuate",
+  "title": "PID Namespace Containment: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in PID Namespace Containment can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-cgroup-hard-cap",
+  "title": "Landlock LSM Path-Rights Lattice: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Landlock LSM Path-Rights Lattice admission rejects any allocation pushing usage past 32.",
+  "status": "open",
+  "solvers": []
+}

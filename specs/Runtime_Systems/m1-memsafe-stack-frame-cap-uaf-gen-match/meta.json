@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-uaf-gen-match",
+  "title": "Static Call-Stack Frame Size Ceiling: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Static Call-Stack Frame Size Ceiling invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

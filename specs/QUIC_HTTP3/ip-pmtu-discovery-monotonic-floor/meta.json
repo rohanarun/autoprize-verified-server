@@ -6,6 +6,7 @@
   "summary": "Verify that ICMP Packet Too Big updates monotonically decrease PMTU while never dropping below the RFC minimum MTU floor.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

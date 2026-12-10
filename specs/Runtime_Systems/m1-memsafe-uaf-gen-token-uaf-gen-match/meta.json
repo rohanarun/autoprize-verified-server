@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-uaf-gen-match",
+  "title": "Generational Index Use-After-Free Guard: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Generational Index Use-After-Free Guard invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

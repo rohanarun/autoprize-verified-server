@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-credit-conserve",
+  "title": "Per-Key Partition FIFO Order Guarantee: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Per-Key Partition FIFO Order Guarantee conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

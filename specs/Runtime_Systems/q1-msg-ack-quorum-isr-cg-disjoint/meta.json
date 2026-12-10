@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-cg-disjoint",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in In-Sync Replica (ISR) Ack Quorum assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

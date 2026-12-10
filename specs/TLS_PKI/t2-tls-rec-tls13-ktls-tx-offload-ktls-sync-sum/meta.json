@@ -4,6 +4,8 @@
   "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
   "difficulty": "very hard",
   "summary": "Prove that transferring n bytes across kTLS TX Offload SeqNo Sync preserves pending + sent = total.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

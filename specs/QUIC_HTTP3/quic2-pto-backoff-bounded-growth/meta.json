@@ -6,6 +6,7 @@
   "summary": "Verify that QUIC Probe Timeout backoff grows monotonically on consecutive timeouts, stays above base PTO, and resets cleanly to base PTO on any ACK.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

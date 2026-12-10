@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-outbox-atomic-backoff-cap",
+  "title": "Transactional Outbox Atomic Publish: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Transactional Outbox Atomic Publish retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

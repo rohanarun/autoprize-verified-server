@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-cg-disjoint",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Pub/Sub Subscriber Fan-Out Accounting assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

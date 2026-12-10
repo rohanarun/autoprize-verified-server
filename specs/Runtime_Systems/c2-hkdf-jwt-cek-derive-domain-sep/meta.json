@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "hard",
   "summary": "Prove that distinct JWE Content Encryption Key Derive derivation labels cannot collide in the HKDF-Expand-Label tag.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

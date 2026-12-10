@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-dlq-cap",
+  "title": "Webhook HMAC Timestamp Replay Window: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Webhook HMAC Timestamp Replay Window routes a failing message to DLQ once attempts reach 300.",
+  "status": "open",
+  "solvers": []
+}

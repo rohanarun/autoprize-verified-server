@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-huff-kraft-bomb-ratio",
+  "title": "DEFLATE Huffman Kraft Inequality: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that DEFLATE Huffman Kraft Inequality aborts whenever decompressed bytes exceed 15 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

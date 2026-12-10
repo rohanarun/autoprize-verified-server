@@ -4,6 +4,8 @@
   "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
   "difficulty": "very hard",
   "summary": "Prove that reading a length-prefixed HTTP/1.1 Bare LF Smuggling Reject frame from a buffer never reads past buffer end.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

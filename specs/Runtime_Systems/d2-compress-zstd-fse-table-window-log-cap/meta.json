@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-window-log-cap",
+  "title": "zstd FSE Accuracy Log Bound: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 12 in zstd FSE Accuracy Log Bound bounds ring-buffer size by 2^12.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-window-log-cap",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 31 in zlib RFC 1950 CMF/FLG Checksum Mod 31 bounds ring-buffer size by 2^31.",
+  "status": "open",
+  "solvers": []
+}

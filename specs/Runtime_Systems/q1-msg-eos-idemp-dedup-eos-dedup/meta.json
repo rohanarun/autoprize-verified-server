@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-eos-dedup",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in At-Least-Once + Dedup = Exactly-Once never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

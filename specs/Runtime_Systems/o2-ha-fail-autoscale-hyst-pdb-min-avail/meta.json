@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-pdb-min-avail",
+  "title": "Autoscaler Min/Max Replica Bounds: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Autoscaler Min/Max Replica Bounds allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

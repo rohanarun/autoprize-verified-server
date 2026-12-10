@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-delay-non-early",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that AMQP/NATS Prefetch Credit Conservation never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

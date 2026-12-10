@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-direct-sector-quota-conserve",
+  "title": "Block Device 512B Sector Alignment: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Block Device 512B Sector Alignment block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

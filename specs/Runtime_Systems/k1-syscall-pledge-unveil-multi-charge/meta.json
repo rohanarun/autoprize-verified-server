@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-multi-charge",
+  "title": "OpenBSD pledge/unveil Attenuation: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in OpenBSD pledge/unveil Attenuation preserves usage <= 32.",
+  "status": "open",
+  "solvers": []
+}

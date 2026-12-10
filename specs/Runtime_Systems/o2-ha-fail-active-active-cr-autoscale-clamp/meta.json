@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-active-active-cr-autoscale-clamp",
+  "title": "Active-Active Conflict-Free Merge: Autoscaler Replica Min/Max Bounds",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that scaling replicas in Active-Active Conflict-Free Merge always lands in [minRep, maxRep].",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-uaf-gen-match",
+  "title": "Option-Guarded Non-Null Dereference: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Option-Guarded Non-Null Dereference invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "A JWT-SVID is accepted iff the verifier's audience is in aud, the subject's trust domain matches the signing bundle, and now < exp.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

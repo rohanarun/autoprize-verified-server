@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-delay-non-early",
+  "title": "Schema Registry Backward Compatibility: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Schema Registry Backward Compatibility never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-cloexec-clear",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in PR_SET_NO_NEW_PRIVS Latch Invariant leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

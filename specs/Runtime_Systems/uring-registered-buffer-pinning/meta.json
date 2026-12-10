@@ -6,6 +6,7 @@
   "summary": "A registered DMA buffer remains registered whenever pinnedCount > 0, preventing use-after-unmap during async kernel I/O.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

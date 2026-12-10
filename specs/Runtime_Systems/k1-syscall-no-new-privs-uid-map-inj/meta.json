@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-uid-map-inj",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in PR_SET_NO_NEW_PRIVS Latch Invariant is injective on [0, 16).",
+  "status": "open",
+  "solvers": []
+}

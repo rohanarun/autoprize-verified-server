@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-checked-add",
+  "title": "Power-of-Two Ring Index Mask Bounds: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Power-of-Two Ring Index Mask Bounds checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

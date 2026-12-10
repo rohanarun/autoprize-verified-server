@@ -4,6 +4,8 @@
   "area": "X.509 Certificate Chain Validation & Name Constraints",
   "difficulty": "very hard",
   "summary": "Prove that intersecting two validity intervals in X.509 Trust Anchor Pinning is contained in both parent intervals.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

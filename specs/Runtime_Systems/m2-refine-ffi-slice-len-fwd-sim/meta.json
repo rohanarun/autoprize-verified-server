@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-fwd-sim",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in FFI (ptr, len) Non-Null & Cap Bound commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

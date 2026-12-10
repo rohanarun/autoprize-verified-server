@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-non-export",
+  "title": "TUF Threshold Root-Key Rotation Quorum: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Threshold Root-Key Rotation Quorum blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

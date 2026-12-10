@@ -6,6 +6,7 @@
   "summary": "Prove that QUIC's PTO exponential backoff strictly doubles on every consecutive timeout (when `basePto > 0`), satisfies `currentPto = basePto * 2^ptoCount`, and resets cleanly to `basePto` on ACK.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-tenant",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of DNSSEC -> CT -> X.509 -> mTLS Closure guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

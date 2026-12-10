@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-cpu-quota-multi-charge",
+  "title": "cgroup v2 cpu.max Bandwidth Cap: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in cgroup v2 cpu.max Bandwidth Cap preserves usage <= 100000.",
+  "status": "open",
+  "solvers": []
+}

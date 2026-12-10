@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "very hard",
   "summary": "Prove by induction that n applications of the JWE Content Encryption Key Derive traffic-secret ratchet advance generation by exactly n.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-symlink-eloop",
+  "title": "Page Table W^X Write-Xor-Execute: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Page Table W^X Write-Xor-Execute caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dr-drill-rpo-rpo-bound",
+  "title": "DR Failover Data-Loss Zero Bound: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in DR Failover Data-Loss Zero Bound enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

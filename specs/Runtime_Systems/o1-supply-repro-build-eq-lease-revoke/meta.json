@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-lease-revoke",
+  "title": "Reproducible Build Bit-for-Bit Match: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in Reproducible Build Bit-for-Bit Match is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

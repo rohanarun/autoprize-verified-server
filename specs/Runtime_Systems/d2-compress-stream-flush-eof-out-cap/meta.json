@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-out-cap",
+  "title": "Streaming Codec Flush Completeness: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in Streaming Codec Flush Completeness never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

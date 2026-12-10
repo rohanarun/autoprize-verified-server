@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-cg-disjoint",
+  "title": "Delayed Job Non-Early Execution Gate: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Delayed Job Non-Early Execution Gate assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dr-drill-rpo-pdb-min-avail",
+  "title": "DR Failover Data-Loss Zero Bound: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that DR Failover Data-Loss Zero Bound allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

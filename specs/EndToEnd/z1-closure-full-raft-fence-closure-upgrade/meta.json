@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-raft-fence-closure-upgrade",
+  "title": "Fencing -> Raft -> WAL -> FS Closure: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in Fencing -> Raft -> WAL -> FS Closure preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

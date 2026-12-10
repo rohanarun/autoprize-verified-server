@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-canary-sum-100",
+  "title": "Autoscaler Min/Max Replica Bounds: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Autoscaler Min/Max Replica Bounds preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

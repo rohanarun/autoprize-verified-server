@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-linear-own-move-checked-add",
+  "title": "Linear Ownership Single-Owner Conserv: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Linear Ownership Single-Owner Conserv checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

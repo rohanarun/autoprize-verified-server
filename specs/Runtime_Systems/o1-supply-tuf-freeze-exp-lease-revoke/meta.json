@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-freeze-exp-lease-revoke",
+  "title": "TUF Timestamp Metadata Expiry Guard: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in TUF Timestamp Metadata Expiry Guard is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

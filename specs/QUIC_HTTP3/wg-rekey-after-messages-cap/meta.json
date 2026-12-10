@@ -6,6 +6,7 @@
   "summary": "Prove that WireGuard never sends a packet with nonce >= rejectLimit and never reuses a (sessionId, nonce) pair across rekeys.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

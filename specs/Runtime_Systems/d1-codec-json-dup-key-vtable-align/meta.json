@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-vtable-align",
+  "title": "JSON Duplicate Key Deterministic Reject: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in JSON Duplicate Key Deterministic Reject stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

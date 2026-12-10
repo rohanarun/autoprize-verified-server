@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-msgpack-str-len-varint-max10",
+  "title": "MessagePack String/Bin Slice Bounds: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that MessagePack String/Bin Slice Bounds terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

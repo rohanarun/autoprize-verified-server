@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-flush-conserve",
+  "title": "zstd FSE Accuracy Log Bound: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in zstd FSE Accuracy Log Bound preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

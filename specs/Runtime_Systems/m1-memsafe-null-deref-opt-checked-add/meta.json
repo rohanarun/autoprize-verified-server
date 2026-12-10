@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-checked-add",
+  "title": "Option-Guarded Non-Null Dereference: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Option-Guarded Non-Null Dereference checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

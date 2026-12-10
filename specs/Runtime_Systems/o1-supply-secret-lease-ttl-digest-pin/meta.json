@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-secret-lease-ttl-digest-pin",
+  "title": "Dynamic Secret Lease TTL Revocation: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dynamic Secret Lease TTL Revocation rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

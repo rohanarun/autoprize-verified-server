@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-zero-on-drop",
+  "title": "Exclusive Mutable Borrow Disjointness: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Exclusive Mutable Borrow Disjointness produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

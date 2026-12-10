@@ -6,6 +6,7 @@
   "summary": "Prove 0-RTT early data is accepted only when cipher suite and ALPN match the resumed ticket and payload size is within maxEarlyDataSize.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

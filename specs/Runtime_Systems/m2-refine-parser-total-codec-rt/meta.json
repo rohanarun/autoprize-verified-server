@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-parser-total-codec-rt",
+  "title": "Total Terminating Parser Refinement: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Total Terminating Parser Refinement recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

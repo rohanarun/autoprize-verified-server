@@ -6,6 +6,7 @@
   "summary": "Replaying a strictly ordered WAL after a checkpoint LSN processes only post-checkpoint entries in strictly ascending LSN order.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

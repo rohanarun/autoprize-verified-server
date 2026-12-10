@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-pcr-extend-mono",
+  "title": "Dependency Lockfile Hash Integrity: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the Dependency Lockfile Hash Integrity measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Any two subsets of acceptors whose combined sizes exceed the cluster size n must share at least one acceptor.",
   "status": "solved",
   "solvers": [
-    "Thijs-Missiaen"
+    "Thijs-Missiaen",
+    "daniel"
   ]
 }

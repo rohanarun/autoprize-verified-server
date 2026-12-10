@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-mem",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: End-to-End Bounded Memory Across All Pipeline Buffers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that capping ingress, decode, proxy, and storage queues in DNSSEC -> CT -> X.509 -> mTLS Closure bounds total server RAM.",
+  "status": "open",
+  "solvers": []
+}

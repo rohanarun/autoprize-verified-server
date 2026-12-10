@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-log-compact-tomb-batch-byte-cap",
+  "title": "Log Compaction Tombstone Retention: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Log Compaction Tombstone Retention batch never exceeds maxBatchBytes 1024.",
+  "status": "open",
+  "solvers": []
+}

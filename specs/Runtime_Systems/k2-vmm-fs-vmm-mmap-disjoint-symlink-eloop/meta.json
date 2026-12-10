@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-mmap-disjoint-symlink-eloop",
+  "title": "mmap Virtual Address Disjointness: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that mmap Virtual Address Disjointness caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

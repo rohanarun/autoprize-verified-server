@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-pdb-min-avail",
+  "title": "Fencing Token Strict Monotonicity: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Fencing Token Strict Monotonicity allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

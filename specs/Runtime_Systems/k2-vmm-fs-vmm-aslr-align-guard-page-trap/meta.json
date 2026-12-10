@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-guard-page-trap",
+  "title": "ASLR Page-Aligned Base Offset: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in ASLR Page-Aligned Base Offset is trapped.",
+  "status": "open",
+  "solvers": []
+}

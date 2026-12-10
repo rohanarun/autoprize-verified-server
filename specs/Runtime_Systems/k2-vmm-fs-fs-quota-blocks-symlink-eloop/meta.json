@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-quota-blocks-symlink-eloop",
+  "title": "Filesystem Per-Tenant Block Quota: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Filesystem Per-Tenant Block Quota caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

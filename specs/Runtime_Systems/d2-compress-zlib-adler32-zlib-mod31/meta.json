@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-zlib-mod31",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid zlib RFC 1950 CMF/FLG Checksum Mod 31 CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

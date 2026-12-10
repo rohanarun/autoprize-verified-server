@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-codec-rt",
+  "title": "Deterministic State-Machine Confluence: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Deterministic State-Machine Confluence recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

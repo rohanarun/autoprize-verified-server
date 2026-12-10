@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-codec-rt",
+  "title": "Secret-Independent Memory Access Trace: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Secret-Independent Memory Access Trace recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

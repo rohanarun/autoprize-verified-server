@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-crash-rec-sim",
+  "title": "Crash-Recovery Refinement Simulation: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Crash-Recovery Refinement Simulation equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

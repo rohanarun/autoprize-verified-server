@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-zlib-mod31",
+  "title": "Streaming Output-Buffer Hard Ceiling: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid Streaming Output-Buffer Hard Ceiling CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-priv-irrev",
+  "title": "User Namespace UID/GID Mapping: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once User Namespace UID/GID Mapping drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

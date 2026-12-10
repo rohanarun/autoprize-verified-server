@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-dual-key-overlap",
+  "title": "HSM Dual-Control Quorum Approval: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in HSM Dual-Control Quorum Approval, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

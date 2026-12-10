@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-fwd-sim",
+  "title": "Constant-Time Secret Non-Interference: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Constant-Time Secret Non-Interference commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

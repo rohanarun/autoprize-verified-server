@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-clock-drift-bnd-pdb-min-avail",
+  "title": "TrueTime/NTP Clock-Uncertainty Bound: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that TrueTime/NTP Clock-Uncertainty Bound allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

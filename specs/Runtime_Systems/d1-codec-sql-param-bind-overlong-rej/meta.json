@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-overlong-rej",
+  "title": "SQL Parameterized Placeholder Isolation: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that SQL Parameterized Placeholder Isolation accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

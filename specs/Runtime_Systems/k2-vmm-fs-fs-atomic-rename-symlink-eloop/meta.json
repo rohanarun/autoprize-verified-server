@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-symlink-eloop",
+  "title": "POSIX Atomic rename+fsync Durability: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that POSIX Atomic rename+fsync Durability caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that a sliding-window-log rate limiter pruning timestamps `< now - win` and admitting only when `log.length < limit` maintains `log.length <= limit` and every retained timestamp within `[now - win, now]`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

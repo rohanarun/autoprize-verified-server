@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-offset-mono",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Pub/Sub Subscriber Fan-Out Accounting advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

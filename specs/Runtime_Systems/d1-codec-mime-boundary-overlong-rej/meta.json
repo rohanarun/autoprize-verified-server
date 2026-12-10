@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-mime-boundary-overlong-rej",
+  "title": "MIME Multipart Boundary Isolation: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that MIME Multipart Boundary Isolation accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

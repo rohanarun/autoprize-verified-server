@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-default-kill",
+  "title": "User Namespace UID/GID Mapping: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that User Namespace UID/GID Mapping denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

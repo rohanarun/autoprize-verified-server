@@ -6,6 +6,7 @@
   "summary": "Prove that a role-assignment guard rejecting any role `r` that conflicts with an already-assigned role preserves the Separation-of-Duties invariant across all assignment and revocation traces.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

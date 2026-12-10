@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-backoff-cap",
+  "title": "Dead-Letter Queue Max-Retry Routing: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Dead-Letter Queue Max-Retry Routing retry delay never shrinks and never exceeds cap 5.",
+  "status": "open",
+  "solvers": []
+}

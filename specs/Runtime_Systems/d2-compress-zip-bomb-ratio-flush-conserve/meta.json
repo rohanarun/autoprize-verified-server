@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-bomb-ratio-flush-conserve",
+  "title": "Decompression Expansion-Ratio Ceiling: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in Decompression Expansion-Ratio Ceiling preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

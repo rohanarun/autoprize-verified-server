@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-from-user-default-kill",
+  "title": "Kernel copy_from_user Bounds Check: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Kernel copy_from_user Bounds Check denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

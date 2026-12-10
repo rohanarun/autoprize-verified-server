@@ -6,6 +6,7 @@
   "summary": "Across push, pop, and steal transitions on a Chase-Lev work-stealing deque, top <= bottom and bottom - top + popped + stolen = pushed.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

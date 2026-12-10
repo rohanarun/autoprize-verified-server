@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-double-free",
+  "title": "Exclusive Mutable Borrow Disjointness: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Exclusive Mutable Borrow Disjointness is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

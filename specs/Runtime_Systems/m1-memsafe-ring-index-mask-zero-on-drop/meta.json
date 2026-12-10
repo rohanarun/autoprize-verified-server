@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-zero-on-drop",
+  "title": "Power-of-Two Ring Index Mask Bounds: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Power-of-Two Ring Index Mask Bounds produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

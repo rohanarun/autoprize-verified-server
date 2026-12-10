@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-zlib-mod31",
+  "title": "zstd Dictionary ID Exact Pinning: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid zstd Dictionary ID Exact Pinning CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

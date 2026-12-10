@@ -6,6 +6,7 @@
   "summary": "Prove that once HelloRetryRequest selects a cipher suite, any accepted ServerHello must use that exact cipher suite.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

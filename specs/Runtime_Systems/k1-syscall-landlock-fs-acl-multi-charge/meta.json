@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-multi-charge",
+  "title": "Landlock LSM Path-Rights Lattice: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Landlock LSM Path-Rights Lattice preserves usage <= 32.",
+  "status": "open",
+  "solvers": []
+}

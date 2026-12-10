@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-ssrf-egress-backoff-cap",
+  "title": "Webhook Delivery Private-IP Egress Deny: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Webhook Delivery Private-IP Egress Deny retry delay never shrinks and never exceeds cap 16.",
+  "status": "open",
+  "solvers": []
+}

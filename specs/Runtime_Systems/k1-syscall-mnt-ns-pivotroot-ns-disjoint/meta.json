@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-ns-disjoint",
+  "title": "Mount Namespace pivot_root Jail: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Mount Namespace pivot_root Jail namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

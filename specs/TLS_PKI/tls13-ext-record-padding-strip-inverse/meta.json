@@ -6,6 +6,7 @@
   "summary": "Prove stripping trailing zero padding from TLSInnerPlaintext (content ++ [ct] ++ 0^padLen) exactly recovers (content, ct) whenever ct \u2260 0.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

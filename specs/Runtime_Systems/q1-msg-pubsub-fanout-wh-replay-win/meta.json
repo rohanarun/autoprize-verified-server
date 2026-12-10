@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-wh-replay-win",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Pub/Sub Subscriber Fan-Out Accounting rejects any webhook older than 64 seconds.",
+  "status": "open",
+  "solvers": []
+}

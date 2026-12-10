@@ -6,6 +6,7 @@
   "summary": "Prove that least-connections load balancing over a backend pool always selects a backend in the pool with minimum active connection count.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

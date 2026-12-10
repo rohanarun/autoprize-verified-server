@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-uaf-gen-match",
+  "title": "Definite Initialization Before Read: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Definite Initialization Before Read invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

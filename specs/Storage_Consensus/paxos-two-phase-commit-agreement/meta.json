@@ -6,6 +6,7 @@
   "summary": "In 2PC, once the coordinator reaches Committed (requiring all participants Prepared), no participant can ever reach Aborted.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-subslice-comp-cas-aba-mono",
+  "title": "Nested Sub-Slice Bounds Transitivity: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Nested Sub-Slice Bounds Transitivity strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

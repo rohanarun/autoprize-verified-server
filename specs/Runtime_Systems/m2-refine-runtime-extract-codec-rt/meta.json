@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-codec-rt",
+  "title": "Verified Extractor Wrapper Refinement: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Verified Extractor Wrapper Refinement recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

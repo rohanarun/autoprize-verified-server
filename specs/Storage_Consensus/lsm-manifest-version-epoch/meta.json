@@ -6,6 +6,7 @@
   "summary": "Manifest edit transitions monotonically advance the version epoch while keeping level-1+ SSTable key ranges disjoint.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

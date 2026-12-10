@@ -4,6 +4,8 @@
   "area": "Post-Quantum KEM & Hybrid Key Exchange",
   "difficulty": "very hard",
   "summary": "Prove that the HQC-192 Code-Based KEM hybrid combiner preserves both classical and post-quantum secret contributions.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

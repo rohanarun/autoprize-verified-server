@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-ref-trans",
+  "title": "Verified Extractor Wrapper Refinement: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Verified Extractor Wrapper Refinement preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

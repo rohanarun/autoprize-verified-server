@@ -6,6 +6,8 @@
   "summary": "Any delay d < W0 * W1 uniquely decomposes into coarse slot d / W0 < W1 and fine slot d % W0 < W0.",
   "status": "solved",
   "solvers": [
-    "Thijs-Missiaen"
+    "Thijs-Missiaen",
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

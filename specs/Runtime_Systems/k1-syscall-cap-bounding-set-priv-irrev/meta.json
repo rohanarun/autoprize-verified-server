@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-priv-irrev",
+  "title": "Linux Capability Bounding Set: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Linux Capability Bounding Set drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

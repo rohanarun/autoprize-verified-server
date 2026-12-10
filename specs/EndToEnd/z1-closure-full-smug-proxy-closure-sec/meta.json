@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-sec",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP/1.1 -> Proxy -> HTTP/2 Framing permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

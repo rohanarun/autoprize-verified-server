@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rpo-lag-bound-cell-blast-cap",
+  "title": "Cross-Region Replication RPO Ceiling: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Cross-Region Replication RPO Ceiling leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

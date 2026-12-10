@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ha-drain-closure-noninterf",
+  "title": "PDB -> Readiness -> GOAWAY -> Fsync: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of PDB -> Readiness -> GOAWAY -> Fsync depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

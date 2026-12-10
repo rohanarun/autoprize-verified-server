@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-utf8-slice-char-cas-aba-mono",
+  "title": "UTF-8 Codepoint Boundary Slice Safety: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in UTF-8 Codepoint Boundary Slice Safety strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

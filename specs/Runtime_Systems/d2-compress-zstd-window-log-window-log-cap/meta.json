@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-window-log-cap",
+  "title": "zstd WindowLog Memory Ceiling: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 27 in zstd WindowLog Memory Ceiling bounds ring-buffer size by 2^27.",
+  "status": "open",
+  "solvers": []
+}

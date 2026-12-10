@@ -6,6 +6,7 @@
   "summary": "A cooperative task poll with initial fuel B that consumes at least 1 fuel per step yields or completes in at most B steps.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

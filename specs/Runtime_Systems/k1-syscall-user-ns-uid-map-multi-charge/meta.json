@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-multi-charge",
+  "title": "User Namespace UID/GID Mapping: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in User Namespace UID/GID Mapping preserves usage <= 65536.",
+  "status": "open",
+  "solvers": []
+}

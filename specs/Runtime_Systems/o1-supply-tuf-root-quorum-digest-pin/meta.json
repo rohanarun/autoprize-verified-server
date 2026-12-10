@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-digest-pin",
+  "title": "TUF Threshold Root-Key Rotation Quorum: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Threshold Root-Key Rotation Quorum rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

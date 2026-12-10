@@ -6,6 +6,7 @@
   "summary": "Tracking slab slot ownership with a bitmap ensures every slot on the free list is marked unused and prevents double-free.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-sparse-zero-quota-conserve",
+  "title": "Sparse File Hole Zero-Fill Read: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Sparse File Hole Zero-Fill Read block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

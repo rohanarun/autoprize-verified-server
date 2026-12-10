@@ -6,6 +6,7 @@
   "summary": "Prove that allocating and releasing NAT ports conserves total pool size (allocated + free) and keeps allocated and free lists disjoint.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

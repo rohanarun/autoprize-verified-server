@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-uid-map-inj",
+  "title": "PID Namespace Containment: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in PID Namespace Containment is injective on [0, 1024).",
+  "status": "open",
+  "solvers": []
+}

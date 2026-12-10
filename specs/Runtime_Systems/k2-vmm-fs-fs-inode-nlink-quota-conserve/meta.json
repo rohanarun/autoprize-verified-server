@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-inode-nlink-quota-conserve",
+  "title": "Inode Hard-Link Count Conservation: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Inode Hard-Link Count Conservation block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

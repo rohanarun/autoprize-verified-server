@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-window-log-cap",
+  "title": "Streaming Output-Buffer Hard Ceiling: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in Streaming Output-Buffer Hard Ceiling bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

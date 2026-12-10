@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-fd-bounds",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that cgroup v2 pids.max Fork-Bomb Cap validates fd < 512 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

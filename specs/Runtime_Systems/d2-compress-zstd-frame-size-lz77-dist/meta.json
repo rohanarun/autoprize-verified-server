@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-frame-size-lz77-dist",
+  "title": "zstd Frame Content-Size Exact Bound: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zstd Frame Content-Size Exact Bound rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-priv-irrev",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once O_CLOEXEC Exec FD Non-Leakage drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

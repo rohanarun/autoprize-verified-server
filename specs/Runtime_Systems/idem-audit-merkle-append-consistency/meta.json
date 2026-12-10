@@ -6,6 +6,7 @@
   "summary": "Prove that under an injective hash function `H`, two equal-length append-only audit logs starting from the same genesis root that produce the same head hash must contain identical entries.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

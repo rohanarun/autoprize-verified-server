@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-grpc-comp-max-dict-id-pin",
+  "title": "gRPC Max Receive Message After Decomp: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gRPC Max Receive Message After Decomp refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

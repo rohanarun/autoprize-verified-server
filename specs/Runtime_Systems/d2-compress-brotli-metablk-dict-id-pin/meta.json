@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-dict-id-pin",
+  "title": "Brotli Meta-Block Length Conservation: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Meta-Block Length Conservation refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

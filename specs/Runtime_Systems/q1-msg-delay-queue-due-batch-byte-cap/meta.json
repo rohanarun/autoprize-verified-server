@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-batch-byte-cap",
+  "title": "Delayed Job Non-Early Execution Gate: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Delayed Job Non-Early Execution Gate batch never exceeds maxBatchBytes 3600.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-dict-id-pin",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP Content-Encoding Layer Cap <= 3 refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

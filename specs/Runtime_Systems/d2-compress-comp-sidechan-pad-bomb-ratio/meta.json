@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-bomb-ratio",
+  "title": "BREACH/CRIME Secret Compression Guard: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that BREACH/CRIME Secret Compression Guard aborts whenever decompressed bytes exceed 64 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

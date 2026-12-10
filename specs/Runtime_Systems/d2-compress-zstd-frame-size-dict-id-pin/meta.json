@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-frame-size-dict-id-pin",
+  "title": "zstd Frame Content-Size Exact Bound: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd Frame Content-Size Exact Bound refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

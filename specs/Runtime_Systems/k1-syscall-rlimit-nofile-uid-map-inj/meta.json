@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-rlimit-nofile-uid-map-inj",
+  "title": "RLIMIT_NOFILE Descriptor Ceiling: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in RLIMIT_NOFILE Descriptor Ceiling is injective on [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-linear-own-move-cas-aba-mono",
+  "title": "Linear Ownership Single-Owner Conserv: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Linear Ownership Single-Owner Conserv strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-varint-10b-slice-in-buf",
+  "title": "Protobuf Varint <= 10-Byte Bound: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in Protobuf Varint <= 10-Byte Bound never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

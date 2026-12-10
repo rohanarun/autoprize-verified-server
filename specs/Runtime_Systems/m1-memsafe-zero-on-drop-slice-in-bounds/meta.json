@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-slice-in-bounds",
+  "title": "Secret Buffer Zeroization On Drop: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Secret Buffer Zeroization On Drop at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

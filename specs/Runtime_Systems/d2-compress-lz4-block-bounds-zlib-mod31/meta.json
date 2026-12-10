@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-zlib-mod31",
+  "title": "LZ4 Literal/Match Offset Bounds: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid LZ4 Literal/Match Offset Bounds CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-backoff-cap",
+  "title": "Webhook HMAC Timestamp Replay Window: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Webhook HMAC Timestamp Replay Window retry delay never shrinks and never exceeds cap 300.",
+  "status": "open",
+  "solvers": []
+}

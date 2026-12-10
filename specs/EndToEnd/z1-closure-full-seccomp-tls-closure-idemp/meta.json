@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-seccomp-tls-closure-idemp",
+  "title": "seccomp -> W^X -> TLS 1.3 Closure: End-to-End Multi-Retry Exactly-Once Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove by induction that k >= 1 retries through seccomp -> W^X -> TLS 1.3 Closure mutate durable storage exactly once.",
+  "status": "open",
+  "solvers": []
+}

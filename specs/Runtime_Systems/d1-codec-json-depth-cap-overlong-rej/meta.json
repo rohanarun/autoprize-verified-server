@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-overlong-rej",
+  "title": "JSON Nesting Depth Stack Cap: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Nesting Depth Stack Cap accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

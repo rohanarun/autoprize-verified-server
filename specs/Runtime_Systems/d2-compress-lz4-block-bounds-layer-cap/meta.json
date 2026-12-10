@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-layer-cap",
+  "title": "LZ4 Literal/Match Offset Bounds: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that LZ4 Literal/Match Offset Bounds rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

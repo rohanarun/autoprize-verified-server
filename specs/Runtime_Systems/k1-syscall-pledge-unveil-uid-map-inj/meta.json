@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-uid-map-inj",
+  "title": "OpenBSD pledge/unveil Attenuation: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in OpenBSD pledge/unveil Attenuation is injective on [0, 32).",
+  "status": "open",
+  "solvers": []
+}

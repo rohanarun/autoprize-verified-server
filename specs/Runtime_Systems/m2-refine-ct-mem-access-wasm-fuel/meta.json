@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-wasm-fuel",
+  "title": "Secret-Independent Memory Access Trace: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Secret-Independent Memory Access Trace strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-wasm-mem-bnd",
+  "title": "Constant-Time Secret Non-Interference: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Constant-Time Secret Non-Interference stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

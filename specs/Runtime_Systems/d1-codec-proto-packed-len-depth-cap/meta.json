@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-packed-len-depth-cap",
+  "title": "Protobuf Length-Delimited Slice Bound: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that Protobuf Length-Delimited Slice Bound rejects nested structures deeper than 65536.",
+  "status": "open",
+  "solvers": []
+}

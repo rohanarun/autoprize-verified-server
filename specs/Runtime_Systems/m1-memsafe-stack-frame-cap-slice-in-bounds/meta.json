@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-slice-in-bounds",
+  "title": "Static Call-Stack Frame Size Ceiling: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Static Call-Stack Frame Size Ceiling at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

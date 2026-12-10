@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-ns-disjoint",
+  "title": "Yama ptrace Scope Non-Attachment: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Yama ptrace Scope Non-Attachment namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

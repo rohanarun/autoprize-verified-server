@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-ref-trans",
+  "title": "Secret-Independent Memory Access Trace: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Secret-Independent Memory Access Trace preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-credit-conserve",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Pub/Sub Subscriber Fan-Out Accounting conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

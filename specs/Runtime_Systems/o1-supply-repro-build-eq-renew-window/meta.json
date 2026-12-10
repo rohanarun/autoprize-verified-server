@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-renew-window",
+  "title": "Reproducible Build Bit-for-Bit Match: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 1 before expiry 32 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

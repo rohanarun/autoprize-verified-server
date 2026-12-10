@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-audit-before-dec",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that SLSA Artifact SHA-256 Digest Pinning returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

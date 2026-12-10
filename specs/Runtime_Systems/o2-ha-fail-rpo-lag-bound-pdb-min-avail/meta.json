@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rpo-lag-bound-pdb-min-avail",
+  "title": "Cross-Region Replication RPO Ceiling: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Cross-Region Replication RPO Ceiling allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

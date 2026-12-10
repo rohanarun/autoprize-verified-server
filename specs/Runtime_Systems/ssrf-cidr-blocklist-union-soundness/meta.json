@@ -6,6 +6,7 @@
   "summary": "Prove that concatenating two SSRF CIDR deny-lists permits an IP iff both individual deny-lists permit it, guaranteeing monotonic hardening.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

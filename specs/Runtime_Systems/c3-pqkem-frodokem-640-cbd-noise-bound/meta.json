@@ -4,6 +4,8 @@
   "area": "Post-Quantum KEM & Hybrid Key Exchange",
   "difficulty": "very hard",
   "summary": "Prove that summing 8 bounded error terms in FrodoKEM-640-AES stays within the decapsulation noise margin.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

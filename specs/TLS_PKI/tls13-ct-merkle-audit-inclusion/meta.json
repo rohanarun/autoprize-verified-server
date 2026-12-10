@@ -6,6 +6,7 @@
   "summary": "Prove that under a collision-resistant Merkle parent hash, two Certificate Transparency leaves with the same audit path and the same Merkle tree root must have identical leaf hashes.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

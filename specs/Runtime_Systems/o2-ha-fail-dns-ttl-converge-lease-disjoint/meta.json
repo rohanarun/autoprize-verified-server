@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dns-ttl-converge-lease-disjoint",
+  "title": "DNS Failover TTL Convergence Bound: Leader Lease Non-Overlap Exclusion",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that granting a new leader lease only after oldExpiry + skew prevents overlapping leaders.",
+  "status": "open",
+  "solvers": []
+}

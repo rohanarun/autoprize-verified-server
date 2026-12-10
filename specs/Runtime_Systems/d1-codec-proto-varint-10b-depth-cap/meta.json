@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-varint-10b-depth-cap",
+  "title": "Protobuf Varint <= 10-Byte Bound: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that Protobuf Varint <= 10-Byte Bound rejects nested structures deeper than 10.",
+  "status": "open",
+  "solvers": []
+}

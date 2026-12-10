@@ -6,6 +6,7 @@
   "summary": "Prove that inserting a half-open byte block [lo, hi) into a TCP SACK scoreboard preserves strict non-overlap and exact byte membership.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

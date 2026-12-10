@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-flock-excl-page-align",
+  "title": "Advisory flock Exclusive Lock: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 256 bytes in Advisory flock Exclusive Lock is >= addr and divisible by 256.",
+  "status": "open",
+  "solvers": []
+}

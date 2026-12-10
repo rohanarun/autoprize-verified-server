@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-offset-mono-backoff-cap",
+  "title": "Partition Offset Strict Monotonicity: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Partition Offset Strict Monotonicity retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

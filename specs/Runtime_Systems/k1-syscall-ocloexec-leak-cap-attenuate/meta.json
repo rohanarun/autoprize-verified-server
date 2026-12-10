@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-cap-attenuate",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in O_CLOEXEC Exec FD Non-Leakage can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

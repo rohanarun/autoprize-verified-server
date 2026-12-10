@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-munmap-inv-quota-conserve",
+  "title": "munmap TLB Shootdown Invalidation: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that munmap TLB Shootdown Invalidation block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

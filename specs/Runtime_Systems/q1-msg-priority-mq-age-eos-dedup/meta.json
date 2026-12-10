@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-eos-dedup",
+  "title": "Priority Queue Anti-Starvation Aging: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Priority Queue Anti-Starvation Aging never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

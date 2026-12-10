@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-cgroup-hard-cap",
+  "title": "Irreversible setuid/setgid Drop: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Irreversible setuid/setgid Drop admission rejects any allocation pushing usage past 1000.",
+  "status": "open",
+  "solvers": []
+}

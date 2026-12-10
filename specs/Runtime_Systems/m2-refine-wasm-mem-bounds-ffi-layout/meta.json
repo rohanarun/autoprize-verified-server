@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-mem-bounds-ffi-layout",
+  "title": "WASM Linear Memory Page Bounds Check: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in WASM Linear Memory Page Bounds Check do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

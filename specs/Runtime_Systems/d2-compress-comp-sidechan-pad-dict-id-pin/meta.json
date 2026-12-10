@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-dict-id-pin",
+  "title": "BREACH/CRIME Secret Compression Guard: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that BREACH/CRIME Secret Compression Guard refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

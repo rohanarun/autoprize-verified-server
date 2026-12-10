@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-credit-conserve",
+  "title": "Priority Queue Anti-Starvation Aging: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Priority Queue Anti-Starvation Aging conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

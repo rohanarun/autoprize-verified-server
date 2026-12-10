@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-quic-h3-db-closure-sec",
+  "title": "eBPF -> QUIC -> HTTP/3 -> MVCC Closure: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that eBPF -> QUIC -> HTTP/3 -> MVCC Closure permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

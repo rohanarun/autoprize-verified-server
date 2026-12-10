@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-flush-conserve",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in Brotli Ring-Buffer Window <= 24-bit preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

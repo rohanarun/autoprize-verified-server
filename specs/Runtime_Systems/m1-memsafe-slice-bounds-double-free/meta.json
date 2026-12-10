@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-slice-bounds-double-free",
+  "title": "Spatial Slice Index [0, len) Safety: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Spatial Slice Index [0, len) Safety is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

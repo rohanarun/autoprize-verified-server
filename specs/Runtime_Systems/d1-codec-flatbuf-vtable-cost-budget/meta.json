@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-flatbuf-vtable-cost-budget",
+  "title": "FlatBuffers VTable Offset Bounds: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in FlatBuffers VTable Offset Bounds stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

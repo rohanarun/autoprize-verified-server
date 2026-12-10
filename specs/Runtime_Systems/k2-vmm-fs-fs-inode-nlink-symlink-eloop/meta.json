@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-inode-nlink-symlink-eloop",
+  "title": "Inode Hard-Link Count Conservation: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Inode Hard-Link Count Conservation caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

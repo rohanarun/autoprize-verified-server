@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-batch-byte-cap",
+  "title": "Scheduled Job Idempotent Slot Lock: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Scheduled Job Idempotent Slot Lock batch never exceeds maxBatchBytes 1024.",
+  "status": "open",
+  "solvers": []
+}

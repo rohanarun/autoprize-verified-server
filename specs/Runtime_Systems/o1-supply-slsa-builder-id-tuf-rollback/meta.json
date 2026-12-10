@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-tuf-rollback",
+  "title": "SLSA Provenance Builder-ID Binding: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Provenance Builder-ID Binding rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

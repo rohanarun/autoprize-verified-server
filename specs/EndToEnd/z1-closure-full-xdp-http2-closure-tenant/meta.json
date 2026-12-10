@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-xdp-http2-closure-tenant",
+  "title": "XDP -> TCP -> TLS -> HTTP/2 Closure: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of XDP -> TCP -> TLS -> HTTP/2 Closure guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

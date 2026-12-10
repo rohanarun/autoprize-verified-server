@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-ns-disjoint",
+  "title": "User Namespace UID/GID Mapping: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct User Namespace UID/GID Mapping namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

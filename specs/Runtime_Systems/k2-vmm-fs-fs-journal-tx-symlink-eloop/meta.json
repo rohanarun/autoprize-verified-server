@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-journal-tx-symlink-eloop",
+  "title": "Filesystem Journal Commit Barrier: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Filesystem Journal Commit Barrier caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

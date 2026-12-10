@@ -6,6 +6,7 @@
   "summary": "Prove that propagating a deadline across service mesh hops monotonically shrinks the remaining budget and bounds total elapsed time by the root timeout.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

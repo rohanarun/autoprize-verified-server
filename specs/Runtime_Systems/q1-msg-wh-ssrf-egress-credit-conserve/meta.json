@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-ssrf-egress-credit-conserve",
+  "title": "Webhook Delivery Private-IP Egress Deny: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Webhook Delivery Private-IP Egress Deny conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

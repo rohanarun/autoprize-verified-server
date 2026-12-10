@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-dirty-wb-zero",
+  "title": "Parent Directory fsync Ordering: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in Parent Directory fsync Ordering reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

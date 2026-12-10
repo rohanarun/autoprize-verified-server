@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-to-user-ns-disjoint",
+  "title": "Kernel copy_to_user Bounds Check: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Kernel copy_to_user Bounds Check namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

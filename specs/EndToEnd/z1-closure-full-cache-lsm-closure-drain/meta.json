@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-cache-lsm-closure-drain",
+  "title": "Singleflight -> S3FIFO -> Bloom -> LSM: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the Singleflight -> S3FIFO -> Bloom -> LSM shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

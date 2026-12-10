@@ -6,6 +6,7 @@
   "summary": "Prove that encoding a list of (type, payload) HTTP/3 frames as `[type, payload.length] ++ payload` and decoding them recovers the exact original list of frames.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

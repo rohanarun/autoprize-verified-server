@@ -4,6 +4,8 @@
   "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
   "difficulty": "very hard",
   "summary": "Prove that Session Ticket Key Rotation aborts once consecutive warning alerts reach 60.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

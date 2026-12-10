@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-double-free",
+  "title": "Acquire-Release Happens-Before Order: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Acquire-Release Happens-Before Order is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

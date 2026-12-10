@@ -4,6 +4,8 @@
   "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
   "difficulty": "very hard",
   "summary": "Prove that ML-DSA-87 (FIPS 204) rejects signatures with salt length below 8 bytes.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

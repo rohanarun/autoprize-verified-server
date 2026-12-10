@@ -6,6 +6,7 @@
   "summary": "A Raft leader never deletes or overwrites entries in its log; its initial log remains a prefix of every subsequent log.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

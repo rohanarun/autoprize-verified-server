@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-seccomp-allowlist-fd-bounds",
+  "title": "seccomp-bpf Default-Kill Allowlist: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that seccomp-bpf Default-Kill Allowlist validates fd < 64 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

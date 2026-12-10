@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-dirty-wb-zero",
+  "title": "Copy-on-Write Page Refcount Safety: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in Copy-on-Write Page Refcount Safety reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

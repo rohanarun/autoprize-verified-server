@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-placeholder-cnt",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Parameterized Query Placeholder Arity Match",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that CBOR RFC 8949 Deterministic Encoding executes a query iff bound parameter count equals placeholder count.",
+  "status": "open",
+  "solvers": []
+}

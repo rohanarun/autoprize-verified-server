@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-bomb-ratio",
+  "title": "Brotli Meta-Block Length Conservation: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Brotli Meta-Block Length Conservation aborts whenever decompressed bytes exceed 65536 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

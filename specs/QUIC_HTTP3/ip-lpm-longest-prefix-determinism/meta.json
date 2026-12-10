@@ -6,6 +6,7 @@
   "summary": "Prove that recursive LPM route selection always returns a matching route with maximal mask length and succeeds whenever any matching route exists.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

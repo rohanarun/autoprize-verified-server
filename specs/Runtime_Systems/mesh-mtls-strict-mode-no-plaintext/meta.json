@@ -6,6 +6,7 @@
   "summary": "Verify that a sidecar configured with PeerAuthentication STRICT mode never admits a plaintext or unverified-certificate connection.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

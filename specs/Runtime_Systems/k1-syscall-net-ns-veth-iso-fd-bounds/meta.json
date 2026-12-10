@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-fd-bounds",
+  "title": "Network Namespace veth Isolation: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Network Namespace veth Isolation validates fd < 256 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

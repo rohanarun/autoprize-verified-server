@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-pdb-min-avail",
+  "title": "Multi-Region Quorum Split-Brain Guard: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Multi-Region Quorum Split-Brain Guard allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-fwd-sim",
+  "title": "Exact Pre-Computed Serialized Length: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Exact Pre-Computed Serialized Length commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

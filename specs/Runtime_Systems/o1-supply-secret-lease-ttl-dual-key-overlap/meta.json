@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-secret-lease-ttl-dual-key-overlap",
+  "title": "Dynamic Secret Lease TTL Revocation: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in Dynamic Secret Lease TTL Revocation, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

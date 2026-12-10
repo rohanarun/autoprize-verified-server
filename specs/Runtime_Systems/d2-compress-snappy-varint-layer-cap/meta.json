@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-layer-cap",
+  "title": "Snappy Uncompressed Length Header Cap: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Snappy Uncompressed Length Header Cap rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

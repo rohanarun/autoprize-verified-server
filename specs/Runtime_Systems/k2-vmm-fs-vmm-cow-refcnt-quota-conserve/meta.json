@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-quota-conserve",
+  "title": "Copy-on-Write Page Refcount Safety: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Copy-on-Write Page Refcount Safety block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

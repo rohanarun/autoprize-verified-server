@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-field-num-depth-cap",
+  "title": "Protobuf Field Number Valid Range: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that Protobuf Field Number Valid Range rejects nested structures deeper than 536870911.",
+  "status": "open",
+  "solvers": []
+}

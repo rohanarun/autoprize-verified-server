@@ -6,6 +6,7 @@
   "summary": "Prove the boolean duplicate-extension-type checker returns true iff all extension types in the TLS message are pairwise distinct.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

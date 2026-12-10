@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-cloexec-clear",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in O_CLOEXEC Exec FD Non-Leakage leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

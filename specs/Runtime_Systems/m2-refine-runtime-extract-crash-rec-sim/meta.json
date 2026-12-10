@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-crash-rec-sim",
+  "title": "Verified Extractor Wrapper Refinement: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Verified Extractor Wrapper Refinement equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-fd-refcnt-fsync-order",
+  "title": "Open File Description Refcount: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Open File Description Refcount publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

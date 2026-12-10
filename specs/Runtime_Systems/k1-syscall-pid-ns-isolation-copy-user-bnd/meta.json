@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-copy-user-bnd",
+  "title": "PID Namespace Containment: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that PID Namespace Containment copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

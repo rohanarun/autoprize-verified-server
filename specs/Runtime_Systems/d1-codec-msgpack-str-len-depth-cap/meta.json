@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-msgpack-str-len-depth-cap",
+  "title": "MessagePack String/Bin Slice Bounds: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that MessagePack String/Bin Slice Bounds rejects nested structures deeper than 65536.",
+  "status": "open",
+  "solvers": []
+}

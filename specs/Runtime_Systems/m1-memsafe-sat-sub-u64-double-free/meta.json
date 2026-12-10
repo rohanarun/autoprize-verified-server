@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-sat-sub-u64-double-free",
+  "title": "Saturating Subtraction Non-Underflow: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Saturating Subtraction Non-Underflow is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

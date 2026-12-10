@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-credit-conserve",
+  "title": "Consumer Group Partition Disjointness: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Consumer Group Partition Disjointness conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

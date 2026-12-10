@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-rpo-bound",
+  "title": "Leader Lease Non-Overlap Exclusion: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Leader Lease Non-Overlap Exclusion enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

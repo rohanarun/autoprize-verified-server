@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-field-num-overlong-rej",
+  "title": "Protobuf Field Number Valid Range: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Protobuf Field Number Valid Range accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

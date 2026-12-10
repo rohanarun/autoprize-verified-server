@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-mime-boundary-depth-cap",
+  "title": "MIME Multipart Boundary Isolation: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that MIME Multipart Boundary Isolation rejects nested structures deeper than 70.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-frame-exact",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP Content-Encoding Layer Cap <= 3 accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

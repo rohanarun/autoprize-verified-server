@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-wh-replay-win",
+  "title": "Per-Key Partition FIFO Order Guarantee: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Per-Key Partition FIFO Order Guarantee rejects any webhook older than 1024 seconds.",
+  "status": "open",
+  "solvers": []
+}

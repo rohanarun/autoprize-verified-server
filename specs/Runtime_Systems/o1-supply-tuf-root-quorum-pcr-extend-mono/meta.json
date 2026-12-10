@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-pcr-extend-mono",
+  "title": "TUF Threshold Root-Key Rotation Quorum: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the TUF Threshold Root-Key Rotation Quorum measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

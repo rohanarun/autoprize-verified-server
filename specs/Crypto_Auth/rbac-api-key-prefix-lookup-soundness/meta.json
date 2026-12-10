@@ -6,6 +6,7 @@
   "summary": "Prove that authenticating an API key by matching its public prefix and verifying `H(secret) = storedHash` never accepts a wrong secret even when two keys share the same prefix.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

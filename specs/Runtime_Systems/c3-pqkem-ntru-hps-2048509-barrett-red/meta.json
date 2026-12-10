@@ -4,6 +4,8 @@
   "area": "Post-Quantum KEM & Hybrid Key Exchange",
   "difficulty": "very hard",
   "summary": "Prove the exact division-remainder identity underlying NTRU-HPS-2048-509 Barrett reduction mod 2048.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

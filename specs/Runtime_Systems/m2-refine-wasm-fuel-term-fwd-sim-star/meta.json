@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-fuel-term-fwd-sim-star",
+  "title": "WASM Instruction Fuel Termination: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in WASM Instruction Fuel Termination refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-dual-key-overlap",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in KMS Audit-Log-Before-Decrypt Gate, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

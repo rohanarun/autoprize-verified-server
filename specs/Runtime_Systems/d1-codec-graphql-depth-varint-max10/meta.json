@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-graphql-depth-varint-max10",
+  "title": "GraphQL Query Depth & Cost Ceiling: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that GraphQL Query Depth & Cost Ceiling terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

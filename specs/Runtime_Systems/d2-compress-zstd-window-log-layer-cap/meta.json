@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-layer-cap",
+  "title": "zstd WindowLog Memory Ceiling: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd WindowLog Memory Ceiling rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

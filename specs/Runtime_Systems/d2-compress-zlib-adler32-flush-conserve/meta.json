@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-flush-conserve",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in zlib RFC 1950 CMF/FLG Checksum Mod 31 preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

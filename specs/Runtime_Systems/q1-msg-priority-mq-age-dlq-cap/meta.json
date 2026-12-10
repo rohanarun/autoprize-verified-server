@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-dlq-cap",
+  "title": "Priority Queue Anti-Starvation Aging: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Priority Queue Anti-Starvation Aging routes a failing message to DLQ once attempts reach 16.",
+  "status": "open",
+  "solvers": []
+}

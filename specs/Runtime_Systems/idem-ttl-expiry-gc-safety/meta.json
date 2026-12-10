@@ -6,6 +6,7 @@
   "summary": "Prove that TTL garbage collection removing entries with `expiresAt <= now` retains every active entry (`now < expiresAt`) and removes every expired entry (`expiresAt <= now`).",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

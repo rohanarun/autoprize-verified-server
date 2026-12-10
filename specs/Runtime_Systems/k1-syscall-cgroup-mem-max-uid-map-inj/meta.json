@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-mem-max-uid-map-inj",
+  "title": "cgroup v2 memory.max Hard Cap: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in cgroup v2 memory.max Hard Cap is injective on [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

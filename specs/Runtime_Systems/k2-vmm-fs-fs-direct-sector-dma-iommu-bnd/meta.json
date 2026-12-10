@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-direct-sector-dma-iommu-bnd",
+  "title": "Block Device 512B Sector Alignment: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in Block Device 512B Sector Alignment stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

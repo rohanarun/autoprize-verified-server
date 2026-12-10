@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-vis-timeout-ext-wh-replay-win",
+  "title": "SQS-Style Visibility Timeout Lease: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that SQS-Style Visibility Timeout Lease rejects any webhook older than 300 seconds.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-frame-exact",
+  "title": "LZ4 Literal/Match Offset Bounds: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that LZ4 Literal/Match Offset Bounds accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

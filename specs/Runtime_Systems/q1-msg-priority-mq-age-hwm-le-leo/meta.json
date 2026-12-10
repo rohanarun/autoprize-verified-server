@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-hwm-le-leo",
+  "title": "Priority Queue Anti-Starvation Aging: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Priority Queue Anti-Starvation Aging never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

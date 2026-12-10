@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-wasm-mem-bnd",
+  "title": "Verified Extractor Wrapper Refinement: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Verified Extractor Wrapper Refinement stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

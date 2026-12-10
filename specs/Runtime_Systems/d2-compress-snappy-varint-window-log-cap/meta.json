@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-window-log-cap",
+  "title": "Snappy Uncompressed Length Header Cap: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in Snappy Uncompressed Length Header Cap bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

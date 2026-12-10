@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-dual-key-overlap-non-export",
+  "title": "Zero-Downtime Dual-Key Verify Overlap: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Zero-Downtime Dual-Key Verify Overlap blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that sticky-session routing always honors a cookie pointing to a healthy backend and always selects a healthy backend whenever one exists.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

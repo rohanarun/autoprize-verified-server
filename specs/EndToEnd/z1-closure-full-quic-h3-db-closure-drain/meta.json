@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-quic-h3-db-closure-drain",
+  "title": "eBPF -> QUIC -> HTTP/3 -> MVCC Closure: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the eBPF -> QUIC -> HTTP/3 -> MVCC Closure shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

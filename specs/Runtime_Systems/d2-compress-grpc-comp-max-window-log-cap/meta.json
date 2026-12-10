@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-grpc-comp-max-window-log-cap",
+  "title": "gRPC Max Receive Message After Decomp: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 4194304 in gRPC Max Receive Message After Decomp bounds ring-buffer size by 2^4194304.",
+  "status": "open",
+  "solvers": []
+}

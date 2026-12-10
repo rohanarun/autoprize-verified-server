@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-from-user-priv-irrev",
+  "title": "Kernel copy_from_user Bounds Check: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Kernel copy_from_user Bounds Check drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

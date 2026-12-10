@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-rlimit-nofile-cgroup-hard-cap",
+  "title": "RLIMIT_NOFILE Descriptor Ceiling: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that RLIMIT_NOFILE Descriptor Ceiling admission rejects any allocation pushing usage past 4096.",
+  "status": "open",
+  "solvers": []
+}

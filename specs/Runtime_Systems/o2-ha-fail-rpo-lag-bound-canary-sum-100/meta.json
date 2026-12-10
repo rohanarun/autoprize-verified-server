@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rpo-lag-bound-canary-sum-100",
+  "title": "Cross-Region Replication RPO Ceiling: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Cross-Region Replication RPO Ceiling preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

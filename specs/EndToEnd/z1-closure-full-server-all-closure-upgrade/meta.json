@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-server-all-closure-upgrade",
+  "title": "Complete 12-Layer Verified Server: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in Complete 12-Layer Verified Server preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

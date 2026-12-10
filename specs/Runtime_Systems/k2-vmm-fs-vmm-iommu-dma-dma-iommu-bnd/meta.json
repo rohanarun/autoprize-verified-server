@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-dma-iommu-bnd",
+  "title": "IOMMU DMA Buffer Bounds Isolation: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in IOMMU DMA Buffer Bounds Isolation stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

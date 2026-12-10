@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-add-u64-slice-in-bounds",
+  "title": "Overflow-Free Checked Addition Guard: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Overflow-Free Checked Addition Guard at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

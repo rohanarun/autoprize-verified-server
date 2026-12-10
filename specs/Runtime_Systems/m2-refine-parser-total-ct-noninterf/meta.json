@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-parser-total-ct-noninterf",
+  "title": "Total Terminating Parser Refinement: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Total Terminating Parser Refinement is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

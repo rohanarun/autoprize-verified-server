@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-multi-charge",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in PR_SET_NO_NEW_PRIVS Latch Invariant preserves usage <= 16.",
+  "status": "open",
+  "solvers": []
+}

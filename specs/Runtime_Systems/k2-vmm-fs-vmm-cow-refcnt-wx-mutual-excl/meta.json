@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-wx-mutual-excl",
+  "title": "Copy-on-Write Page Refcount Safety: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Copy-on-Write Page Refcount Safety never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

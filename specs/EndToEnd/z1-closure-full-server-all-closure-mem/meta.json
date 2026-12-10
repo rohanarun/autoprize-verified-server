@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-server-all-closure-mem",
+  "title": "Complete 12-Layer Verified Server: End-to-End Bounded Memory Across All Pipeline Buffers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that capping ingress, decode, proxy, and storage queues in Complete 12-Layer Verified Server bounds total server RAM.",
+  "status": "open",
+  "solvers": []
+}

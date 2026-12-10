@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-depth-cap",
+  "title": "JSON Nesting Depth Stack Cap: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that JSON Nesting Depth Stack Cap rejects nested structures deeper than 64.",
+  "status": "open",
+  "solvers": []
+}

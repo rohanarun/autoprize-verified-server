@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-fuel-term-wasm-fuel",
+  "title": "WASM Instruction Fuel Termination: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in WASM Instruction Fuel Termination strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

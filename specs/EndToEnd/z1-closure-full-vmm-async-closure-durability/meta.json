@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-durability",
+  "title": "GuardPage -> Arena -> io_uring -> Task: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that GuardPage -> Arena -> io_uring -> Task acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

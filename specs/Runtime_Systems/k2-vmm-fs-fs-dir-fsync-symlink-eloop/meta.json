@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-symlink-eloop",
+  "title": "Parent Directory fsync Ordering: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Parent Directory fsync Ordering caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

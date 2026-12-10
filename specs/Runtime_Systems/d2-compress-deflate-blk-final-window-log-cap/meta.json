@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-window-log-cap",
+  "title": "DEFLATE BFINAL Stream Termination: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 16 in DEFLATE BFINAL Stream Termination bounds ring-buffer size by 2^16.",
+  "status": "open",
+  "solvers": []
+}

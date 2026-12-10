@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-guard-page-trap",
+  "title": "Copy-on-Write Page Refcount Safety: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 1024) in Copy-on-Write Page Refcount Safety is trapped.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-cgroup-hard-cap",
+  "title": "OpenBSD pledge/unveil Attenuation: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that OpenBSD pledge/unveil Attenuation admission rejects any allocation pushing usage past 32.",
+  "status": "open",
+  "solvers": []
+}

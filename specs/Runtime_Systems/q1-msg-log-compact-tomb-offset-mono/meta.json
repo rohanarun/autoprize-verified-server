@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-log-compact-tomb-offset-mono",
+  "title": "Log Compaction Tombstone Retention: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Log Compaction Tombstone Retention advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

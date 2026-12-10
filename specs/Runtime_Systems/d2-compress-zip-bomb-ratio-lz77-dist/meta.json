@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-bomb-ratio-lz77-dist",
+  "title": "Decompression Expansion-Ratio Ceiling: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Decompression Expansion-Ratio Ceiling rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

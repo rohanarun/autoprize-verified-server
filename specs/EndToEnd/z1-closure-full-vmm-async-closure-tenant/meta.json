@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-tenant",
+  "title": "GuardPage -> Arena -> io_uring -> Task: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of GuardPage -> Arena -> io_uring -> Task guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

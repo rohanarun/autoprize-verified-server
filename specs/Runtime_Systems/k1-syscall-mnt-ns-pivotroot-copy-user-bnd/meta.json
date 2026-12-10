@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-copy-user-bnd",
+  "title": "Mount Namespace pivot_root Jail: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Mount Namespace pivot_root Jail copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-cg-disjoint",
+  "title": "Dead-Letter Queue Max-Retry Routing: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Dead-Letter Queue Max-Retry Routing assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

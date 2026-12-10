@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "very hard",
   "summary": "Prove that slicing a TLS 1.3 Handshake Secret key block into encryption key, IV, and header-protection key never overruns the derived material.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

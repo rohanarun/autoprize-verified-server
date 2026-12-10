@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-codec-rt",
+  "title": "Constant-Time Secret Non-Interference: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Constant-Time Secret Non-Interference recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

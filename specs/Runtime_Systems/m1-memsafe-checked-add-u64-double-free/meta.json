@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-add-u64-double-free",
+  "title": "Overflow-Free Checked Addition Guard: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Overflow-Free Checked Addition Guard is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

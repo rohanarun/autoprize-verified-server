@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-from-user-cap-attenuate",
+  "title": "Kernel copy_from_user Bounds Check: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Kernel copy_from_user Bounds Check can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

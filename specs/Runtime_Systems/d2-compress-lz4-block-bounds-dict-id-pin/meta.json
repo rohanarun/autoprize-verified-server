@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-dict-id-pin",
+  "title": "LZ4 Literal/Match Offset Bounds: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that LZ4 Literal/Match Offset Bounds refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

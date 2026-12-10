@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-capnp-ptr-depth-slice-in-buf",
+  "title": "Cap'n Proto Traversal Amplification Cap: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in Cap'n Proto Traversal Amplification Cap never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

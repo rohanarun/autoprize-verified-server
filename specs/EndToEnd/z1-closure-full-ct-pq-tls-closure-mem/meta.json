@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ct-pq-tls-closure-mem",
+  "title": "CT-Ops -> ML-KEM -> HKDF -> AEAD: End-to-End Bounded Memory Across All Pipeline Buffers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that capping ingress, decode, proxy, and storage queues in CT-Ops -> ML-KEM -> HKDF -> AEAD bounds total server RAM.",
+  "status": "open",
+  "solvers": []
+}

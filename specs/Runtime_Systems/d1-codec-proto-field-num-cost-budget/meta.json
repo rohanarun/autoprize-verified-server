@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-field-num-cost-budget",
+  "title": "Protobuf Field Number Valid Range: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in Protobuf Field Number Valid Range stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

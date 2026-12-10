@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-backoff-cap",
+  "title": "Per-Key Partition FIFO Order Guarantee: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Per-Key Partition FIFO Order Guarantee retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

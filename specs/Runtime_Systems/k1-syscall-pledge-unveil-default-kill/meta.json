@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-default-kill",
+  "title": "OpenBSD pledge/unveil Attenuation: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that OpenBSD pledge/unveil Attenuation denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

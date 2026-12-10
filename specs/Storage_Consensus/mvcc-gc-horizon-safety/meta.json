@@ -6,6 +6,7 @@
   "summary": "Vacuuming versions with xmax < minActiveSnap never removes any version visible to an active snapshot.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

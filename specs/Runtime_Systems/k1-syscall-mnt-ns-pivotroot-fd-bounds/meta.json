@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-fd-bounds",
+  "title": "Mount Namespace pivot_root Jail: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Mount Namespace pivot_root Jail validates fd < 256 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

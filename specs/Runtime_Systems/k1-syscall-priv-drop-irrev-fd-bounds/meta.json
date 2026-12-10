@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-fd-bounds",
+  "title": "Irreversible setuid/setgid Drop: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Irreversible setuid/setgid Drop validates fd < 1000 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

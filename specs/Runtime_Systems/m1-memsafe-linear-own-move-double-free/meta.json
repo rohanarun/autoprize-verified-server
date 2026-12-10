@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-linear-own-move-double-free",
+  "title": "Linear Ownership Single-Owner Conserv: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Linear Ownership Single-Owner Conserv is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

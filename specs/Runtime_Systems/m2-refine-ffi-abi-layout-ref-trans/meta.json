@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-abi-layout-ref-trans",
+  "title": "C/Rust FFI Struct Offset & Size Match: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in C/Rust FFI Struct Offset & Size Match preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

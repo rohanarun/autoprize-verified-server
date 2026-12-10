@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rto-failover-cap-cell-blast-cap",
+  "title": "Automated Failover RTO Time Bound: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Automated Failover RTO Time Bound leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

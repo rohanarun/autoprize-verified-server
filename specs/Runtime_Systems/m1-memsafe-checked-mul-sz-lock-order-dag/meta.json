@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-lock-order-dag",
+  "title": "Allocation Size Checked Multiplication: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Allocation Size Checked Multiplication forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

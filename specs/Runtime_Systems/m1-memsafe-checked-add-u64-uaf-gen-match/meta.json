@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-add-u64-uaf-gen-match",
+  "title": "Overflow-Free Checked Addition Guard: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Overflow-Free Checked Addition Guard invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

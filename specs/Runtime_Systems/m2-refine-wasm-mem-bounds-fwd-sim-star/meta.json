@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-mem-bounds-fwd-sim-star",
+  "title": "WASM Linear Memory Page Bounds Check: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in WASM Linear Memory Page Bounds Check refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

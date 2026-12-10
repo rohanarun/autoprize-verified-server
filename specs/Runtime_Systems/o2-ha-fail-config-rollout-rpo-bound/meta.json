@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-config-rollout-rpo-bound",
+  "title": "Staged Config Rollout Wave Guard: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Staged Config Rollout Wave Guard enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

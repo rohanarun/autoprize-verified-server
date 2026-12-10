@@ -6,6 +6,7 @@
   "summary": "Prove RFC 8446 HRR magic random bytes cleanly separate HelloRetryRequest from normal ServerHello and TLS 1.2 downgrade sentinels.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

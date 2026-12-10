@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-delay-non-early",
+  "title": "Dead-Letter Queue Max-Retry Routing: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Dead-Letter Queue Max-Retry Routing never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

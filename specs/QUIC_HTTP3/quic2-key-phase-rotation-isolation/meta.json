@@ -6,6 +6,7 @@
   "summary": "Verify that QUIC 1-RTT key updates strictly advance the key generation, flip the phase bit, and never encrypt packets at or above the rotation threshold with a retired key.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-digest-pin",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Audit-Log-Before-Decrypt Gate rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

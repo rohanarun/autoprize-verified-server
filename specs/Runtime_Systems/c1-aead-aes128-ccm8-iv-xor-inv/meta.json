@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "hard",
   "summary": "Prove that XOR-masking the AES-128-CCM-8 packet sequence number with the static IV is an involution.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

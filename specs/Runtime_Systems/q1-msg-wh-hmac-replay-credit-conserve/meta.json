@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-credit-conserve",
+  "title": "Webhook HMAC Timestamp Replay Window: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Webhook HMAC Timestamp Replay Window conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

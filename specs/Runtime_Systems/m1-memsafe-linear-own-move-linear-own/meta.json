@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-linear-own-move-linear-own",
+  "title": "Linear Ownership Single-Owner Conserv: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Linear Ownership Single-Owner Conserv preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

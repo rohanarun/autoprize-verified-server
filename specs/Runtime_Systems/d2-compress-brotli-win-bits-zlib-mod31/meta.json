@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-zlib-mod31",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid Brotli Ring-Buffer Window <= 24-bit CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

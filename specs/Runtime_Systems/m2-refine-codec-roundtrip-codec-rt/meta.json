@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-codec-rt",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Wire Codec Decode(Encode(x)) = Some x recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

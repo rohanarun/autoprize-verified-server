@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-wasm-mem-bnd",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Wire Codec Decode(Encode(x)) = Some x stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

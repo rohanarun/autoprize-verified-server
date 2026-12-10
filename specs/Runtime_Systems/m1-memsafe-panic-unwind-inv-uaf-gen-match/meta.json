@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-uaf-gen-match",
+  "title": "Exception/Panic Invariant Restoration: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Exception/Panic Invariant Restoration invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

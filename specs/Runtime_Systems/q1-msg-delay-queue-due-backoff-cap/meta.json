@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-backoff-cap",
+  "title": "Delayed Job Non-Early Execution Gate: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Delayed Job Non-Early Execution Gate retry delay never shrinks and never exceeds cap 3600.",
+  "status": "open",
+  "solvers": []
+}

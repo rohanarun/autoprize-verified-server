@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-msgpack-str-len-canonical-inj",
+  "title": "MessagePack String/Bin Slice Bounds: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in MessagePack String/Bin Slice Bounds uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-hwm-le-leo",
+  "title": "AMQP/NATS Prefetch Credit Conservation: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in AMQP/NATS Prefetch Credit Conservation never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

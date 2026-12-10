@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-flush-conserve",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in HTTP Content-Encoding Layer Cap <= 3 preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

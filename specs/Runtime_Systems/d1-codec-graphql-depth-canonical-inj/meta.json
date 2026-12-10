@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-graphql-depth-canonical-inj",
+  "title": "GraphQL Query Depth & Cost Ceiling: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in GraphQL Query Depth & Cost Ceiling uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sec-env-redact-dual-key-overlap",
+  "title": "Secrets Non-Exposure In Error/Env Logs: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in Secrets Non-Exposure In Error/Env Logs, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

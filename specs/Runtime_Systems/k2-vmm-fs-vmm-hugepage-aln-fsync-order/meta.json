@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-hugepage-aln-fsync-order",
+  "title": "2MiB HugePage Alignment Invariant: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that 2MiB HugePage Alignment Invariant publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

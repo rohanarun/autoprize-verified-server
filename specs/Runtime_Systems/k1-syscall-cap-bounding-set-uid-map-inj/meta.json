@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-uid-map-inj",
+  "title": "Linux Capability Bounding Set: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Linux Capability Bounding Set is injective on [0, 41).",
+  "status": "open",
+  "solvers": []
+}

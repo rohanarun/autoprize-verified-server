@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-depth-cap",
+  "title": "JSON Integer Exact Range Bounds: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that JSON Integer Exact Range Bounds rejects nested structures deeper than 64.",
+  "status": "open",
+  "solvers": []
+}

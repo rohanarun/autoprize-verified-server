@@ -6,6 +6,7 @@
   "summary": "Prove that the BBR windowed min-RTT filter returns a value that is at most every RTT sample in the active window and achieved by some active sample.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "hard",
   "summary": "Prove that XOR-masking the QUIC Initial Packet AEAD packet sequence number with the static IV is an involution.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

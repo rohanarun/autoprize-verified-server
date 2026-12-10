@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-envelope-rot-audit-before-dec",
+  "title": "KMS Envelope KEK/DEK Epoch Rotation: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that KMS Envelope KEK/DEK Epoch Rotation returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

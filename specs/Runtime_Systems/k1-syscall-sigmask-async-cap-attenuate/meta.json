@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-cap-attenuate",
+  "title": "Async-Signal-Safe Handler Mask: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Async-Signal-Safe Handler Mask can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

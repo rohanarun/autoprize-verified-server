@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-delay-non-early",
+  "title": "Webhook Exponential Backoff Ceiling: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Webhook Exponential Backoff Ceiling never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

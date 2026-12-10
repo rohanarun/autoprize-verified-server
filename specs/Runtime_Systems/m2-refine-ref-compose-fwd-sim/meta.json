@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-fwd-sim",
+  "title": "Vertical Refinement Transitivity: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Vertical Refinement Transitivity commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-eos-dedup",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in AMQP/NATS Prefetch Credit Conservation never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

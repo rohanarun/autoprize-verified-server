@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-dns-punycode-slice-in-buf",
+  "title": "IDNA / Punycode Label Length <= 63: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in IDNA / Punycode Label Length <= 63 never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

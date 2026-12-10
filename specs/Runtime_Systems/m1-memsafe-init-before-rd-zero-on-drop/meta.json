@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-zero-on-drop",
+  "title": "Definite Initialization Before Read: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Definite Initialization Before Read produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

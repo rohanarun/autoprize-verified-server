@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-lock-order-dag",
+  "title": "Static Call-Stack Frame Size Ceiling: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Static Call-Stack Frame Size Ceiling forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

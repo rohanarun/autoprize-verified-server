@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-tlv-length-exact-placeholder-cnt",
+  "title": "Binary TLV Frame Remaining-Bytes Check: Parameterized Query Placeholder Arity Match",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Binary TLV Frame Remaining-Bytes Check executes a query iff bound parameter count equals placeholder count.",
+  "status": "open",
+  "solvers": []
+}

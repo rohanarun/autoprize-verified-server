@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-batch-byte-cap",
+  "title": "Webhook HMAC Timestamp Replay Window: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Webhook HMAC Timestamp Replay Window batch never exceeds maxBatchBytes 300.",
+  "status": "open",
+  "solvers": []
+}

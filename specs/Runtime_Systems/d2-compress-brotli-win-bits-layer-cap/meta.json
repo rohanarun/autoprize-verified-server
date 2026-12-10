@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-layer-cap",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Ring-Buffer Window <= 24-bit rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

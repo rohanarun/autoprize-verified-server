@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-obs-audit-closure-noninterf",
+  "title": "Trace -> Metrics -> PII -> AuditChain: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of Trace -> Metrics -> PII -> AuditChain depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

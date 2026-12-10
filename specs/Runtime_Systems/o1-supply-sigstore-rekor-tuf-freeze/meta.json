@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sigstore-rekor-tuf-freeze",
+  "title": "Sigstore Rekor Transparency Inclusion: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Sigstore Rekor Transparency Inclusion rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

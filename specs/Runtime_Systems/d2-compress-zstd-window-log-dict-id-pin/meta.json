@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-dict-id-pin",
+  "title": "zstd WindowLog Memory Ceiling: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd WindowLog Memory Ceiling refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

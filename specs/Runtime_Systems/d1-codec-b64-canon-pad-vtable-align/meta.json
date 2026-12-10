@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-b64-canon-pad-vtable-align",
+  "title": "Base64 / Base64URL Canonical Padding: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in Base64 / Base64URL Canonical Padding stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-cas-aba-mono",
+  "title": "Definite Initialization Before Read: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Definite Initialization Before Read strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

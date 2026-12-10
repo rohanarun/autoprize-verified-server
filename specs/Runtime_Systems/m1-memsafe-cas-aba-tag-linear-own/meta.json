@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-linear-own",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Tagged-CAS Monotonic Version Anti-ABA preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

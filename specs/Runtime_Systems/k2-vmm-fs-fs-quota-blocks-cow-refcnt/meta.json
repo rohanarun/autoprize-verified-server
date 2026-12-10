@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-quota-blocks-cow-refcnt",
+  "title": "Filesystem Per-Tenant Block Quota: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Filesystem Per-Tenant Block Quota frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

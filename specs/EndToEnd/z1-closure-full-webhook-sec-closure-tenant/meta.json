@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-webhook-sec-closure-tenant",
+  "title": "HMAC -> ReplayWin -> SSRF -> Retry: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of HMAC -> ReplayWin -> SSRF -> Retry guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

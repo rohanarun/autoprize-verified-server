@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-lz77-dist",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP Content-Encoding Layer Cap <= 3 rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

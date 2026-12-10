@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-ssh-ca-shortttl-renew-window",
+  "title": "Short-Lived SSH CA Cert Expiry Cap: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 60 before expiry 3600 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

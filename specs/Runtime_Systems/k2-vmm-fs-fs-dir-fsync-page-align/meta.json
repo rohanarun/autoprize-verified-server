@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-page-align",
+  "title": "Parent Directory fsync Ordering: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 4096 bytes in Parent Directory fsync Ordering is >= addr and divisible by 4096.",
+  "status": "open",
+  "solvers": []
+}

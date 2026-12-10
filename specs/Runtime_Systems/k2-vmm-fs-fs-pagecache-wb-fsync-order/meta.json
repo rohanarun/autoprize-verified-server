@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-pagecache-wb-fsync-order",
+  "title": "Page Cache Dirty-Bit Writeback Order: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Page Cache Dirty-Bit Writeback Order publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

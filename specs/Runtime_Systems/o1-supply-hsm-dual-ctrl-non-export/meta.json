@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-non-export",
+  "title": "HSM Dual-Control Quorum Approval: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that HSM Dual-Control Quorum Approval blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

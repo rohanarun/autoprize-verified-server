@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-ct-noninterf",
+  "title": "IR Optimization Semantics Preservation: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in IR Optimization Semantics Preservation is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

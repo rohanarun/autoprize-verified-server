@@ -6,6 +6,7 @@
   "summary": "Prove q = 8380417 = 2^23 - 2^13 + 1 satisfies 512 | (q - 1) and zeta = 1753 is a primitive 512th root of unity mod q.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

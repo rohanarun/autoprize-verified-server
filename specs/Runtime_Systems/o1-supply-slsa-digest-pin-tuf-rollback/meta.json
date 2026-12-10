@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-tuf-rollback",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Artifact SHA-256 Digest Pinning rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

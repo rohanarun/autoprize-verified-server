@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-fence-mono",
+  "title": "Autoscaler Min/Max Replica Bounds: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Autoscaler Min/Max Replica Bounds rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

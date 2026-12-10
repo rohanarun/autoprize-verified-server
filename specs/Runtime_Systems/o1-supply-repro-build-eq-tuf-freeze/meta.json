@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-tuf-freeze",
+  "title": "Reproducible Build Bit-for-Bit Match: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Reproducible Build Bit-for-Bit Match rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

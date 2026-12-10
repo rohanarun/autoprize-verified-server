@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-offset-mono",
+  "title": "Webhook Exponential Backoff Ceiling: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Webhook Exponential Backoff Ceiling advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-pdb-min-avail",
+  "title": "Region Evacuation In-Flight Drain -> 0: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Region Evacuation In-Flight Drain -> 0 allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

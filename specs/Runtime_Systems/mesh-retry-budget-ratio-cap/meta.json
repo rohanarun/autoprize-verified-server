@@ -6,6 +6,7 @@
   "summary": "Verify that a Linkerd/Envoy retry budget keeps total retries bounded by (requests * budgetPct) / 100 + minConcurrency across all traffic.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

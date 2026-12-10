@@ -6,6 +6,7 @@
   "summary": "Prove TLS 1.3 signature scheme selection returns some alg iff alg is in client, server, and certificate lists, and none iff the intersection is empty.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

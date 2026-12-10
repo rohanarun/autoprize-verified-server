@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-dual-quorum",
+  "title": "Dependency Lockfile Hash Integrity: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that Dependency Lockfile Hash Integrity approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

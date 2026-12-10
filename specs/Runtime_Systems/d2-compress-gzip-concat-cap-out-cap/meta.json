@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-out-cap",
+  "title": "gzip Concatenated Member Count Cap: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in gzip Concatenated Member Count Cap never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

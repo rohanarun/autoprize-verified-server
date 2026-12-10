@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-cap-attenuate",
+  "title": "OpenBSD pledge/unveil Attenuation: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in OpenBSD pledge/unveil Attenuation can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

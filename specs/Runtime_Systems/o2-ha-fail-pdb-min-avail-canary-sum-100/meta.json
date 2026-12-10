@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-pdb-min-avail-canary-sum-100",
+  "title": "Pod Disruption Budget Min-Available: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Pod Disruption Budget Min-Available preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

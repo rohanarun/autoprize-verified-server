@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-vtable-align",
+  "title": "CBOR Indefinite-Length Break Match: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in CBOR Indefinite-Length Break Match stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

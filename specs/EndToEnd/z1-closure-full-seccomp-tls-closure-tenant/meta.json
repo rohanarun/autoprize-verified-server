@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-seccomp-tls-closure-tenant",
+  "title": "seccomp -> W^X -> TLS 1.3 Closure: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of seccomp -> W^X -> TLS 1.3 Closure guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

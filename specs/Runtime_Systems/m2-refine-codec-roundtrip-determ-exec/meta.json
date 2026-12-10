@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-determ-exec",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that Wire Codec Decode(Encode(x)) = Some x transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

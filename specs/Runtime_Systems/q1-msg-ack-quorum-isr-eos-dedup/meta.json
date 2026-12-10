@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-eos-dedup",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in In-Sync Replica (ISR) Ack Quorum never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

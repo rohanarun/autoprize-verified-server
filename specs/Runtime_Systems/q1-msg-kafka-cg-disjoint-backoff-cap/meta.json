@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-backoff-cap",
+  "title": "Consumer Group Partition Disjointness: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Consumer Group Partition Disjointness retry delay never shrinks and never exceeds cap 64.",
+  "status": "open",
+  "solvers": []
+}

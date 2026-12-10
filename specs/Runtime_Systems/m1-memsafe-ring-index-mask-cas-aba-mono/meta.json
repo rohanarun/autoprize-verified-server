@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-cas-aba-mono",
+  "title": "Power-of-Two Ring Index Mask Bounds: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Power-of-Two Ring Index Mask Bounds strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

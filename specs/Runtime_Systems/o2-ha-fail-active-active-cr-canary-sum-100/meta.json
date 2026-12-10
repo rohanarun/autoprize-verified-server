@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-active-active-cr-canary-sum-100",
+  "title": "Active-Active Conflict-Free Merge: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Active-Active Conflict-Free Merge preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

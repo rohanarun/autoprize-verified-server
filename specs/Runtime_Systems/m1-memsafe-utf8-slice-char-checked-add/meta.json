@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-utf8-slice-char-checked-add",
+  "title": "UTF-8 Codepoint Boundary Slice Safety: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that UTF-8 Codepoint Boundary Slice Safety checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-fd-bounds",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that O_CLOEXEC Exec FD Non-Leakage validates fd < 1024 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

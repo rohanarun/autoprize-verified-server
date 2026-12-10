@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "very hard",
   "summary": "Prove that modifying AAD length or epoch domain changes the OCB3-AES-256 MAC transcript tag input.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

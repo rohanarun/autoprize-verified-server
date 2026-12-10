@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-cow-refcnt",
+  "title": "ELOOP Symlink Traversal Depth Cap: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ELOOP Symlink Traversal Depth Cap frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

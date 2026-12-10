@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-huff-kraft-huff-kraft",
+  "title": "DEFLATE Huffman Kraft Inequality: Canonical Huffman Kraft Sum Bound",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that adding a code symbol of weight w in DEFLATE Huffman Kraft Inequality preserves Kraft sum <= 2^maxBits.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-cgroup-hard-cap",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that O_CLOEXEC Exec FD Non-Leakage admission rejects any allocation pushing usage past 1024.",
+  "status": "open",
+  "solvers": []
+}

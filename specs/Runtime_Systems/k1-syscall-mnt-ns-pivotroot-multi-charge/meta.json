@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-multi-charge",
+  "title": "Mount Namespace pivot_root Jail: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Mount Namespace pivot_root Jail preserves usage <= 256.",
+  "status": "open",
+  "solvers": []
+}

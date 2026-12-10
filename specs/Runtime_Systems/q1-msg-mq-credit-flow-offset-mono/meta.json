@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-offset-mono",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to AMQP/NATS Prefetch Credit Conservation advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

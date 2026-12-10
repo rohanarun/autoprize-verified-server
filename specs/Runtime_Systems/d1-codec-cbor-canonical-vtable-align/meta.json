@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-vtable-align",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in CBOR RFC 8949 Deterministic Encoding stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

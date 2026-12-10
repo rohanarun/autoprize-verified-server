@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-symlink-eloop",
+  "title": "ELOOP Symlink Traversal Depth Cap: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ELOOP Symlink Traversal Depth Cap caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

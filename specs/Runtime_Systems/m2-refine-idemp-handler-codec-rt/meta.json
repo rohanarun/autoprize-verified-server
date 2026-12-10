@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-idemp-handler-codec-rt",
+  "title": "Handler State-Refinement Idempotence: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Handler State-Refinement Idempotence recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

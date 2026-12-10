@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-cell-blast-rad-pdb-min-avail",
+  "title": "Cell-Based Architecture Blast Radius: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Cell-Based Architecture Blast Radius allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-multi-charge",
+  "title": "PID Namespace Containment: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in PID Namespace Containment preserves usage <= 1024.",
+  "status": "open",
+  "solvers": []
+}

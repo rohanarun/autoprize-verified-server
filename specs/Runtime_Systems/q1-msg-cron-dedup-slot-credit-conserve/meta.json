@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-credit-conserve",
+  "title": "Scheduled Job Idempotent Slot Lock: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Scheduled Job Idempotent Slot Lock conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

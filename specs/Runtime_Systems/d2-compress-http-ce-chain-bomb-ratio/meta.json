@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-bomb-ratio",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that HTTP Content-Encoding Layer Cap <= 3 aborts whenever decompressed bytes exceed 3 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

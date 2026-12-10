@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ha-drain-closure-tenant",
+  "title": "PDB -> Readiness -> GOAWAY -> Fsync: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of PDB -> Readiness -> GOAWAY -> Fsync guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-cap-attenuate",
+  "title": "Mount Namespace pivot_root Jail: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Mount Namespace pivot_root Jail can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

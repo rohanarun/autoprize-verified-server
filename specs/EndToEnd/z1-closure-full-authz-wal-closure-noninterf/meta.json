@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-authz-wal-closure-noninterf",
+  "title": "JWT -> RBAC -> Tenant -> WAL Closure: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of JWT -> RBAC -> Tenant -> WAL Closure depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

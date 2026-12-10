@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ptr-align-pow2-ring-mask",
+  "title": "Pointer Power-of-Two Alignment Safety: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Pointer Power-of-Two Alignment Safety produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

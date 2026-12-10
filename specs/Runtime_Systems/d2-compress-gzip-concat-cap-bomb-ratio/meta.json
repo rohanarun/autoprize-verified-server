@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-bomb-ratio",
+  "title": "gzip Concatenated Member Count Cap: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that gzip Concatenated Member Count Cap aborts whenever decompressed bytes exceed 16 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

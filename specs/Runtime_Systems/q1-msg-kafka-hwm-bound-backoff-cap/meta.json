@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-hwm-bound-backoff-cap",
+  "title": "High-Watermark <= Log-End-Offset: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that High-Watermark <= Log-End-Offset retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

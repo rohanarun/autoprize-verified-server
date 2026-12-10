@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-direct-sector-guard-page-trap",
+  "title": "Block Device 512B Sector Alignment: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in Block Device 512B Sector Alignment is trapped.",
+  "status": "open",
+  "solvers": []
+}

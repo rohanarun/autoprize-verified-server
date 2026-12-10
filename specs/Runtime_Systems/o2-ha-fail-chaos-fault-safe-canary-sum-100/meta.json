@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-chaos-fault-safe-canary-sum-100",
+  "title": "Chaos Fault-Injection Safety Invariant: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Chaos Fault-Injection Safety Invariant preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

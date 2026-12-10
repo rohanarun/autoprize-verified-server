@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-slice-in-bounds",
+  "title": "Acquire-Release Happens-Before Order: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Acquire-Release Happens-Before Order at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

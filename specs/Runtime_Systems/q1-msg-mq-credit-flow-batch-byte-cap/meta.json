@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-batch-byte-cap",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a AMQP/NATS Prefetch Credit Conservation batch never exceeds maxBatchBytes 256.",
+  "status": "open",
+  "solvers": []
+}

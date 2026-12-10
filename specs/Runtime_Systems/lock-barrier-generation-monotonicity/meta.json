@@ -6,6 +6,7 @@
   "summary": "In a reusable N-thread barrier (N > 0), arrived < N always holds and totalArrivals = generation * N + arrived.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

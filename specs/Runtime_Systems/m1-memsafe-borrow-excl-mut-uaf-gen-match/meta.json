@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-uaf-gen-match",
+  "title": "Exclusive Mutable Borrow Disjointness: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Exclusive Mutable Borrow Disjointness invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-fd-refcnt-guard-page-trap",
+  "title": "Open File Description Refcount: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 1024) in Open File Description Refcount is trapped.",
+  "status": "open",
+  "solvers": []
+}

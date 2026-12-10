@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-cap-attenuate",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in PR_SET_NO_NEW_PRIVS Latch Invariant can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

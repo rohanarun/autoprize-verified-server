@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-flush-conserve",
+  "title": "zstd WindowLog Memory Ceiling: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in zstd WindowLog Memory Ceiling preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

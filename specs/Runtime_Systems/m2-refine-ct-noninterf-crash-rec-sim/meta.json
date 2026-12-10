@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-crash-rec-sim",
+  "title": "Constant-Time Secret Non-Interference: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Constant-Time Secret Non-Interference equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

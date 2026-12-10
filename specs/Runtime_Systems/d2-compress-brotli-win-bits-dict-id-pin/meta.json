@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-dict-id-pin",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Ring-Buffer Window <= 24-bit refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

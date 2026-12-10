@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-non-export",
+  "title": "OCI Container Image Cosign Verify: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that OCI Container Image Cosign Verify blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

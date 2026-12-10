@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-flush-conserve",
+  "title": "gzip Concatenated Member Count Cap: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in gzip Concatenated Member Count Cap preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "hard",
   "summary": "Prove that DTLS 1.3 Epoch AEAD enforces key rotation strictly before sequence overflow.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

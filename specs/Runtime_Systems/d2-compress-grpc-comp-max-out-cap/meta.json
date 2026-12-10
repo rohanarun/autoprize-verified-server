@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-grpc-comp-max-out-cap",
+  "title": "gRPC Max Receive Message After Decomp: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in gRPC Max Receive Message After Decomp never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

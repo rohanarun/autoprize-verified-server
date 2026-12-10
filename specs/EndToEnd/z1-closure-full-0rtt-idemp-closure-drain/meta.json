@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-0rtt-idemp-closure-drain",
+  "title": "0-RTT Strike -> IdempKey -> MVCC: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the 0-RTT Strike -> IdempKey -> MVCC shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

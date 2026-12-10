@@ -6,6 +6,7 @@
   "summary": "Prove that observing any sequence of values into a Prometheus histogram with sorted `le` boundaries preserves non-decreasing cumulative bucket counts.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

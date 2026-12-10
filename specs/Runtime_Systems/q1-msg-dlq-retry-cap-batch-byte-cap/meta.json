@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-batch-byte-cap",
+  "title": "Dead-Letter Queue Max-Retry Routing: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Dead-Letter Queue Max-Retry Routing batch never exceeds maxBatchBytes 5.",
+  "status": "open",
+  "solvers": []
+}

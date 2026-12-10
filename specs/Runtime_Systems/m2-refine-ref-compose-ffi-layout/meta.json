@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-ffi-layout",
+  "title": "Vertical Refinement Transitivity: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Vertical Refinement Transitivity do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

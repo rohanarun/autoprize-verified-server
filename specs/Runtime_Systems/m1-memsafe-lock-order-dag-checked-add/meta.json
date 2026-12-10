@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-lock-order-dag-checked-add",
+  "title": "Strict Lock-Order Rank Deadlock Freedom: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Strict Lock-Order Rank Deadlock Freedom checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

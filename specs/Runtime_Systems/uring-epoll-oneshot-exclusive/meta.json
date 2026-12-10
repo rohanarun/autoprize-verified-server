@@ -6,6 +6,7 @@
   "summary": "Under EPOLLONESHOT, dispatching a file descriptor disarms it so at most one worker owns the descriptor at any time.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

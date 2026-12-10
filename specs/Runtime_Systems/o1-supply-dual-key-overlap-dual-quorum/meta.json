@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-dual-key-overlap-dual-quorum",
+  "title": "Zero-Downtime Dual-Key Verify Overlap: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that Zero-Downtime Dual-Key Verify Overlap approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

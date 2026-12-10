@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-wasm-fuel",
+  "title": "Protocol State-Machine Bisimulation: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Protocol State-Machine Bisimulation strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-tlv-length-exact-depth-cap",
+  "title": "Binary TLV Frame Remaining-Bytes Check: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that Binary TLV Frame Remaining-Bytes Check rejects nested structures deeper than 65536.",
+  "status": "open",
+  "solvers": []
+}

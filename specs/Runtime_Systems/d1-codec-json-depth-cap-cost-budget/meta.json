@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-cost-budget",
+  "title": "JSON Nesting Depth Stack Cap: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in JSON Nesting Depth Stack Cap stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

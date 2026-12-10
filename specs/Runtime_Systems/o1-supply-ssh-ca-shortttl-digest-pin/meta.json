@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-ssh-ca-shortttl-digest-pin",
+  "title": "Short-Lived SSH CA Cert Expiry Cap: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Short-Lived SSH CA Cert Expiry Cap rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

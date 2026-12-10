@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-layer-cap",
+  "title": "Brotli Meta-Block Length Conservation: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Meta-Block Length Conservation rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

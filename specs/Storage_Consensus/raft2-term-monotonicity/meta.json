@@ -6,6 +6,7 @@
   "summary": "Across all Raft role and RPC transitions, a node's currentTerm is monotonically non-decreasing.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-packed-len-cost-budget",
+  "title": "Protobuf Length-Delimited Slice Bound: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in Protobuf Length-Delimited Slice Bound stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

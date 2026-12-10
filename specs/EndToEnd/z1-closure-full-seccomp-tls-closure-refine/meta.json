@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-seccomp-tls-closure-refine",
+  "title": "seccomp -> W^X -> TLS 1.3 Closure: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in seccomp -> W^X -> TLS 1.3 Closure preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

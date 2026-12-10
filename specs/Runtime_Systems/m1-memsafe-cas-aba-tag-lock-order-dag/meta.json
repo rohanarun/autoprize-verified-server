@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-lock-order-dag",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Tagged-CAS Monotonic Version Anti-ABA forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

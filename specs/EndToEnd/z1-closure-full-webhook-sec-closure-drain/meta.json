@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-webhook-sec-closure-drain",
+  "title": "HMAC -> ReplayWin -> SSRF -> Retry: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the HMAC -> ReplayWin -> SSRF -> Retry shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

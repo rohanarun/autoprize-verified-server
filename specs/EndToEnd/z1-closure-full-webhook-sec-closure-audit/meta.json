@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-webhook-sec-closure-audit",
+  "title": "HMAC -> ReplayWin -> SSRF -> Retry: End-to-End Complete Auditability Over Request Streams",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that processing any request stream in HMAC -> ReplayWin -> SSRF -> Retry records >= 1 audit entry per accepted mutation.",
+  "status": "open",
+  "solvers": []
+}

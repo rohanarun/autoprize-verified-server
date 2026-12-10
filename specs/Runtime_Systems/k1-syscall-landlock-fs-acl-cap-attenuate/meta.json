@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-cap-attenuate",
+  "title": "Landlock LSM Path-Rights Lattice: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Landlock LSM Path-Rights Lattice can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

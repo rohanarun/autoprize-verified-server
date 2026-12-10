@@ -6,6 +6,7 @@
   "summary": "RFC 5280 policy counters (explicitPolicy, inhibitAnyPolicy, policyMapping) never increase along a validated chain and stay zero once zero.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

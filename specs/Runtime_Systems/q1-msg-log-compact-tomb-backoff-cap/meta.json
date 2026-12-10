@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-log-compact-tomb-backoff-cap",
+  "title": "Log Compaction Tombstone Retention: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Log Compaction Tombstone Retention retry delay never shrinks and never exceeds cap 1024.",
+  "status": "open",
+  "solvers": []
+}

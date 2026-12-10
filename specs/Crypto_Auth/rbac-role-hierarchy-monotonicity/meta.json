@@ -6,6 +6,7 @@
   "summary": "Prove that in a linearly ordered RBAC role hierarchy (`Viewer <= Editor <= Admin <= Owner`), effective permissions are monotonically non-decreasing with role rank.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

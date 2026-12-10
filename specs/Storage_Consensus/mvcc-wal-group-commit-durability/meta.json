@@ -6,6 +6,7 @@
   "summary": "In group-commit WAL processing, every acknowledged transaction has commitLsn <= flushedLsn and flushedLsn never decreases.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

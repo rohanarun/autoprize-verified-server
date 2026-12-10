@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-priv-irrev",
+  "title": "Yama ptrace Scope Non-Attachment: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Yama ptrace Scope Non-Attachment drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

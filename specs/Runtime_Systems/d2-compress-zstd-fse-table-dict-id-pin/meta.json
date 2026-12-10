@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-dict-id-pin",
+  "title": "zstd FSE Accuracy Log Bound: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd FSE Accuracy Log Bound refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

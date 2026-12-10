@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-linear-own",
+  "title": "Secret Buffer Zeroization On Drop: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Secret Buffer Zeroization On Drop preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

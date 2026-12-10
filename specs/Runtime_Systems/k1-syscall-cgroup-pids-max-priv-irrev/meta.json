@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-priv-irrev",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once cgroup v2 pids.max Fork-Bomb Cap drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

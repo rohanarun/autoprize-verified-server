@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-load-shed-tier-canary-sum-100",
+  "title": "Multi-Tier Load-Shedding Monotonicity: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Multi-Tier Load-Shedding Monotonicity preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

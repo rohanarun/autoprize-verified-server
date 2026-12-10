@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-fd-bounds",
+  "title": "User Namespace UID/GID Mapping: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that User Namespace UID/GID Mapping validates fd < 65536 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

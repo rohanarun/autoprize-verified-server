@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-abi-layout-codec-rt",
+  "title": "C/Rust FFI Struct Offset & Size Match: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in C/Rust FFI Struct Offset & Size Match recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

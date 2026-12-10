@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-quic-h3-db-closure-refine",
+  "title": "eBPF -> QUIC -> HTTP/3 -> MVCC Closure: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in eBPF -> QUIC -> HTTP/3 -> MVCC Closure preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

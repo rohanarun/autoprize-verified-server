@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-secret-lease-ttl-tuf-freeze",
+  "title": "Dynamic Secret Lease TTL Revocation: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dynamic Secret Lease TTL Revocation rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

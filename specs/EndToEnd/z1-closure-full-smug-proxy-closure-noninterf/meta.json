@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-noninterf",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of HTTP/1.1 -> Proxy -> HTTP/2 Framing depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

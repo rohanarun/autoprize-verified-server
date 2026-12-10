@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-offset-mono",
+  "title": "Webhook HMAC Timestamp Replay Window: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Webhook HMAC Timestamp Replay Window advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-fsync-order",
+  "title": "Page Table W^X Write-Xor-Execute: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Page Table W^X Write-Xor-Execute publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

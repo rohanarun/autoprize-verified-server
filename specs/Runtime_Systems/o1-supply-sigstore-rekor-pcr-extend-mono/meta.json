@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sigstore-rekor-pcr-extend-mono",
+  "title": "Sigstore Rekor Transparency Inclusion: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the Sigstore Rekor Transparency Inclusion measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

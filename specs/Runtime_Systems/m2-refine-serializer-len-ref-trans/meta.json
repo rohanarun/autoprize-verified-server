@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-ref-trans",
+  "title": "Exact Pre-Computed Serialized Length: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Exact Pre-Computed Serialized Length preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

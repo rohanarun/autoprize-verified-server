@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-guard-page-symlink-eloop",
+  "title": "Stack Guard-Page Unmapped Trap: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Stack Guard-Page Unmapped Trap caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

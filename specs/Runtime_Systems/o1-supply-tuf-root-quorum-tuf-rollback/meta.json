@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-tuf-rollback",
+  "title": "TUF Threshold Root-Key Rotation Quorum: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Threshold Root-Key Rotation Quorum rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

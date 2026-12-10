@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-cgroup-hard-cap",
+  "title": "Linux Capability Bounding Set: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Linux Capability Bounding Set admission rejects any allocation pushing usage past 41.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-uid-map-inj",
+  "title": "Network Namespace veth Isolation: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Network Namespace veth Isolation is injective on [0, 256).",
+  "status": "open",
+  "solvers": []
+}

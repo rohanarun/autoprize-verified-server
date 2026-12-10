@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-linear-own",
+  "title": "Allocator Live->Freed Double-Free Guard: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Allocator Live->Freed Double-Free Guard preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

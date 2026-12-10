@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-guard-page-trap",
+  "title": "Canonical Realpath Prefix Containment: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 256) in Canonical Realpath Prefix Containment is trapped.",
+  "status": "open",
+  "solvers": []
+}

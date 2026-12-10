@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-linear-own",
+  "title": "Acquire-Release Happens-Before Order: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Acquire-Release Happens-Before Order preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

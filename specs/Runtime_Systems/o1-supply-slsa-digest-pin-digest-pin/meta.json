@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-digest-pin",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Artifact SHA-256 Digest Pinning rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

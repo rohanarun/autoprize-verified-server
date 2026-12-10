@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-secret-lease-ttl-tuf-rollback",
+  "title": "Dynamic Secret Lease TTL Revocation: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dynamic Secret Lease TTL Revocation rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-clock-drift-bnd-split-brain-quor",
+  "title": "TrueTime/NTP Clock-Uncertainty Bound: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of TrueTime/NTP Clock-Uncertainty Bound cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

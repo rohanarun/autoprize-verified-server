@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-bomb-ratio",
+  "title": "DEFLATE BFINAL Stream Termination: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that DEFLATE BFINAL Stream Termination aborts whenever decompressed bytes exceed 16 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

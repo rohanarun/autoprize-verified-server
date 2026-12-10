@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-split-brain-quor",
+  "title": "Multi-Region Quorum Split-Brain Guard: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of Multi-Region Quorum Split-Brain Guard cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

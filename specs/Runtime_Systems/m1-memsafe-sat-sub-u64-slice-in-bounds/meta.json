@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-sat-sub-u64-slice-in-bounds",
+  "title": "Saturating Subtraction Non-Underflow: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Saturating Subtraction Non-Underflow at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

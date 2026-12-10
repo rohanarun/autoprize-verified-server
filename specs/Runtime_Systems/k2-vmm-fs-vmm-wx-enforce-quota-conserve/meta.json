@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-quota-conserve",
+  "title": "Page Table W^X Write-Xor-Execute: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Page Table W^X Write-Xor-Execute block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

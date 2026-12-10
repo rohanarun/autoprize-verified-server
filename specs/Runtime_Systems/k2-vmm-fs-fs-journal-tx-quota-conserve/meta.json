@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-journal-tx-quota-conserve",
+  "title": "Filesystem Journal Commit Barrier: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Filesystem Journal Commit Barrier block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

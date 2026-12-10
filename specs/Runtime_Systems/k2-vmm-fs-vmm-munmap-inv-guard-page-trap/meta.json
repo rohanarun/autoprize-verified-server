@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-munmap-inv-guard-page-trap",
+  "title": "munmap TLB Shootdown Invalidation: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in munmap TLB Shootdown Invalidation is trapped.",
+  "status": "open",
+  "solvers": []
+}

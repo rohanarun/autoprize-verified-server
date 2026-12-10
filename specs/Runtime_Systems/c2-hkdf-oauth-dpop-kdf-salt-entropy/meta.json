@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "hard",
   "summary": "Prove that zero-padding a short salt in OAuth2 DPoP Binding KDF always yields a 32-byte salt.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

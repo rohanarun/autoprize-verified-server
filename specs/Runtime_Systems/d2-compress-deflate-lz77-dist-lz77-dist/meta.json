@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-lz77-dist-lz77-dist",
+  "title": "DEFLATE LZ77 Back-Ref <= 32768: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that DEFLATE LZ77 Back-Ref <= 32768 rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

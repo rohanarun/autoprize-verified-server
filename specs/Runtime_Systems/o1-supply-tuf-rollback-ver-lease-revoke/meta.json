@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-lease-revoke",
+  "title": "TUF Monotonic Version Anti-Rollback: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in TUF Monotonic Version Anti-Rollback is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

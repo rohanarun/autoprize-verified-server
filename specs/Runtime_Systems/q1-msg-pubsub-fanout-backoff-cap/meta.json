@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-backoff-cap",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Pub/Sub Subscriber Fan-Out Accounting retry delay never shrinks and never exceeds cap 64.",
+  "status": "open",
+  "solvers": []
+}

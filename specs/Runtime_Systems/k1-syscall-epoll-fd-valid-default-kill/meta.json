@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-default-kill",
+  "title": "epoll_ctl FD Table Bounds Check: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that epoll_ctl FD Table Bounds Check denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

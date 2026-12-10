@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-cpu-quota-priv-irrev",
+  "title": "cgroup v2 cpu.max Bandwidth Cap: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once cgroup v2 cpu.max Bandwidth Cap drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

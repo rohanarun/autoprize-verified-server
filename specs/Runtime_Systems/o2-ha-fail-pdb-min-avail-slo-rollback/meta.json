@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-pdb-min-avail-slo-rollback",
+  "title": "Pod Disruption Budget Min-Available: SLO Error-Budget Automatic Rollback Gate",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Pod Disruption Budget Min-Available triggers rollback whenever error count exceeds budget.",
+  "status": "open",
+  "solvers": []
+}

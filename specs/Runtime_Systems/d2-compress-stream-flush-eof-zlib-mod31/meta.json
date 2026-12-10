@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-zlib-mod31",
+  "title": "Streaming Codec Flush Completeness: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid Streaming Codec Flush Completeness CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-msg-eos-closure-audit",
+  "title": "Ingress -> Outbox -> Broker -> EOS: End-to-End Complete Auditability Over Request Streams",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that processing any request stream in Ingress -> Outbox -> Broker -> EOS records >= 1 audit entry per accepted mutation.",
+  "status": "open",
+  "solvers": []
+}

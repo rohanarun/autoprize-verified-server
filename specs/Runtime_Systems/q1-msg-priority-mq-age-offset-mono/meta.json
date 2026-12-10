@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-offset-mono",
+  "title": "Priority Queue Anti-Starvation Aging: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Priority Queue Anti-Starvation Aging advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

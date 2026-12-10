@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-ns-disjoint",
+  "title": "epoll_ctl FD Table Bounds Check: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct epoll_ctl FD Table Bounds Check namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

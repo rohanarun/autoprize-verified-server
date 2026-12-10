@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-envelope-rot-dual-quorum",
+  "title": "KMS Envelope KEK/DEK Epoch Rotation: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that KMS Envelope KEK/DEK Epoch Rotation approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

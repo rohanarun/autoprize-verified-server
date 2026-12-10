@@ -6,6 +6,7 @@
   "summary": "A SPIRE registration entry matches a workload iff its selectors are a subset of the attested workload selectors; adding selectors to an entry only narrows matches.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-slice-in-buf",
+  "title": "SQL Parameterized Placeholder Isolation: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in SQL Parameterized Placeholder Isolation never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

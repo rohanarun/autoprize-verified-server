@@ -6,6 +6,7 @@
   "summary": "Prove that pinning the validated resolved IP address prevents DNS rebinding from connecting to a private IP even if DNS records change before dial.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

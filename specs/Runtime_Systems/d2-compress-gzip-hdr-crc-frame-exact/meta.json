@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-frame-exact",
+  "title": "gzip Header + CRC32 + ISIZE Match: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gzip Header + CRC32 + ISIZE Match accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

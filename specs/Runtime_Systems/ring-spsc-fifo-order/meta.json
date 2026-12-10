@@ -6,6 +6,7 @@
   "summary": "Enqueuing and dequeuing elements in a bounded FIFO ring buffer preserves exact element conservation: enqueued = dequeued + buffered.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

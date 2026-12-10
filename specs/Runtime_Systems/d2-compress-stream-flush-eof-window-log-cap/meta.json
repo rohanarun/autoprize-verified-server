@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-window-log-cap",
+  "title": "Streaming Codec Flush Completeness: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 4096 in Streaming Codec Flush Completeness bounds ring-buffer size by 2^4096.",
+  "status": "open",
+  "solvers": []
+}

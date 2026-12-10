@@ -6,6 +6,7 @@
   "summary": "Prove that a hybrid TLS 1.3 key combiner `KDF(ss_classical, ss_pqc, transcript)` preserves domain separation and uniqueness whenever EITHER the classical or post-quantum shared secret differs (or the transcript differs).",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

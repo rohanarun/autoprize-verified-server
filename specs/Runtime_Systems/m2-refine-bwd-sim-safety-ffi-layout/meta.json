@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bwd-sim-safety-ffi-layout",
+  "title": "Backward Simulation Safety Preservation: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Backward Simulation Safety Preservation do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

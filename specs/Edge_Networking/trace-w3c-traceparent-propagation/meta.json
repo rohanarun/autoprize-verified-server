@@ -6,6 +6,7 @@
   "summary": "Prove that propagating W3C Trace Context across arbitrary proxy/service hops strictly preserves the root `traceId` while assigning each hop a strictly fresh `spanId` with zero span-ID collisions.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

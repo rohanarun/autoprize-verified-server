@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-codec-rt",
+  "title": "Protocol State-Machine Bisimulation: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Protocol State-Machine Bisimulation recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

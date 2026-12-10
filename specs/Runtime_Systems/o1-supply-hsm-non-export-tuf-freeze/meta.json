@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-non-export-tuf-freeze",
+  "title": "HSM Private-Key Non-Exportable Flag: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that HSM Private-Key Non-Exportable Flag rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

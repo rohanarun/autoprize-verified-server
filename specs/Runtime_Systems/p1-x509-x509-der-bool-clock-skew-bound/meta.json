@@ -4,6 +4,8 @@
   "area": "X.509 Certificate Chain Validation & Name Constraints",
   "difficulty": "very hard",
   "summary": "Prove that an expired token beyond skew 1 is always rejected by ASN.1 DER Boolean 0x00/0xFF Check.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

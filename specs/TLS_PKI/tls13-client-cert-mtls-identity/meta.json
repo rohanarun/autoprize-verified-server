@@ -6,6 +6,7 @@
   "summary": "Prove that an mTLS service mesh gateway authorizes an RPC only when the peer presented a verified, non-revoked client certificate whose SPIFFE/SAN identity belongs to the service's allowlist.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

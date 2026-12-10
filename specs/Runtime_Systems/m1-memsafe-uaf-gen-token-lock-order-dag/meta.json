@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-lock-order-dag",
+  "title": "Generational Index Use-After-Free Guard: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Generational Index Use-After-Free Guard forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

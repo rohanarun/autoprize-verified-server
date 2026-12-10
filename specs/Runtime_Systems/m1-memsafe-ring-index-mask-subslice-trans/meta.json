@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-subslice-trans",
+  "title": "Power-of-Two Ring Index Mask Bounds: Nested Sub-Slice Bounds Transitivity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that slicing [o2, o2+l2) inside [o1, o1+l1) in Power-of-Two Ring Index Mask Bounds stays inside [0, total).",
+  "status": "open",
+  "solvers": []
+}

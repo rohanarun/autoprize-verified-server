@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-wasm-mem-bnd",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in FFI (ptr, len) Non-Null & Cap Bound stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

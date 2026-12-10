@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rto-failover-cap-fence-mono",
+  "title": "Automated Failover RTO Time Bound: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Automated Failover RTO Time Bound rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

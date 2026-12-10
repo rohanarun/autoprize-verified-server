@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-lock-order-dag",
+  "title": "Option-Guarded Non-Null Dereference: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Option-Guarded Non-Null Dereference forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

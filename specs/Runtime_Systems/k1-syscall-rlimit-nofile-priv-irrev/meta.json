@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-rlimit-nofile-priv-irrev",
+  "title": "RLIMIT_NOFILE Descriptor Ceiling: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once RLIMIT_NOFILE Descriptor Ceiling drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-uid-map-inj",
+  "title": "epoll_ctl FD Table Bounds Check: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in epoll_ctl FD Table Bounds Check is injective on [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

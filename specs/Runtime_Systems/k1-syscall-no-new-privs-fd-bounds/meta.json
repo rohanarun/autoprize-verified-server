@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-fd-bounds",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that PR_SET_NO_NEW_PRIVS Latch Invariant validates fd < 16 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

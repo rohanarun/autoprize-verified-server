@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-ref-trans",
+  "title": "Crash-Recovery Refinement Simulation: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Crash-Recovery Refinement Simulation preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

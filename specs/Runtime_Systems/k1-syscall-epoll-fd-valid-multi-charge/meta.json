@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-multi-charge",
+  "title": "epoll_ctl FD Table Bounds Check: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in epoll_ctl FD Table Bounds Check preserves usage <= 4096.",
+  "status": "open",
+  "solvers": []
+}

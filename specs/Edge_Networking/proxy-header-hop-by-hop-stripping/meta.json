@@ -6,6 +6,7 @@
   "summary": "Verify that reverse proxy header sanitization removes all hop-by-hop and Connection-listed headers while preserving all end-to-end headers.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

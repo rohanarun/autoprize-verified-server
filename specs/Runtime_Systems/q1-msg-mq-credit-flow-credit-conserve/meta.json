@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-credit-conserve",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in AMQP/NATS Prefetch Credit Conservation conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

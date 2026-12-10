@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-slice-bounds-lock-order-dag",
+  "title": "Spatial Slice Index [0, len) Safety: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Spatial Slice Index [0, len) Safety forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

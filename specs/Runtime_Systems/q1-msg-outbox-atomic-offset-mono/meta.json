@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-outbox-atomic-offset-mono",
+  "title": "Transactional Outbox Atomic Publish: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Transactional Outbox Atomic Publish advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

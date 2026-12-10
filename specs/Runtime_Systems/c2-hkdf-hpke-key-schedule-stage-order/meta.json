@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "hard",
   "summary": "Prove that HPKE RFC 9180 Key Schedule only advances forward through early -> handshake -> master stages.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

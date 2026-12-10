@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-quic-h3-db-closure-idemp",
+  "title": "eBPF -> QUIC -> HTTP/3 -> MVCC Closure: End-to-End Multi-Retry Exactly-Once Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove by induction that k >= 1 retries through eBPF -> QUIC -> HTTP/3 -> MVCC Closure mutate durable storage exactly once.",
+  "status": "open",
+  "solvers": []
+}

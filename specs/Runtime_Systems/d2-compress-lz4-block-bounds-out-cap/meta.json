@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-out-cap",
+  "title": "LZ4 Literal/Match Offset Bounds: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in LZ4 Literal/Match Offset Bounds never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

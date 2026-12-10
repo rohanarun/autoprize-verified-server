@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-linear-own",
+  "title": "Power-of-Two Ring Index Mask Bounds: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Power-of-Two Ring Index Mask Bounds preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

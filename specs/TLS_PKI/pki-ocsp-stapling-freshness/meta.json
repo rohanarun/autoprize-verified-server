@@ -6,6 +6,7 @@
   "summary": "A Must-Staple certificate requires a fresh Good OCSP response; Revoked responses are always rejected regardless of Must-Staple.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

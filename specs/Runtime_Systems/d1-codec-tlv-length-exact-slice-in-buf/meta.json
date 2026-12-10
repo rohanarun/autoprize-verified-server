@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-tlv-length-exact-slice-in-buf",
+  "title": "Binary TLV Frame Remaining-Bytes Check: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in Binary TLV Frame Remaining-Bytes Check never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-copy-user-bnd",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that cgroup v2 pids.max Fork-Bomb Cap copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

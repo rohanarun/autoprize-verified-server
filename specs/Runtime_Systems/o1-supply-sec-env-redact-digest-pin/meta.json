@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sec-env-redact-digest-pin",
+  "title": "Secrets Non-Exposure In Error/Env Logs: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Secrets Non-Exposure In Error/Env Logs rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

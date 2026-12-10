@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-quota-conserve",
+  "title": "Canonical Realpath Prefix Containment: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Canonical Realpath Prefix Containment block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

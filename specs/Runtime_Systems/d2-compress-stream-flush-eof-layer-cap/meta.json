@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-layer-cap",
+  "title": "Streaming Codec Flush Completeness: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Streaming Codec Flush Completeness rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

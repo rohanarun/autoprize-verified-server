@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-audit-before-dec",
+  "title": "Dependency Lockfile Hash Integrity: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that Dependency Lockfile Hash Integrity returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

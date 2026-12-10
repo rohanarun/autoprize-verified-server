@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-guard-page-trap",
+  "title": "ELOOP Symlink Traversal Depth Cap: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 40) in ELOOP Symlink Traversal Depth Cap is trapped.",
+  "status": "open",
+  "solvers": []
+}

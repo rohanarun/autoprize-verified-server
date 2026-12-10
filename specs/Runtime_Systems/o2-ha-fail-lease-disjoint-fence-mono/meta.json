@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-fence-mono",
+  "title": "Leader Lease Non-Overlap Exclusion: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Leader Lease Non-Overlap Exclusion rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

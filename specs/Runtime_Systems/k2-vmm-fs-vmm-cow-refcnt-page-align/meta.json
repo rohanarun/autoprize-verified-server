@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-page-align",
+  "title": "Copy-on-Write Page Refcount Safety: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 1024 bytes in Copy-on-Write Page Refcount Safety is >= addr and divisible by 1024.",
+  "status": "open",
+  "solvers": []
+}

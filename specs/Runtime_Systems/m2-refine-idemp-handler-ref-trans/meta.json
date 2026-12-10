@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-idemp-handler-ref-trans",
+  "title": "Handler State-Refinement Idempotence: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Handler State-Refinement Idempotence preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

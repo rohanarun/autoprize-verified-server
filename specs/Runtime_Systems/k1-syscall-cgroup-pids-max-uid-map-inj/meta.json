@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-uid-map-inj",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in cgroup v2 pids.max Fork-Bomb Cap is injective on [0, 512).",
+  "status": "open",
+  "solvers": []
+}

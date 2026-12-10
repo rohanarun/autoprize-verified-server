@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-supply-run-closure-drain",
+  "title": "SLSA -> TUF -> HSM -> Runtime Closure: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the SLSA -> TUF -> HSM -> Runtime Closure shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-quota-conserve",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that IOMMU DMA Buffer Bounds Isolation block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

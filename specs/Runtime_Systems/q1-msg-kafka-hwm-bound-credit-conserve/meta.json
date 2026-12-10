@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-hwm-bound-credit-conserve",
+  "title": "High-Watermark <= Log-End-Offset: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in High-Watermark <= Log-End-Offset conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

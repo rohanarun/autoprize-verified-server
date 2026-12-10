@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-canary-sum-100",
+  "title": "Region Evacuation In-Flight Drain -> 0: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Region Evacuation In-Flight Drain -> 0 preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

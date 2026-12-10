@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-tuf-freeze",
+  "title": "OCI Container Image Cosign Verify: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that OCI Container Image Cosign Verify rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

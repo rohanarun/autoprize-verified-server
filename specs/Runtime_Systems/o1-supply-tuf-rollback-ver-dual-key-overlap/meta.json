@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-dual-key-overlap",
+  "title": "TUF Monotonic Version Anti-Rollback: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in TUF Monotonic Version Anti-Rollback, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

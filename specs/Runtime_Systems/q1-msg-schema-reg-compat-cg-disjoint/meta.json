@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-cg-disjoint",
+  "title": "Schema Registry Backward Compatibility: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Schema Registry Backward Compatibility assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

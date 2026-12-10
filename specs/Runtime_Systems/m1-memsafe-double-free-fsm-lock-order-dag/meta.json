@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-lock-order-dag",
+  "title": "Allocator Live->Freed Double-Free Guard: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Allocator Live->Freed Double-Free Guard forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-wx-mutual-excl",
+  "title": "Page Table W^X Write-Xor-Execute: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Page Table W^X Write-Xor-Execute never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

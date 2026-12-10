@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-ring-mask",
+  "title": "Exception/Panic Invariant Restoration: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Exception/Panic Invariant Restoration produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

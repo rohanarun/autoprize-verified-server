@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-hugepage-aln-page-align",
+  "title": "2MiB HugePage Alignment Invariant: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 2097152 bytes in 2MiB HugePage Alignment Invariant is >= addr and divisible by 2097152.",
+  "status": "open",
+  "solvers": []
+}

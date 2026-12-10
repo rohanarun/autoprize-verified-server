@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-checked-add",
+  "title": "Secret Buffer Zeroization On Drop: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Secret Buffer Zeroization On Drop checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

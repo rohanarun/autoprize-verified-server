@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-abi-layout-wasm-fuel",
+  "title": "C/Rust FFI Struct Offset & Size Match: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in C/Rust FFI Struct Offset & Size Match strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

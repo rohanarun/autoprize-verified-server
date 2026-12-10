@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-non-export",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Audit-Log-Before-Decrypt Gate blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

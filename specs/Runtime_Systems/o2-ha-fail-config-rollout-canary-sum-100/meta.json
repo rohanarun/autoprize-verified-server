@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-config-rollout-canary-sum-100",
+  "title": "Staged Config Rollout Wave Guard: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Staged Config Rollout Wave Guard preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

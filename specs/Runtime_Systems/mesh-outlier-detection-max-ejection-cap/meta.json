@@ -6,6 +6,7 @@
   "summary": "Prove that Envoy outlier detection respects maxEjectionPercent and leaves at least one healthy host unejected whenever maxPct < 100 and totalHosts > 0.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

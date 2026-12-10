@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-freeze-exp-digest-pin",
+  "title": "TUF Timestamp Metadata Expiry Guard: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Timestamp Metadata Expiry Guard rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

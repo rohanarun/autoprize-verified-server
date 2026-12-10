@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-url-pct-norm-canonical-inj",
+  "title": "URL Percent-Encoding Canonicalization: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in URL Percent-Encoding Canonicalization uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

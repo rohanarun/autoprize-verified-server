@@ -6,6 +6,7 @@
   "summary": "Prove a TLS 1.3 client rejects any negotiated TLS 1.2 or 1.1 handshake carrying the RFC 8446 downgrade sentinel in ServerHello.random.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

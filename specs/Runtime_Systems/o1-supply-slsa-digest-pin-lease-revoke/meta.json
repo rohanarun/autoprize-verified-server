@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-lease-revoke",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in SLSA Artifact SHA-256 Digest Pinning is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

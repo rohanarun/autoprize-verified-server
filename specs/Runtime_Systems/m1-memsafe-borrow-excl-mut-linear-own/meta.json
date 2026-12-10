@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-linear-own",
+  "title": "Exclusive Mutable Borrow Disjointness: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Exclusive Mutable Borrow Disjointness preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

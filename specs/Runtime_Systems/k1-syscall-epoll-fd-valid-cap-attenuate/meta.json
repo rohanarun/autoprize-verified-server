@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-epoll-fd-valid-cap-attenuate",
+  "title": "epoll_ctl FD Table Bounds Check: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in epoll_ctl FD Table Bounds Check can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

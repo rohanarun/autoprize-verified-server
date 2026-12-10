@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-shard-rebal-quor-pdb-min-avail",
+  "title": "Shard Rebalance Quorum Preservation: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Shard Rebalance Quorum Preservation allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

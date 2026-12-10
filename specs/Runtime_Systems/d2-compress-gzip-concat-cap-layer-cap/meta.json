@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-layer-cap",
+  "title": "gzip Concatenated Member Count Cap: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gzip Concatenated Member Count Cap rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

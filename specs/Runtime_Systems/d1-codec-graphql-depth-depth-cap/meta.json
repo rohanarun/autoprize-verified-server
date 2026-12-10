@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-graphql-depth-depth-cap",
+  "title": "GraphQL Query Depth & Cost Ceiling: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that GraphQL Query Depth & Cost Ceiling rejects nested structures deeper than 16.",
+  "status": "open",
+  "solvers": []
+}

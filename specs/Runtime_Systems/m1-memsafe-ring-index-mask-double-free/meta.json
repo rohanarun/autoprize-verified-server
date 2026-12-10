@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-double-free",
+  "title": "Power-of-Two Ring Index Mask Bounds: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Power-of-Two Ring Index Mask Bounds is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

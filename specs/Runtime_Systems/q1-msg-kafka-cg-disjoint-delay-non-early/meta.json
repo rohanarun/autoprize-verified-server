@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-delay-non-early",
+  "title": "Consumer Group Partition Disjointness: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Consumer Group Partition Disjointness never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

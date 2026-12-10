@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-overlong-varint-max10",
+  "title": "UTF-8 Overlong Sequence Rejection: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that UTF-8 Overlong Sequence Rejection terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

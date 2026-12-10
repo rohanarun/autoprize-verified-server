@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-slo-rollback",
+  "title": "Autoscaler Min/Max Replica Bounds: SLO Error-Budget Automatic Rollback Gate",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Autoscaler Min/Max Replica Bounds triggers rollback whenever error count exceeds budget.",
+  "status": "open",
+  "solvers": []
+}

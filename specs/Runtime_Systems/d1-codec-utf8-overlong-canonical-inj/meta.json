@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-overlong-canonical-inj",
+  "title": "UTF-8 Overlong Sequence Rejection: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in UTF-8 Overlong Sequence Rejection uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

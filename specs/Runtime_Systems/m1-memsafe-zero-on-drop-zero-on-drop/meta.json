@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-zero-on-drop",
+  "title": "Secret Buffer Zeroization On Drop: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Secret Buffer Zeroization On Drop produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

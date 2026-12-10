@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-surrogate-slice-in-buf",
+  "title": "UTF-8 UTF-16 Surrogate Rejection: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in UTF-8 UTF-16 Surrogate Rejection never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

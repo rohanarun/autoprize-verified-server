@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-out-cap",
+  "title": "Streaming Output-Buffer Hard Ceiling: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in Streaming Output-Buffer Hard Ceiling never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

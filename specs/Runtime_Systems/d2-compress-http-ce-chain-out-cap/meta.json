@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-out-cap",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in HTTP Content-Encoding Layer Cap <= 3 never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

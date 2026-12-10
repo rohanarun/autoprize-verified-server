@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-crash-rec-sim",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Multi-Step Trace Inclusion Impl <= Spec equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

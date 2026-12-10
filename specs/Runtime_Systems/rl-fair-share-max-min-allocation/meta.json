@@ -6,6 +6,7 @@
   "summary": "Prove that allocating capacity `cap` across tenant demands with per-tenant fair-share cap `share` never exceeds `cap`, never exceeds any tenant's demand, and never exceeds `share`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-msg-eos-closure-sec",
+  "title": "Ingress -> Outbox -> Broker -> EOS: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that Ingress -> Outbox -> Broker -> EOS permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

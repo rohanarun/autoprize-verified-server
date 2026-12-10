@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-huff-kraft",
+  "title": "LZ4 Literal/Match Offset Bounds: Canonical Huffman Kraft Sum Bound",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that adding a code symbol of weight w in LZ4 Literal/Match Offset Bounds preserves Kraft sum <= 2^maxBits.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-packed-len-slice-in-buf",
+  "title": "Protobuf Length-Delimited Slice Bound: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in Protobuf Length-Delimited Slice Bound never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

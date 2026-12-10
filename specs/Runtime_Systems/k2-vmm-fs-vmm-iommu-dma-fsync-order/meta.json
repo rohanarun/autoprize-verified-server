@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-fsync-order",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that IOMMU DMA Buffer Bounds Isolation publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

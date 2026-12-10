@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-autoscale-clamp",
+  "title": "Fencing Token Strict Monotonicity: Autoscaler Replica Min/Max Bounds",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that scaling replicas in Fencing Token Strict Monotonicity always lands in [minRep, maxRep].",
+  "status": "open",
+  "solvers": []
+}

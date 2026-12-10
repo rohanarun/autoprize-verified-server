@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-hugepage-aln-dirty-wb-zero",
+  "title": "2MiB HugePage Alignment Invariant: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in 2MiB HugePage Alignment Invariant reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

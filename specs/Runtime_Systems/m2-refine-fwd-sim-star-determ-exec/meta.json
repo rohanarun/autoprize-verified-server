@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-determ-exec",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that Multi-Step Trace Inclusion Impl <= Spec transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

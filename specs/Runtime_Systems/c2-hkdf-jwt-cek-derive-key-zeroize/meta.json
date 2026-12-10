@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "hard",
   "summary": "Prove that ratcheting JWE Content Encryption Key Derive clears the old secret slot while advancing the generation.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

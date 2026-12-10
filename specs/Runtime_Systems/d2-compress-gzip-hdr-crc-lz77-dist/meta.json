@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-lz77-dist",
+  "title": "gzip Header + CRC32 + ISIZE Match: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that gzip Header + CRC32 + ISIZE Match rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-huff-kraft-flush-conserve",
+  "title": "DEFLATE Huffman Kraft Inequality: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in DEFLATE Huffman Kraft Inequality preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

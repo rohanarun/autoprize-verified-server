@@ -6,6 +6,7 @@
   "summary": "Under Wound-Wait concurrency control, every wait-for edge strictly decreases transaction timestamp, ruling out deadlocks.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

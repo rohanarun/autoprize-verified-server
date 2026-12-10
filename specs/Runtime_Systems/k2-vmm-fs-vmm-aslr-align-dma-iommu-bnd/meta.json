@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-dma-iommu-bnd",
+  "title": "ASLR Page-Aligned Base Offset: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in ASLR Page-Aligned Base Offset stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

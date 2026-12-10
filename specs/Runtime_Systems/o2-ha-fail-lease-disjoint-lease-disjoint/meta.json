@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-lease-disjoint",
+  "title": "Leader Lease Non-Overlap Exclusion: Leader Lease Non-Overlap Exclusion",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that granting a new leader lease only after oldExpiry + skew prevents overlapping leaders.",
+  "status": "open",
+  "solvers": []
+}

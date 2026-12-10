@@ -6,6 +6,7 @@
   "summary": "Prove that rejecting HTTP requests with both Transfer-Encoding and Content-Length or conflicting Content-Length values yields a unique unambiguous framing mode.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

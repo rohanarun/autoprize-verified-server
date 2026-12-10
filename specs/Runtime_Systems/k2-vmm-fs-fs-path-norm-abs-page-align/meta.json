@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-page-align",
+  "title": "Canonical Realpath Prefix Containment: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 256 bytes in Canonical Realpath Prefix Containment is >= addr and divisible by 256.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-step-determ-exec",
+  "title": "Forward Simulation Single-Step Commute: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that Forward Simulation Single-Step Commute transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

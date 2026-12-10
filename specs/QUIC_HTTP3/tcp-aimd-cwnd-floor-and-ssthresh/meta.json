@@ -6,6 +6,7 @@
   "summary": "Verify that TCP Reno slow start, congestion avoidance, and multiplicative decrease on loss always keep cwnd and ssthresh at or above minCwnd.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

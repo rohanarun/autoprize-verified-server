@@ -6,6 +6,7 @@
   "summary": "Waking an already-queued task is a no-op, ensuring every task appears at most once in the ready queue and its queued bit matches membership.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

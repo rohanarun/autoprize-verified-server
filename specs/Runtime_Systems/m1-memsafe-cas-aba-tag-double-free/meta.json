@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-double-free",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Tagged-CAS Monotonic Version Anti-ABA is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

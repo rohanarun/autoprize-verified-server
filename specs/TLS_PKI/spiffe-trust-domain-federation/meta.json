@@ -6,6 +6,7 @@
   "summary": "A workload verifies an SVID only if its trust domain is local or explicitly federated, rejecting unfederated cross-domain SVIDs.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

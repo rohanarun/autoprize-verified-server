@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-slice-in-bounds",
+  "title": "Definite Initialization Before Read: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Definite Initialization Before Read at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

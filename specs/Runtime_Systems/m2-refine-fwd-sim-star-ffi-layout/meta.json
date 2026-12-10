@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-ffi-layout",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Multi-Step Trace Inclusion Impl <= Spec do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

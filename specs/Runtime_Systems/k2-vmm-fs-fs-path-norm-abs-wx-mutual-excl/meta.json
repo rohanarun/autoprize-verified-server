@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-wx-mutual-excl",
+  "title": "Canonical Realpath Prefix Containment: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Canonical Realpath Prefix Containment never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

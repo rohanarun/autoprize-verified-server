@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-slo-auto-rollbk-pdb-min-avail",
+  "title": "SLO Error-Budget Auto-Rollback Trigger: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that SLO Error-Budget Auto-Rollback Trigger allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

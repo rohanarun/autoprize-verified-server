@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-frame-exact",
+  "title": "BREACH/CRIME Secret Compression Guard: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that BREACH/CRIME Secret Compression Guard accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

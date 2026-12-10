@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-xdp-http2-closure-upgrade",
+  "title": "XDP -> TCP -> TLS -> HTTP/2 Closure: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in XDP -> TCP -> TLS -> HTTP/2 Closure preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

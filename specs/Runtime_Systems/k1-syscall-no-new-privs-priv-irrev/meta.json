@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-priv-irrev",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once PR_SET_NO_NEW_PRIVS Latch Invariant drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

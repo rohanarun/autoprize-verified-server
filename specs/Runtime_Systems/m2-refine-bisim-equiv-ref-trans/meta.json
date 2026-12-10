@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-ref-trans",
+  "title": "Protocol State-Machine Bisimulation: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Protocol State-Machine Bisimulation preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

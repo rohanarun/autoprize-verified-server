@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-multi-charge",
+  "title": "Linux Capability Bounding Set: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Linux Capability Bounding Set preserves usage <= 41.",
+  "status": "open",
+  "solvers": []
+}

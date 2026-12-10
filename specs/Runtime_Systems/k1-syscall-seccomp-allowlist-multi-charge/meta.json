@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-seccomp-allowlist-multi-charge",
+  "title": "seccomp-bpf Default-Kill Allowlist: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in seccomp-bpf Default-Kill Allowlist preserves usage <= 64.",
+  "status": "open",
+  "solvers": []
+}

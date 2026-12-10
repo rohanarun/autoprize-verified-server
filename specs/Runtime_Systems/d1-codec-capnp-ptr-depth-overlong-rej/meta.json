@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-capnp-ptr-depth-overlong-rej",
+  "title": "Cap'n Proto Traversal Amplification Cap: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Cap'n Proto Traversal Amplification Cap accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

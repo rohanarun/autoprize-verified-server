@@ -6,6 +6,7 @@
   "summary": "Distinct CT log operators in an SCT list never exceed the SCT count, and appending SCTs preserves quorum satisfaction.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

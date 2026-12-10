@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-lz77-dist",
+  "title": "zstd FSE Accuracy Log Bound: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zstd FSE Accuracy Log Bound rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-audit-before-dec",
+  "title": "HSM Dual-Control Quorum Approval: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that HSM Dual-Control Quorum Approval returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

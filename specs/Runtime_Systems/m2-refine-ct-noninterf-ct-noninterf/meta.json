@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-ct-noninterf",
+  "title": "Constant-Time Secret Non-Interference: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Constant-Time Secret Non-Interference is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

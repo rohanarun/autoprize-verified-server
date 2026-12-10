@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-freeze-exp-non-export",
+  "title": "TUF Timestamp Metadata Expiry Guard: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Timestamp Metadata Expiry Guard blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-cpu-quota-uid-map-inj",
+  "title": "cgroup v2 cpu.max Bandwidth Cap: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in cgroup v2 cpu.max Bandwidth Cap is injective on [0, 100000).",
+  "status": "open",
+  "solvers": []
+}

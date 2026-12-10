@@ -6,6 +6,7 @@
   "summary": "Retiring objects at epoch e and freeing only when every active reader epoch satisfies readerEpoch > e prevents use-after-free.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

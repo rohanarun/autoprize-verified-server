@@ -6,6 +6,7 @@
   "summary": "Prove that QUIC's RFC 9002 min_rtt estimator is monotonically non-increasing across positive RTT samples and bounds every observed sample from below.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

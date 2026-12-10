@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-renew-window",
+  "title": "TUF Threshold Root-Key Rotation Quorum: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 3 before expiry 5 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

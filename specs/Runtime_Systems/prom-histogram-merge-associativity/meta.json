@@ -6,6 +6,7 @@
   "summary": "Prove that element-wise merging of two cumulative Prometheus histogram bucket count lists is commutative, associative, and preserves cumulative non-decreasing order.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

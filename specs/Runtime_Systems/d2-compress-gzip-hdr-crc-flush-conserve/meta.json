@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-flush-conserve",
+  "title": "gzip Header + CRC32 + ISIZE Match: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in gzip Header + CRC32 + ISIZE Match preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-subslice-comp-checked-add",
+  "title": "Nested Sub-Slice Bounds Transitivity: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Nested Sub-Slice Bounds Transitivity checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

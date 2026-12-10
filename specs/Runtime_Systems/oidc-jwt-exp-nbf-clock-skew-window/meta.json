@@ -6,6 +6,7 @@
   "summary": "Prove that JWT temporal validation with clock skew rejects expired tokens, rejects not-yet-valid tokens, and widens monotonically with larger skew.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -6,6 +6,7 @@
   "summary": "Prove that a TLS 1.3 server handshake flight strictly progresses ServerHello -> EncryptedExtensions -> Certificate -> CertificateVerify -> Finished, and never emits application data before Finished.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

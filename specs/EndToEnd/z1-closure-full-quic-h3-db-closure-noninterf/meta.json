@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-quic-h3-db-closure-noninterf",
+  "title": "eBPF -> QUIC -> HTTP/3 -> MVCC Closure: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of eBPF -> QUIC -> HTTP/3 -> MVCC Closure depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

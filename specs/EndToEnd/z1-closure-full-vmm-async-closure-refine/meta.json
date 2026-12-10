@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-refine",
+  "title": "GuardPage -> Arena -> io_uring -> Task: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in GuardPage -> Arena -> io_uring -> Task preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-crash-rec-sim",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in FFI (ptr, len) Non-Null & Cap Bound equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

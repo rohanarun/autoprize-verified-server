@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-window-log-cap",
+  "title": "gzip Concatenated Member Count Cap: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 16 in gzip Concatenated Member Count Cap bounds ring-buffer size by 2^16.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Revocation, Certificate Transparency & ACME",
   "difficulty": "very hard",
   "summary": "Prove that receiving a remote timestamp in ACME HTTP-01 KeyAuth Binding produces a strictly greater HLC value.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

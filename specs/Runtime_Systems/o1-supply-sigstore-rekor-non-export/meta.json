@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sigstore-rekor-non-export",
+  "title": "Sigstore Rekor Transparency Inclusion: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Sigstore Rekor Transparency Inclusion blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

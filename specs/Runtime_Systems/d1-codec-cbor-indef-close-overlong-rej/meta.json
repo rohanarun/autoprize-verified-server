@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-overlong-rej",
+  "title": "CBOR Indefinite-Length Break Match: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that CBOR Indefinite-Length Break Match accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

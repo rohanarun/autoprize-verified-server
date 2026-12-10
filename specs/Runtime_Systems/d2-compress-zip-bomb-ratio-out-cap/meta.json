@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-bomb-ratio-out-cap",
+  "title": "Decompression Expansion-Ratio Ceiling: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in Decompression Expansion-Ratio Ceiling never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Verify that active TCP connection teardown only enters TimeWait after both local FIN is ACKed and peer FIN is received, and Closed is absorbing.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

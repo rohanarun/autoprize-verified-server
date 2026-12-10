@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ha-drain-closure-sec",
+  "title": "PDB -> Readiness -> GOAWAY -> Fsync: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that PDB -> Readiness -> GOAWAY -> Fsync permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

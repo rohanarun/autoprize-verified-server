@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-cgroup-hard-cap",
+  "title": "Async-Signal-Safe Handler Mask: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Async-Signal-Safe Handler Mask admission rejects any allocation pushing usage past 64.",
+  "status": "open",
+  "solvers": []
+}

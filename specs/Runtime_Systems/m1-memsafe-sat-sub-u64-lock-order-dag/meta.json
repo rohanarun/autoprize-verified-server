@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-sat-sub-u64-lock-order-dag",
+  "title": "Saturating Subtraction Non-Underflow: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Saturating Subtraction Non-Underflow forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-offset-mono",
+  "title": "Schema Registry Backward Compatibility: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Schema Registry Backward Compatibility advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-pcr-extend-mono",
+  "title": "SLSA Provenance Builder-ID Binding: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the SLSA Provenance Builder-ID Binding measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-renew-window",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 1 before expiry 24 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

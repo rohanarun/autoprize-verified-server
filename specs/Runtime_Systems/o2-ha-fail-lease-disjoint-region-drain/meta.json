@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-region-drain",
+  "title": "Leader Lease Non-Overlap Exclusion: Region Evacuation In-Flight Drain To Zero",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that draining n active connections in Leader Lease Non-Overlap Exclusion reaches 0.",
+  "status": "open",
+  "solvers": []
+}

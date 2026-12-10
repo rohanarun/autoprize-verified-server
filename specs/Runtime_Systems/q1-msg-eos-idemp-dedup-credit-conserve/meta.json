@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-credit-conserve",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in At-Least-Once + Dedup = Exactly-Once conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

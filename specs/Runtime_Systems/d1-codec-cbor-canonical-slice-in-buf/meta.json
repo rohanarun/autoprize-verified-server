@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-slice-in-buf",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in CBOR RFC 8949 Deterministic Encoding never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

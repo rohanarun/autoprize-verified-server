@@ -6,6 +6,7 @@
   "summary": "Computing epoll_wait timeout as min(maxWait, nextDeadline - now) guarantees wake-up time never exceeds nextDeadline.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

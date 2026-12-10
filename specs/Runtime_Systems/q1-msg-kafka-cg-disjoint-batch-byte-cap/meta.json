@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-batch-byte-cap",
+  "title": "Consumer Group Partition Disjointness: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Consumer Group Partition Disjointness batch never exceeds maxBatchBytes 64.",
+  "status": "open",
+  "solvers": []
+}

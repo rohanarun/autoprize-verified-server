@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-cgroup-hard-cap",
+  "title": "Yama ptrace Scope Non-Attachment: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Yama ptrace Scope Non-Attachment admission rejects any allocation pushing usage past 16.",
+  "status": "open",
+  "solvers": []
+}

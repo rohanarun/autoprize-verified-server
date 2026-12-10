@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-ffi-layout",
+  "title": "IR Optimization Semantics Preservation: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in IR Optimization Semantics Preservation do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

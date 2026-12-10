@@ -6,6 +6,7 @@
   "summary": "If threads only acquire locks in strictly increasing rank order, the lock wait-for graph is strictly acyclic.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

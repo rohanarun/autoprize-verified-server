@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-hugepage-aln-quota-conserve",
+  "title": "2MiB HugePage Alignment Invariant: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that 2MiB HugePage Alignment Invariant block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

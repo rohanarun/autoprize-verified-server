@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-quota-conserve",
+  "title": "Parent Directory fsync Ordering: Per-Tenant Storage Block Quota Ceiling",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Parent Directory fsync Ordering block allocation never exceeds tenant quota.",
+  "status": "open",
+  "solvers": []
+}

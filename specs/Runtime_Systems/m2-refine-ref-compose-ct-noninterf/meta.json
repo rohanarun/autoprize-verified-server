@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-ct-noninterf",
+  "title": "Vertical Refinement Transitivity: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Vertical Refinement Transitivity is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-audit-before-dec",
+  "title": "SBOM Dependency Graph Acyclicity: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that SBOM Dependency Graph Acyclicity returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-fsync-order",
+  "title": "Copy-on-Write Page Refcount Safety: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Copy-on-Write Page Refcount Safety publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

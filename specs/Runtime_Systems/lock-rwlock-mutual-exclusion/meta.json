@@ -6,6 +6,7 @@
   "summary": "Across acquireRead, releaseRead, acquireWrite, and releaseWrite transitions, writers <= 1 and (writers > 0 -> readers = 0).",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

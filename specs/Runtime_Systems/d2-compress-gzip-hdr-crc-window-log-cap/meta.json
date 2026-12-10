@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-window-log-cap",
+  "title": "gzip Header + CRC32 + ISIZE Match: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in gzip Header + CRC32 + ISIZE Match bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-idemp",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: End-to-End Multi-Retry Exactly-Once Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove by induction that k >= 1 retries through DNSSEC -> CT -> X.509 -> mTLS Closure mutate durable storage exactly once.",
+  "status": "open",
+  "solvers": []
+}

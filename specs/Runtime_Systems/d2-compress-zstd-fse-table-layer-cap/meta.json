@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-layer-cap",
+  "title": "zstd FSE Accuracy Log Bound: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd FSE Accuracy Log Bound rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

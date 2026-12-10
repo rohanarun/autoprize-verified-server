@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-uid-map-inj",
+  "title": "Mount Namespace pivot_root Jail: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Mount Namespace pivot_root Jail is injective on [0, 256).",
+  "status": "open",
+  "solvers": []
+}

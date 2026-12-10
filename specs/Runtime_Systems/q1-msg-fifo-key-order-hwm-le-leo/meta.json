@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-hwm-le-leo",
+  "title": "Per-Key Partition FIFO Order Guarantee: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Per-Key Partition FIFO Order Guarantee never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

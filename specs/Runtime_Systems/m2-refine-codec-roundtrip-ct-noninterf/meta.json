@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-ct-noninterf",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Wire Codec Decode(Encode(x)) = Some x is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "A reentrant mutex maintains (owner = none <-> depth = 0) across lock, reentrant-lock, and unlock transitions.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

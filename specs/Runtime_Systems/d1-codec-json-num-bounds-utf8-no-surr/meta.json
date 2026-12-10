@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-utf8-no-surr",
+  "title": "JSON Integer Exact Range Bounds: UTF-16 Surrogate Range Exclusion",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that JSON Integer Exact Range Bounds rejects all surrogate codepoints in [0xD800, 0xDFFF].",
+  "status": "open",
+  "solvers": []
+}

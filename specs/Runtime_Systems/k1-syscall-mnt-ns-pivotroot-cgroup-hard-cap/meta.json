@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-mnt-ns-pivotroot-cgroup-hard-cap",
+  "title": "Mount Namespace pivot_root Jail: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Mount Namespace pivot_root Jail admission rejects any allocation pushing usage past 256.",
+  "status": "open",
+  "solvers": []
+}

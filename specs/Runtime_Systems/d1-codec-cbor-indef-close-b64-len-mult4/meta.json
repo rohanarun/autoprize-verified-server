@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-b64-len-mult4",
+  "title": "CBOR Indefinite-Length Break Match: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in CBOR Indefinite-Length Break Match produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

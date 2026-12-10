@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-batch-size-cap-eos-dedup",
+  "title": "Producer Batch Byte-Size Ceiling: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Producer Batch Byte-Size Ceiling never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

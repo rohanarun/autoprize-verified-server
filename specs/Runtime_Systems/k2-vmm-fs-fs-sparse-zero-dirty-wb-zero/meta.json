@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-sparse-zero-dirty-wb-zero",
+  "title": "Sparse File Hole Zero-Fill Read: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in Sparse File Hole Zero-Fill Read reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

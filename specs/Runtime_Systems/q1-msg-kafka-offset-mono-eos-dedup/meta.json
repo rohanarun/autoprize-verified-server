@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-offset-mono-eos-dedup",
+  "title": "Partition Offset Strict Monotonicity: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Partition Offset Strict Monotonicity never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

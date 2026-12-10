@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rto-failover-cap-split-brain-quor",
+  "title": "Automated Failover RTO Time Bound: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of Automated Failover RTO Time Bound cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

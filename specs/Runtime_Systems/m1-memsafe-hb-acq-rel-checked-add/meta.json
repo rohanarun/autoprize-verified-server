@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-checked-add",
+  "title": "Acquire-Release Happens-Before Order: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Acquire-Release Happens-Before Order checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

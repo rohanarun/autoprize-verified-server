@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-ref-trans",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Wire Codec Decode(Encode(x)) = Some x preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

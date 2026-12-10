@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-huff-kraft-frame-exact",
+  "title": "DEFLATE Huffman Kraft Inequality: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that DEFLATE Huffman Kraft Inequality accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

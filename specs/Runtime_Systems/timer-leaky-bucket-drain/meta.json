@@ -6,6 +6,7 @@
   "summary": "A leaky bucket that admits arrivals up to capacity and drains at constant rate preserves level <= cap and admitted = level + drained.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

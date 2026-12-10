@@ -6,6 +6,7 @@
   "summary": "Prove that a structured-log redactor replacing values of keys in `sensitiveKeys` with `redactedVal` leaves zero unredacted sensitive fields and preserves all non-sensitive fields unchanged.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

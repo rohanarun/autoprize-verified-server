@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-ssrf-egress-hwm-le-leo",
+  "title": "Webhook Delivery Private-IP Egress Deny: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Webhook Delivery Private-IP Egress Deny never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

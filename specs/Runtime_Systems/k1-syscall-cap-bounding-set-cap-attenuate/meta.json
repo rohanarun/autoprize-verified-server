@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-cap-attenuate",
+  "title": "Linux Capability Bounding Set: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Linux Capability Bounding Set can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-cow-refcnt",
+  "title": "ASLR Page-Aligned Base Offset: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ASLR Page-Aligned Base Offset frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

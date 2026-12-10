@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-cost-budget",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in CBOR RFC 8949 Deterministic Encoding stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

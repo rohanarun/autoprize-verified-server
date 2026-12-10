@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ptr-align-pow2-uaf-gen-match",
+  "title": "Pointer Power-of-Two Alignment Safety: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Pointer Power-of-Two Alignment Safety invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

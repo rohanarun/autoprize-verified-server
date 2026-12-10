@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-double-free",
+  "title": "Static Call-Stack Frame Size Ceiling: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Static Call-Stack Frame Size Ceiling is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

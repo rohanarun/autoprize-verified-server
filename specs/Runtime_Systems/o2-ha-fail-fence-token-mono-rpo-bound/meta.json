@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-rpo-bound",
+  "title": "Fencing Token Strict Monotonicity: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Fencing Token Strict Monotonicity enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

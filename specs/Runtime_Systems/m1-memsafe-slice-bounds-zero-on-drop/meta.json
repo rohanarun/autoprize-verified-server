@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-slice-bounds-zero-on-drop",
+  "title": "Spatial Slice Index [0, len) Safety: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Spatial Slice Index [0, len) Safety produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

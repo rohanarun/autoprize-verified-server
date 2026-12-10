@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-dirty-wb-zero",
+  "title": "Page Table W^X Write-Xor-Execute: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in Page Table W^X Write-Xor-Execute reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

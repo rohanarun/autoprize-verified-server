@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-bomb-ratio",
+  "title": "zstd WindowLog Memory Ceiling: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zstd WindowLog Memory Ceiling aborts whenever decompressed bytes exceed 27 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

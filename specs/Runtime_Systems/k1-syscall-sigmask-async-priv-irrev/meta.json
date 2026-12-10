@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-priv-irrev",
+  "title": "Async-Signal-Safe Handler Mask: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Async-Signal-Safe Handler Mask drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

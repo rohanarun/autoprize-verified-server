@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-chaos-fault-safe-rpo-bound",
+  "title": "Chaos Fault-Injection Safety Invariant: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Chaos Fault-Injection Safety Invariant enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

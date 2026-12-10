@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-fwd-sim",
+  "title": "Deterministic State-Machine Confluence: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Deterministic State-Machine Confluence commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

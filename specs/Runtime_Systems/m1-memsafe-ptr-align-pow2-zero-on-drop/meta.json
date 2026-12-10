@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ptr-align-pow2-zero-on-drop",
+  "title": "Pointer Power-of-Two Alignment Safety: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Pointer Power-of-Two Alignment Safety produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

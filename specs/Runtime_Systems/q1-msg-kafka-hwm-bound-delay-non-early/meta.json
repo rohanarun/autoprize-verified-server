@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-hwm-bound-delay-non-early",
+  "title": "High-Watermark <= Log-End-Offset: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that High-Watermark <= Log-End-Offset never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

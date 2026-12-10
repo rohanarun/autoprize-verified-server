@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-lz77-dist",
+  "title": "BREACH/CRIME Secret Compression Guard: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that BREACH/CRIME Secret Compression Guard rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

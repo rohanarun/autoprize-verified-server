@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-bomb-ratio",
+  "title": "Streaming Codec Flush Completeness: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Streaming Codec Flush Completeness aborts whenever decompressed bytes exceed 4096 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

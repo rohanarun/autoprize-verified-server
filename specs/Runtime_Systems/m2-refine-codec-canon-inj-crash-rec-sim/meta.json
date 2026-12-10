@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-canon-inj-crash-rec-sim",
+  "title": "Canonical Encoder Injectivity: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Canonical Encoder Injectivity equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

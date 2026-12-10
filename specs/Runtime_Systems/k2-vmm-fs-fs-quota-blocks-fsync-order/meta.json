@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-quota-blocks-fsync-order",
+  "title": "Filesystem Per-Tenant Block Quota: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Filesystem Per-Tenant Block Quota publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

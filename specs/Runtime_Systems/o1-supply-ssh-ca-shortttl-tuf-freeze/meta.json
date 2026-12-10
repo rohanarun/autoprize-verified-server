@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-ssh-ca-shortttl-tuf-freeze",
+  "title": "Short-Lived SSH CA Cert Expiry Cap: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Short-Lived SSH CA Cert Expiry Cap rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

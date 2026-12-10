@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-non-export",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Artifact SHA-256 Digest Pinning blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-backoff-cap",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that In-Sync Replica (ISR) Ack Quorum retry delay never shrinks and never exceeds cap 5.",
+  "status": "open",
+  "solvers": []
+}

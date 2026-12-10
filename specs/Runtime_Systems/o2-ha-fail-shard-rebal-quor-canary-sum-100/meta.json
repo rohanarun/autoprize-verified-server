@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-shard-rebal-quor-canary-sum-100",
+  "title": "Shard Rebalance Quorum Preservation: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Shard Rebalance Quorum Preservation preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

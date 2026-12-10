@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-varint-10b-varint-max10",
+  "title": "Protobuf Varint <= 10-Byte Bound: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Protobuf Varint <= 10-Byte Bound terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

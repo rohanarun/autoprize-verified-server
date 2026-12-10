@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-envelope-rot-non-export",
+  "title": "KMS Envelope KEK/DEK Epoch Rotation: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Envelope KEK/DEK Epoch Rotation blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

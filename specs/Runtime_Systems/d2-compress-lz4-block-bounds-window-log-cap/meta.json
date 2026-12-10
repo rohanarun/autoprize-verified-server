@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-window-log-cap",
+  "title": "LZ4 Literal/Match Offset Bounds: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in LZ4 Literal/Match Offset Bounds bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

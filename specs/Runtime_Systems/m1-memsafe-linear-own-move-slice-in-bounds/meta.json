@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-linear-own-move-slice-in-bounds",
+  "title": "Linear Ownership Single-Owner Conserv: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Linear Ownership Single-Owner Conserv at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

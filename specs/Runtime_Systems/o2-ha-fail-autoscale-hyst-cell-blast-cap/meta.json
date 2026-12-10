@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-cell-blast-cap",
+  "title": "Autoscaler Min/Max Replica Bounds: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Autoscaler Min/Max Replica Bounds leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

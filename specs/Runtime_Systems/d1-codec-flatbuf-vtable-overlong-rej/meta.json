@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-flatbuf-vtable-overlong-rej",
+  "title": "FlatBuffers VTable Offset Bounds: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that FlatBuffers VTable Offset Bounds accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

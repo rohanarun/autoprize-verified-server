@@ -6,6 +6,7 @@
   "summary": "Prove that WireGuard's RFC 6479 sliding-window anti-replay filter never accepts any counter twice across all reachable transitions.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

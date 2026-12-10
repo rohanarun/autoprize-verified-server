@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-fsync-order",
+  "title": "Parent Directory fsync Ordering: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Parent Directory fsync Ordering publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

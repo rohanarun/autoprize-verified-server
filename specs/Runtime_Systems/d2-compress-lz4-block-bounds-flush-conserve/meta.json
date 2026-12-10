@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-lz4-block-bounds-flush-conserve",
+  "title": "LZ4 Literal/Match Offset Bounds: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in LZ4 Literal/Match Offset Bounds preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

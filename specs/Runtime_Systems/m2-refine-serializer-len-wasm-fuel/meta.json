@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-wasm-fuel",
+  "title": "Exact Pre-Computed Serialized Length: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Exact Pre-Computed Serialized Length strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

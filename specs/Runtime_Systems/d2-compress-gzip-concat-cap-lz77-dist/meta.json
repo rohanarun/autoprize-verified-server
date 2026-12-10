@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-lz77-dist",
+  "title": "gzip Concatenated Member Count Cap: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that gzip Concatenated Member Count Cap rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

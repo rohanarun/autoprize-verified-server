@@ -6,6 +6,7 @@
   "summary": "Prove that an exponential backoff delay function `min maxDelay (base * 2^attempt)` is monotonically non-decreasing in `attempt` and bounded above by `maxDelay`.",
   "status": "solved",
   "solvers": [
-    "Thijs-Missiaen"
+    "Thijs-Missiaen",
+    "daniel"
   ]
 }

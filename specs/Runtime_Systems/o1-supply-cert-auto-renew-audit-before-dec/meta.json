@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-cert-auto-renew-audit-before-dec",
+  "title": "Auto-Renewal Before Expiry Threshold: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that Auto-Renewal Before Expiry Threshold returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

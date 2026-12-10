@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-copy-user-bnd",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that O_CLOEXEC Exec FD Non-Leakage copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

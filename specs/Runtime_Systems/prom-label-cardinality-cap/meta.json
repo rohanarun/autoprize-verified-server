@@ -6,6 +6,7 @@
   "summary": "Prove that a metric registry admitting new label-set IDs only while `series.length < maxSeries` never exceeds `maxSeries` and never duplicates existing series IDs.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

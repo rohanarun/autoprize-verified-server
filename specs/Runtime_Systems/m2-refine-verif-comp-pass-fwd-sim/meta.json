@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-fwd-sim",
+  "title": "IR Optimization Semantics Preservation: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in IR Optimization Semantics Preservation commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

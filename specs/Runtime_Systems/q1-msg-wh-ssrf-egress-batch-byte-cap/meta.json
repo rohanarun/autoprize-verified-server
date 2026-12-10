@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-ssrf-egress-batch-byte-cap",
+  "title": "Webhook Delivery Private-IP Egress Deny: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Webhook Delivery Private-IP Egress Deny batch never exceeds maxBatchBytes 16.",
+  "status": "open",
+  "solvers": []
+}

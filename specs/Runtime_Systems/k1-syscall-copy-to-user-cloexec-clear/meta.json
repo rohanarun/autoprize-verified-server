@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-to-user-cloexec-clear",
+  "title": "Kernel copy_to_user Bounds Check: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in Kernel copy_to_user Bounds Check leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

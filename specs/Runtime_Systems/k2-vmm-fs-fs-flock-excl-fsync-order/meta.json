@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-flock-excl-fsync-order",
+  "title": "Advisory flock Exclusive Lock: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Advisory flock Exclusive Lock publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

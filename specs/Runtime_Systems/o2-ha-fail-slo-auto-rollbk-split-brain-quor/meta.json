@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-slo-auto-rollbk-split-brain-quor",
+  "title": "SLO Error-Budget Auto-Rollback Trigger: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of SLO Error-Budget Auto-Rollback Trigger cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-canary-sum-100",
+  "title": "Multi-Region Quorum Split-Brain Guard: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Multi-Region Quorum Split-Brain Guard preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

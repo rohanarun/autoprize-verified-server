@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tpm-pcr-attest-tuf-rollback",
+  "title": "TPM 2.0 PCR Measured-Boot Attestation: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TPM 2.0 PCR Measured-Boot Attestation rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

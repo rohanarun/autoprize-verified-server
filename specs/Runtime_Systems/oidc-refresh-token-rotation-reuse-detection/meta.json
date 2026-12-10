@@ -6,6 +6,7 @@
   "summary": "Prove that presenting an already-used refresh token revokes the entire token family permanently and blocks all subsequent refreshes in that family.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

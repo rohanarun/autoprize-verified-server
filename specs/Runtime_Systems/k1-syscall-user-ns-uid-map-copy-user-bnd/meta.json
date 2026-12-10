@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-copy-user-bnd",
+  "title": "User Namespace UID/GID Mapping: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that User Namespace UID/GID Mapping copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

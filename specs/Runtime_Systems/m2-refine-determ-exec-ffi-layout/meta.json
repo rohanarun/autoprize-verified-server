@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-ffi-layout",
+  "title": "Deterministic State-Machine Confluence: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Deterministic State-Machine Confluence do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

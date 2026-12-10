@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-flatbuf-vtable-varint-max10",
+  "title": "FlatBuffers VTable Offset Bounds: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that FlatBuffers VTable Offset Bounds terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

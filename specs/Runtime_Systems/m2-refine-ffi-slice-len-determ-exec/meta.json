@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-determ-exec",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that FFI (ptr, len) Non-Null & Cap Bound transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

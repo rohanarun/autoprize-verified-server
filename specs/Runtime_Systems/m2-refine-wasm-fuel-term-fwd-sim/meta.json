@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-fuel-term-fwd-sim",
+  "title": "WASM Instruction Fuel Termination: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in WASM Instruction Fuel Termination commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

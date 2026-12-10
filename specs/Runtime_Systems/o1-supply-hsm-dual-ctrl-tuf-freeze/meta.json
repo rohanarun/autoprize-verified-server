@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-tuf-freeze",
+  "title": "HSM Dual-Control Quorum Approval: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that HSM Dual-Control Quorum Approval rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

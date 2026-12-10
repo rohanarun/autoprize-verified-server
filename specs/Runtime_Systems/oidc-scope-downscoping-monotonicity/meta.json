@@ -6,6 +6,7 @@
   "summary": "Prove that repeated OAuth2 refresh or token-exchange downscoping steps can never grant any scope outside the original authorization grant.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

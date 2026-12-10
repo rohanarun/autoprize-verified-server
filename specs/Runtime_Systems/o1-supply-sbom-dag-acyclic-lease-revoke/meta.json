@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-lease-revoke",
+  "title": "SBOM Dependency Graph Acyclicity: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in SBOM Dependency Graph Acyclicity is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

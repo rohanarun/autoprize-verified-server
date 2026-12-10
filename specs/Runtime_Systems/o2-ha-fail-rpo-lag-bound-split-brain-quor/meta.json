@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rpo-lag-bound-split-brain-quor",
+  "title": "Cross-Region Replication RPO Ceiling: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of Cross-Region Replication RPO Ceiling cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-init-before-rd-lock-order-dag",
+  "title": "Definite Initialization Before Read: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Definite Initialization Before Read forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

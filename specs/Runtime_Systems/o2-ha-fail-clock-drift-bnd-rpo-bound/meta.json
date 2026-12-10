@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-clock-drift-bnd-rpo-bound",
+  "title": "TrueTime/NTP Clock-Uncertainty Bound: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in TrueTime/NTP Clock-Uncertainty Bound enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

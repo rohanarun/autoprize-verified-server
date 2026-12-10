@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-cas-aba-mono",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Tagged-CAS Monotonic Version Anti-ABA strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

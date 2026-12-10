@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ct-pq-tls-closure-tenant",
+  "title": "CT-Ops -> ML-KEM -> HKDF -> AEAD: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of CT-Ops -> ML-KEM -> HKDF -> AEAD guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

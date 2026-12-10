@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-noninterf-fwd-sim-star",
+  "title": "Constant-Time Secret Non-Interference: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Constant-Time Secret Non-Interference refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

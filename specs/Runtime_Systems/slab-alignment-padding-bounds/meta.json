@@ -6,6 +6,7 @@
   "summary": "Rounding an offset up to a positive alignment a via ((off + a - 1) / a) * a yields a multiple of a within [off, off + a).",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

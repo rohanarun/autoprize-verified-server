@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-ct-noninterf",
+  "title": "Exact Pre-Computed Serialized Length: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Exact Pre-Computed Serialized Length is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

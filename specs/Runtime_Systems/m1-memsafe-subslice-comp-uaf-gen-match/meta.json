@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-subslice-comp-uaf-gen-match",
+  "title": "Nested Sub-Slice Bounds Transitivity: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Nested Sub-Slice Bounds Transitivity invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

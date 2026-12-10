@@ -6,6 +6,7 @@
   "summary": "Prove that each round of Nginx Smooth Weighted Round-Robin (SWRR) conserves the sum of currentWeight across all backends at zero.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

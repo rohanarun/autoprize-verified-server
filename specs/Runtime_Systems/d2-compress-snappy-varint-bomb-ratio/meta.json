@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-bomb-ratio",
+  "title": "Snappy Uncompressed Length Header Cap: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Snappy Uncompressed Length Header Cap aborts whenever decompressed bytes exceed 65536 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-flush-conserve",
+  "title": "zstd Dictionary ID Exact Pinning: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in zstd Dictionary ID Exact Pinning preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

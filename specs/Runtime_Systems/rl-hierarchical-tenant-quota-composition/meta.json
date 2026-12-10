@@ -6,6 +6,7 @@
   "summary": "Prove that a two-tier quota enforcer checking both a global budget and a per-tenant budget preserves both caps and guarantees the sum of tenant usages equals global usage.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-default-kill",
+  "title": "Landlock LSM Path-Rights Lattice: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Landlock LSM Path-Rights Lattice denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

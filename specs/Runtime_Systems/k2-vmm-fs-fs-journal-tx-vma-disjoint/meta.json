@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-journal-tx-vma-disjoint",
+  "title": "Filesystem Journal Commit Barrier: Virtual Memory Area Non-Overlap",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted VMAs [s1, e1) and [s2, e2) with e1 <= s2 in Filesystem Journal Commit Barrier share no address.",
+  "status": "open",
+  "solvers": []
+}

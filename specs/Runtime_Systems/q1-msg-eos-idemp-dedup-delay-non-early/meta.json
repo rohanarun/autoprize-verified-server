@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-delay-non-early",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that At-Least-Once + Dedup = Exactly-Once never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

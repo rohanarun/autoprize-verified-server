@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-flush-conserve",
+  "title": "DEFLATE BFINAL Stream Termination: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in DEFLATE BFINAL Stream Termination preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

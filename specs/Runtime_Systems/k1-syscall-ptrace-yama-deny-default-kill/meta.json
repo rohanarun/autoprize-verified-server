@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-default-kill",
+  "title": "Yama ptrace Scope Non-Attachment: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Yama ptrace Scope Non-Attachment denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

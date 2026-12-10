@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-roundtrip-crash-rec-sim",
+  "title": "Wire Codec Decode(Encode(x)) = Some x: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Wire Codec Decode(Encode(x)) = Some x equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-linear-own",
+  "title": "Static Call-Stack Frame Size Ceiling: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Static Call-Stack Frame Size Ceiling preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-tlv-length-exact-cost-budget",
+  "title": "Binary TLV Frame Remaining-Bytes Check: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in Binary TLV Frame Remaining-Bytes Check stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

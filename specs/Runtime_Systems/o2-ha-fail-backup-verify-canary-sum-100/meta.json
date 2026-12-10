@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-backup-verify-canary-sum-100",
+  "title": "Automated Backup Restore Checksum: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Automated Backup Restore Checksum preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

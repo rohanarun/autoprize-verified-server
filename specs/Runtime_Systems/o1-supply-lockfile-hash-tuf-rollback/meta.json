@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-tuf-rollback",
+  "title": "Dependency Lockfile Hash Integrity: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dependency Lockfile Hash Integrity rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-lock-order-dag-lock-order-dag",
+  "title": "Strict Lock-Order Rank Deadlock Freedom: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Strict Lock-Order Rank Deadlock Freedom forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-slo-rollback",
+  "title": "Multi-Region Quorum Split-Brain Guard: SLO Error-Budget Automatic Rollback Gate",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Multi-Region Quorum Split-Brain Guard triggers rollback whenever error count exceeds budget.",
+  "status": "open",
+  "solvers": []
+}

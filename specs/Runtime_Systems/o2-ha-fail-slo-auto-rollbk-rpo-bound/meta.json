@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-slo-auto-rollbk-rpo-bound",
+  "title": "SLO Error-Budget Auto-Rollback Trigger: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in SLO Error-Budget Auto-Rollback Trigger enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

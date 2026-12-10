@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-vis-timeout-ext-backoff-cap",
+  "title": "SQS-Style Visibility Timeout Lease: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that SQS-Style Visibility Timeout Lease retry delay never shrinks and never exceeds cap 300.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-subslice-trans",
+  "title": "Exception/Panic Invariant Restoration: Nested Sub-Slice Bounds Transitivity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that slicing [o2, o2+l2) inside [o1, o1+l1) in Exception/Panic Invariant Restoration stays inside [0, total).",
+  "status": "open",
+  "solvers": []
+}

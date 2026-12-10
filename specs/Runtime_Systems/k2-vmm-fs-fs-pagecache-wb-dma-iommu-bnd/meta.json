@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-pagecache-wb-dma-iommu-bnd",
+  "title": "Page Cache Dirty-Bit Writeback Order: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in Page Cache Dirty-Bit Writeback Order stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

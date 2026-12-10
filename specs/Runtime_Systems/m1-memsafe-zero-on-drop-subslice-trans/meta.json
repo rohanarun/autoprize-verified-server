@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-subslice-trans",
+  "title": "Secret Buffer Zeroization On Drop: Nested Sub-Slice Bounds Transitivity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that slicing [o2, o2+l2) inside [o1, o1+l1) in Secret Buffer Zeroization On Drop stays inside [0, total).",
+  "status": "open",
+  "solvers": []
+}

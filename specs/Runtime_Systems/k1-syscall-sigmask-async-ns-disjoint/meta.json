@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-ns-disjoint",
+  "title": "Async-Signal-Safe Handler Mask: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Async-Signal-Safe Handler Mask namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

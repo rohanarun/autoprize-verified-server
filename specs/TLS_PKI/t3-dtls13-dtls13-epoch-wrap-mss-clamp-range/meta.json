@@ -4,6 +4,8 @@
   "area": "DTLS 1.3 Datagram Framing, Epochs & Anti-Replay Windows",
   "difficulty": "very hard",
   "summary": "Prove that clamping a peer-advertised size in DTLS 1.3 16-Bit Epoch Rollover always lands in [floor, ceil].",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

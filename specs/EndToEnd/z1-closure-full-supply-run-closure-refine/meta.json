@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-supply-run-closure-refine",
+  "title": "SLSA -> TUF -> HSM -> Runtime Closure: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in SLSA -> TUF -> HSM -> Runtime Closure preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

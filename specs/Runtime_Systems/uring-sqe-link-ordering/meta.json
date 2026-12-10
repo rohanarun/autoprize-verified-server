@@ -6,6 +6,7 @@
   "summary": "In an IOSQE_IO_LINK pair (first, second), second never starts or completes successfully unless first has already completed successfully.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

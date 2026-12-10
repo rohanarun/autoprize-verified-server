@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-fwd-sim-star",
+  "title": "Secret-Independent Memory Access Trace: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Secret-Independent Memory Access Trace refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

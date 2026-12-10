@@ -6,6 +6,7 @@
   "summary": "Prove that single-use OAuth2 state validation rejects mismatched CSRF callbacks and prevents replay of already-consumed state tokens.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

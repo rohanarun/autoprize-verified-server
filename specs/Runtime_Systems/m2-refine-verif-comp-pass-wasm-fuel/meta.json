@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-wasm-fuel",
+  "title": "IR Optimization Semantics Preservation: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in IR Optimization Semantics Preservation strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

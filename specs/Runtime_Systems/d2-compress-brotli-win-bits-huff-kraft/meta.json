@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-huff-kraft",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Canonical Huffman Kraft Sum Bound",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that adding a code symbol of weight w in Brotli Ring-Buffer Window <= 24-bit preserves Kraft sum <= 2^maxBits.",
+  "status": "open",
+  "solvers": []
+}

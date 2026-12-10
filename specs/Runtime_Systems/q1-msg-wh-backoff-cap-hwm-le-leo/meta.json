@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-hwm-le-leo",
+  "title": "Webhook Exponential Backoff Ceiling: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Webhook Exponential Backoff Ceiling never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that an ML-KEM CBD_eta sample constructed from two eta-bit lists lies in [-eta, eta].",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

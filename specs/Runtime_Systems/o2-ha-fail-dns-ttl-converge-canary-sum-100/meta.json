@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dns-ttl-converge-canary-sum-100",
+  "title": "DNS Failover TTL Convergence Bound: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in DNS Failover TTL Convergence Bound preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

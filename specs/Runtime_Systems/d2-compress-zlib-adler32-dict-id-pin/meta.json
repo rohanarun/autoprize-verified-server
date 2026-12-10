@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zlib-adler32-dict-id-pin",
+  "title": "zlib RFC 1950 CMF/FLG Checksum Mod 31: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zlib RFC 1950 CMF/FLG Checksum Mod 31 refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

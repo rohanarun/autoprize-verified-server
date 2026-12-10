@@ -6,6 +6,7 @@
   "summary": "Prove that OIDC ID token claim validation rejects tokens with wrong issuer, missing client audience, or multi-audience tokens lacking matching azp.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

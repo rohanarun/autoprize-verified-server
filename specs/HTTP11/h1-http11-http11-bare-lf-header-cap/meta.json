@@ -4,6 +4,8 @@
   "area": "HTTP/1.1 Framing & Request-Smuggling Immunity",
   "difficulty": "very hard",
   "summary": "Prove that HTTP/1.1 Bare LF Smuggling Reject rejects headers exceeding count 64 or total bytes 4096.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-dirty-wb-zero",
+  "title": "POSIX Atomic rename+fsync Durability: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in POSIX Atomic rename+fsync Durability reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

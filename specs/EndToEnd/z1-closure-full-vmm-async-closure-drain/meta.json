@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-drain",
+  "title": "GuardPage -> Arena -> io_uring -> Task: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the GuardPage -> Arena -> io_uring -> Task shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

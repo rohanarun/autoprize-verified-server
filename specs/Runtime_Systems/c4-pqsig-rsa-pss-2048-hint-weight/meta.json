@@ -4,6 +4,8 @@
   "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
   "difficulty": "very hard",
   "summary": "Prove that RSA-PSS-2048 MGF1 Verification rejects any signature whose hint vector Hamming weight exceeds omega=32.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

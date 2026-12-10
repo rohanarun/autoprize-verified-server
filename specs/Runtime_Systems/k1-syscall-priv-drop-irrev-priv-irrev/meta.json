@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-priv-irrev",
+  "title": "Irreversible setuid/setgid Drop: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once Irreversible setuid/setgid Drop drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

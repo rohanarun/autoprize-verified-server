@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-layer-cap",
+  "title": "DEFLATE BFINAL Stream Termination: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that DEFLATE BFINAL Stream Termination rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

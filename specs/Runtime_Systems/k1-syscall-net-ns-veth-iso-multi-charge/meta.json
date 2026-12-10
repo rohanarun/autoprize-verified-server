@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-multi-charge",
+  "title": "Network Namespace veth Isolation: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Network Namespace veth Isolation preserves usage <= 256.",
+  "status": "open",
+  "solvers": []
+}

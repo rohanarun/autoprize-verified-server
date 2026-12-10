@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-flock-excl-wx-mutual-excl",
+  "title": "Advisory flock Exclusive Lock: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Advisory flock Exclusive Lock never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

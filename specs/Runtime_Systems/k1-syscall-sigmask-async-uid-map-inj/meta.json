@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-uid-map-inj",
+  "title": "Async-Signal-Safe Handler Mask: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Async-Signal-Safe Handler Mask is injective on [0, 64).",
+  "status": "open",
+  "solvers": []
+}

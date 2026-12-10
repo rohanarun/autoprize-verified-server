@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-lease-revoke",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in KMS Audit-Log-Before-Decrypt Gate is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "A leaf chaining to a root with distrust-after cutoff D is accepted iff notBefore < D, and lowering D monotonically shrinks acceptance.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

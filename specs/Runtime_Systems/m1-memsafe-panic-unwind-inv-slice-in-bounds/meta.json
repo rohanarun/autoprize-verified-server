@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-slice-in-bounds",
+  "title": "Exception/Panic Invariant Restoration: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Exception/Panic Invariant Restoration at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that a recursive JSON-like structured-log scrubber eliminates every raw leaf value under any sensitive key at any nesting depth.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

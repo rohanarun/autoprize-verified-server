@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bwd-sim-safety-wasm-mem-bnd",
+  "title": "Backward Simulation Safety Preservation: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Backward Simulation Safety Preservation stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

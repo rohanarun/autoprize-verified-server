@@ -6,6 +6,7 @@
   "summary": "Inserting a timer with delay d at tick now into a W-slot wheel places it in slot (now + d) % W, matching the cursor after d ticks.",
   "status": "solved",
   "solvers": [
-    "Thijs-Missiaen"
+    "Thijs-Missiaen",
+    "daniel"
   ]
 }

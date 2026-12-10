@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-pcr-extend-mono",
+  "title": "SBOM Dependency Graph Acyclicity: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the SBOM Dependency Graph Acyclicity measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

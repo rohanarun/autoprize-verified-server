@@ -6,6 +6,7 @@
   "summary": "A CA issuing certificates with strictly increasing serial numbers produces a log with no duplicate serial numbers.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

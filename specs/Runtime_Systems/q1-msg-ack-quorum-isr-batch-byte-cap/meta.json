@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-batch-byte-cap",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a In-Sync Replica (ISR) Ack Quorum batch never exceeds maxBatchBytes 5.",
+  "status": "open",
+  "solvers": []
+}

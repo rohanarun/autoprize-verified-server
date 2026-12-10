@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-surrogate-placeholder-cnt",
+  "title": "UTF-8 UTF-16 Surrogate Rejection: Parameterized Query Placeholder Arity Match",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that UTF-8 UTF-16 Surrogate Rejection executes a query iff bound parameter count equals placeholder count.",
+  "status": "open",
+  "solvers": []
+}

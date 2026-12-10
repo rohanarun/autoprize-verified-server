@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ptr-align-pow2-linear-own",
+  "title": "Pointer Power-of-Two Alignment Safety: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Pointer Power-of-Two Alignment Safety preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

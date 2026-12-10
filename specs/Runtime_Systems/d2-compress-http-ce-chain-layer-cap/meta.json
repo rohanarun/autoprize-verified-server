@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-layer-cap",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that HTTP Content-Encoding Layer Cap <= 3 rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

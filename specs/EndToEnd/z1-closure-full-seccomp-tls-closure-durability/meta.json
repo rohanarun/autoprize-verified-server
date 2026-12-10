@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-seccomp-tls-closure-durability",
+  "title": "seccomp -> W^X -> TLS 1.3 Closure: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that seccomp -> W^X -> TLS 1.3 Closure acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

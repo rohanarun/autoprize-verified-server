@@ -6,6 +6,7 @@
   "summary": "Prove that an ML-DSA hint vector with total weight at most omega bounds every individual polynomial's weight and fits in omega + k bytes.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

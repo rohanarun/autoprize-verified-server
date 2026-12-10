@@ -6,6 +6,7 @@
   "summary": "A wildcard SAN pattern `*.a.b` matches only single-label subdomains with equal tail labels, never bare domains, multi-label subdomains, or TLD wildcards.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

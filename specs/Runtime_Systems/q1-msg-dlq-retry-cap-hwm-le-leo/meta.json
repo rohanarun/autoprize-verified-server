@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-dlq-retry-cap-hwm-le-leo",
+  "title": "Dead-Letter Queue Max-Retry Routing: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Dead-Letter Queue Max-Retry Routing never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

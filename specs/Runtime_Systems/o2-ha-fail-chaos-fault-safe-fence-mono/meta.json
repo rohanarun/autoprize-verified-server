@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-chaos-fault-safe-fence-mono",
+  "title": "Chaos Fault-Injection Safety Invariant: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Chaos Fault-Injection Safety Invariant rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

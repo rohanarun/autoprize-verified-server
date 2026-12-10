@@ -4,6 +4,8 @@
   "area": "HKDF, Key Schedules & Transcript Binding",
   "difficulty": "very hard",
   "summary": "Prove by induction that n applications of the QUIC Header Protection Key traffic-secret ratchet advance generation by exactly n.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

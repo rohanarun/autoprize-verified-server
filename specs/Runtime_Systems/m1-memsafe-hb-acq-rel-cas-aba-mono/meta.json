@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-cas-aba-mono",
+  "title": "Acquire-Release Happens-Before Order: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Acquire-Release Happens-Before Order strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

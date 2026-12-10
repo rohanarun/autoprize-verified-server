@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-varint-10b-vtable-align",
+  "title": "Protobuf Varint <= 10-Byte Bound: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in Protobuf Varint <= 10-Byte Bound stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

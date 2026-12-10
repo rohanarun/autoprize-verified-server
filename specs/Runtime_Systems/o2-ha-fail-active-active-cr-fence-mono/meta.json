@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-active-active-cr-fence-mono",
+  "title": "Active-Active Conflict-Free Merge: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Active-Active Conflict-Free Merge rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

@@ -4,6 +4,8 @@
   "area": "Post-Quantum & Classical Signatures & Constant-Time Ops",
   "difficulty": "very hard",
   "summary": "Prove that ML-DSA-44 (FIPS 204) rejects any signature whose hint vector Hamming weight exceeds omega=4.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

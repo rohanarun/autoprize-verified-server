@@ -6,6 +6,7 @@
   "summary": "Prove that under OpenTelemetry's ParentBased sampler, any descendant span in a chain with a valid root inherits the exact `sampled` decision of the root regardless of per-hop local samplers.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -6,6 +6,7 @@
   "summary": "Prove a server cannot select PSK resumption unless ClientHello offered psk_key_exchange_modes containing a mutually supported mode.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-canary-sum-100",
+  "title": "Leader Lease Non-Overlap Exclusion: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Leader Lease Non-Overlap Exclusion preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Under MVCC snapshot isolation, versions created after the snapshot or deleted at/before the snapshot are never visible.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

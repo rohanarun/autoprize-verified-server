@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-depth-cap",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that CBOR RFC 8949 Deterministic Encoding rejects nested structures deeper than 64.",
+  "status": "open",
+  "solvers": []
+}

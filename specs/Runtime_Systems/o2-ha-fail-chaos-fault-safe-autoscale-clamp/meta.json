@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-chaos-fault-safe-autoscale-clamp",
+  "title": "Chaos Fault-Injection Safety Invariant: Autoscaler Replica Min/Max Bounds",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that scaling replicas in Chaos Fault-Injection Safety Invariant always lands in [minRep, maxRep].",
+  "status": "open",
+  "solvers": []
+}

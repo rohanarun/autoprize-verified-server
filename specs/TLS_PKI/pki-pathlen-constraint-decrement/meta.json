@@ -6,6 +6,7 @@
   "summary": "A valid X.509 intermediate chain respecting pathLenConstraint has at most k non-self-issued intermediates below any CA with pathLen = Some k.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

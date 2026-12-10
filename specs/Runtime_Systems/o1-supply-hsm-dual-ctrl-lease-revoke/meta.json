@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-lease-revoke",
+  "title": "HSM Dual-Control Quorum Approval: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in HSM Dual-Control Quorum Approval is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

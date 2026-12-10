@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-aslr-align-symlink-eloop",
+  "title": "ASLR Page-Aligned Base Offset: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that ASLR Page-Aligned Base Offset caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

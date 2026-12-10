@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-frame-exact",
+  "title": "zstd WindowLog Memory Ceiling: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd WindowLog Memory Ceiling accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ocloexec-leak-ns-disjoint",
+  "title": "O_CLOEXEC Exec FD Non-Leakage: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct O_CLOEXEC Exec FD Non-Leakage namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

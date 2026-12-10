@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-b64-canon-pad-varint-max10",
+  "title": "Base64 / Base64URL Canonical Padding: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Base64 / Base64URL Canonical Padding terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

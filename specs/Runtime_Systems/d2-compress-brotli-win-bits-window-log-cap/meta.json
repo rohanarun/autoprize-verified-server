@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-window-log-cap",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 24 in Brotli Ring-Buffer Window <= 24-bit bounds ring-buffer size by 2^24.",
+  "status": "open",
+  "solvers": []
+}

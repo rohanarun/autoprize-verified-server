@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-hwm-bound-dlq-cap",
+  "title": "High-Watermark <= Log-End-Offset: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that High-Watermark <= Log-End-Offset routes a failing message to DLQ once attempts reach 1024.",
+  "status": "open",
+  "solvers": []
+}

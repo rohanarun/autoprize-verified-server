@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-field-num-canonical-inj",
+  "title": "Protobuf Field Number Valid Range: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in Protobuf Field Number Valid Range uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

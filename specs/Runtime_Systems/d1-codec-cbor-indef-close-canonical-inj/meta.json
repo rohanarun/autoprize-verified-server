@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-canonical-inj",
+  "title": "CBOR Indefinite-Length Break Match: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in CBOR Indefinite-Length Break Match uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

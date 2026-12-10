@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-dual-quorum",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that KMS Audit-Log-Before-Decrypt Gate approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

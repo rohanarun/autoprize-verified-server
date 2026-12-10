@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-sigmask-async-multi-charge",
+  "title": "Async-Signal-Safe Handler Mask: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Async-Signal-Safe Handler Mask preserves usage <= 64.",
+  "status": "open",
+  "solvers": []
+}

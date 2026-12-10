@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-fwd-sim",
+  "title": "Crash-Recovery Refinement Simulation: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Crash-Recovery Refinement Simulation commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

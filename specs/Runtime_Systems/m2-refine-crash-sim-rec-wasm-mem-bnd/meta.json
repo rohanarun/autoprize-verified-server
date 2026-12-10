@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-wasm-mem-bnd",
+  "title": "Crash-Recovery Refinement Simulation: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in Crash-Recovery Refinement Simulation stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

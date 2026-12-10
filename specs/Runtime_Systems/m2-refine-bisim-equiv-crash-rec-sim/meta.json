@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bisim-equiv-crash-rec-sim",
+  "title": "Protocol State-Machine Bisimulation: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Protocol State-Machine Bisimulation equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

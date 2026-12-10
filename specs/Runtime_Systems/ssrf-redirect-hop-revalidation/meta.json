@@ -6,6 +6,7 @@
   "summary": "Prove that revalidating scheme and IP at every HTTP 3xx redirect hop keeps total hops <= maxHops and never visits a private IP or disallowed scheme.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

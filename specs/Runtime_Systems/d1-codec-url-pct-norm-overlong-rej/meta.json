@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-url-pct-norm-overlong-rej",
+  "title": "URL Percent-Encoding Canonicalization: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that URL Percent-Encoding Canonicalization accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

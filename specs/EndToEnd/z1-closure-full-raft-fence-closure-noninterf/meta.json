@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-raft-fence-closure-noninterf",
+  "title": "Fencing -> Raft -> WAL -> FS Closure: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of Fencing -> Raft -> WAL -> FS Closure depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

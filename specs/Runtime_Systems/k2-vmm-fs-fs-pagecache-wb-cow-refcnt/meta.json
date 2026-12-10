@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-pagecache-wb-cow-refcnt",
+  "title": "Page Cache Dirty-Bit Writeback Order: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Page Cache Dirty-Bit Writeback Order frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-huff-kraft",
+  "title": "Streaming Codec Flush Completeness: Canonical Huffman Kraft Sum Bound",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that adding a code symbol of weight w in Streaming Codec Flush Completeness preserves Kraft sum <= 2^maxBits.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that appending a non-zero content-type byte and arbitrary zero-padding bytes (`TLSInnerPlaintext`) and stripping trailing zeros recovers the exact original `(payload, contentType)`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

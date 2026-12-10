@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-out-cap",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in Brotli Ring-Buffer Window <= 24-bit never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

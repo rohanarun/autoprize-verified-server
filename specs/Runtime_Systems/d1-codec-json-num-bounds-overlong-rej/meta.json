@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-overlong-rej",
+  "title": "JSON Integer Exact Range Bounds: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Integer Exact Range Bounds accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

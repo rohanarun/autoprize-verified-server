@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-vma-disjoint",
+  "title": "Page Table W^X Write-Xor-Execute: Virtual Memory Area Non-Overlap",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that two sorted VMAs [s1, e1) and [s2, e2) with e1 <= s2 in Page Table W^X Write-Xor-Execute share no address.",
+  "status": "open",
+  "solvers": []
+}

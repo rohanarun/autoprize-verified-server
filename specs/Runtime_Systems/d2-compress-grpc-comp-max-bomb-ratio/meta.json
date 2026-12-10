@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-grpc-comp-max-bomb-ratio",
+  "title": "gRPC Max Receive Message After Decomp: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that gRPC Max Receive Message After Decomp aborts whenever decompressed bytes exceed 4194304 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

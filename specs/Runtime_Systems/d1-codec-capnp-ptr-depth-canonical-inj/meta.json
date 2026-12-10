@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-capnp-ptr-depth-canonical-inj",
+  "title": "Cap'n Proto Traversal Amplification Cap: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in Cap'n Proto Traversal Amplification Cap uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

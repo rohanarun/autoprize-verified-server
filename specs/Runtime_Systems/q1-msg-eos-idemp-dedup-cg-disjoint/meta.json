@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-cg-disjoint",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in At-Least-Once + Dedup = Exactly-Once assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

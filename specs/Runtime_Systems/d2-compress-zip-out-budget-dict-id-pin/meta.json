@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-dict-id-pin",
+  "title": "Streaming Output-Buffer Hard Ceiling: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Streaming Output-Buffer Hard Ceiling refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

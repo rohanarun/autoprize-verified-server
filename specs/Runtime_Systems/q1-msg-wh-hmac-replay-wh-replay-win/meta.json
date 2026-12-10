@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-wh-replay-win",
+  "title": "Webhook HMAC Timestamp Replay Window: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Webhook HMAC Timestamp Replay Window rejects any webhook older than 300 seconds.",
+  "status": "open",
+  "solvers": []
+}

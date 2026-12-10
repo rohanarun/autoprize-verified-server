@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-fwd-sim",
+  "title": "Verified Extractor Wrapper Refinement: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Verified Extractor Wrapper Refinement commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

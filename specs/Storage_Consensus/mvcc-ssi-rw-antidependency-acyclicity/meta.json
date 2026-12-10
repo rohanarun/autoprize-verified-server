@@ -6,6 +6,7 @@
   "summary": "In Serializable Snapshot Isolation, preventing any node from having both an incoming and outgoing rw-edge eliminates all rw-cycles.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

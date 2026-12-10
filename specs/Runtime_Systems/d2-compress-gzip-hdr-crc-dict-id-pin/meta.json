@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-dict-id-pin",
+  "title": "gzip Header + CRC32 + ISIZE Match: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gzip Header + CRC32 + ISIZE Match refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

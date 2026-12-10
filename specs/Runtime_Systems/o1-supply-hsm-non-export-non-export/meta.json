@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-non-export-non-export",
+  "title": "HSM Private-Key Non-Exportable Flag: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that HSM Private-Key Non-Exportable Flag blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-checked-add",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Tagged-CAS Monotonic Version Anti-ABA checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

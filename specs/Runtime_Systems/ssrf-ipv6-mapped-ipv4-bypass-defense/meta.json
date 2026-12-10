@@ -6,6 +6,7 @@
   "summary": "Prove that unwrapping IPv4-mapped IPv6 addresses (::ffff:a.b.c.d) before checking the IPv4 blocklist blocks mapped loopback and IMDS addresses identically.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

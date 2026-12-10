@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-utf8-slice-char-double-free",
+  "title": "UTF-8 Codepoint Boundary Slice Safety: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in UTF-8 Codepoint Boundary Slice Safety is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

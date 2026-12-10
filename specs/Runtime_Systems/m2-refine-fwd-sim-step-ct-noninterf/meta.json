@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-step-ct-noninterf",
+  "title": "Forward Simulation Single-Step Commute: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Forward Simulation Single-Step Commute is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

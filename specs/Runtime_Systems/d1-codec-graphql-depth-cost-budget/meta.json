@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-graphql-depth-cost-budget",
+  "title": "GraphQL Query Depth & Cost Ceiling: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in GraphQL Query Depth & Cost Ceiling stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

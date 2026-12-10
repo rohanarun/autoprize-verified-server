@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-inode-nlink-dma-iommu-bnd",
+  "title": "Inode Hard-Link Count Conservation: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in Inode Hard-Link Count Conservation stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

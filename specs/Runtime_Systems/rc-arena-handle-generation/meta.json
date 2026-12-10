@@ -6,6 +6,7 @@
   "summary": "Freeing a generational arena slot increments its generation counter, invalidating every previously issued handle to that slot.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

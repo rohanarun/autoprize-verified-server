@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-shard-rebal-quor-cell-blast-cap",
+  "title": "Shard Rebalance Quorum Preservation: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Shard Rebalance Quorum Preservation leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

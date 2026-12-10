@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-ssrf-egress-delay-non-early",
+  "title": "Webhook Delivery Private-IP Egress Deny: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Webhook Delivery Private-IP Egress Deny never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

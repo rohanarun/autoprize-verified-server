@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-pids-max-cgroup-hard-cap",
+  "title": "cgroup v2 pids.max Fork-Bomb Cap: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that cgroup v2 pids.max Fork-Bomb Cap admission rejects any allocation pushing usage past 512.",
+  "status": "open",
+  "solvers": []
+}

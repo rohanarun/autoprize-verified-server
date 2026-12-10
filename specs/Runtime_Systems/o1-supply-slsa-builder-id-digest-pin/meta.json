@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-digest-pin",
+  "title": "SLSA Provenance Builder-ID Binding: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Provenance Builder-ID Binding rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

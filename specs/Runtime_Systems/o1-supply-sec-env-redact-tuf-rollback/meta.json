@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sec-env-redact-tuf-rollback",
+  "title": "Secrets Non-Exposure In Error/Env Logs: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Secrets Non-Exposure In Error/Env Logs rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

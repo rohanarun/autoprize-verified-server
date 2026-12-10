@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-dual-key-overlap",
+  "title": "Reproducible Build Bit-for-Bit Match: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in Reproducible Build Bit-for-Bit Match, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

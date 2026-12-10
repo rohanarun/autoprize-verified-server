@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-freeze-exp-tuf-freeze",
+  "title": "TUF Timestamp Metadata Expiry Guard: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Timestamp Metadata Expiry Guard rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

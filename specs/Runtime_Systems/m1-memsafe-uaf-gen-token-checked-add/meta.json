@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-checked-add",
+  "title": "Generational Index Use-After-Free Guard: Overflow-Free Checked Addition Soundness",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that Generational Index Use-After-Free Guard checked addition returns some(a+b) iff a + b <= maxVal.",
+  "status": "open",
+  "solvers": []
+}

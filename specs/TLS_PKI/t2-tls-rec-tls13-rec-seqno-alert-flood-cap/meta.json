@@ -4,6 +4,8 @@
   "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
   "difficulty": "very hard",
   "summary": "Prove that TLS 1.3 64-Bit SeqNo Guard aborts once consecutive warning alerts reach 1.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

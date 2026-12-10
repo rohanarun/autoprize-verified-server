@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-field-num-varint-max10",
+  "title": "Protobuf Field Number Valid Range: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Protobuf Field Number Valid Range terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

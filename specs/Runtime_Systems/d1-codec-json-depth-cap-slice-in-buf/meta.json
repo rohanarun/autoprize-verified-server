@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-slice-in-buf",
+  "title": "JSON Nesting Depth Stack Cap: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in JSON Nesting Depth Stack Cap never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

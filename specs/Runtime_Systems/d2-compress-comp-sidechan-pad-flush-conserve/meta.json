@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-flush-conserve",
+  "title": "BREACH/CRIME Secret Compression Guard: Streaming Flush Byte Conservation",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that flushing buffered bytes in BREACH/CRIME Secret Compression Guard preserves emitted + buffered = total.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-lz77-dist",
+  "title": "DEFLATE BFINAL Stream Termination: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that DEFLATE BFINAL Stream Termination rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

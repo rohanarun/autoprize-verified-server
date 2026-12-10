@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-pdb-min-avail-rpo-bound",
+  "title": "Pod Disruption Budget Min-Available: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Pod Disruption Budget Min-Available enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

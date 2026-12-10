@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-cas-aba-mono",
+  "title": "Generational Index Use-After-Free Guard: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Generational Index Use-After-Free Guard strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

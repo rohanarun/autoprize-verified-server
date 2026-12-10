@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-tuf-freeze",
+  "title": "SLSA Provenance Builder-ID Binding: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Provenance Builder-ID Binding rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

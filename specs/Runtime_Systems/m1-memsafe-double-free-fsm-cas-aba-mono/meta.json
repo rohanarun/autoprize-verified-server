@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-cas-aba-mono",
+  "title": "Allocator Live->Freed Double-Free Guard: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Allocator Live->Freed Double-Free Guard strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

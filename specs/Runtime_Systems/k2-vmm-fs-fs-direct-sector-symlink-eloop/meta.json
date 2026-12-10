@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-direct-sector-symlink-eloop",
+  "title": "Block Device 512B Sector Alignment: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Block Device 512B Sector Alignment caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

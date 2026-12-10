@@ -6,6 +6,7 @@
   "summary": "During CA rotation from kOld to kNew, publishing the union bundle [kNew, kOld] verifies both legacy and newly minted SVIDs before retiring kOld.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

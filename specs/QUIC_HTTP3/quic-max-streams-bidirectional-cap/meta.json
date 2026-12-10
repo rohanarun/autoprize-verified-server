@@ -6,6 +6,7 @@
   "summary": "Prove that QUIC MAX_STREAMS updates are monotonically non-decreasing (ignoring stale reordered frames) and every opened client bidirectional stream has sequence number `sid / 4 < maxStreams`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

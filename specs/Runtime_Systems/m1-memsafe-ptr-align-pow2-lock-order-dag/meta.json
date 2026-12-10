@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ptr-align-pow2-lock-order-dag",
+  "title": "Pointer Power-of-Two Alignment Safety: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Pointer Power-of-Two Alignment Safety forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

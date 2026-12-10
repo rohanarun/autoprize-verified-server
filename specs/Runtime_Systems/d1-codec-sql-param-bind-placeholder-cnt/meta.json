@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-placeholder-cnt",
+  "title": "SQL Parameterized Placeholder Isolation: Parameterized Query Placeholder Arity Match",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that SQL Parameterized Placeholder Isolation executes a query iff bound parameter count equals placeholder count.",
+  "status": "open",
+  "solvers": []
+}

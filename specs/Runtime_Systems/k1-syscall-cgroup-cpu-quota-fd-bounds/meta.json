@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-cpu-quota-fd-bounds",
+  "title": "cgroup v2 cpu.max Bandwidth Cap: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that cgroup v2 cpu.max Bandwidth Cap validates fd < 100000 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

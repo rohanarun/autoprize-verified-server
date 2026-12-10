@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-canonical-inj",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in CBOR RFC 8949 Deterministic Encoding uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

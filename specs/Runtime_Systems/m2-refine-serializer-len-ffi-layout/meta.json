@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-serializer-len-ffi-layout",
+  "title": "Exact Pre-Computed Serialized Length: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Exact Pre-Computed Serialized Length do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

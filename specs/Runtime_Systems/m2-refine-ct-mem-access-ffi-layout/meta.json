@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-ffi-layout",
+  "title": "Secret-Independent Memory Access Trace: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Secret-Independent Memory Access Trace do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

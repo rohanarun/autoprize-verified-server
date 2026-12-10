@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-renew-window",
+  "title": "TUF Monotonic Version Anti-Rollback: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 1 before expiry 1024 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

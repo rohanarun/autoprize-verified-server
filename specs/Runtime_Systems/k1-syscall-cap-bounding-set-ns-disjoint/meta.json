@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-ns-disjoint",
+  "title": "Linux Capability Bounding Set: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Linux Capability Bounding Set namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

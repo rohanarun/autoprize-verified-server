@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-b64-len-mult4",
+  "title": "JSON Nesting Depth Stack Cap: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in JSON Nesting Depth Stack Cap produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

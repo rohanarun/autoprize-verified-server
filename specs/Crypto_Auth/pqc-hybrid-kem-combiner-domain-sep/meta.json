@@ -6,6 +6,7 @@
   "summary": "Prove length-prefixed framing of two shared secrets or ciphertexts in a hybrid KEM combiner is injective.",
   "status": "solved",
   "solvers": [
-    "Thijs-Missiaen"
+    "Thijs-Missiaen",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-layer-cap",
+  "title": "Streaming Output-Buffer Hard Ceiling: Nested Content-Encoding Layer Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Streaming Output-Buffer Hard Ceiling rejects nested compression stacks deeper than 3 layers.",
+  "status": "open",
+  "solvers": []
+}

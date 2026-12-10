@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-lock-order-dag-double-free",
+  "title": "Strict Lock-Order Rank Deadlock Freedom: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Strict Lock-Order Rank Deadlock Freedom is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

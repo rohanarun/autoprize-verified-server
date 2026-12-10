@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-lock-order-dag-uaf-gen-match",
+  "title": "Strict Lock-Order Rank Deadlock Freedom: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Strict Lock-Order Rank Deadlock Freedom invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

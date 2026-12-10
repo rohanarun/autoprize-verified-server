@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-supply-run-closure-durability",
+  "title": "SLSA -> TUF -> HSM -> Runtime Closure: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that SLSA -> TUF -> HSM -> Runtime Closure acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

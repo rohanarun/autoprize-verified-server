@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-wh-replay-win",
+  "title": "Priority Queue Anti-Starvation Aging: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Priority Queue Anti-Starvation Aging rejects any webhook older than 16 seconds.",
+  "status": "open",
+  "solvers": []
+}

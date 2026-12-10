@@ -6,6 +6,7 @@
   "summary": "Prove that bit-packing `(version, traceId, spanId, flags)` into a fixed-width tuple representation and decoding recovers the exact original W3C traceparent fields when each field is within range.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

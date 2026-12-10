@@ -6,6 +6,7 @@
   "summary": "Prove that a combined RBAC + ABAC authorization gate requiring both role permission and attribute clearance is strictly more restrictive than either policy alone and rejects requests failing either check.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

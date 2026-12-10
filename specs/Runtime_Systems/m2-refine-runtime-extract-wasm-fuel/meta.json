@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-runtime-extract-wasm-fuel",
+  "title": "Verified Extractor Wrapper Refinement: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Verified Extractor Wrapper Refinement strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

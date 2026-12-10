@@ -6,6 +6,7 @@
   "summary": "Prove that Envoy upstream connection pool acquire, queue, and release transitions always keep activeConns <= maxConns and pendingReqs <= maxPending.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

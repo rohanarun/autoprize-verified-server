@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-canonical-inj",
+  "title": "SQL Parameterized Placeholder Isolation: Canonical Serializer Pair Injectivity",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that length-prefixed framing in SQL Parameterized Placeholder Isolation uniquely determines tag and length.",
+  "status": "open",
+  "solvers": []
+}

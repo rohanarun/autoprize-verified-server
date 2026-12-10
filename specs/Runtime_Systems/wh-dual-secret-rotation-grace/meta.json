@@ -6,6 +6,7 @@
   "summary": "Prove that a dual-secret webhook verifier accepts valid signatures under `prevSecret` iff `now < graceEnd`, and always accepts valid signatures under `activeSecret`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

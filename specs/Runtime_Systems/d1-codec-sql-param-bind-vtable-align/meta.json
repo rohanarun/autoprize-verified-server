@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-vtable-align",
+  "title": "SQL Parameterized Placeholder Isolation: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in SQL Parameterized Placeholder Isolation stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

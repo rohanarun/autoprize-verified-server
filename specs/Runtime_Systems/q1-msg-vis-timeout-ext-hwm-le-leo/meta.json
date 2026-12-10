@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-vis-timeout-ext-hwm-le-leo",
+  "title": "SQS-Style Visibility Timeout Lease: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in SQS-Style Visibility Timeout Lease never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

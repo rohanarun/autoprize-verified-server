@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-dlq-cap",
+  "title": "Consumer Group Partition Disjointness: Dead-Letter Queue Max-Retry Routing",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Consumer Group Partition Disjointness routes a failing message to DLQ once attempts reach 64.",
+  "status": "open",
+  "solvers": []
+}

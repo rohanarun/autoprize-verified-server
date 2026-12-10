@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-eos-dedup",
+  "title": "Webhook Exponential Backoff Ceiling: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Webhook Exponential Backoff Ceiling never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

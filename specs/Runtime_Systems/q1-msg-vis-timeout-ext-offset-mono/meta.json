@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-vis-timeout-ext-offset-mono",
+  "title": "SQS-Style Visibility Timeout Lease: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to SQS-Style Visibility Timeout Lease advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-batch-byte-cap",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Pub/Sub Subscriber Fan-Out Accounting batch never exceeds maxBatchBytes 64.",
+  "status": "open",
+  "solvers": []
+}

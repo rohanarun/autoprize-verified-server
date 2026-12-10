@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-ffi-layout",
+  "title": "Crash-Recovery Refinement Simulation: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in Crash-Recovery Refinement Simulation do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

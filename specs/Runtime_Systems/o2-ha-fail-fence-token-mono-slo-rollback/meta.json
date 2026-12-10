@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-slo-rollback",
+  "title": "Fencing Token Strict Monotonicity: SLO Error-Budget Automatic Rollback Gate",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Fencing Token Strict Monotonicity triggers rollback whenever error count exceeds budget.",
+  "status": "open",
+  "solvers": []
+}

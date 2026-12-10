@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-cell-blast-cap",
+  "title": "Multi-Region Quorum Split-Brain Guard: Cell-Based Blast Radius Fraction Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that isolating failure to 1 of k >= 1 cells in Multi-Region Quorum Split-Brain Guard leaves k - 1 cells healthy.",
+  "status": "open",
+  "solvers": []
+}

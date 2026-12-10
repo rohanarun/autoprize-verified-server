@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-non-export",
+  "title": "SBOM Dependency Graph Acyclicity: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SBOM Dependency Graph Acyclicity blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-audit-gate-tuf-rollback",
+  "title": "KMS Audit-Log-Before-Decrypt Gate: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Audit-Log-Before-Decrypt Gate rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

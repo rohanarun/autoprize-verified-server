@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-root-quorum-tuf-freeze",
+  "title": "TUF Threshold Root-Key Rotation Quorum: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Threshold Root-Key Rotation Quorum rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

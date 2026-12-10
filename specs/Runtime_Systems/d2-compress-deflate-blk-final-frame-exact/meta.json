@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-blk-final-frame-exact",
+  "title": "DEFLATE BFINAL Stream Termination: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that DEFLATE BFINAL Stream Termination accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

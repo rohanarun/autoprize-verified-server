@@ -4,6 +4,8 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "very hard",
   "summary": "Prove that WireGuard Transport AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

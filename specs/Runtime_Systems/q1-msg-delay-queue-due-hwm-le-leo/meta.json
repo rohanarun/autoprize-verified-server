@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-hwm-le-leo",
+  "title": "Delayed Job Non-Early Execution Gate: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Delayed Job Non-Early Execution Gate never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

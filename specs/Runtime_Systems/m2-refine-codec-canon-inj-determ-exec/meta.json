@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-codec-canon-inj-determ-exec",
+  "title": "Canonical Encoder Injectivity: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that Canonical Encoder Injectivity transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

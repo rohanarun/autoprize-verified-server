@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-b64-canon-pad-overlong-rej",
+  "title": "Base64 / Base64URL Canonical Padding: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Base64 / Base64URL Canonical Padding accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

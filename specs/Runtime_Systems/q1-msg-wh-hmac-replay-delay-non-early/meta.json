@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-delay-non-early",
+  "title": "Webhook HMAC Timestamp Replay Window: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Webhook HMAC Timestamp Replay Window never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

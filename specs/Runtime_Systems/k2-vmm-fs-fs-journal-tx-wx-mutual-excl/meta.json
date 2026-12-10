@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-journal-tx-wx-mutual-excl",
+  "title": "Filesystem Journal Commit Barrier: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Filesystem Journal Commit Barrier never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

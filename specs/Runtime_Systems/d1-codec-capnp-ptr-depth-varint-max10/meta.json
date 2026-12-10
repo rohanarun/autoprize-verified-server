@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-capnp-ptr-depth-varint-max10",
+  "title": "Cap'n Proto Traversal Amplification Cap: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Cap'n Proto Traversal Amplification Cap terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

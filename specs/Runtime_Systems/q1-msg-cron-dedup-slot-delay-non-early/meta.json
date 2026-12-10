@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-delay-non-early",
+  "title": "Scheduled Job Idempotent Slot Lock: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Scheduled Job Idempotent Slot Lock never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

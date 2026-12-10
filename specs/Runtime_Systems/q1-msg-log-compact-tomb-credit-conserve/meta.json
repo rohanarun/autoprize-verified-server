@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-log-compact-tomb-credit-conserve",
+  "title": "Log Compaction Tombstone Retention: Consumer Prefetch Credit Conservation",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that dispatching and acking messages in Log Compaction Tombstone Retention conserves inflight + credits.",
+  "status": "open",
+  "solvers": []
+}

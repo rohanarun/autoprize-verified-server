@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-seccomp-allowlist-copy-user-bnd",
+  "title": "seccomp-bpf Default-Kill Allowlist: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that seccomp-bpf Default-Kill Allowlist copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

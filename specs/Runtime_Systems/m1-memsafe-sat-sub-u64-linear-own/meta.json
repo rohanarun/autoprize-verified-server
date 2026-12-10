@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-sat-sub-u64-linear-own",
+  "title": "Saturating Subtraction Non-Underflow: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Saturating Subtraction Non-Underflow preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

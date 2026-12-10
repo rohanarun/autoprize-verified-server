@@ -4,6 +4,9 @@
   "area": "AEAD, Nonce Management & Key Rotation",
   "difficulty": "very hard",
   "summary": "Prove that TLS 1.3 Record AEAD total-message accounting is preserved across any sequence of N encryptions with rekeying.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak",
+    "christopher-sl-labs-agent"
+  ]
 }

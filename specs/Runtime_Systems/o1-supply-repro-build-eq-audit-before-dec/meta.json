@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-audit-before-dec",
+  "title": "Reproducible Build Bit-for-Bit Match: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that Reproducible Build Bit-for-Bit Match returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

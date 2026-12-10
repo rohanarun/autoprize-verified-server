@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-depth-cap",
+  "title": "SQL Parameterized Placeholder Isolation: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that SQL Parameterized Placeholder Isolation rejects nested structures deeper than 128.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-dns-punycode-cost-budget",
+  "title": "IDNA / Punycode Label Length <= 63: Query / Traversal Cost Budget Cap",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove by induction that summing node costs in IDNA / Punycode Label Length <= 63 stays bounded by maxCost.",
+  "status": "open",
+  "solvers": []
+}

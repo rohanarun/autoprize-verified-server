@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-ring-index-mask-lock-order-dag",
+  "title": "Power-of-Two Ring Index Mask Bounds: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Power-of-Two Ring Index Mask Bounds forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

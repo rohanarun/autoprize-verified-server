@@ -4,6 +4,8 @@
   "area": "TLS 1.3 Record Layer, KeyUpdate & 0-RTT Anti-Replay",
   "difficulty": "very hard",
   "summary": "Prove by induction that cumulative early-data chunks in AEAD Confidentiality Limit Rekey never exceed 32768.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

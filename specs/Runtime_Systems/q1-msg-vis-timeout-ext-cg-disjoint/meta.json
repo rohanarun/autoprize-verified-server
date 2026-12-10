@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-vis-timeout-ext-cg-disjoint",
+  "title": "SQS-Style Visibility Timeout Lease: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in SQS-Style Visibility Timeout Lease assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

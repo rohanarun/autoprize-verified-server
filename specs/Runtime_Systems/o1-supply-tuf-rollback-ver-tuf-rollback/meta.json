@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-tuf-rollback",
+  "title": "TUF Monotonic Version Anti-Rollback: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

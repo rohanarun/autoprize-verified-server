@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-lease-disjoint-pdb-min-avail",
+  "title": "Leader Lease Non-Overlap Exclusion: Pod Disruption Budget Min-Available Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that Leader Lease Non-Overlap Exclusion allows voluntary eviction only when remaining ready pods >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

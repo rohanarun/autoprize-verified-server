@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-repro-build-eq-digest-pin",
+  "title": "Reproducible Build Bit-for-Bit Match: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Reproducible Build Bit-for-Bit Match rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

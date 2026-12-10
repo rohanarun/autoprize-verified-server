@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-dual-key-overlap",
+  "title": "SBOM Dependency Graph Acyclicity: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in SBOM Dependency Graph Acyclicity, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

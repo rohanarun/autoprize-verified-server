@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-ct-noninterf",
+  "title": "Deterministic State-Machine Confluence: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Deterministic State-Machine Confluence is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

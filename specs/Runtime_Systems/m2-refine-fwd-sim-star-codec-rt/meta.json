@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-codec-rt",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in Multi-Step Trace Inclusion Impl <= Spec recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

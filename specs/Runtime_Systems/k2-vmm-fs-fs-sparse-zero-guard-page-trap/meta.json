@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-sparse-zero-guard-page-trap",
+  "title": "Sparse File Hole Zero-Fill Read: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in Sparse File Hole Zero-Fill Read is trapped.",
+  "status": "open",
+  "solvers": []
+}

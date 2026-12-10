@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-graphql-depth-b64-len-mult4",
+  "title": "GraphQL Query Depth & Cost Ceiling: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in GraphQL Query Depth & Cost Ceiling produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

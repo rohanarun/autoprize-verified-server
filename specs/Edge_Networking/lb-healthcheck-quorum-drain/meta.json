@@ -6,6 +6,7 @@
   "summary": "Prove that a reverse-proxy health checker only routes traffic to backends in `Healthy` state and requires consecutive probe thresholds before flipping health status.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

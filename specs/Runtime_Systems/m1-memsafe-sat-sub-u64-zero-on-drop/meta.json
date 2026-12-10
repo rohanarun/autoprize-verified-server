@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-sat-sub-u64-zero-on-drop",
+  "title": "Saturating Subtraction Non-Underflow: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Saturating Subtraction Non-Underflow produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

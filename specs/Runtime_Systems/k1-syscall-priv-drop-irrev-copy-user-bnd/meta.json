@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-priv-drop-irrev-copy-user-bnd",
+  "title": "Irreversible setuid/setgid Drop: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Irreversible setuid/setgid Drop copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

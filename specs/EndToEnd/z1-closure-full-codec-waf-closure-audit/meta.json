@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-codec-waf-closure-audit",
+  "title": "UTF-8 -> JSON -> Decomp -> WAF Closure: End-to-End Complete Auditability Over Request Streams",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that processing any request stream in UTF-8 -> JSON -> Decomp -> WAF Closure records >= 1 audit entry per accepted mutation.",
+  "status": "open",
+  "solvers": []
+}

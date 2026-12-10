@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-path-norm-abs-symlink-eloop",
+  "title": "Canonical Realpath Prefix Containment: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Canonical Realpath Prefix Containment caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

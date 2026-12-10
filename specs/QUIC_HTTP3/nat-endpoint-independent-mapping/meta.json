@@ -6,6 +6,7 @@
   "summary": "Prove that an Endpoint-Independent Mapping (EIM) NAT assigns the same external port to an internal endpoint regardless of destination.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

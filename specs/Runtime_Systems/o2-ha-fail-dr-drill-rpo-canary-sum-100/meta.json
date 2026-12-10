@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dr-drill-rpo-canary-sum-100",
+  "title": "DR Failover Data-Loss Zero Bound: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in DR Failover Data-Loss Zero Bound preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

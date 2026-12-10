@@ -6,6 +6,7 @@
   "summary": "Prove that an edge WAF request filter enforces max header count, max total header bytes, and max body bytes on every forwarded request, and never drops a compliant request.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

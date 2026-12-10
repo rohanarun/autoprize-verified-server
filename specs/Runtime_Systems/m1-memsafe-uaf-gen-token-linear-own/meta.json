@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-linear-own",
+  "title": "Generational Index Use-After-Free Guard: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Generational Index Use-After-Free Guard preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

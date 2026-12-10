@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-frame-exact",
+  "title": "zstd FSE Accuracy Log Bound: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that zstd FSE Accuracy Log Bound accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-flock-excl-symlink-eloop",
+  "title": "Advisory flock Exclusive Lock: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Advisory flock Exclusive Lock caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

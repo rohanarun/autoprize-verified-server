@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-wx-enforce-guard-page-trap",
+  "title": "Page Table W^X Write-Xor-Execute: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in Page Table W^X Write-Xor-Execute is trapped.",
+  "status": "open",
+  "solvers": []
+}

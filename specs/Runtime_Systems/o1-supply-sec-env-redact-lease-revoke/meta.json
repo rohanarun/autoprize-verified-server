@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sec-env-redact-lease-revoke",
+  "title": "Secrets Non-Exposure In Error/Env Logs: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in Secrets Non-Exposure In Error/Env Logs is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

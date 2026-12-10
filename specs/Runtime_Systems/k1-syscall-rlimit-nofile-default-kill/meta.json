@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-rlimit-nofile-default-kill",
+  "title": "RLIMIT_NOFILE Descriptor Ceiling: Default-Kill Syscall Gate",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that RLIMIT_NOFILE Descriptor Ceiling denies any syscall not present in the allowlist.",
+  "status": "open",
+  "solvers": []
+}

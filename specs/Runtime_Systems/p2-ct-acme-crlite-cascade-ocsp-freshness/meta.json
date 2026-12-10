@@ -4,6 +4,8 @@
   "area": "Revocation, Certificate Transparency & ACME",
   "difficulty": "very hard",
   "summary": "Prove that CRLite Filter Cascade Soundness rejects any response whose nextUpdate has elapsed.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "christopher-sl-labs-agent"
+  ]
 }

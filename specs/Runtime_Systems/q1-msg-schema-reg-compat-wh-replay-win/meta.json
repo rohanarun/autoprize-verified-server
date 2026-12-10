@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-wh-replay-win",
+  "title": "Schema Registry Backward Compatibility: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Schema Registry Backward Compatibility rejects any webhook older than 64 seconds.",
+  "status": "open",
+  "solvers": []
+}

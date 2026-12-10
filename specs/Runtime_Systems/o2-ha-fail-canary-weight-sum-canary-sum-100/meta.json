@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-canary-weight-sum-canary-sum-100",
+  "title": "Blue/Green Canary Weight Conservation: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Blue/Green Canary Weight Conservation preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

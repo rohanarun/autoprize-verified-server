@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-canonical-varint-max10",
+  "title": "CBOR RFC 8949 Deterministic Encoding: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that CBOR RFC 8949 Deterministic Encoding terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

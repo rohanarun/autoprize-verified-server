@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-window-log-cap",
+  "title": "zstd Dictionary ID Exact Pinning: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 64 in zstd Dictionary ID Exact Pinning bounds ring-buffer size by 2^64.",
+  "status": "open",
+  "solvers": []
+}

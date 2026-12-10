@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-idemp-handler-crash-rec-sim",
+  "title": "Handler State-Refinement Idempotence: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in Handler State-Refinement Idempotence equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

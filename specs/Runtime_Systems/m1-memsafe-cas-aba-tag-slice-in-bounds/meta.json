@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-slice-in-bounds",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Tagged-CAS Monotonic Version Anti-ABA at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

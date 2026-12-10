@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-non-export-renew-window",
+  "title": "HSM Private-Key Non-Exportable Flag: Auto-Renewal Before Certificate Expiry",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that renewing with lead time 1 before expiry 16 guarantees valid-at-renewal.",
+  "status": "open",
+  "solvers": []
+}

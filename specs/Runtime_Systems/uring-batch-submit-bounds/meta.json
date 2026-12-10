@@ -6,6 +6,7 @@
   "summary": "Batch-submitting SQEs into the kernel preserves total queued + inFlight + completed and respects maxInFlight.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

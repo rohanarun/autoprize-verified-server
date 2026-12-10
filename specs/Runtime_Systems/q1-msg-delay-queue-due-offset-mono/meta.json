@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-offset-mono",
+  "title": "Delayed Job Non-Early Execution Gate: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Delayed Job Non-Early Execution Gate advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-envelope-rot-lease-revoke",
+  "title": "KMS Envelope KEK/DEK Epoch Rotation: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in KMS Envelope KEK/DEK Epoch Rotation is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

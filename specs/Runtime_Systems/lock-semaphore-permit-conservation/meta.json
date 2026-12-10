@@ -6,6 +6,7 @@
   "summary": "A counting semaphore with capacity C conserves available + held = C across multi-permit acquire and release operations.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

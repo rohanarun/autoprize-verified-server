@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-cap-attenuate",
+  "title": "Network Namespace veth Isolation: Monotonic Capability Attenuation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that dropping capabilities in Network Namespace veth Isolation can only shrink the effective bitmask.",
+  "status": "open",
+  "solvers": []
+}

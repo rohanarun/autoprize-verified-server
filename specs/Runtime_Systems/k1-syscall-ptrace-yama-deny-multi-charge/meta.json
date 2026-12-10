@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-multi-charge",
+  "title": "Yama ptrace Scope Non-Attachment: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in Yama ptrace Scope Non-Attachment preserves usage <= 16.",
+  "status": "open",
+  "solvers": []
+}

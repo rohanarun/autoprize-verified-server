@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-fence-mono",
+  "title": "Region Evacuation In-Flight Drain -> 0: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Region Evacuation In-Flight Drain -> 0 rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

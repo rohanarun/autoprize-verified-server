@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-tuf-rollback",
+  "title": "OCI Container Image Cosign Verify: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that OCI Container Image Cosign Verify rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

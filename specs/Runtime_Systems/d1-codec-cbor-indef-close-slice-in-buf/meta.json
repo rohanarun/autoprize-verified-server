@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-cbor-indef-close-slice-in-buf",
+  "title": "CBOR Indefinite-Length Break Match: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in CBOR Indefinite-Length Break Match never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

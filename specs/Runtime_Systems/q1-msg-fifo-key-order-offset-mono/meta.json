@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-fifo-key-order-offset-mono",
+  "title": "Per-Key Partition FIFO Order Guarantee: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Per-Key Partition FIFO Order Guarantee advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

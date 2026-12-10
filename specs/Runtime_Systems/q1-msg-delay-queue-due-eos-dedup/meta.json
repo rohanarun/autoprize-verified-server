@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-eos-dedup",
+  "title": "Delayed Job Non-Early Execution Gate: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Delayed Job Non-Early Execution Gate never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

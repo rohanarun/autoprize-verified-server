@@ -6,6 +6,7 @@
   "summary": "Prove that decrementing IP TTL at each hop conserves hops + ttl = initTtl and strictly bounds the maximum number of forwarding hops.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

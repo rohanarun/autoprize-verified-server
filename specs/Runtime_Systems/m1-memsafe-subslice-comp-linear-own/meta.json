@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-subslice-comp-linear-own",
+  "title": "Nested Sub-Slice Bounds Transitivity: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Nested Sub-Slice Bounds Transitivity preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

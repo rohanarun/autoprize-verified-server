@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-varint-max10",
+  "title": "JSON Integer Exact Range Bounds: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Integer Exact Range Bounds terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

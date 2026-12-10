@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-varint-max10",
+  "title": "JSON Nesting Depth Stack Cap: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Nesting Depth Stack Cap terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

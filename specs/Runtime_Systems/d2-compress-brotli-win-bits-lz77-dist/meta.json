@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-win-bits-lz77-dist",
+  "title": "Brotli Ring-Buffer Window <= 24-bit: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Brotli Ring-Buffer Window <= 24-bit rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Under First-Committer-Wins, two concurrent transactions writing the same key cannot both commit.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

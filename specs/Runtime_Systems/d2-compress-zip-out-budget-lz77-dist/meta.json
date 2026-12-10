@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-lz77-dist",
+  "title": "Streaming Output-Buffer Hard Ceiling: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Streaming Output-Buffer Hard Ceiling rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

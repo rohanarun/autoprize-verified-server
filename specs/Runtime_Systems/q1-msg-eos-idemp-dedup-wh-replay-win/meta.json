@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-eos-idemp-dedup-wh-replay-win",
+  "title": "At-Least-Once + Dedup = Exactly-Once: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that At-Least-Once + Dedup = Exactly-Once rejects any webhook older than 1024 seconds.",
+  "status": "open",
+  "solvers": []
+}

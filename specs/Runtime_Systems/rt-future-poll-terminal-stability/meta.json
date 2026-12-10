@@ -6,6 +6,7 @@
   "summary": "Once an async Future reaches Ready or Cancelled, no subsequent runtime transition can revert it to Pending or change its terminal outcome.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

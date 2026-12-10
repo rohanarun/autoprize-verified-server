@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bwd-sim-safety-ref-trans",
+  "title": "Backward Simulation Safety Preservation: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Backward Simulation Safety Preservation preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

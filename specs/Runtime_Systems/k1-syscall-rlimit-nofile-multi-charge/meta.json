@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-rlimit-nofile-multi-charge",
+  "title": "RLIMIT_NOFILE Descriptor Ceiling: Multi-Step Cgroup Quota Invariant",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that any sequence of charges and releases in RLIMIT_NOFILE Descriptor Ceiling preserves usage <= 4096.",
+  "status": "open",
+  "solvers": []
+}

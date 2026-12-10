@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-eos-dedup",
+  "title": "Schema Registry Backward Compatibility: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Schema Registry Backward Compatibility never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

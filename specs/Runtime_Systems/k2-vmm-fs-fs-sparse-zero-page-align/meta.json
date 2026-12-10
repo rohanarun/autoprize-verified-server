@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-sparse-zero-page-align",
+  "title": "Sparse File Hole Zero-Fill Read: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 4096 bytes in Sparse File Hole Zero-Fill Read is >= addr and divisible by 4096.",
+  "status": "open",
+  "solvers": []
+}

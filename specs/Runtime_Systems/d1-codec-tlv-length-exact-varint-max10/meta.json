@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-tlv-length-exact-varint-max10",
+  "title": "Binary TLV Frame Remaining-Bytes Check: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Binary TLV Frame Remaining-Bytes Check terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

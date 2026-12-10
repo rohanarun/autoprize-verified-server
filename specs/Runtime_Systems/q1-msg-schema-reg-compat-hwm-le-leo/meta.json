@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-schema-reg-compat-hwm-le-leo",
+  "title": "Schema Registry Backward Compatibility: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Schema Registry Backward Compatibility never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-surrogate-varint-max10",
+  "title": "UTF-8 UTF-16 Surrogate Rejection: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that UTF-8 UTF-16 Surrogate Rejection terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

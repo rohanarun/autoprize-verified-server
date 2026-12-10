@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-refine",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in HTTP/1.1 -> Proxy -> HTTP/2 Framing preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

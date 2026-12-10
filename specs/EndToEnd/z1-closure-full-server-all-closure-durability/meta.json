@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-server-all-closure-durability",
+  "title": "Complete 12-Layer Verified Server: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that Complete 12-Layer Verified Server acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

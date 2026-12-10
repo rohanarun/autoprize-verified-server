@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-out-cap",
+  "title": "Snappy Uncompressed Length Header Cap: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in Snappy Uncompressed Length Header Cap never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

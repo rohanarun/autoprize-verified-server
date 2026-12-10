@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-delay-non-early",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Pub/Sub Subscriber Fan-Out Accounting never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

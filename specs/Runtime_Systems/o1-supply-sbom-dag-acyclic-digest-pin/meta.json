@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sbom-dag-acyclic-digest-pin",
+  "title": "SBOM Dependency Graph Acyclicity: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SBOM Dependency Graph Acyclicity rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

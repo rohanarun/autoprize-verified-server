@@ -6,6 +6,7 @@
   "summary": "Batch-enqueueing and batch-draining a ring buffer preserves head <= tail, tail - head <= cap, and total drained + buffered = total pushed.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

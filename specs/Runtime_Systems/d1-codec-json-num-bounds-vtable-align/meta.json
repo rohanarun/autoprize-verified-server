@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-vtable-align",
+  "title": "JSON Integer Exact Range Bounds: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in JSON Integer Exact Range Bounds stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

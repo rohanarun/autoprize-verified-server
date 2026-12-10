@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-split-brain-quor-rpo-bound",
+  "title": "Multi-Region Quorum Split-Brain Guard: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Multi-Region Quorum Split-Brain Guard enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

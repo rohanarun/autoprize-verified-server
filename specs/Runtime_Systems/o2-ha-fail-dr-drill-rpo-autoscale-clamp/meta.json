@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dr-drill-rpo-autoscale-clamp",
+  "title": "DR Failover Data-Loss Zero Bound: Autoscaler Replica Min/Max Bounds",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that scaling replicas in DR Failover Data-Loss Zero Bound always lands in [minRep, maxRep].",
+  "status": "open",
+  "solvers": []
+}

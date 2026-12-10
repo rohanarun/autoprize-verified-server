@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-zero-on-drop",
+  "title": "Static Call-Stack Frame Size Ceiling: Secret Buffer Zeroization On Drop",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that zeroing every slot in Static Call-Stack Frame Size Ceiling produces an all-zero list of equal length.",
+  "status": "open",
+  "solvers": []
+}

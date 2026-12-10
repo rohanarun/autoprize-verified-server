@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-page-align",
+  "title": "ELOOP Symlink Traversal Depth Cap: Page / Sector Alignment Exact Divisibility",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that aligning an address up to 40 bytes in ELOOP Symlink Traversal Depth Cap is >= addr and divisible by 40.",
+  "status": "open",
+  "solvers": []
+}

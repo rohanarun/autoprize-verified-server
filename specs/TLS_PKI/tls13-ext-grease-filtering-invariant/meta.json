@@ -6,6 +6,7 @@
   "summary": "Prove RFC 8701 GREASE predicate matches the 16 0x?a?a code points and filtering GREASE guarantees negotiation never selects a GREASE value.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

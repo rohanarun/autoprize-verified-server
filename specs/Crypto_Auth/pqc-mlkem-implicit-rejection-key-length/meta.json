@@ -6,6 +6,7 @@
   "summary": "Prove ML-KEM decapsulation always returns a 32-byte shared secret on both valid and invalid ciphertexts without exposing a failure branch.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

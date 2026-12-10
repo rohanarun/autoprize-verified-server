@@ -4,6 +4,8 @@
   "area": "Reverse Proxy Routing, Retry Budgets & Circuit Breakers",
   "difficulty": "hard",
   "summary": "Prove that Request Body Size Enforcement cannot accept application data before reaching authenticated phase 4.",
-  "status": "open",
-  "solvers": []
+  "status": "solved",
+  "solvers": [
+    "chikchikchak"
+  ]
 }

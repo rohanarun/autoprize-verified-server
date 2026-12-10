@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-cg-disjoint-eos-dedup",
+  "title": "Consumer Group Partition Disjointness: Exactly-Once Delivery Via Idempotent Dedup",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that re-delivering a message with seen=true in Consumer Group Partition Disjointness never double-applies state.",
+  "status": "open",
+  "solvers": []
+}

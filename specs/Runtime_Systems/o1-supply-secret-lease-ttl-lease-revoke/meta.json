@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-secret-lease-ttl-lease-revoke",
+  "title": "Dynamic Secret Lease TTL Revocation: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in Dynamic Secret Lease TTL Revocation is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

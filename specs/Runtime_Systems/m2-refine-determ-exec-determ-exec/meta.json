@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-determ-exec-determ-exec",
+  "title": "Deterministic State-Machine Confluence: Deterministic Transition Confluence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that Deterministic State-Machine Confluence transition relation is functional (same state + input => identical output).",
+  "status": "open",
+  "solvers": []
+}

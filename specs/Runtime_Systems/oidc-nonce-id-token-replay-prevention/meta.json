@@ -6,6 +6,7 @@
   "summary": "Prove that an OIDC client tracking consumed nonces never accepts an ID token with a replayed nonce and keeps its consumed-nonce list duplicate-free.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

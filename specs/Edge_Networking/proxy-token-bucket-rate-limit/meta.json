@@ -6,6 +6,7 @@
   "summary": "Prove that a token-bucket rate limiter keeps available tokens <= burst and bounds total admitted cost by initTokens + elapsed * rate.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-fsync-order",
+  "title": "POSIX Atomic rename+fsync Durability: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that POSIX Atomic rename+fsync Durability publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

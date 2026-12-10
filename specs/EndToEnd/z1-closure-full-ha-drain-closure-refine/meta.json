@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ha-drain-closure-refine",
+  "title": "PDB -> Readiness -> GOAWAY -> Fsync: Vertical Multi-Layer Refinement Composition",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that composing 3 verified layers (OS -> Runtime -> Protocol) in PDB -> Readiness -> GOAWAY -> Fsync preserves upper-bound invariants.",
+  "status": "open",
+  "solvers": []
+}

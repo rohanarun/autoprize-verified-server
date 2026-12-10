@@ -6,6 +6,7 @@
   "summary": "Enforcing a minimum signature strength on all non-root certificates prevents weak-hash downgrade on intermediates while exempting self-signed trust anchors.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -6,6 +6,7 @@
   "summary": "Prove that a multi-tenant RBAC evaluator allowing access only when `principal.tenant = resource.tenant` (or `principal.isSuperAdmin`) prevents any non-superadmin from accessing another tenant's resource.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

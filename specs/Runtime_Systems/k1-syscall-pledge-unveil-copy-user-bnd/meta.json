@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-copy-user-bnd",
+  "title": "OpenBSD pledge/unveil Attenuation: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that OpenBSD pledge/unveil Attenuation copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

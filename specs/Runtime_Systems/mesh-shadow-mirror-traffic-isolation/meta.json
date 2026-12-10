@@ -6,6 +6,7 @@
   "summary": "Prove that mirrored shadow traffic responses and errors never alter the primary client response or primary error counter.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

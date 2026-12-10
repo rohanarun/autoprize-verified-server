@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-guard-page-wx-mutual-excl",
+  "title": "Stack Guard-Page Unmapped Trap: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Stack Guard-Page Unmapped Trap never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

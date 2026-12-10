@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-vmm-async-closure-noninterf",
+  "title": "GuardPage -> Arena -> io_uring -> Task: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of GuardPage -> Arena -> io_uring -> Task depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-fse-table-bomb-ratio",
+  "title": "zstd FSE Accuracy Log Bound: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zstd FSE Accuracy Log Bound aborts whenever decompressed bytes exceed 12 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that a two-phase idempotency state machine (`Empty -> InFlight -> Done`) guarantees at most one concurrent execution starts and total started executions never exceed 1.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-pki-mtls-closure-durability",
+  "title": "DNSSEC -> CT -> X.509 -> mTLS Closure: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that DNSSEC -> CT -> X.509 -> mTLS Closure acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

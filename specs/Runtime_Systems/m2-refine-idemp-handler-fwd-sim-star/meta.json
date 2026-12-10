@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-idemp-handler-fwd-sim-star",
+  "title": "Handler State-Refinement Idempotence: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Handler State-Refinement Idempotence refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

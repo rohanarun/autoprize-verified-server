@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-digest-pin",
+  "title": "OCI Container Image Cosign Verify: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that OCI Container Image Cosign Verify rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

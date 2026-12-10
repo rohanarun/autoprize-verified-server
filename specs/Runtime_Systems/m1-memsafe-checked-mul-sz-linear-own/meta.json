@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-linear-own",
+  "title": "Allocation Size Checked Multiplication: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Allocation Size Checked Multiplication preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

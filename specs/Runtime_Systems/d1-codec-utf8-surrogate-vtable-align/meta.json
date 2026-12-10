@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-surrogate-vtable-align",
+  "title": "UTF-8 UTF-16 Surrogate Rejection: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in UTF-8 UTF-16 Surrogate Rejection stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

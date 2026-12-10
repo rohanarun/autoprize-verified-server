@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-dict-id-pin",
+  "title": "Snappy Uncompressed Length Header Cap: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Snappy Uncompressed Length Header Cap refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

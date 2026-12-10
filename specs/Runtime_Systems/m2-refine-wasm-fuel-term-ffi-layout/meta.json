@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-fuel-term-ffi-layout",
+  "title": "WASM Instruction Fuel Termination: FFI Struct Field Offset Non-Overlap",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that aligned C/Rust FFI struct fields in WASM Instruction Fuel Termination do not overlap and fit within struct size.",
+  "status": "open",
+  "solvers": []
+}

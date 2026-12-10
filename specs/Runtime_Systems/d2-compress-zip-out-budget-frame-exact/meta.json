@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-out-budget-frame-exact",
+  "title": "Streaming Output-Buffer Hard Ceiling: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Streaming Output-Buffer Hard Ceiling accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

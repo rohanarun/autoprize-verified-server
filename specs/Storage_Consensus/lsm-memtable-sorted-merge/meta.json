@@ -6,6 +6,7 @@
   "summary": "Merging two strictly sorted SSTable runs while deduplicating equal keys preserves strict ascending key order.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

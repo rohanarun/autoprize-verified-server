@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-hmac-replay-hwm-le-leo",
+  "title": "Webhook HMAC Timestamp Replay Window: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Webhook HMAC Timestamp Replay Window never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

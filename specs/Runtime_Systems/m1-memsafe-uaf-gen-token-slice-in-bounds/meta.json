@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-slice-in-bounds",
+  "title": "Generational Index Use-After-Free Guard: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Generational Index Use-After-Free Guard at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

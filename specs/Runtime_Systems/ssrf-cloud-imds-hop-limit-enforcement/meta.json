@@ -6,6 +6,7 @@
   "summary": "Prove that IMDSv2's TTL = 1 response hop-limit prevents any routed reverse proxy (traversing >= 1 L3 hop) from receiving a metadata session token.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-cas-aba-tag-uaf-gen-match",
+  "title": "Tagged-CAS Monotonic Version Anti-ABA: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Tagged-CAS Monotonic Version Anti-ABA invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

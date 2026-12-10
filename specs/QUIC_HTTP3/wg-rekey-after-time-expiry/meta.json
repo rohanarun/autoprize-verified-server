@@ -6,6 +6,7 @@
   "summary": "Verify that WireGuard rejects transport frames once REJECT_AFTER_TIME has elapsed since handshake completion until a fresh handshake advances sessionStart.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

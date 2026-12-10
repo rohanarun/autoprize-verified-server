@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-region-drain-0-lease-disjoint",
+  "title": "Region Evacuation In-Flight Drain -> 0: Leader Lease Non-Overlap Exclusion",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that granting a new leader lease only after oldExpiry + skew prevents overlapping leaders.",
+  "status": "open",
+  "solvers": []
+}

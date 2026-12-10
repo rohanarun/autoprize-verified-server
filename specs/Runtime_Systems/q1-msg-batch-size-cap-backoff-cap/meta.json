@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-batch-size-cap-backoff-cap",
+  "title": "Producer Batch Byte-Size Ceiling: Exponential Backoff Ceiling & Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that Producer Batch Byte-Size Ceiling retry delay never shrinks and never exceeds cap 1048576.",
+  "status": "open",
+  "solvers": []
+}

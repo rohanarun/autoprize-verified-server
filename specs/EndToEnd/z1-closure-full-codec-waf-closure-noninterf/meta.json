@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-codec-waf-closure-noninterf",
+  "title": "UTF-8 -> JSON -> Decomp -> WAF Closure: End-to-End Secret Non-Interference Across Layers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that observable outputs of UTF-8 -> JSON -> Decomp -> WAF Closure depend only on public inputs and are invariant to secret state.",
+  "status": "open",
+  "solvers": []
+}

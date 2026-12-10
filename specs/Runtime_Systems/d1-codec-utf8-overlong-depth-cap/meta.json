@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-utf8-overlong-depth-cap",
+  "title": "UTF-8 Overlong Sequence Rejection: Parser Nesting Depth Stack Bound",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that UTF-8 Overlong Sequence Rejection rejects nested structures deeper than 4.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-null-deref-opt-linear-own",
+  "title": "Option-Guarded Non-Null Dereference: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Option-Guarded Non-Null Dereference preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

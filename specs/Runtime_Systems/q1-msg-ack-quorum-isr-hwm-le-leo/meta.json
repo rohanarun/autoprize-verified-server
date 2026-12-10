@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-hwm-le-leo",
+  "title": "In-Sync Replica (ISR) Ack Quorum: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in In-Sync Replica (ISR) Ack Quorum never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-cert-auto-renew-non-export",
+  "title": "Auto-Renewal Before Expiry Threshold: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Auto-Renewal Before Expiry Threshold blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

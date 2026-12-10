@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-concat-cap-frame-exact",
+  "title": "gzip Concatenated Member Count Cap: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that gzip Concatenated Member Count Cap accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

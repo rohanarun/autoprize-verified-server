@@ -6,6 +6,7 @@
   "summary": "Any stack frame within the usable stack region [guardBase + guardSize, stackTop] is strictly disjoint from the guard page.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

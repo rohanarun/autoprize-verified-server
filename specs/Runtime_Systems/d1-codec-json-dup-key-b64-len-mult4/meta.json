@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-b64-len-mult4",
+  "title": "JSON Duplicate Key Deterministic Reject: Base64 Encoded Output Multiple-of-4 Length",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that encoding n bytes in JSON Duplicate Key Deterministic Reject produces a length divisible by 4.",
+  "status": "open",
+  "solvers": []
+}

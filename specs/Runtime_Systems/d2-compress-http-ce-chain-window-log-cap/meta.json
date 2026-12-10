@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-http-ce-chain-window-log-cap",
+  "title": "HTTP Content-Encoding Layer Cap <= 3: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 3 in HTTP Content-Encoding Layer Cap <= 3 bounds ring-buffer size by 2^3.",
+  "status": "open",
+  "solvers": []
+}

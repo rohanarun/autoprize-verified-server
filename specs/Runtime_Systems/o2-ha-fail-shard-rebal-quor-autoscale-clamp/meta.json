@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-shard-rebal-quor-autoscale-clamp",
+  "title": "Shard Rebalance Quorum Preservation: Autoscaler Replica Min/Max Bounds",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that scaling replicas in Shard Rebalance Quorum Preservation always lands in [minRep, maxRep].",
+  "status": "open",
+  "solvers": []
+}

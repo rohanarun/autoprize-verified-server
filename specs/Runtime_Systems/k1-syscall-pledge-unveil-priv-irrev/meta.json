@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-priv-irrev",
+  "title": "OpenBSD pledge/unveil Attenuation: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once OpenBSD pledge/unveil Attenuation drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-munmap-inv-dirty-wb-zero",
+  "title": "munmap TLB Shootdown Invalidation: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in munmap TLB Shootdown Invalidation reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

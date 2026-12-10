@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-copy-user-bnd",
+  "title": "Network Namespace veth Isolation: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Network Namespace veth Isolation copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

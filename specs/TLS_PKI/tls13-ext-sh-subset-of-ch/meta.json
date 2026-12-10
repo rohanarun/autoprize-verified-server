@@ -6,6 +6,7 @@
   "summary": "Prove RFC 8446 ServerHello extension validation guarantees every server extension was offered in ClientHello and no duplicates appear.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-ref-trans",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in FFI (ptr, len) Non-Null & Cap Bound preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

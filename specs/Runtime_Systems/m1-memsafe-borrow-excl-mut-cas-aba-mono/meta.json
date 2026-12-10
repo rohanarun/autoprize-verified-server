@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-cas-aba-mono",
+  "title": "Exclusive Mutable Borrow Disjointness: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Exclusive Mutable Borrow Disjointness strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

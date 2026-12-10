@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-ring-mask",
+  "title": "Acquire-Release Happens-Before Order: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Acquire-Release Happens-Before Order produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

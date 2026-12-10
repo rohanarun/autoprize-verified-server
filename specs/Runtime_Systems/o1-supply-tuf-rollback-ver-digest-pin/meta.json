@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-digest-pin",
+  "title": "TUF Monotonic Version Anti-Rollback: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

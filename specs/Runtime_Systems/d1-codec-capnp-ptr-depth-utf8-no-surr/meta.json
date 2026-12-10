@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-capnp-ptr-depth-utf8-no-surr",
+  "title": "Cap'n Proto Traversal Amplification Cap: UTF-16 Surrogate Range Exclusion",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that Cap'n Proto Traversal Amplification Cap rejects all surrogate codepoints in [0xD800, 0xDFFF].",
+  "status": "open",
+  "solvers": []
+}

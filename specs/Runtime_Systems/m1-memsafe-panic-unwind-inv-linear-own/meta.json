@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-panic-unwind-inv-linear-own",
+  "title": "Exception/Panic Invariant Restoration: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in Exception/Panic Invariant Restoration preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

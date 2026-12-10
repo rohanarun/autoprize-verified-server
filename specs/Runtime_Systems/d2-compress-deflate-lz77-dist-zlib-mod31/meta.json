@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-lz77-dist-zlib-mod31",
+  "title": "DEFLATE LZ77 Back-Ref <= 32768: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid DEFLATE LZ77 Back-Ref <= 32768 CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

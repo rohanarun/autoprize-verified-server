@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-offset-mono-cg-disjoint",
+  "title": "Partition Offset Strict Monotonicity: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Partition Offset Strict Monotonicity assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

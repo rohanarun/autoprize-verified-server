@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pledge-unveil-fd-bounds",
+  "title": "OpenBSD pledge/unveil Attenuation: Descriptor / Syscall Table Bounds Check",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that OpenBSD pledge/unveil Attenuation validates fd < 32 before indexing into the kernel table.",
+  "status": "open",
+  "solvers": []
+}

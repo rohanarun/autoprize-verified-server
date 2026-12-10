@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-abi-layout-crash-rec-sim",
+  "title": "C/Rust FFI Struct Offset & Size Match: Crash-Recovery Refinement Idempotence",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that crashing and recovering twice in C/Rust FFI Struct Offset & Size Match equals recovering once.",
+  "status": "open",
+  "solvers": []
+}

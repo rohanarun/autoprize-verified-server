@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-landlock-fs-acl-ns-disjoint",
+  "title": "Landlock LSM Path-Rights Lattice: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct Landlock LSM Path-Rights Lattice namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

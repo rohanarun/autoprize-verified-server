@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-bomb-ratio",
+  "title": "zstd Dictionary ID Exact Pinning: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that zstd Dictionary ID Exact Pinning aborts whenever decompressed bytes exceed 64 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-oci-img-verify-dual-key-overlap",
+  "title": "OCI Container Image Cosign Verify: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in OCI Container Image Cosign Verify, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

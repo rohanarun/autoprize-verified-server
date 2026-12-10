@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-wasm-mem-bounds-ct-noninterf",
+  "title": "WASM Linear Memory Page Bounds Check: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in WASM Linear Memory Page Bounds Check is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

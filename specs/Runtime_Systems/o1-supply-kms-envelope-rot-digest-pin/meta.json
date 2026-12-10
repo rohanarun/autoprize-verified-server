@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-kms-envelope-rot-digest-pin",
+  "title": "KMS Envelope KEK/DEK Epoch Rotation: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that KMS Envelope KEK/DEK Epoch Rotation rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

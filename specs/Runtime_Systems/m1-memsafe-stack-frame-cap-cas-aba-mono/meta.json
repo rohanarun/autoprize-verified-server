@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-cas-aba-mono",
+  "title": "Static Call-Stack Frame Size Ceiling: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Static Call-Stack Frame Size Ceiling strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

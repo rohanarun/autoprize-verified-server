@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-cell-blast-rad-canary-sum-100",
+  "title": "Cell-Based Architecture Blast Radius: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Cell-Based Architecture Blast Radius preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

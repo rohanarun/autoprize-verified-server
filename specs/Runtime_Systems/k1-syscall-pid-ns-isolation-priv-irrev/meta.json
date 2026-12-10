@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-pid-ns-isolation-priv-irrev",
+  "title": "PID Namespace Containment: Irreversible Privilege Drop Latch",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that once PID Namespace Containment drops privileges (dropped=true), no subsequent step restores root.",
+  "status": "open",
+  "solvers": []
+}

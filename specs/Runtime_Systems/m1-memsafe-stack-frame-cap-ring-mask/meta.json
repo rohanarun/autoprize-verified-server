@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-stack-frame-cap-ring-mask",
+  "title": "Static Call-Stack Frame Size Ceiling: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Static Call-Stack Frame Size Ceiling produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

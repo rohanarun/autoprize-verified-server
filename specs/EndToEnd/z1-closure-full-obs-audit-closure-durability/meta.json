@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-obs-audit-closure-durability",
+  "title": "Trace -> Metrics -> PII -> AuditChain: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that Trace -> Metrics -> PII -> AuditChain acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

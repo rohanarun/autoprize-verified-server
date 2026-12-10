@@ -6,6 +6,7 @@
   "summary": "Prove that inserting a newly acknowledged packet number into a sorted, non-overlapping QUIC ACK range list preserves strict separation and exact membership.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

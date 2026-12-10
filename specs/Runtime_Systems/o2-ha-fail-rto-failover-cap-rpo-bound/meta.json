@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-rto-failover-cap-rpo-bound",
+  "title": "Automated Failover RTO Time Bound: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Automated Failover RTO Time Bound enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

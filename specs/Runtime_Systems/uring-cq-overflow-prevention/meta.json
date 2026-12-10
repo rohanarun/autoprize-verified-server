@@ -6,6 +6,7 @@
   "summary": "Gating SQE submissions on inFlight + cqPending < cqCap guarantees the completion queue never overflows cqCap.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

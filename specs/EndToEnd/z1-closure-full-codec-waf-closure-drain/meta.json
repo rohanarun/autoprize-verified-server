@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-codec-waf-closure-drain",
+  "title": "UTF-8 -> JSON -> Decomp -> WAF Closure: Zero-Loss Graceful Shutdown Closure",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that executing the UTF-8 -> JSON -> Decomp -> WAF Closure shutdown sequence leaves 0 in-flight requests and all commits flushed.",
+  "status": "open",
+  "solvers": []
+}

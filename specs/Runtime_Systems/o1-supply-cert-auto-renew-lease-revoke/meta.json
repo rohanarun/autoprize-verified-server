@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-cert-auto-renew-lease-revoke",
+  "title": "Auto-Renewal Before Expiry Threshold: Secret Lease TTL Automatic Revocation",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that a leased secret in Auto-Renewal Before Expiry Threshold is invalid once now > issued + ttl.",
+  "status": "open",
+  "solvers": []
+}

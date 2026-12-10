@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-to-user-uid-map-inj",
+  "title": "Kernel copy_to_user Bounds Check: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Kernel copy_to_user Bounds Check is injective on [0, 4096).",
+  "status": "open",
+  "solvers": []
+}

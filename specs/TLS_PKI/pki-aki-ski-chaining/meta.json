@@ -6,6 +6,7 @@
   "summary": "Concatenating two AKI/SKI-linked subchains whose boundary certificate matches preserves full chain linkage.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

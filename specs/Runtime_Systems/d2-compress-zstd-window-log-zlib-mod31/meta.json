@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-window-log-zlib-mod31",
+  "title": "zstd WindowLog Memory Ceiling: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid zstd WindowLog Memory Ceiling CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

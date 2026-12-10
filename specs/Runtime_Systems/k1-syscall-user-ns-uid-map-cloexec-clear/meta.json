@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-cloexec-clear",
+  "title": "User Namespace UID/GID Mapping: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in User Namespace UID/GID Mapping leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that rejecting overlapping or empty IPv4 fragments maintains pairwise disjointness of the reassembly buffer.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

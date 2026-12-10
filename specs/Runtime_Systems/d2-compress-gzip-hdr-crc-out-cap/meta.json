@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-gzip-hdr-crc-out-cap",
+  "title": "gzip Header + CRC32 + ISIZE Match: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in gzip Header + CRC32 + ISIZE Match never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove that an HTTP/2 WINDOW_UPDATE handler flags a protocol error on increment = 0 or overflow > 2^31 - 1, and strictly increases the window on every valid update.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

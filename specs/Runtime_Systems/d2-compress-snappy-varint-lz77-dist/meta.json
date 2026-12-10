@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-snappy-varint-lz77-dist",
+  "title": "Snappy Uncompressed Length Header Cap: LZ77 Back-Reference Distance Within History",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Snappy Uncompressed Length Header Cap rejects any LZ77 back-reference distance exceeding current output length.",
+  "status": "open",
+  "solvers": []
+}

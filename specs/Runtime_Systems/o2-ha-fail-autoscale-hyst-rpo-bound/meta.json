@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-autoscale-hyst-rpo-bound",
+  "title": "Autoscaler Min/Max Replica Bounds: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in Autoscaler Min/Max Replica Bounds enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

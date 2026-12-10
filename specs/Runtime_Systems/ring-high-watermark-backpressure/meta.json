@@ -6,6 +6,7 @@
   "summary": "A watermarked ring buffer that pauses producers at len >= hi and only pushes when not paused never exceeds hi <= cap.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

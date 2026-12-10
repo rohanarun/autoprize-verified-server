@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-ring-mask",
+  "title": "Allocator Live->Freed Double-Free Guard: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Allocator Live->Freed Double-Free Guard produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

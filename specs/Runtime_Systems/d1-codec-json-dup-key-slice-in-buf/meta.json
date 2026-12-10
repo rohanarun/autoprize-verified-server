@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-slice-in-buf",
+  "title": "JSON Duplicate Key Deterministic Reject: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in JSON Duplicate Key Deterministic Reject never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

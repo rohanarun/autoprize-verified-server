@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cgroup-mem-max-cloexec-clear",
+  "title": "cgroup v2 memory.max Hard Cap: Exec Descriptor Close-on-Exec Filtering",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that exec in cgroup v2 memory.max Hard Cap leaves zero O_CLOEXEC descriptors open.",
+  "status": "open",
+  "solvers": []
+}

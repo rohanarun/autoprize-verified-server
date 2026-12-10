@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-digest-pin-pcr-extend-mono",
+  "title": "SLSA Artifact SHA-256 Digest Pinning: TPM PCR Measurement Log Monotonicity",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that extending the SLSA Artifact SHA-256 Digest Pinning measurement log by k events increases count by k.",
+  "status": "open",
+  "solvers": []
+}

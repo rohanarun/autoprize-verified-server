@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-ct-noninterf",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Multi-Step Trace Inclusion Impl <= Spec is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-checked-mul-sz-double-free",
+  "title": "Allocation Size Checked Multiplication: Allocator Live-to-Freed Double-Free Prevention",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that freeing an already-freed slot in Allocation Size Checked Multiplication is rejected and never mutates live count.",
+  "status": "open",
+  "solvers": []
+}

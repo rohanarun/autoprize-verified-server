@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-mq-credit-flow-wh-replay-win",
+  "title": "AMQP/NATS Prefetch Credit Conservation: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that AMQP/NATS Prefetch Credit Conservation rejects any webhook older than 256 seconds.",
+  "status": "open",
+  "solvers": []
+}

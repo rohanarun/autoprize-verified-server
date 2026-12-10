@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-stream-flush-eof-dict-id-pin",
+  "title": "Streaming Codec Flush Completeness: Dictionary ID Exact Pinning Check",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Streaming Codec Flush Completeness refuses decompression when frame dictId != expected pinned dictId.",
+  "status": "open",
+  "solvers": []
+}

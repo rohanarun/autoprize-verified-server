@@ -6,6 +6,7 @@
   "summary": "Prove that a Prometheus histogram's `+Inf` bucket count equals `obs.length`, its `_sum` equals the sum of all observed values, and every finite bucket count is `<= infCount`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

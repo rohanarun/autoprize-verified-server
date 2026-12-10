@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-pagecache-wb-dirty-wb-zero",
+  "title": "Page Cache Dirty-Bit Writeback Order: Page-Cache Flush Clears All Dirty Pages",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that flushing n dirty pages in Page Cache Dirty-Bit Writeback Order reduces dirty count to 0.",
+  "status": "open",
+  "solvers": []
+}

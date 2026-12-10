@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-dict-id-out-cap",
+  "title": "zstd Dictionary ID Exact Pinning: Streaming Output Buffer Hard Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove by induction that streaming output chunks in zstd Dictionary ID Exact Pinning never exceed output budget maxOut.",
+  "status": "open",
+  "solvers": []
+}

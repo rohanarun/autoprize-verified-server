@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bwd-sim-safety-fwd-sim",
+  "title": "Backward Simulation Safety Preservation: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Backward Simulation Safety Preservation commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

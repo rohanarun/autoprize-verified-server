@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-canary-sum-100",
+  "title": "Fencing Token Strict Monotonicity: Blue/Green Canary Traffic Weight Conservation",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that shifting w% traffic to canary in Fencing Token Strict Monotonicity preserves stable + canary = 100.",
+  "status": "open",
+  "solvers": []
+}

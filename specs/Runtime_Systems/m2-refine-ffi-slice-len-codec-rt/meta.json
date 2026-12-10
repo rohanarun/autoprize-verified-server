@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ffi-slice-len-codec-rt",
+  "title": "FFI (ptr, len) Non-Null & Cap Bound: Wire Codec Decode(Encode(x)) Round-Trip",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that decoding an encoded pair in FFI (ptr, len) Non-Null & Cap Bound recovers the exact original values.",
+  "status": "open",
+  "solvers": []
+}

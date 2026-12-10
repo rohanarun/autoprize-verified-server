@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-inode-nlink-guard-page-trap",
+  "title": "Inode Hard-Link Count Conservation: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 1024) in Inode Hard-Link Count Conservation is trapped.",
+  "status": "open",
+  "solvers": []
+}

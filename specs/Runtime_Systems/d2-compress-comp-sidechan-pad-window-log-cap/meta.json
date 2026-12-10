@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-comp-sidechan-pad-window-log-cap",
+  "title": "BREACH/CRIME Secret Compression Guard: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 64 in BREACH/CRIME Secret Compression Guard bounds ring-buffer size by 2^64.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-ptrace-yama-deny-uid-map-inj",
+  "title": "Yama ptrace Scope Non-Attachment: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in Yama ptrace Scope Non-Attachment is injective on [0, 16).",
+  "status": "open",
+  "solvers": []
+}

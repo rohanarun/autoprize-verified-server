@@ -6,6 +6,7 @@
   "summary": "Prove that validating the canonical extracted host (ignoring any userinfo@ prefix) makes SSRF host authorization invariant under arbitrary userinfo spoofing.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

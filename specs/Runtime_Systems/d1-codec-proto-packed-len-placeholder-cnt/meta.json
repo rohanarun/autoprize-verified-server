@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-proto-packed-len-placeholder-cnt",
+  "title": "Protobuf Length-Delimited Slice Bound: Parameterized Query Placeholder Arity Match",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that Protobuf Length-Delimited Slice Bound executes a query iff bound parameter count equals placeholder count.",
+  "status": "open",
+  "solvers": []
+}

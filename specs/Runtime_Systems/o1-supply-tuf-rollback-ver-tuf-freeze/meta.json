@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-tuf-freeze",
+  "title": "TUF Monotonic Version Anti-Rollback: Freeze-Attack Metadata Expiry Enforcement",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback rejects expired metadata once wall-clock time passes expiresAt.",
+  "status": "open",
+  "solvers": []
+}

@@ -6,6 +6,7 @@
   "summary": "Prove RFC 8446 session-ticket validation rejects zero or >604800s lifetimes and prevents resumption past issuedAt + 604800.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-frame-exact",
+  "title": "Brotli Meta-Block Length Conservation: Frame Content-Size Exact Match Verification",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "very hard",
+  "summary": "Prove that Brotli Meta-Block Length Conservation accepts a finished frame iff decoded bytes equal declared contentSize.",
+  "status": "open",
+  "solvers": []
+}

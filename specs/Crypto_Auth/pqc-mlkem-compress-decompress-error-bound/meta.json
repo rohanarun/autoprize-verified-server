@@ -6,6 +6,7 @@
   "summary": "Prove FIPS 203 ML-KEM Compress_d maps into [0, 2^d - 1] and Decompress_d maps into [0, q - 1] for all ML-KEM compression widths.",
   "status": "solved",
   "solvers": [
-    "chikchikchak"
+    "chikchikchak",
+    "daniel"
   ]
 }

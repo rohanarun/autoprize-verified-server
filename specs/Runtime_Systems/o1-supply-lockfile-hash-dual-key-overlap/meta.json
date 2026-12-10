@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-dual-key-overlap",
+  "title": "Dependency Lockfile Hash Integrity: Zero-Downtime Dual-Key Verification Overlap",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that during key rotation in Dependency Lockfile Hash Integrity, tokens signed by either epoch e or e+1 verify.",
+  "status": "open",
+  "solvers": []
+}

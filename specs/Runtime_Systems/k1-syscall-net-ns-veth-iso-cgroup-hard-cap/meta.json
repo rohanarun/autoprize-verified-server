@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-net-ns-veth-iso-cgroup-hard-cap",
+  "title": "Network Namespace veth Isolation: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Network Namespace veth Isolation admission rejects any allocation pushing usage past 256.",
+  "status": "open",
+  "solvers": []
+}

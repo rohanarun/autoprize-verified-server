@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-sigstore-rekor-digest-pin",
+  "title": "Sigstore Rekor Transparency Inclusion: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Sigstore Rekor Transparency Inclusion rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

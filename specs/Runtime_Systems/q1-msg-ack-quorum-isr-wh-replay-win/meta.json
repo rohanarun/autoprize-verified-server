@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-ack-quorum-isr-wh-replay-win",
+  "title": "In-Sync Replica (ISR) Ack Quorum: Webhook Timestamp Anti-Replay Window",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that In-Sync Replica (ISR) Ack Quorum rejects any webhook older than 5 seconds.",
+  "status": "open",
+  "solvers": []
+}

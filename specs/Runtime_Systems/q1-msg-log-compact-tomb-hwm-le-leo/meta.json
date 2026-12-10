@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-log-compact-tomb-hwm-le-leo",
+  "title": "Log Compaction Tombstone Retention: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Log Compaction Tombstone Retention never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

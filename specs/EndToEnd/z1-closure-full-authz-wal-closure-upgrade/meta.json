@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-authz-wal-closure-upgrade",
+  "title": "JWT -> RBAC -> Tenant -> WAL Closure: Zero-Downtime Rolling Upgrade Monotonicity",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that rolling upgrade in JWT -> RBAC -> Tenant -> WAL Closure preserves serving generation >= oldGen and availability >= minAvail.",
+  "status": "open",
+  "solvers": []
+}

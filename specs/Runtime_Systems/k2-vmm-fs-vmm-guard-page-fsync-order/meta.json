@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-guard-page-fsync-order",
+  "title": "Stack Guard-Page Unmapped Trap: Directory/Journal fsync Durability Barrier",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Stack Guard-Page Unmapped Trap publishes a rename only after file data LSN <= durable LSN.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-fwd-sim-star-ref-trans",
+  "title": "Multi-Step Trace Inclusion Impl <= Spec: Vertical Refinement Transitivity",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that composing two abstraction maps in Multi-Step Trace Inclusion Impl <= Spec preserves relational refinement.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-munmap-inv-symlink-eloop",
+  "title": "munmap TLB Shootdown Invalidation: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that munmap TLB Shootdown Invalidation caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

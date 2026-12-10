@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-fence-token-mono-split-brain-quor",
+  "title": "Fencing Token Strict Monotonicity: Multi-Region Strict-Majority Split-Brain Guard",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that two partitions of Fencing Token Strict Monotonicity cannot both hold > n/2 nodes.",
+  "status": "open",
+  "solvers": []
+}

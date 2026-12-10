@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-codec-waf-closure-sec",
+  "title": "UTF-8 -> JSON -> Decomp -> WAF Closure: Cross-Layer Security Gate Conjunction",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that UTF-8 -> JSON -> Decomp -> WAF Closure permits execution only when sandbox, transport, framing, and AuthZ all pass.",
+  "status": "open",
+  "solvers": []
+}

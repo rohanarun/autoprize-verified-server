@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-lockfile-hash-digest-pin",
+  "title": "Dependency Lockfile Hash Integrity: Artifact SHA-256 Digest Exact Pinning",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Dependency Lockfile Hash Integrity rejects deployment whenever actual digest != pinned digest.",
+  "status": "open",
+  "solvers": []
+}

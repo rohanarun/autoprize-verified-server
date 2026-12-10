@@ -6,6 +6,7 @@
   "summary": "In a fixed-capacity slab allocator with N slots, allocated + free = N across all alloc, free, and bulk-reclaim transitions.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

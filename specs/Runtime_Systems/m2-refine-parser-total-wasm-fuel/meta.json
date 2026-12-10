@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-parser-total-wasm-fuel",
+  "title": "Total Terminating Parser Refinement: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Total Terminating Parser Refinement strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-ct-noninterf",
+  "title": "Crash-Recovery Refinement Simulation: Constant-Time Secret Non-Interference",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that the public timing/memory trace in Crash-Recovery Refinement Simulation is identical for any two secret inputs.",
+  "status": "open",
+  "solvers": []
+}

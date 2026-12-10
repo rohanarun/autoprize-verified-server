@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-copy-to-user-cgroup-hard-cap",
+  "title": "Kernel copy_to_user Bounds Check: Hard Resource Quota Ceiling",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that Kernel copy_to_user Bounds Check admission rejects any allocation pushing usage past 4096.",
+  "status": "open",
+  "solvers": []
+}

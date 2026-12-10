@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-wh-backoff-cap-cg-disjoint",
+  "title": "Webhook Exponential Backoff Ceiling: Consumer Group Partition Ownership Disjointness",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that assigning partition p to owner p % n in Webhook Exponential Backoff Ceiling assigns every partition to a unique consumer < n.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-fd-refcnt-wx-mutual-excl",
+  "title": "Open File Description Refcount: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that Open File Description Refcount never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

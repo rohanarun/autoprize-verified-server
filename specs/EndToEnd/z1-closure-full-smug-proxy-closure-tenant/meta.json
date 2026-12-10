@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-smug-proxy-closure-tenant",
+  "title": "HTTP/1.1 -> Proxy -> HTTP/2 Framing: End-to-End 5-Hop Tenant Context Preservation",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that preserving tenant identity across all 5 layers of HTTP/1.1 -> Proxy -> HTTP/2 Framing guarantees zero cross-tenant leakage.",
+  "status": "open",
+  "solvers": []
+}

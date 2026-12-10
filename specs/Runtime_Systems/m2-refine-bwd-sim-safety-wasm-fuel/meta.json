@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-bwd-sim-safety-wasm-fuel",
+  "title": "Backward Simulation Safety Preservation: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Backward Simulation Safety Preservation strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

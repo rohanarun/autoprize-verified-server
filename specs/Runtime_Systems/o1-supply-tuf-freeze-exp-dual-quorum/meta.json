@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-freeze-exp-dual-quorum",
+  "title": "TUF Timestamp Metadata Expiry Guard: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that TUF Timestamp Metadata Expiry Guard approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

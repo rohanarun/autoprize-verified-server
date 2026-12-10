@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-verif-comp-pass-wasm-mem-bnd",
+  "title": "IR Optimization Semantics Preservation: WASM Linear Memory Page Bounds",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear-memory access [addr, addr + len) in IR Optimization Semantics Preservation stays within pages * 65536.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ct-mem-access-fwd-sim",
+  "title": "Secret-Independent Memory Access Trace: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Secret-Independent Memory Access Trace commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

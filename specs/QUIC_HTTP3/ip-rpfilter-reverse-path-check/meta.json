@@ -6,6 +6,7 @@
   "summary": "Prove that strict Reverse Path Filtering drops every packet whose source IP's FIB egress interface disagrees with its ingress interface.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

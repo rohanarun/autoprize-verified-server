@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-zero-on-drop-cas-aba-mono",
+  "title": "Secret Buffer Zeroization On Drop: Tagged-CAS Monotonic Version Anti-ABA",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that every successful tagged CAS in Secret Buffer Zeroization On Drop strictly increases the ABA tag.",
+  "status": "open",
+  "solvers": []
+}

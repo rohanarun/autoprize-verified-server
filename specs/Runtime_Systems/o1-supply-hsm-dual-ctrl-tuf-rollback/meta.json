@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-hsm-dual-ctrl-tuf-rollback",
+  "title": "HSM Dual-Control Quorum Approval: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that HSM Dual-Control Quorum Approval rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

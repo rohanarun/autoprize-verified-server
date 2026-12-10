@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-flock-excl-cow-refcnt",
+  "title": "Advisory flock Exclusive Lock: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Advisory flock Exclusive Lock frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

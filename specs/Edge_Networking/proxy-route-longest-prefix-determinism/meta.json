@@ -6,6 +6,7 @@
   "summary": "Prove that Envoy/Nginx longest-prefix HTTP route selection always picks a matching route whose path prefix length is at least as long as every other matching route.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

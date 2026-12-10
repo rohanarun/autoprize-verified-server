@@ -6,6 +6,7 @@
   "summary": "Prove splitting a payload into 16384-byte TLSPlaintext fragments bounds every fragment by 16384 bytes and reassembles identically.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

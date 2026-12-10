@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-sql-param-bind-varint-max10",
+  "title": "SQL Parameterized Placeholder Isolation: Varint 64-Bit Byte-Count Ceiling",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that SQL Parameterized Placeholder Isolation terminates varint decoding within at most 10 bytes.",
+  "status": "open",
+  "solvers": []
+}

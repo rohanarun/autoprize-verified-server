@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-symlink-depth-wx-mutual-excl",
+  "title": "ELOOP Symlink Traversal Depth Cap: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that ELOOP Symlink Traversal Depth Cap never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

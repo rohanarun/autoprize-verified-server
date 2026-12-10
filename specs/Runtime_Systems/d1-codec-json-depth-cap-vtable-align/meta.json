@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-depth-cap-vtable-align",
+  "title": "JSON Nesting Depth Stack Cap: Zero-Copy VTable Field Offset Bounds",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that reading a 4-byte aligned field in JSON Nesting Depth Stack Cap stays within tableSize.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-cow-refcnt-symlink-eloop",
+  "title": "Copy-on-Write Page Refcount Safety: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that Copy-on-Write Page Refcount Safety caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

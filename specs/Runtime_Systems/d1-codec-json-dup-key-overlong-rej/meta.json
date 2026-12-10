@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-dup-key-overlong-rej",
+  "title": "JSON Duplicate Key Deterministic Reject: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that JSON Duplicate Key Deterministic Reject accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

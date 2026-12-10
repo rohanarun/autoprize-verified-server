@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-user-ns-uid-map-uid-map-inj",
+  "title": "User Namespace UID/GID Mapping: User Namespace UID Mapping Injectivity",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "very hard",
+  "summary": "Prove that linear UID offset mapping in User Namespace UID/GID Mapping is injective on [0, 65536).",
+  "status": "open",
+  "solvers": []
+}

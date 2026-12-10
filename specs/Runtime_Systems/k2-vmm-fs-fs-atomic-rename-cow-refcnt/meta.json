@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-cow-refcnt",
+  "title": "POSIX Atomic rename+fsync Durability: CoW / Inode Refcount Free-Only-At-Zero",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that POSIX Atomic rename+fsync Durability frees a resource only when its reference count drops to exactly 0.",
+  "status": "open",
+  "solvers": []
+}

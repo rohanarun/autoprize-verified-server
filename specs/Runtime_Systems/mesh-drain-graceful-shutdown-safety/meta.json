@@ -6,6 +6,7 @@
   "summary": "Verify that a draining sidecar accepts no new requests, drains in-flight requests monotonically, and only enters Stopped when inFlight = 0.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

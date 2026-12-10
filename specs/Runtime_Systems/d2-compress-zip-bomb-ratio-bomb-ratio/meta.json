@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zip-bomb-ratio-bomb-ratio",
+  "title": "Decompression Expansion-Ratio Ceiling: Decompression Bomb Expansion-Ratio Ceiling",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that Decompression Expansion-Ratio Ceiling aborts whenever decompressed bytes exceed 100 * compressed bytes.",
+  "status": "open",
+  "solvers": []
+}

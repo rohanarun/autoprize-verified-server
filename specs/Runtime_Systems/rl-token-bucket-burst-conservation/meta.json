@@ -6,6 +6,7 @@
   "summary": "Prove that a token bucket processing refill and consume actions always maintains `tokens <= cap` and conserves tokens: `tokens + consumed <= initial + totalRefilled`.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

@@ -6,6 +6,7 @@
   "summary": "Prove that under Nagle/Clark sender SWS avoidance, no undersized segment is emitted while unacknowledged data is in flight unless the override timer fires.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

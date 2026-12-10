@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-deflate-huff-kraft-window-log-cap",
+  "title": "DEFLATE Huffman Kraft Inequality: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 15 in DEFLATE Huffman Kraft Inequality bounds ring-buffer size by 2^15.",
+  "status": "open",
+  "solvers": []
+}

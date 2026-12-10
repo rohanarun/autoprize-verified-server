@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-msg-eos-closure-durability",
+  "title": "Ingress -> Outbox -> Broker -> EOS: End-to-End Commit-to-Disk-and-Quorum Durability",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove that Ingress -> Outbox -> Broker -> EOS acknowledges a write only when WAL fsynced AND quorum >= majority.",
+  "status": "open",
+  "solvers": []
+}

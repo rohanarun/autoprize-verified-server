@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-shard-rebal-quor-fence-mono",
+  "title": "Shard Rebalance Quorum Preservation: Fencing Token Strict Monotonicity",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "hard",
+  "summary": "Prove that Shard Rebalance Quorum Preservation rejects any write carrying a fencing token older than the highest seen token.",
+  "status": "open",
+  "solvers": []
+}

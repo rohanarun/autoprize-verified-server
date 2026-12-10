@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-idemp-handler-fwd-sim",
+  "title": "Handler State-Refinement Idempotence: Forward Simulation Single-Step Commutation",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that the abstraction map abs in Handler State-Refinement Idempotence commutes with concrete and abstract step functions.",
+  "status": "open",
+  "solvers": []
+}

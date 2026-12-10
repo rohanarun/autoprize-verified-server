@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-pubsub-fanout-hwm-le-leo",
+  "title": "Pub/Sub Subscriber Fan-Out Accounting: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Pub/Sub Subscriber Fan-Out Accounting never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

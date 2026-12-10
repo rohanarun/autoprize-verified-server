@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-delay-queue-due-delay-non-early",
+  "title": "Delayed Job Non-Early Execution Gate: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Delayed Job Non-Early Execution Gate never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

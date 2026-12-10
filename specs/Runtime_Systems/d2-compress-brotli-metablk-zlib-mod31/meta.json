@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-zlib-mod31",
+  "title": "Brotli Meta-Block Length Conservation: zlib Header Checksum Modulo-31 Soundness",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that a valid Brotli Meta-Block Length Conservation CMF/FLG pair satisfies (cmf * 256 + flg) % 31 = 0.",
+  "status": "open",
+  "solvers": []
+}

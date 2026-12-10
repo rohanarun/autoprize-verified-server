@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-no-new-privs-ns-disjoint",
+  "title": "PR_SET_NO_NEW_PRIVS Latch Invariant: Namespace Identifier Strict Isolation",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that two processes in distinct PR_SET_NO_NEW_PRIVS Latch Invariant namespaces cannot access each other's resources.",
+  "status": "open",
+  "solvers": []
+}

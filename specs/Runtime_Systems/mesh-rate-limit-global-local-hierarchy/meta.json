@@ -6,6 +6,7 @@
   "summary": "Prove that requiring admission by both local sidecar and global rate-limit quotas bounds total admitted requests by min(localCap, globalCap).",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

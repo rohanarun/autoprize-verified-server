@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-cron-dedup-slot-hwm-le-leo",
+  "title": "Scheduled Job Idempotent Slot Lock: High-Watermark <= Log-End-Offset Invariant",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that advancing HWM in Scheduled Job Idempotent Slot Lock never overtakes the log end offset.",
+  "status": "open",
+  "solvers": []
+}

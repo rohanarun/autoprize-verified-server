@@ -1,0 +1,9 @@
+{
+  "slug": "k1-syscall-cap-bounding-set-copy-user-bnd",
+  "title": "Linux Capability Bounding Set: Kernel-User Copy Bounds Dominance",
+  "area": "OS Syscall ABI, seccomp-bpf & Sandbox Isolation",
+  "difficulty": "hard",
+  "summary": "Prove that Linux Capability Bounding Set copies [off, off + len) only when strictly within user buffer end.",
+  "status": "open",
+  "solvers": []
+}

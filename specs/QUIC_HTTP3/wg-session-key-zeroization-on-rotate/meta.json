@@ -6,6 +6,7 @@
   "summary": "Prove that rotating WireGuard's 3-slot keypair ring (prev, curr, next) preserves key ordering and zeroizes retired keys.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

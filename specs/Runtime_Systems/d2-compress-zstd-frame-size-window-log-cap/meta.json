@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-zstd-frame-size-window-log-cap",
+  "title": "zstd Frame Content-Size Exact Bound: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in zstd Frame Content-Size Exact Bound bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

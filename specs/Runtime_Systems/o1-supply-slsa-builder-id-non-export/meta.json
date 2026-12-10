@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-slsa-builder-id-non-export",
+  "title": "SLSA Provenance Builder-ID Binding: HSM Private-Key Non-Exportable Invariant",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that SLSA Provenance Builder-ID Binding blocks raw key export whenever exportable=false.",
+  "status": "open",
+  "solvers": []
+}

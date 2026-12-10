@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-dual-key-overlap-tuf-rollback",
+  "title": "Zero-Downtime Dual-Key Verify Overlap: Anti-Rollback Monotonic Metadata Version",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "hard",
+  "summary": "Prove that Zero-Downtime Dual-Key Verify Overlap rejects any metadata bundle with version strictly below trusted version.",
+  "status": "open",
+  "solvers": []
+}

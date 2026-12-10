@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-utf8-slice-char-linear-own",
+  "title": "UTF-8 Codepoint Boundary Slice Safety: Linear Ownership Conservation Law",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that moving ownership in UTF-8 Codepoint Boundary Slice Safety preserves total owner count = 1.",
+  "status": "open",
+  "solvers": []
+}

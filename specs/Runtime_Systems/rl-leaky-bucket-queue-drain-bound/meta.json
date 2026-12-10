@@ -6,6 +6,7 @@
   "summary": "Prove that a leaky bucket shaper preserves `depth <= cap` and exact packet conservation `depth + drained = init + accepted` across arbitrary enqueue and drain events.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

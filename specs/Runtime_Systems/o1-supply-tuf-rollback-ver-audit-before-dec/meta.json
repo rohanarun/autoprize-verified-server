@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-audit-before-dec",
+  "title": "TUF Monotonic Version Anti-Rollback: Audit-Before-Decrypt Mandatory Gate",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback returns plaintext only when auditLogged=true and authzOk=true.",
+  "status": "open",
+  "solvers": []
+}

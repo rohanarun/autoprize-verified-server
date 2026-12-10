@@ -1,0 +1,9 @@
+{
+  "slug": "o1-supply-tuf-rollback-ver-dual-quorum",
+  "title": "TUF Monotonic Version Anti-Rollback: Threshold Key-Rotation / HSM Quorum Check",
+  "area": "Supply-Chain Security, SLSA/Sigstore & Secrets Lifecycle",
+  "difficulty": "very hard",
+  "summary": "Prove that TUF Monotonic Version Anti-Rollback approves sensitive key operations only with >= 1 distinct approvals.",
+  "status": "open",
+  "solvers": []
+}

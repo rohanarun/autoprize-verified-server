@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-dir-fsync-dma-iommu-bnd",
+  "title": "Parent Directory fsync Ordering: IOMMU DMA Scatter-Gather Containment",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that every DMA transfer [base + off, base + off + len) in Parent Directory fsync Ordering stays inside [base, base + cap).",
+  "status": "open",
+  "solvers": []
+}

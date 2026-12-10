@@ -1,0 +1,9 @@
+{
+  "slug": "o2-ha-fail-dns-ttl-converge-rpo-bound",
+  "title": "DNS Failover TTL Convergence Bound: Cross-Region Replication Lag RPO Bound",
+  "area": "Multi-Region Failover, Split-Brain Prevention & Chaos Safety",
+  "difficulty": "very hard",
+  "summary": "Prove that gating writes when primary - replica > maxLag in DNS Failover TTL Convergence Bound enforces RPO <= maxLag.",
+  "status": "open",
+  "solvers": []
+}

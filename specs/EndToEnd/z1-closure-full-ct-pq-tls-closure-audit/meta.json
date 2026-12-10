@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-ct-pq-tls-closure-audit",
+  "title": "CT-Ops -> ML-KEM -> HKDF -> AEAD: End-to-End Complete Auditability Over Request Streams",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "very hard",
+  "summary": "Prove by induction that processing any request stream in CT-Ops -> ML-KEM -> HKDF -> AEAD records >= 1 audit entry per accepted mutation.",
+  "status": "open",
+  "solvers": []
+}

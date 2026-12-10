@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-borrow-excl-mut-lock-order-dag",
+  "title": "Exclusive Mutable Borrow Disjointness: Strict Lock-Order Rank Acyclicity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that acquiring locks in strictly increasing rank order in Exclusive Mutable Borrow Disjointness forbids any 2-lock cycle.",
+  "status": "open",
+  "solvers": []
+}

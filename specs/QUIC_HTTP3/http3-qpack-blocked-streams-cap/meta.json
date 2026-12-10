@@ -6,6 +6,7 @@
   "summary": "Prove that a QPACK decoder/encoder enforcing `SETTINGS_QPACK_BLOCKED_STREAMS` never has more concurrently blocked streams than `maxBlocked`, and unblocks streams whenever `insertCount` catches up.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

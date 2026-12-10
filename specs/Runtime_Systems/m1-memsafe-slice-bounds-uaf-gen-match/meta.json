@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-slice-bounds-uaf-gen-match",
+  "title": "Spatial Slice Index [0, len) Safety: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Spatial Slice Index [0, len) Safety invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

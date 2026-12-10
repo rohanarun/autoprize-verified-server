@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-dns-punycode-overlong-rej",
+  "title": "IDNA / Punycode Label Length <= 63: Overlong Encoding Minimal-Width Enforcement",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "very hard",
+  "summary": "Prove that IDNA / Punycode Label Length <= 63 accepts a 2-byte sequence only for codepoints >= 0x80.",
+  "status": "open",
+  "solvers": []
+}

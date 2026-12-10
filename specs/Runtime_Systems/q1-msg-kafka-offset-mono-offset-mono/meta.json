@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-offset-mono-offset-mono",
+  "title": "Partition Offset Strict Monotonicity: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to Partition Offset Strict Monotonicity advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

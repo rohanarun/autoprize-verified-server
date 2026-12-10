@@ -6,6 +6,7 @@
   "summary": "Verify that Clark's receiver SWS avoidance keeps the advertised window bounded by free buffer space and never retracts the right window edge.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

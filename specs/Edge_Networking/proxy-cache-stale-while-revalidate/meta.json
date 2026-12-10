@@ -6,6 +6,7 @@
   "summary": "Prove that HTTP cache classification partitions object age into Fresh, StaleRevalidating, and Expired, and never serves Expired entries.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

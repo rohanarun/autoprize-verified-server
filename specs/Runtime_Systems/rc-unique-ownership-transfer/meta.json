@@ -6,6 +6,7 @@
   "summary": "Moving a unique pointer between slots or dropping it guarantees at most one slot owns the resource at any time.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

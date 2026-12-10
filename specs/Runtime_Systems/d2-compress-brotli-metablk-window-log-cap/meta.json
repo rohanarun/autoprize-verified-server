@@ -1,0 +1,9 @@
+{
+  "slug": "d2-compress-brotli-metablk-window-log-cap",
+  "title": "Brotli Meta-Block Length Conservation: Decoder Sliding Window Memory Cap",
+  "area": "Compression Bomb Immunity & Streaming Codecs (gzip/zstd/Brotli)",
+  "difficulty": "hard",
+  "summary": "Prove that clamping windowLog <= 65536 in Brotli Meta-Block Length Conservation bounds ring-buffer size by 2^65536.",
+  "status": "open",
+  "solvers": []
+}

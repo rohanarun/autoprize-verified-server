@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-kafka-hwm-bound-offset-mono",
+  "title": "High-Watermark <= Log-End-Offset: Partition Offset Strict Monotonicity",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "hard",
+  "summary": "Prove that publishing k messages to High-Watermark <= Log-End-Offset advances log-end-offset by exactly k.",
+  "status": "open",
+  "solvers": []
+}

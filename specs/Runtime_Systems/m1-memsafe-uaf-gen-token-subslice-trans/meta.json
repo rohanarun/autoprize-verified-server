@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-uaf-gen-token-subslice-trans",
+  "title": "Generational Index Use-After-Free Guard: Nested Sub-Slice Bounds Transitivity",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that slicing [o2, o2+l2) inside [o1, o1+l1) in Generational Index Use-After-Free Guard stays inside [0, total).",
+  "status": "open",
+  "solvers": []
+}

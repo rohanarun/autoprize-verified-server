@@ -6,6 +6,7 @@
   "summary": "A borrow-checked resource maintains (excl = true -> shared = 0) across shared and mutable borrow/release transitions.",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

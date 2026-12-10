@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-fs-atomic-rename-guard-page-trap",
+  "title": "POSIX Atomic rename+fsync Durability: Unmapped Guard-Page Access Rejection",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that accessing any offset inside the guard region [0, 4096) in POSIX Atomic rename+fsync Durability is trapped.",
+  "status": "open",
+  "solvers": []
+}

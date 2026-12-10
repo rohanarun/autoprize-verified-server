@@ -1,0 +1,9 @@
+{
+  "slug": "z1-closure-full-supply-run-closure-mem",
+  "title": "SLSA -> TUF -> HSM -> Runtime Closure: End-to-End Bounded Memory Across All Pipeline Buffers",
+  "area": "Master Full-Stack End-to-End Server Closure",
+  "difficulty": "hard",
+  "summary": "Prove that capping ingress, decode, proxy, and storage queues in SLSA -> TUF -> HSM -> Runtime Closure bounds total server RAM.",
+  "status": "open",
+  "solvers": []
+}

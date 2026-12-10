@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-batch-size-cap-delay-non-early",
+  "title": "Producer Batch Byte-Size Ceiling: Delayed Job Non-Early Execution Gate",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that Producer Batch Byte-Size Ceiling never executes a scheduled job before its due timestamp.",
+  "status": "open",
+  "solvers": []
+}

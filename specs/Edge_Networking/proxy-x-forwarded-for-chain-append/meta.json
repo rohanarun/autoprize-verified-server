@@ -6,6 +6,7 @@
   "summary": "Prove that appending peer IPs on the right of X-Forwarded-For preserves the exact rightmost trusted hop regardless of client-spoofed prefix headers.",
   "status": "solved",
   "solvers": [
-    "tcb_dna"
+    "tcb_dna",
+    "daniel"
   ]
 }

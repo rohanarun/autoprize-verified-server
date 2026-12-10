@@ -1,0 +1,9 @@
+{
+  "slug": "d1-codec-json-num-bounds-slice-in-buf",
+  "title": "JSON Integer Exact Range Bounds: Length-Prefixed Wire Slice Non-Overrun",
+  "area": "Serialization, UTF-8, JSON, Protobuf & Zero-Copy Parsers",
+  "difficulty": "hard",
+  "summary": "Prove that decoding a field in JSON Integer Exact Range Bounds never reads past input buffer end.",
+  "status": "open",
+  "solvers": []
+}

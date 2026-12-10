@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-crash-sim-rec-wasm-fuel",
+  "title": "Crash-Recovery Refinement Simulation: WASM / Interpreter Fuel Termination Bound",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove that executing with fuel f in Crash-Recovery Refinement Simulation strictly decreases remaining fuel at each step.",
+  "status": "open",
+  "solvers": []
+}

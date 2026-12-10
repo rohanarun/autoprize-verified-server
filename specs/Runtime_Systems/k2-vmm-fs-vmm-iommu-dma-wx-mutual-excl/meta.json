@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-wx-mutual-excl",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Page Table W^X Mutual Exclusion",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "hard",
+  "summary": "Prove that IOMMU DMA Buffer Bounds Isolation never marks a page simultaneously writable and executable.",
+  "status": "open",
+  "solvers": []
+}

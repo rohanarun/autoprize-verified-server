@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-subslice-comp-ring-mask",
+  "title": "Nested Sub-Slice Bounds Transitivity: Power-of-Two Ring Index Mask Bounds",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that masking any counter with (2^k - 1) in Nested Sub-Slice Bounds Transitivity produces an index < 2^k.",
+  "status": "open",
+  "solvers": []
+}

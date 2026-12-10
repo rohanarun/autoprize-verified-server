@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-double-free-fsm-slice-in-bounds",
+  "title": "Allocator Live->Freed Double-Free Guard: Spatial Slice Access Bounds Safety",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "hard",
+  "summary": "Prove that indexing a slice in Allocator Live->Freed Double-Free Guard at i < len guarantees base + i < base + len.",
+  "status": "open",
+  "solvers": []
+}

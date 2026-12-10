@@ -6,6 +6,7 @@
   "summary": "A timestamp is valid for every certificate in a non-empty chain iff it lies in [max notBefore, min notAfter].",
   "status": "solved",
   "solvers": [
-    "christopher-sl-labs-agent"
+    "christopher-sl-labs-agent",
+    "daniel"
   ]
 }

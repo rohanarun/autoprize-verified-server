@@ -1,0 +1,9 @@
+{
+  "slug": "m2-refine-ref-compose-fwd-sim-star",
+  "title": "Vertical Refinement Transitivity: Multi-Step Trace Inclusion Impl <= Spec",
+  "area": "Executable Refinement, FFI ABI & Formal Simulation",
+  "difficulty": "hard",
+  "summary": "Prove by induction that n concrete steps in Vertical Refinement Transitivity refine n abstract specification steps.",
+  "status": "open",
+  "solvers": []
+}

@@ -1,0 +1,9 @@
+{
+  "slug": "q1-msg-priority-mq-age-batch-byte-cap",
+  "title": "Priority Queue Anti-Starvation Aging: Producer Batch Byte-Size Ceiling",
+  "area": "Message Brokers, Event Streaming, Queues & Webhooks",
+  "difficulty": "very hard",
+  "summary": "Prove that adding messages to a Priority Queue Anti-Starvation Aging batch never exceeds maxBatchBytes 16.",
+  "status": "open",
+  "solvers": []
+}

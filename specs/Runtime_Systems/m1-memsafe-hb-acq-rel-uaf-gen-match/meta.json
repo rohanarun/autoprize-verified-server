@@ -1,0 +1,9 @@
+{
+  "slug": "m1-memsafe-hb-acq-rel-uaf-gen-match",
+  "title": "Acquire-Release Happens-Before Order: Generational Handle Use-After-Free Exclusion",
+  "area": "Spatial/Temporal Memory Safety & Concurrency Race Freedom",
+  "difficulty": "very hard",
+  "summary": "Prove that freeing and incrementing a slot's generation in Acquire-Release Happens-Before Order invalidates all old handles.",
+  "status": "open",
+  "solvers": []
+}

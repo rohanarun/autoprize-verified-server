@@ -1,0 +1,9 @@
+{
+  "slug": "k2-vmm-fs-vmm-iommu-dma-symlink-eloop",
+  "title": "IOMMU DMA Buffer Bounds Isolation: Symlink Traversal ELOOP Termination Bound",
+  "area": "Virtual Memory, Page Tables & Crash-Safe Filesystem I/O",
+  "difficulty": "very hard",
+  "summary": "Prove that IOMMU DMA Buffer Bounds Isolation caps symlink expansions at depth <= 40.",
+  "status": "open",
+  "solvers": []
+}

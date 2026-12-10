@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-rbac-byte-eval",
+  "title": "[ByteArray] RBAC Default-Deny (Role, Method, Path) Evaluator",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in RBAC Default-Deny (Role, Method, Path) Evaluator is an involution on every `UInt8` element."
+}

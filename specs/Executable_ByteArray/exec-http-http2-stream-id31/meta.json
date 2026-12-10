@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http2-stream-id31",
+  "title": "[ByteArray] HTTP/2 31-Bit Stream ID Reserved-Bit Masking",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP/2 31-Bit Stream ID Reserved-Bit Masking encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

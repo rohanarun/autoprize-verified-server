@@ -1,0 +1,7 @@
+{
+  "slug": "exec-net-ipv4-ttl-byte",
+  "title": "[ByteArray] IPv4 TTL Byte Decrement & Zero-Drop Gate",
+  "area": "Executable ByteArray TCP, IP, UDP, DNS & QUIC Wire",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in IPv4 TTL Byte Decrement & Zero-Drop Gate is an involution on every `UInt8` element."
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-aes-gcm-tag-slice",
+  "title": "[ByteArray] AES-GCM Ciphertext + 16-Byte Tag ByteArray Split",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that AES-GCM Ciphertext + 16-Byte Tag ByteArray Split parses length-prefixed `ByteArray` frames without ever reading past `b.size`."
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-grpc-frame-5b",
+  "title": "[ByteArray] gRPC 5-Byte (uint8 comp, uint32 len) Header Codec",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that gRPC 5-Byte (uint8 comp, uint32 len) Header Codec byte validator accepts `UInt8` values strictly within [1, 64] and rejects all others."
+}

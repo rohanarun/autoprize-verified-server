@@ -1,0 +1,7 @@
+{
+  "slug": "exec-tls-tls13-sni-wire",
+  "title": "[ByteArray] TLS 1.3 SNI HostName (type=0x00, uint16 len) Parser",
+  "area": "Executable ByteArray TLS 1.3 & X.509 Wire Codecs",
+  "difficulty": "open",
+  "summary": "Prove that TLS 1.3 SNI HostName (type=0x00, uint16 len) Parser byte validator accepts `UInt8` values strictly within [3, 66] and rejects all others."
+}

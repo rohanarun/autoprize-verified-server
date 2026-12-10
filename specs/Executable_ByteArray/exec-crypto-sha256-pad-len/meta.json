@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-sha256-pad-len",
+  "title": "[ByteArray] SHA-256 RFC 6234 64-Byte Block Padding",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that SHA-256 RFC 6234 64-Byte Block Padding encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

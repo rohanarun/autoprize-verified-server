@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-jwt-3seg-split",
+  "title": "[ByteArray] JWT header.payload.sig 3-Part ByteArray Validator",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that JWT header.payload.sig 3-Part ByteArray Validator encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

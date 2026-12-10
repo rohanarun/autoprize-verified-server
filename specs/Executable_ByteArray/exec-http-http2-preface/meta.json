@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http2-preface",
+  "title": "[ByteArray] HTTP/2 24-Byte Connection Preface Exact Match",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP/2 24-Byte Connection Preface Exact Match appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

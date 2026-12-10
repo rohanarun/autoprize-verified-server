@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-w3c-traceparent",
+  "title": "[ByteArray] W3C TraceContext 55-Byte traceparent Format Check",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that W3C TraceContext 55-Byte traceparent Format Check byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

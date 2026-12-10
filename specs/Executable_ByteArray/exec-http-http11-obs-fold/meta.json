@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-obs-fold",
+  "title": "[ByteArray] HTTP/1.1 Obsolete Header Line-Fold Byte Rejection",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in HTTP/1.1 Obsolete Header Line-Fold Byte Rejection is an involution on every `UInt8` element."
+}

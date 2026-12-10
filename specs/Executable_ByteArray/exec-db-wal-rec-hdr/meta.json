@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-wal-rec-hdr",
+  "title": "[ByteArray] WAL 16-Byte Binary Header (lsn64, len32, crc32) Codec",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that WAL 16-Byte Binary Header (lsn64, len32, crc32) Codec encodes and decodes big-endian wire fields on `ByteArray` losslessly."
+}

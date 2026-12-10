@@ -1,0 +1,7 @@
+{
+  "slug": "exec-tls-x509-san-tag",
+  "title": "[ByteArray] X.509 SAN dNSName Context Tag 0x82 Byte Extractor",
+  "area": "Executable ByteArray TLS 1.3 & X.509 Wire Codecs",
+  "difficulty": "open",
+  "summary": "Prove that X.509 SAN dNSName Context Tag 0x82 Byte Extractor appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

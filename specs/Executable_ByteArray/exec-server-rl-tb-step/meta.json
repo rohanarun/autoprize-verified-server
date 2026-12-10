@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-rl-tb-step",
+  "title": "[ByteArray] Rate Limiter Byte-Keyed Token-Bucket Step",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Rate Limiter Byte-Keyed Token-Bucket Step encodes and decodes big-endian wire fields on `ByteArray` losslessly."
+}

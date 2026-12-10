@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-drain-ready-gate",
+  "title": "[ByteArray] Graceful Shutdown Readiness & In-Flight Gate",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Graceful Shutdown Readiness & In-Flight Gate appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

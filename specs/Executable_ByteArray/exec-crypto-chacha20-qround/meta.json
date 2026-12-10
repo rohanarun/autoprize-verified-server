@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-chacha20-qround",
+  "title": "[ByteArray] ChaCha20 RFC 8439 Quarter-Round Reversible Step",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that ChaCha20 RFC 8439 Quarter-Round Reversible Step byte validator accepts `UInt8` values strictly within [16, 79] and rejects all others."
+}

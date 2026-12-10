@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-bloom-byte-arr",
+  "title": "[ByteArray] Bloom Filter ByteArray Bit-Set Zero False-Negative",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Bloom Filter ByteArray Bit-Set Zero False-Negative encodes and decodes big-endian wire fields on `ByteArray` losslessly."
+}

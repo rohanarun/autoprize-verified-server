@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-pipe-tls-http",
+  "title": "[ByteArray] Executable TLS Record-Bytes -> HTTP Framing Composition",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Executable TLS Record-Bytes -> HTTP Framing Composition 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

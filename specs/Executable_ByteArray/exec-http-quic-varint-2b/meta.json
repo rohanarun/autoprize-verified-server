@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-quic-varint-2b",
+  "title": "[ByteArray] QUIC RFC 9000 2-Byte VarInt Encode/Decode Round-Trip",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that QUIC RFC 9000 2-Byte VarInt Encode/Decode Round-Trip pads any `ByteArray` to a multiple of 128 bytes with size >= original."
+}

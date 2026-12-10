@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http2-settings-6b",
+  "title": "[ByteArray] HTTP/2 6-Byte SETTINGS (uint16 id, uint32 val) Codec",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in HTTP/2 6-Byte SETTINGS (uint16 id, uint32 val) Codec is an involution on every `UInt8` element."
+}

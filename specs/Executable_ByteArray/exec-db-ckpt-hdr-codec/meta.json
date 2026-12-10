@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-ckpt-hdr-codec",
+  "title": "[ByteArray] Snapshot Checkpoint Binary Header (lsn, count) Codec",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in Snapshot Checkpoint Binary Header (lsn, count) Codec is an involution on every `UInt8` element."
+}

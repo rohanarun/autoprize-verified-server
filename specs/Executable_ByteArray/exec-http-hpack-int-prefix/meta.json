@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-hpack-int-prefix",
+  "title": "[ByteArray] HPACK RFC 7541 Prefix-Integer Encode/Decode",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HPACK RFC 7541 Prefix-Integer Encode/Decode byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

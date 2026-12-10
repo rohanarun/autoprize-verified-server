@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-spsc-byte-ring",
+  "title": "[ByteArray] SPSC Ring Buffer Over ByteArray Chunks",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for SPSC Ring Buffer Over ByteArray Chunks guarantees subsequent bit-mask queries succeed."
+}

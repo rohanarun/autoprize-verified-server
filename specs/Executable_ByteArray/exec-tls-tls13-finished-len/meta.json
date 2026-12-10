@@ -1,0 +1,7 @@
+{
+  "slug": "exec-tls-tls13-finished-len",
+  "title": "[ByteArray] TLS 1.3 Finished VerifyData Exact 32/48-Byte Check",
+  "area": "Executable ByteArray TLS 1.3 & X.509 Wire Codecs",
+  "difficulty": "open",
+  "summary": "Prove that TLS 1.3 Finished VerifyData Exact 32/48-Byte Check encodes and decodes big-endian wire fields on `ByteArray` losslessly."
+}

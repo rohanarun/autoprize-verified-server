@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-chunk-hex",
+  "title": "[ByteArray] HTTP/1.1 Chunked Hex-Digit Byte Decoder",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP/1.1 Chunked Hex-Digit Byte Decoder pads any `ByteArray` to a multiple of 16 bytes with size >= original."
+}

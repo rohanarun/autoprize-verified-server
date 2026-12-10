@@ -1,0 +1,7 @@
+{
+  "slug": "exec-tls-tls13-rec-max",
+  "title": "[ByteArray] TLS 1.3 Record Plaintext Length <= 16384 Guard",
+  "area": "Executable ByteArray TLS 1.3 & X.509 Wire Codecs",
+  "difficulty": "open",
+  "summary": "Prove that TLS 1.3 Record Plaintext Length <= 16384 Guard encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

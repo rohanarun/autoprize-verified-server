@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-idemp-byte-dedup",
+  "title": "[ByteArray] Idempotency-Key ByteArray Store Exactly-Once Guard",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Idempotency-Key ByteArray Store Exactly-Once Guard byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

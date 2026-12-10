@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-utf8-cont-byte",
+  "title": "[ByteArray] UTF-8 Continuation Byte (0x80..0xBF) Mask Check",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that UTF-8 Continuation Byte (0x80..0xBF) Mask Check pads any `ByteArray` to a multiple of 128 bytes with size >= original."
+}

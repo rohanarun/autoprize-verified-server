@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-prom-metric-line",
+  "title": "[ByteArray] Prometheus Exposition Metric Line Byte Formatter",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Prometheus Exposition Metric Line Byte Formatter pads any `ByteArray` to a multiple of 128 bytes with size >= original."
+}

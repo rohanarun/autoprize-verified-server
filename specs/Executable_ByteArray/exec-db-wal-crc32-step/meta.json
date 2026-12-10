@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-wal-crc32-step",
+  "title": "[ByteArray] CRC32C Byte-Step Bit-Width Preservation (UInt32)",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in CRC32C Byte-Step Bit-Width Preservation (UInt32) is an involution on every `UInt8` element."
+}

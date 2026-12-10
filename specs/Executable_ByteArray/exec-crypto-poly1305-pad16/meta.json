@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-poly1305-pad16",
+  "title": "[ByteArray] Poly1305 AEAD 16-Byte Zero-Padding Alignment",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that Poly1305 AEAD 16-Byte Zero-Padding Alignment encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

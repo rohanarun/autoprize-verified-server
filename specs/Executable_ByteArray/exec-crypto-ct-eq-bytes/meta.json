@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-ct-eq-bytes",
+  "title": "[ByteArray] Constant-Time ByteArray Equality Accumulator",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that Constant-Time ByteArray Equality Accumulator 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

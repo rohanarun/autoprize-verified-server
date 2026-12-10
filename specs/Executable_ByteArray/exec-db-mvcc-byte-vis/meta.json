@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-mvcc-byte-vis",
+  "title": "[ByteArray] MVCC Snapshot Visibility on Decoded Tuple Header",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that MVCC Snapshot Visibility on Decoded Tuple Header byte validator accepts `UInt8` values strictly within [8, 71] and rejects all others."
+}

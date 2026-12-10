@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-path-dot",
+  "title": "[ByteArray] HTTP URI Dot-Segment Traversal Normalization",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP URI Dot-Segment Traversal Normalization byte validator accepts `UInt8` values strictly within [46, 109] and rejects all others."
+}

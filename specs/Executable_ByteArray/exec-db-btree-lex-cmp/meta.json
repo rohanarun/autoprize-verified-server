@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-btree-lex-cmp",
+  "title": "[ByteArray] B+-Tree ByteArray Lexicographic Key Comparator",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for B+-Tree ByteArray Lexicographic Key Comparator guarantees subsequent bit-mask queries succeed."
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-router-prefix",
+  "title": "[ByteArray] HTTP Route Longest-Prefix ByteArray Matcher",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that HTTP Route Longest-Prefix ByteArray Matcher 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

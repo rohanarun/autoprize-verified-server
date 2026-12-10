@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-hmac-ipad-opad",
+  "title": "[ByteArray] HMAC-SHA256 ipad (0x36) / opad (0x5C) Separation",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that HMAC-SHA256 ipad (0x36) / opad (0x5C) Separation byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

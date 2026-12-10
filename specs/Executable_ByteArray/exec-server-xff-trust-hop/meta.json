@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-xff-trust-hop",
+  "title": "[ByteArray] X-Forwarded-For Trusted-Hop Right-Index Bounds",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that X-Forwarded-For Trusted-Hop Right-Index Bounds appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

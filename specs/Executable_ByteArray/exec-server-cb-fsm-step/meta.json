@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-cb-fsm-step",
+  "title": "[ByteArray] Circuit Breaker Closed/Open/HalfOpen Byte Transition",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Circuit Breaker Closed/Open/HalfOpen Byte Transition encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

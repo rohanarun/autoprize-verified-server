@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-hmac-key-block",
+  "title": "[ByteArray] HMAC Key Normalization to 64-Byte Block",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that HMAC Key Normalization to 64-Byte Block pads any `ByteArray` to a multiple of 64 bytes with size >= original."
+}

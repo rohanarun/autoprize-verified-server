@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-jwt-alg-none",
+  "title": "[ByteArray] JWT Byte-Level alg!=none Rejection Gate",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that byte-wise XOR masking in JWT Byte-Level alg!=none Rejection Gate is an involution on every `UInt8` element."
+}

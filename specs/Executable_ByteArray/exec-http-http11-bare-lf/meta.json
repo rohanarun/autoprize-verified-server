@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-bare-lf",
+  "title": "[ByteArray] HTTP/1.1 Bare LF Smuggling Rejection on ByteArray",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP/1.1 Bare LF Smuggling Rejection on ByteArray encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

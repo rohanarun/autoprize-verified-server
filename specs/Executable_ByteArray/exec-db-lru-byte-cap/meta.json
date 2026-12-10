@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-lru-byte-cap",
+  "title": "[ByteArray] Byte-Weighted LRU Cache Memory Ceiling Conservation",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Byte-Weighted LRU Cache Memory Ceiling Conservation pads any `ByteArray` to a multiple of 128 bytes with size >= original."
+}

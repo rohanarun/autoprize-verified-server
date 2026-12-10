@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-raft-ae-wire",
+  "title": "[ByteArray] Raft AppendEntries Binary RPC Header Codec",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Raft AppendEntries Binary RPC Header Codec parses length-prefixed `ByteArray` frames without ever reading past `b.size`."
+}

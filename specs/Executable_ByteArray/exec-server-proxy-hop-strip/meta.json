@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-proxy-hop-strip",
+  "title": "[ByteArray] Reverse Proxy Hop-by-Hop Header Strip Filter",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Reverse Proxy Hop-by-Hop Header Strip Filter byte validator accepts `UInt8` values strictly within [1, 64] and rejects all others."
+}

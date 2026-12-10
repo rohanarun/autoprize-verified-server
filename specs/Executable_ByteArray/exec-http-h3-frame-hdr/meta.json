@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-h3-frame-hdr",
+  "title": "[ByteArray] HTTP/3 (VarInt type, VarInt len) Frame Slice Bounds",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for HTTP/3 (VarInt type, VarInt len) Frame Slice Bounds guarantees subsequent bit-mask queries succeed."
+}

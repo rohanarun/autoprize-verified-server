@@ -1,0 +1,7 @@
+{
+  "slug": "exec-net-wg-hdr-16b",
+  "title": "[ByteArray] WireGuard Transport Header (type=4, idx, counter64)",
+  "area": "Executable ByteArray TCP, IP, UDP, DNS & QUIC Wire",
+  "difficulty": "open",
+  "summary": "Prove that WireGuard Transport Header (type=4, idx, counter64) byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

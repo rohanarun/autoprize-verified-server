@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-page-slot-alloc",
+  "title": "[ByteArray] Slotted-Page Tuple Allocation Non-Overlap Invariant",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Slotted-Page Tuple Allocation Non-Overlap Invariant pads any `ByteArray` to a multiple of 128 bytes with size >= original."
+}

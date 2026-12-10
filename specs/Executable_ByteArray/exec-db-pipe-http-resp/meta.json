@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-pipe-http-resp",
+  "title": "[ByteArray] Executable HTTP Request-Bytes -> Response-Bytes Pipeline",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for Executable HTTP Request-Bytes -> Response-Bytes Pipeline guarantees subsequent bit-mask queries succeed."
+}

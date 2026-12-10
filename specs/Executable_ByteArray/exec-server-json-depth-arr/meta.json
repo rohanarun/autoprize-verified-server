@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-json-depth-arr",
+  "title": "[ByteArray] JSON ByteArray Bracket-Depth Stack Safety",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for JSON ByteArray Bracket-Depth Stack Safety guarantees subsequent bit-mask queries succeed."
+}

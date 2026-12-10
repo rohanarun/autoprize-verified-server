@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-aead-aad-frame",
+  "title": "[ByteArray] AEAD Associated Data + Length Trailer Framing",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that AEAD Associated Data + Length Trailer Framing appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

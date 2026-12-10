@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-kv-wire-codec",
+  "title": "[ByteArray] KV Store Binary (op, klen, vlen) Frame Codec",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that KV Store Binary (op, klen, vlen) Frame Codec encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

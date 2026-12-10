@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-hkdf-label-hdr",
+  "title": "[ByteArray] TLS 1.3 HKDF-Expand-Label Wire Header Codec",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for TLS 1.3 HKDF-Expand-Label Wire Header Codec guarantees subsequent bit-mask queries succeed."
+}

@@ -1,0 +1,7 @@
+{
+  "slug": "exec-net-udp-hdr-8b",
+  "title": "[ByteArray] UDP 8-Byte Header (src, dst, len>=8, csum) Round-Trip",
+  "area": "Executable ByteArray TCP, IP, UDP, DNS & QUIC Wire",
+  "difficulty": "open",
+  "summary": "Prove that UDP 8-Byte Header (src, dst, len>=8, csum) Round-Trip pads any `ByteArray` to a multiple of 8 bytes with size >= original."
+}

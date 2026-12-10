@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-status-line",
+  "title": "[ByteArray] HTTP/1.1 3-Digit Status Code Wire Serializer",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that HTTP/1.1 3-Digit Status Code Wire Serializer 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

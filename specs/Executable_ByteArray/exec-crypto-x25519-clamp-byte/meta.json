@@ -1,0 +1,7 @@
+{
+  "slug": "exec-crypto-x25519-clamp-byte",
+  "title": "[ByteArray] X25519 RFC 7748 Scalar Clamping (Bytes 0 & 31)",
+  "area": "Executable ByteArray Crypto (SHA-256, AEAD, HKDF, X25519)",
+  "difficulty": "open",
+  "summary": "Prove that X25519 RFC 7748 Scalar Clamping (Bytes 0 & 31) byte-level XOR accumulator equals 0 iff both `UInt8` values are identical."
+}

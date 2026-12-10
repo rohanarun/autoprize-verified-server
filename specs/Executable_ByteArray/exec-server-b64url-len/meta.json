@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-b64url-len",
+  "title": "[ByteArray] Base64URL Unpadded Encoded Byte Length Formula",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Base64URL Unpadded Encoded Byte Length Formula encodes and decodes big-endian wire fields on `ByteArray` losslessly."
+}

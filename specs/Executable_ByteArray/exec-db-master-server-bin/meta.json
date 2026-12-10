@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-master-server-bin",
+  "title": "[ByteArray] Master Executable VerifiedServer.stepBytes Refinement",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Master Executable VerifiedServer.stepBytes Refinement appends length-tagged `ByteArray` records while preserving exact byte-size accounting."
+}

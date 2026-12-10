@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-ws-mask-xor",
+  "title": "[ByteArray] WebSocket RFC 6455 4-Byte XOR Mask Involution",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that WebSocket RFC 6455 4-Byte XOR Mask Involution 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

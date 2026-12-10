@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-pipe-http-wal",
+  "title": "[ByteArray] Executable HTTP Mutation -> WAL Fsync Durability",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that Executable HTTP Mutation -> WAL Fsync Durability byte validator accepts `UInt8` values strictly within [16, 79] and rejects all others."
+}

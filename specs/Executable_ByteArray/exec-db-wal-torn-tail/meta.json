@@ -1,0 +1,7 @@
+{
+  "slug": "exec-db-wal-torn-tail",
+  "title": "[ByteArray] WAL Crash-Recovery Torn-Record Tail Truncation",
+  "area": "Executable ByteArray Database, WAL, B-Tree & Full Server",
+  "difficulty": "open",
+  "summary": "Prove that WAL Crash-Recovery Torn-Record Tail Truncation encodes and decodes 32-bit big-endian wire integers on `ByteArray` losslessly."
+}

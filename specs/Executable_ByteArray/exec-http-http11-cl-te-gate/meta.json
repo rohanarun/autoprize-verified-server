@@ -1,0 +1,7 @@
+{
+  "slug": "exec-http-http11-cl-te-gate",
+  "title": "[ByteArray] HTTP/1.1 Parsed-Headers CL+TE Smuggling Immunity",
+  "area": "Executable ByteArray HTTP/1.1, HTTP/2 & HTTP/3 Codecs",
+  "difficulty": "open",
+  "summary": "Prove that setting mask bits in a `UInt8` byte for HTTP/1.1 Parsed-Headers CL+TE Smuggling Immunity guarantees subsequent bit-mask queries succeed."
+}

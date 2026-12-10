@@ -1,0 +1,7 @@
+{
+  "slug": "exec-server-slab-byte-align",
+  "title": "[ByteArray] Slab Allocator 64-Byte Aligned ByteArray Offset",
+  "area": "Executable ByteArray Server Runtime, Proxy & AuthZ",
+  "difficulty": "open",
+  "summary": "Prove that Slab Allocator 64-Byte Aligned ByteArray Offset 3-byte (24-bit) big-endian wire codec round-trips every length < 2^24 on `ByteArray`."
+}

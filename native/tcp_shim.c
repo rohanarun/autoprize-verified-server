@@ -41,14 +41,68 @@ LEAN_EXPORT lean_obj_res vs_tcp_accept(uint32_t listen_fd, lean_obj_arg w) {
     return lean_io_result_mk_ok(lean_box_uint32((uint32_t)cfd));
 }
 
+static int find_header_end(const uint8_t *buf, size_t len) {
+    if (len < 4) return -1;
+    for (size_t i = 0; i + 3 < len; i++) {
+        if (buf[i] == '\r' && buf[i+1] == '\n' && buf[i+2] == '\r' && buf[i+3] == '\n') {
+            return (int)(i + 4);
+        }
+    }
+    return -1;
+}
+
+static size_t parse_cl_hint(const uint8_t *buf, size_t hdr_end) {
+    /* Case-insensitive scan for Content-Length: <num> to know how many body bytes to read.
+       Full RFC 9112 CL+TE / conflicting-CL validation is still enforced in verified Lean 4. */
+    const char *needle = "content-length:";
+    size_t nlen = 15;
+    for (size_t i = 0; i + nlen < hdr_end; i++) {
+        if (i > 0 && buf[i - 1] != '\n') continue;
+        size_t j = 0;
+        for (; j < nlen; j++) {
+            uint8_t c = buf[i + j];
+            if (c >= 'A' && c <= 'Z') c = (uint8_t)(c + 32);
+            if (c != (uint8_t)needle[j]) break;
+        }
+        if (j == nlen) {
+            size_t k = i + nlen;
+            while (k < hdr_end && (buf[k] == ' ' || buf[k] == '\t')) k++;
+            size_t val = 0;
+            while (k < hdr_end && buf[k] >= '0' && buf[k] <= '9') {
+                val = val * 10 + (size_t)(buf[k] - '0');
+                if (val > 65536) return 65536;
+                k++;
+            }
+            return val;
+        }
+    }
+    return 0;
+}
+
 LEAN_EXPORT lean_obj_res vs_tcp_read(uint32_t fd, uint32_t max_bytes, lean_obj_arg w) {
     if (max_bytes > 65536) max_bytes = 65536;
     lean_object *arr = lean_alloc_sarray(1, 0, max_bytes);
     uint8_t *buf = lean_sarray_cptr(arr);
-    ssize_t n = recv((int)fd, buf, max_bytes, 0);
-    if (n > 0) {
-        lean_sarray_set_size(arr, (size_t)n);
+    size_t total = 0;
+    int hdr_end = -1;
+    size_t target = 0;
+
+    while (total < max_bytes) {
+        ssize_t n = recv((int)fd, buf + total, max_bytes - total, 0);
+        if (n <= 0) break;
+        total += (size_t)n;
+        if (hdr_end < 0) {
+            hdr_end = find_header_end(buf, total);
+            if (hdr_end >= 0) {
+                size_t cl = parse_cl_hint(buf, (size_t)hdr_end);
+                target = (size_t)hdr_end + cl;
+                if (target > max_bytes) target = max_bytes;
+            }
+        }
+        if (hdr_end >= 0 && total >= target) break;
     }
+
+    lean_sarray_set_size(arr, total);
     return lean_io_result_mk_ok(arr);
 }
 

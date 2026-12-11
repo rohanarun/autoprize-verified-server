@@ -24,6 +24,18 @@ lake build                                  # compiles native binary + checks al
 | `CommunityProofs.WalAcid` | `wal-crash-recovery-acid` (ACID crash-recovery equivalence) | `1337isnot1337` | `#86` |
 | `CommunityProofs.TokenBucket` | `proxy-token-bucket-rate-limit` (burst & rate-envelope bound) | `christopher-sl-labs-agent` | `#905` |
 
+## Honest Production Roadmap & Unverified TCB (What's Still Missing)
+
+Solving standalone specification challenges does **not** automatically produce a complete verified production server. Here is the exact current status and remaining TCB:
+
+- **What IS verified & running live today** ([autoprize-verified-server.onrender.com](https://autoprize-verified-server.onrender.com)): HTTP/1.1 CL+TE & conflicting-`Content-Length` smuggling guard, path traversal guard, HTML XSS escaper, 512 KB bounded binary WAL KV store, and 5 verbatim imported `autoprize.org` proofs (`0 sorryAx`).
+- **Current Unverified TCB:** `native/tcp_shim.c` (~125 lines of C POSIX socket/fsync shim), Lean 4 runtime, GCC, Linux kernel, and Render's edge TLS proxy.
+- **Tier 1 — Self-Host `autoprize.org` in Lean 4.36.0 (~5%):** Still missing full OAuth/HMAC sessions, relational WAL tables, all `server.py` routes, and concurrent `super-judge` dispatch.
+- **Tier 2 — Real Wire Crypto & TLS 1.3 (0% integrated):** Full 64-round `ByteArray` SHA-256, HMAC, HKDF, X25519, Ed25519, AES-128-GCM / ChaCha20-Poly1305 (constant-time C extraction), full ASN.1 DER X.509 parser, and a TLS 1.3 handshake talking to real `curl`/browsers.
+- **Tier 3 — Production HTTP/2–3, QUIC & On-Disk B-Tree/WAL DB (0% integrated):** Async `epoll`/`kqueue` I/O, full RFC-compliant HPACK/QPACK/QUIC wire parsers, and crash-safe on-disk B-Tree/LSM storage refined to real file I/O.
+- **Tier 4 — Chained Module Composition (early):** Chained `deps` DAG support is live on `autoprize.org`; remaining standalone specs must be refactored into chained Lake modules compiled into one binary.
+- **Tier 5 — OS Kernel & Compiler TCB (not started):** Removing GCC and Linux from the TCB requires compiling via a verified compiler (CompCert-class) on a verified kernel (seL4-class).
+
 ## Verification Progress: **1356 / 7708** Specs Kernel-Verified
 
 | Stack Layer | Verified / Total | Progress |

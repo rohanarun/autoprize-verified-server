@@ -23,6 +23,10 @@ lean_lib VerifiedServerCore where
   srcDir := "."
   roots := #[`VerifiedServerCore]
 
+lean_lib Server where
+  srcDir := "."
+  globs := #[.submodules `Server]
+
 @[default_target]
 lean_exe «verified-server» where
   root := `Main

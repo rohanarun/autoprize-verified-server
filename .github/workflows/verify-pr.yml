@@ -1,0 +1,33 @@
+name: Verify PR (Build, Axiom Audit & E2E Wire Tests)
+
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+jobs:
+  verify-server:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install elan & Lean toolchain
+        run: |
+          curl -sSf https://raw.githubusercontent.com/leanprover/elan/master/elan-init.sh | sh -s -- -y --default-toolchain none
+          echo "$HOME/.elan/bin" >> "$GITHUB_PATH"
+          "$HOME/.elan/bin/elan" show
+
+      - name: Build verified-server binary & Server library
+        run: |
+          lake build Server
+          lake build verified-server
+
+      - name: Kernel Axiom & Zero-Sorry Audit
+        run: |
+          bash scripts/check_axioms.sh
+
+      - name: End-to-End TCP/HTTP/WAL Wire & Crash-Recovery Tests
+        run: |
+          python3 tests/e2e_wire_test.py

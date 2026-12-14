@@ -11,6 +11,7 @@ localhost TCP port and verifies:
   6. Hard SIGKILL crash + restart preserves all committed WAL keys
   7. Corrupted/truncated tail bytes appended to WAL file do not lose prior keys
 """
+import hashlib
 import json
 import os
 import signal
@@ -152,21 +153,51 @@ def main() -> None:
             assert st == 400, f"Path traversal must return 400, got {st}"
             print("  PASS 6/7: Path traversal rejected (400)")
 
-            # 6. Hard SIGKILL crash + WAL restart durability + truncated tail recovery
+            # 6. Live M1 SHA-256 endpoint verified byte-for-byte against Python hashlib
+            msg = b"autoprize-verified-server-fips-180-4-test-vector"
+            req = (
+                f"POST /crypto/sha256 HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(msg)}\r\n\r\n"
+            ).encode() + msg
+            st, _, body = raw_http(port, req)
+            expected_hex = hashlib.sha256(msg).hexdigest()
+            assert st == 200 and body.strip() == expected_hex, f"SHA-256 mismatch: {st} {body!r} != {expected_hex!r}"
+            print("  PASS 7/9: POST /crypto/sha256 matches Python hashlib.sha256 byte-for-byte")
+
+            # 7. Live M5 HMAC-SHA256 session token issue + verify + tamper + expiry rejection
+            iss_body = "42:2000"
+            st, _, tok = raw_http(port, f"POST /auth/issue HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(iss_body)}\r\n\r\n{iss_body}".encode())
+            tok = tok.strip()
+            assert st == 200 and tok.startswith("42:2000:"), f"Issue token failed: {st} {tok!r}"
+
+            ver_ok = f"1500|{tok}"
+            st, _, body = raw_http(port, f"POST /auth/verify HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ver_ok)}\r\n\r\n{ver_ok}".encode())
+            assert st == 200 and json.loads(body).get("uid") == 42, f"Valid token rejected: {st} {body!r}"
+
+            ver_exp = f"2500|{tok}"
+            st, _, _ = raw_http(port, f"POST /auth/verify HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ver_exp)}\r\n\r\n{ver_exp}".encode())
+            assert st == 401, f"Expired token must return 401, got {st}"
+
+            tampered = tok[:-1] + ("0" if tok[-1] != "0" else "1")
+            ver_bad = f"1500|{tampered}"
+            st, _, _ = raw_http(port, f"POST /auth/verify HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ver_bad)}\r\n\r\n{ver_bad}".encode())
+            assert st == 401, f"Tampered token must return 401, got {st}"
+            print("  PASS 8/9: POST /auth/issue & /auth/verify accept valid, reject expired & tampered (401)")
+
+            # 8. Hard SIGKILL crash + CRC32-WAL restart durability + truncated/corrupt tail recovery
             stop_server(proc, hard_kill=True)
-            # Simulate mid-write power loss by appending 3 truncated garbage bytes to WAL
+            # Simulate mid-write power loss by appending 12 corrupt bytes to WAL
             with open(wal_path, "ab") as f:
-                f.write(b"\x00\x99\xff")
+                f.write(b"\x00\x01\x00\x01ab\xde\xad\xbe\xef\xff\x00")
 
             port2 = pick_free_port()
             proc = start_server(port2, wal_path)
             st, _, body = raw_http(port2, b"GET /kv/alpha HTTP/1.1\r\nHost: localhost\r\n\r\n")
-            assert st == 200 and body.strip() == val, f"Post-crash WAL recovery failed: {st} {body!r}"
-            print("  PASS 7/7: Hard SIGKILL + truncated-WAL tail recovery preserved committed keys")
+            assert st == 200 and body.strip() == val, f"Post-crash CRC32-WAL recovery failed: {st} {body!r}"
+            print("  PASS 9/9: Hard SIGKILL + corrupt-CRC32 tail recovery preserved committed keys")
         finally:
             stop_server(proc)
 
-    print("ALL 7/7 END-TO-END WIRE & CRASH-RECOVERY TESTS PASSED!")
+    print("ALL 9/9 END-TO-END WIRE, CRYPTO, AUTH & CRASH-RECOVERY TESTS PASSED!")
 
 
 if __name__ == "__main__":

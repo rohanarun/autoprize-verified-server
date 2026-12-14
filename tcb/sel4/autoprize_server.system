@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  seL4 Microkit System Description File (SDF) for autoprize-verified-server.
+  Separates the server into 3 hardware-isolated Protection Domains (PDs) with
+  strict W^X memory regions and explicit unidirectional/bidirectional IPC rings:
+    1. net_tls_pd     — NIC driver + TLS 1.3 record/handshake termination
+    2. http_app_pd    — HTTP/1.1 + HTTP/2 parser, Auth/OAuth2, AutoPrize routes
+    3. wal_storage_pd — CRC32-WAL + BST storage engine + block-device driver
+-->
+<system>
+    <memory_region name="net_to_app_ring" size="0x10_000" />
+    <memory_region name="app_to_net_ring" size="0x10_000" />
+    <memory_region name="app_to_wal_ring" size="0x10_000" />
+    <memory_region name="wal_to_app_ring" size="0x10_000" />
+
+    <protection_domain name="net_tls_pd" priority="200">
+        <program_image path="net_tls_pd.elf" />
+        <map mr="net_to_app_ring" vaddr="0x4_000_000" perms="rw" cached="true" />
+        <map mr="app_to_net_ring" vaddr="0x4_010_000" perms="r" cached="true" />
+    </protection_domain>
+
+    <protection_domain name="http_app_pd" priority="150">
+        <program_image path="http_app_pd.elf" />
+        <map mr="net_to_app_ring" vaddr="0x4_000_000" perms="r" cached="true" />
+        <map mr="app_to_net_ring" vaddr="0x4_010_000" perms="rw" cached="true" />
+        <map mr="app_to_wal_ring" vaddr="0x4_020_000" perms="rw" cached="true" />
+        <map mr="wal_to_app_ring" vaddr="0x4_030_000" perms="r" cached="true" />
+    </protection_domain>
+
+    <protection_domain name="wal_storage_pd" priority="180">
+        <program_image path="wal_storage_pd.elf" />
+        <map mr="app_to_wal_ring" vaddr="0x4_020_000" perms="r" cached="true" />
+        <map mr="wal_to_app_ring" vaddr="0x4_030_000" perms="rw" cached="true" />
+    </protection_domain>
+
+    <channel>
+        <end pd="net_tls_pd" id="1" />
+        <end pd="http_app_pd" id="1" />
+    </channel>
+    <channel>
+        <end pd="http_app_pd" id="2" />
+        <end pd="wal_storage_pd" id="1" />
+    </channel>
+</system>

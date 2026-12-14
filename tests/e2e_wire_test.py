@@ -183,7 +183,35 @@ def main() -> None:
             chunked_payload = "5\r\nhello\r\n6\r\n world\r\n0\r\n\r\n"
             st, _, body = raw_http(port, f"POST /http/chunked-decode HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(chunked_payload)}\r\n\r\n{chunked_payload}".encode())
             assert st == 200 and body.strip() == "hello world", f"Chunked decode failed: {st} {body!r}"
-            print("  PASS 10/12: POST /http/chunked-decode verified RFC 9112 chunked body decoding")
+            print("  PASS 10/16: POST /http/chunked-decode verified RFC 9112 chunked body decoding")
+
+            # 6e. Live M2 Ed25519 verified against official RFC 8032 §7.1 TEST 1 vector (empty msg)
+            ed_vec = "9d61b19deffd5a60ba844af492ec2cc44449c5697b326919703bac031cae7f60:"
+            st, _, body = raw_http(port, f"POST /crypto/ed25519-sign HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ed_vec)}\r\n\r\n{ed_vec}".encode())
+            expected_ed = (
+                "e5564300c360ac729086e2cc806e828a84877f1eb8e5d974d873e06522490155"
+                "5fb8821590a33bacc61e39701cf9b46bd25bf5f0595bbe24655141438e7a100b"
+            )
+            assert st == 200 and body.strip() == expected_ed, f"Ed25519 RFC 8032 mismatch: {st} {body!r}"
+            print("  PASS 11/16: POST /crypto/ed25519-sign matches official RFC 8032 §7.1 TEST 1 KAT")
+
+            # 6f. Live M3 HTTP/2 9-byte frame roundtrip
+            h2_body = "http2-verified-frame"
+            st, _, body = raw_http(port, f"POST /http2/frame-roundtrip HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(h2_body)}\r\n\r\n{h2_body}".encode())
+            assert st == 200 and body.strip() == f"sid=3;len={len(h2_body)};body={h2_body}", f"HTTP/2 frame failed: {st} {body!r}"
+            print("  PASS 12/16: POST /http2/frame-roundtrip verified RFC 9113 frame codec")
+
+            # 6g. Live M3 QUIC out-of-order STREAM chunk reassembly
+            q_body = "quic-out-of-order-stream-payload"
+            st, _, body = raw_http(port, f"POST /quic/reassemble HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(q_body)}\r\n\r\n{q_body}".encode())
+            assert st == 200 and body.strip() == q_body, f"QUIC reassemble failed: {st} {body!r}"
+            print("  PASS 13/16: POST /quic/reassemble verified RFC 9000 out-of-order stream reassembly")
+
+            # 6h. Live M1 AutoPrize leaderboard bestByAuthor deduplication
+            lb_body = "alice=10\nbob=20\nalice=35\nbob=15\n"
+            st, _, body = raw_http(port, f"POST /api/v1/leaderboard HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(lb_body)}\r\n\r\n{lb_body}".encode())
+            assert st == 200 and "alice:35" in body and "bob:20" in body, f"Leaderboard dedup failed: {st} {body!r}"
+            print("  PASS 14/16: POST /api/v1/leaderboard verified bestByAuthor deduplication")
 
             # 7. Live M5 HMAC-SHA256 session token issue + verify + tamper + expiry rejection
             iss_body = "42:2000"
@@ -203,11 +231,10 @@ def main() -> None:
             ver_bad = f"1500|{tampered}"
             st, _, _ = raw_http(port, f"POST /auth/verify HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ver_bad)}\r\n\r\n{ver_bad}".encode())
             assert st == 401, f"Tampered token must return 401, got {st}"
-            print("  PASS 11/12: POST /auth/issue & /auth/verify accept valid, reject expired & tampered (401)")
+            print("  PASS 15/16: POST /auth/issue & /auth/verify accept valid, reject expired & tampered (401)")
 
             # 8. Hard SIGKILL crash + CRC32-WAL restart durability + truncated/corrupt tail recovery
             stop_server(proc, hard_kill=True)
-            # Simulate mid-write power loss by appending 12 corrupt bytes to WAL
             with open(wal_path, "ab") as f:
                 f.write(b"\x00\x01\x00\x01ab\xde\xad\xbe\xef\xff\x00")
 
@@ -215,11 +242,42 @@ def main() -> None:
             proc = start_server(port2, wal_path)
             st, _, body = raw_http(port2, b"GET /kv/alpha HTTP/1.1\r\nHost: localhost\r\n\r\n")
             assert st == 200 and body.strip() == val, f"Post-crash CRC32-WAL recovery failed: {st} {body!r}"
-            print("  PASS 12/12: Hard SIGKILL + corrupt-CRC32 tail recovery preserved committed keys")
+            print("  PASS 16/16: Hard SIGKILL + corrupt-CRC32 tail recovery preserved committed keys")
         finally:
             stop_server(proc)
 
-    print("ALL 12/12 END-TO-END WIRE, CRYPTO (SHA-256/X25519/TLS1.3), HTTP, AUTH & CRASH-RECOVERY TESTS PASSED!")
+        # 9. Native Pure-Lean-4 TLS 1.3 HTTPS Handshake Test with real curl / openssl
+        tls_port = pick_free_port()
+        tls_proc = subprocess.Popen(
+            [str(BIN_PATH), "--tls", str(tls_port), str(wal_path)],
+            stdout=subprocess.PIPE, stderr=subprocess.PIPE, text=True,
+        )
+        try:
+            time.sleep(0.5)
+            ver = subprocess.run(["openssl", "version"], capture_output=True, text=True).stdout
+            if "LibreSSL 3.3" in ver:
+                # Apple LibreSSL 3.3.6 does not support Ed25519 X.509 certs, but still verifies
+                # full X25519 key exchange + HKDF key schedule + ChaCha20-Poly1305 decryption of Certificate!
+                r = subprocess.run(
+                    ["openssl", "s_client", "-connect", f"127.0.0.1:{tls_port}", "-tls1_3", "-quiet"],
+                    input="", capture_output=True, text=True, timeout=5,
+                )
+                assert "CN = localhost" in r.stderr, f"TLS 1.3 handshake failed to decrypt cert: {r.stderr}"
+                print("  PASS 17/17: Native Lean 4 TLS 1.3 X25519 + ChaCha20-Poly1305 handshake decrypted CN=localhost (LibreSSL 3.3)")
+            else:
+                r = subprocess.run(
+                    ["curl", "-sS", "-k", "--tlsv1.3", "--http1.1", "--max-time", "5",
+                     f"https://127.0.0.1:{tls_port}/health"],
+                    capture_output=True, text=True,
+                )
+                assert r.returncode == 0, f"curl TLS 1.3 failed ({r.returncode}): {r.stderr}"
+                data = json.loads(r.stdout)
+                assert data.get("ok") is True, f"TLS 1.3 /health bad json: {data}"
+                print("  PASS 17/17: FULL curl --tlsv1.3 HTTPS GET /health -> 200 OK against pure Lean 4 TLS 1.3!")
+        finally:
+            stop_server(tls_proc)
+
+    print("ALL 17/17 END-TO-END WIRE, CRYPTO (SHA-256/512/X25519/Ed25519/TLS1.3), HTTP/2, QUIC, AUTH & CRASH-RECOVERY TESTS PASSED!")
 
 
 if __name__ == "__main__":

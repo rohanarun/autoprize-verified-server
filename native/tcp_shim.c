@@ -132,3 +132,35 @@ LEAN_EXPORT lean_obj_res vs_fsync_path(b_lean_obj_arg path_obj, lean_obj_arg w) 
     }
     return lean_io_result_mk_ok(lean_box(0));
 }
+
+LEAN_EXPORT lean_obj_res vs_tcp_read_tls_record(uint32_t fd, lean_obj_arg w) {
+    uint8_t hdr[5];
+    size_t got = 0;
+    while (got < 5) {
+        ssize_t n = recv((int)fd, hdr + got, 5 - got, 0);
+        if (n <= 0) {
+            lean_object *empty = lean_alloc_sarray(1, 0, 0);
+            return lean_io_result_mk_ok(empty);
+        }
+        got += (size_t)n;
+    }
+    size_t body_len = ((size_t)hdr[3] << 8) | (size_t)hdr[4];
+    if (body_len > 18432) {
+        lean_object *empty = lean_alloc_sarray(1, 0, 0);
+        return lean_io_result_mk_ok(empty);
+    }
+    size_t total_len = 5 + body_len;
+    lean_object *arr = lean_alloc_sarray(1, total_len, total_len);
+    uint8_t *buf = lean_sarray_cptr(arr);
+    memcpy(buf, hdr, 5);
+    size_t body_got = 0;
+    while (body_got < body_len) {
+        ssize_t n = recv((int)fd, buf + 5 + body_got, body_len - body_got, 0);
+        if (n <= 0) {
+            lean_sarray_set_size(arr, 5 + body_got);
+            return lean_io_result_mk_ok(arr);
+        }
+        body_got += (size_t)n;
+    }
+    return lean_io_result_mk_ok(arr);
+}

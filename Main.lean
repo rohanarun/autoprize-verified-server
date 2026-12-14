@@ -1,10 +1,18 @@
 import VerifiedServerCore
 import Server.Crypto.Sha256
+import Server.Crypto.X25519
+import Server.Crypto.ChaCha20Poly1305
+import Server.Crypto.Tls13
+import Server.Http.Streaming
 import Server.Storage.Crc32BstWal
 import Server.Auth.Session
 
 open VerifiedServerCore
 open Server.Crypto.Sha256
+open Server.Crypto.X25519
+open Server.Crypto.ChaCha20Poly1305
+open Server.Crypto.Tls13
+open Server.Http.Streaming
 open Server.Storage.Crc32BstWal
 open Server.Auth.Session
 
@@ -38,6 +46,22 @@ def appendCrcWalBounded (log key val : ByteArray) : Option ByteArray :=
   let next := ByteArray.mk (log.data ++ recBytes.data)
   if next.size ≤ maxWalBytes then some next else none
 
+def hexValChar (c : Char) : Option Nat :=
+  if '0' ≤ c && c ≤ '9' then some (c.toNat - '0'.toNat)
+  else if 'a' ≤ c && c ≤ 'f' then some (10 + c.toNat - 'a'.toNat)
+  else if 'A' ≤ c && c ≤ 'F' then some (10 + c.toNat - 'A'.toNat)
+  else none
+
+def fromHex (s : String) : Option ByteArray :=
+  let rec go : List Char → Array UInt8 → Option ByteArray
+    | [], acc => some (ByteArray.mk acc)
+    | c1 :: c2 :: rest, acc =>
+      match hexValChar c1, hexValChar c2 with
+      | some h, some l => go rest (acc.push (UInt8.ofNat (h * 16 + l)))
+      | _, _ => none
+    | [_], _ => none
+  go s.trimAscii.toString.toList #[]
+
 def handleServerRequest (secret : ByteArray) (idx : BstIndex) (req : HttpRequest) :
     HttpResponse × BstIndex × Option (ByteArray × ByteArray) :=
   -- Always run verified HTTP/1.1 framing & path-confinement guards first
@@ -50,6 +74,36 @@ def handleServerRequest (secret : ByteArray) (idx : BstIndex) (req : HttpRequest
     else if req.method == "POST" && req.path == "/crypto/sha256" then
       let digest := toHex (sha256 req.body.toUTF8)
       ({ status := 200, reason := "OK", contentType := "text/plain; charset=utf-8", body := digest ++ "\n" }, idx, none)
+    else if req.method == "POST" && req.path == "/crypto/x25519" then
+      match req.body.trimAscii.toString.splitOn ":" with
+      | [kHex, uHex] =>
+        match fromHex kHex, fromHex uHex with
+        | some kBytes, some uBytes =>
+          let shared := x25519 kBytes uBytes
+          ({ status := 200, reason := "OK", contentType := "text/plain; charset=utf-8", body := toHex shared ++ "\n" }, idx, none)
+        | _, _ =>
+          ({ status := 400, reason := "Bad Request", body := "invalid hex\n" }, idx, none)
+      | _ =>
+        ({ status := 400, reason := "Bad Request", body := "expected scalar_hex:u_hex\n" }, idx, none)
+    else if req.method == "POST" && req.path == "/crypto/tls13-roundtrip" then
+      let key := tls13ExpandLabel secret "key" ByteArray.empty 32
+      let iv := tls13ExpandLabel secret "iv" ByteArray.empty 12
+      match encryptTls13Record key iv 7 0x17 req.body.toUTF8 with
+      | some wire =>
+        match decryptTls13Record key iv 7 wire with
+        | some (ctype, pt) =>
+          ({ status := 200, reason := "OK", contentType := "text/plain; charset=utf-8",
+             body := s!"ctype={ctype.toNat};wire={wire.size};pt={String.fromUTF8! pt}\n" }, idx, none)
+        | none =>
+          ({ status := 500, reason := "Internal Server Error", body := "decrypt failed\n" }, idx, none)
+      | none =>
+        ({ status := 400, reason := "Bad Request", body := "encrypt failed\n" }, idx, none)
+    else if req.method == "POST" && req.path == "/http/chunked-decode" then
+      match decodeChunked req.body with
+      | some decoded =>
+        ({ status := 200, reason := "OK", contentType := "text/plain; charset=utf-8", body := decoded ++ "\n" }, idx, none)
+      | none =>
+        ({ status := 400, reason := "Bad Request", body := "invalid chunked encoding\n" }, idx, none)
     else if req.method == "POST" && req.path == "/auth/issue" then
       match req.body.trimAscii.toString.splitOn ":" with
       | [uidStr, expStr] =>

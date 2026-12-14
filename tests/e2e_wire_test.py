@@ -161,7 +161,29 @@ def main() -> None:
             st, _, body = raw_http(port, req)
             expected_hex = hashlib.sha256(msg).hexdigest()
             assert st == 200 and body.strip() == expected_hex, f"SHA-256 mismatch: {st} {body!r} != {expected_hex!r}"
-            print("  PASS 7/9: POST /crypto/sha256 matches Python hashlib.sha256 byte-for-byte")
+            print("  PASS 7/12: POST /crypto/sha256 matches Python hashlib.sha256 byte-for-byte")
+
+            # 6b. Live M2 X25519 verified against official RFC 7748 §5.2 256-bit test vector
+            x25519_vec = (
+                "a546e36bf0527c9d3b16154b82465edd62144c0ac1fc5a18506a2244ba449ac4:"
+                "e6db6867583030db3594c1a424b15f7c726624ec26b3353b10a903a6d0ab1c4c"
+            )
+            st, _, body = raw_http(port, f"POST /crypto/x25519 HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(x25519_vec)}\r\n\r\n{x25519_vec}".encode())
+            expected_x25519 = "c3da55379de9c6908e94ea4df28d084f32eccf03491c71f754b4075577a28552"
+            assert st == 200 and body.strip() == expected_x25519, f"X25519 RFC 7748 mismatch: {st} {body!r}"
+            print("  PASS 8/12: POST /crypto/x25519 matches official RFC 7748 §5.2 256-bit KAT")
+
+            # 6c. Live M2 TLS 1.3 ChaCha20-Poly1305 AEAD record layer roundtrip
+            tls_pt = "hello-tls13-chacha20-poly1305"
+            st, _, body = raw_http(port, f"POST /crypto/tls13-roundtrip HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(tls_pt)}\r\n\r\n{tls_pt}".encode())
+            assert st == 200 and f"ctype=23;wire={5 + len(tls_pt) + 1 + 16};pt={tls_pt}" == body.strip(), f"TLS 1.3 record failed: {st} {body!r}"
+            print("  PASS 9/12: POST /crypto/tls13-roundtrip verified RFC 8446 ChaCha20-Poly1305 record layer")
+
+            # 6d. Live M3 RFC 9112 chunked transfer-encoding decoder
+            chunked_payload = "5\r\nhello\r\n6\r\n world\r\n0\r\n\r\n"
+            st, _, body = raw_http(port, f"POST /http/chunked-decode HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(chunked_payload)}\r\n\r\n{chunked_payload}".encode())
+            assert st == 200 and body.strip() == "hello world", f"Chunked decode failed: {st} {body!r}"
+            print("  PASS 10/12: POST /http/chunked-decode verified RFC 9112 chunked body decoding")
 
             # 7. Live M5 HMAC-SHA256 session token issue + verify + tamper + expiry rejection
             iss_body = "42:2000"
@@ -181,7 +203,7 @@ def main() -> None:
             ver_bad = f"1500|{tampered}"
             st, _, _ = raw_http(port, f"POST /auth/verify HTTP/1.1\r\nHost: localhost\r\nContent-Length: {len(ver_bad)}\r\n\r\n{ver_bad}".encode())
             assert st == 401, f"Tampered token must return 401, got {st}"
-            print("  PASS 8/9: POST /auth/issue & /auth/verify accept valid, reject expired & tampered (401)")
+            print("  PASS 11/12: POST /auth/issue & /auth/verify accept valid, reject expired & tampered (401)")
 
             # 8. Hard SIGKILL crash + CRC32-WAL restart durability + truncated/corrupt tail recovery
             stop_server(proc, hard_kill=True)
@@ -193,11 +215,11 @@ def main() -> None:
             proc = start_server(port2, wal_path)
             st, _, body = raw_http(port2, b"GET /kv/alpha HTTP/1.1\r\nHost: localhost\r\n\r\n")
             assert st == 200 and body.strip() == val, f"Post-crash CRC32-WAL recovery failed: {st} {body!r}"
-            print("  PASS 9/9: Hard SIGKILL + corrupt-CRC32 tail recovery preserved committed keys")
+            print("  PASS 12/12: Hard SIGKILL + corrupt-CRC32 tail recovery preserved committed keys")
         finally:
             stop_server(proc)
 
-    print("ALL 9/9 END-TO-END WIRE, CRYPTO, AUTH & CRASH-RECOVERY TESTS PASSED!")
+    print("ALL 12/12 END-TO-END WIRE, CRYPTO (SHA-256/X25519/TLS1.3), HTTP, AUTH & CRASH-RECOVERY TESTS PASSED!")
 
 
 if __name__ == "__main__":

@@ -15,6 +15,10 @@
 import VerifiedServerCore
 import Server.Contracts
 import Server.Crypto.Sha256
+import Server.Crypto.X25519
+import Server.Crypto.ChaCha20Poly1305
+import Server.Crypto.Tls13
+import Server.Http.Streaming
 import Server.Storage.Crc32BstWal
 import Server.Auth.Session
 
@@ -33,6 +37,19 @@ import Server.Auth.Session
 #print axioms Server.Crypto.Sha256.hmacSha256_size
 #print axioms Server.Crypto.Sha256.hkdfExtract_size
 #print axioms Server.Crypto.Sha256.hkdfExpand_size
+
+-- M2: RFC 7748 X25519, RFC 8439 ChaCha20-Poly1305 AEAD, RFC 8446 TLS 1.3 Key Schedule
+#print axioms Server.Crypto.X25519.cswap_involution
+#print axioms Server.Crypto.X25519.x25519_size
+#print axioms Server.Crypto.ChaCha20Poly1305.xorBytes_involution
+#print axioms Server.Crypto.ChaCha20Poly1305.chacha20Xor_involution
+#print axioms Server.Crypto.ChaCha20Poly1305.aead_roundtrip
+#print axioms Server.Crypto.ChaCha20Poly1305.aead_tamper_rejected
+#print axioms Server.Crypto.Tls13.tls13ExpandLabel_size
+#print axioms Server.Crypto.Tls13.deriveSecret_size
+
+-- M3: RFC 9112 Streaming HTTP/1.1 CRLF Injection Freedom
+#print axioms Server.Http.Streaming.sanitizeHeaderValue_no_crlf
 
 -- M4: IEEE 802.3 CRC32-Framed WAL + Verified BST Index
 #print axioms Server.Storage.Crc32BstWal.encodeCrcWalRecord_size
